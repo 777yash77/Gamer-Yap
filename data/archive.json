@@ -1,5 +1,57 @@
 [
   {
+    "id": "2bbfeafb2adb31d5",
+    "title": "Fatshark Unleashes Powerful New Mod Tools For Warhammer: Vermintide 2, But Axes Official Versus Servers",
+    "summary": "Fatshark has released a powerful new public version of its internal Stingray developer tools for Warhammer: Vermintide 2, unlocking custom levels, models, and animations. However, the update comes with compromises, including putting a planned weapon pack on hold, shutting down dedicated Versus servers, and introducing an offline progression system for the Modded Realm.",
+    "content": [
+      "Fatshark has released powerful new modding tools for its co-op rat-whacker Warhammer: Vermintide 2, providing players with a public-facing incarnation of the internal Stingray developer tools used by the studio. While the game previously featured a Software Development Kit and a Modding Framework, these older frameworks were largely restricted to code-related adjustments, making the creation of custom assets extremely difficult or impossible.",
+      "The newly released Mod Tools are available to all owners of the game directly through their Steam library under 'Modding Tools' and 'Modding Tools content'. These advanced tools empower modders to edit and create custom levels, models, textures, particles, and animations, though Fatshark acknowledges it will take time for the community to cook up exciting new creations.",
+      "To bring this toolkit to fruition, Fatshark admitted it had to make a few compromises. A previously teased weapon pack and a new level have been put on indefinite hold with no active development, though the studio insists it still wants to return to them eventually. Additionally, the studio announced it is shutting down dedicated Versus servers, transitioning Versus play entirely to community-hosted custom games and the lobby browser alongside the upcoming Gifts of the Wolf Father update in early December.",
+      "To revitalize the game's modded scene, Fatshark is introducing a Modded-only offline progression system. Historically, the modding community was split between the Official Realm—restricted to sanctioned quality-of-life mods—and the Modded Realm, which suffered from a lack of active players due to disabled progression. The new offline system will allow players to earn loot and experience while experimenting with wild custom setups, addressing a major historical pain point.",
+      "The rollout coincides with the Gifts of the Wolf Father update arriving in early December, which will also rework talent balances, update weapon icons, and improve the visibility of rune glows from a distance. Meanwhile, Fatshark admits it no longer has the capacity to keep up with mod approvals for the Official Realm, leaving the future of that side of the ecosystem uncertain."
+    ],
+    "highlights": [
+      "Fatshark has released public Stingray developer tools for Warhammer: Vermintide 2, enabling custom levels, animations, and models.",
+      "A previously announced weapon pack and level have been put on hold to make room for the toolkit.",
+      "Dedicated Versus servers are shutting down in favor of community-hosted custom games.",
+      "A new offline progression system is being added to the Modded Realm to let players earn loot and XP while using heavy mods."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players are ecstatic about the massive potential unlocked by the new Stingray modding tools and the long-awaited offline progression for the Modded Realm. However, a significant portion of the community is frustrated by the shelving of the promised weapon pack and the shuttering of dedicated Versus servers.",
+      "viewpoints": [
+        {
+          "stance": "Modding Enthusiasts Thrilled",
+          "detail": "Many players are celebrating the release of official developer tools, noting it will give Warhammer: Vermintide 2 an incredible second wind through custom campaigns and community content. The addition of offline progression in the Modded Realm is also being praised as a massive win for sandbox freedom."
+        },
+        {
+          "stance": "Frustrated Over Cut Content and Servers",
+          "detail": "Some community members are disappointed that Fatshark put the upcoming weapon pack and level on hold to finish the tools. Others are worried about the closure of dedicated Versus servers, viewing it as a downgrade for competitive co-op matchmaking."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Warhammer: Vermintide 2",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/a-new-era-for-vermintide-2-modding-dawneth-as-fatshark-release-powerful-new-tools-for-custom-levels-models-and-animations",
+    "image": "https://assetsio.gnwcdn.com/vermintide-2.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-11-27T12:52:30.000Z"
+  },
+  {
     "id": "d10f9b53074a563c",
     "title": "Aeternum Refuses to Delay Metroidvania Again as Team Cherry Announces New 'Cherry Time' Showcase",
     "summary": "Aeternum Game Studios has announced it will not delay its upcoming metroidvania Aeterna Lucis a second time, despite Team Cherry scheduling a major 'Cherry Time' presentation just days before its launch. The studio previously delayed the game by a year to avoid Hollow Knight: Silksong in 2025, but players have waited too long for the new release.",
@@ -50,6 +102,58 @@
     "url": "https://www.pcgamer.com/games/action/dev-team-who-delayed-their-game-a-year-to-avoid-silksong-says-they-wont-do-it-again-for-whatever-team-cherry-announces-tomorrow-this-time-were-staying-put",
     "image": "https://cdn.mos.cms.futurecdn.net/MNhAbL4M9j8rpfxxMhxiKn.jpg",
     "publishedAt": "2026-11-26T18:31:22.000Z"
+  },
+  {
+    "id": "5b0087d0b388ffdc",
+    "title": "Warhammer 40,000: Space Marine 2 Decimation Update Drops Weekly Clash, Vanguard Rework, and More",
+    "summary": "The latest Decimation update for Warhammer 40,000: Space Marine 2 introduces the new Weekly Clash PvP mode, a fresh Chaos Siege sector challenge, and a substantial rework for the Vanguard class. Players can also unlock new heroic weapons and armor pieces while benefiting from various quality-of-life adjustments.",
+    "content": [
+      "Warhammer 40,000: Space Marine 2 has received its latest patch, officially dubbed the Decimation update, bringing a host of fresh content and gameplay tweaks to the popular shooter. Developer Saber Interactive aims to shake up the multiplayer experience with structured community additions and tactical improvements across both PvE and PvP modes.",
+      "The highlight of the update is the new Weekly Clash mode designed for competitive players in Eternal War. According to the official Steam blog post, this mode introduces unique rules such as single-class restrictions, single-weapon loadouts, and near-unlimited grenades, with developers promising even more modifiers in future rotations.",
+      "For cooperative players, the update introduces a new Chaos Siege sector building upon last month's addition, delivering renewed challenges between waves 11 and 15. The armoury is also expanding with six new heroic weapons, including the omnissian axe, plasma incinerator, and heavy bolter, alongside four new heroic helmets for customisation.",
+      "Furthermore, the Vanguard class has received a comprehensive rework. Players can now utilize new ways to deploy the Grapnel Launcher, featuring attack cancellations, close-quarter kicks, and a brand-new Revenge mechanic designed to make the class feel even more brutal on the battlefield.",
+      "General tweaks round out the patch, including adjusted ammo and equipment pickup locations across all PvP maps, improved spawn position swap logic, and a new level 25 or Prestige requirement for Absolute Siege and Absolute Stratagems modes. Additionally, the patch addresses technical performance with improved loading times and general connectivity."
+    ],
+    "highlights": [
+      "Weekly Clash PvP mode introduces rotating modifiers like single-class restrictions and unlimited grenades.",
+      "New Chaos Siege sector brings fresh challenges between waves 11 and 15.",
+      "Vanguard class receives a major rework featuring new Grapnel Launcher mechanics and a Revenge feature.",
+      "Six new heroic weapons and four new heroic helmets added to the armoury."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Fans are reacting enthusiastically to the fresh content drop, particularly praising the creative modifiers in Weekly Clash and the much-needed Vanguard class buffs. Many players are diving straight into the new Chaos Siege waves to test out the newly added heroic weapons and armor pieces. Overall sentiment is overwhelmingly positive as the community appreciates the active post-launch support and regular updates from the developers.",
+      "viewpoints": [
+        {
+          "stance": "PvP Enthusiast",
+          "detail": "Competitive players love the Weekly Clash mode because restricted rule sets force teams to adapt and try completely different tactical loadouts. The addition of crazy modifiers like unlimited grenades brings a refreshing chaotic energy to Eternal War matches."
+        },
+        {
+          "stance": "Vanguard Main",
+          "detail": "Class mains are celebrating the Vanguard rework, noting that the new attack cancellations and close-quarter kicks make high-intensity melee engagements feel much smoother. The introduction of the Revenge mechanic adds a satisfying layer of retribution against aggressive enemies."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Warhammer 40,000: Space Marine 2",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/warhammer-40000-space-marine-2s-latest-updates-introduces-a-weekly-clash-mode-that-shakes-up-pvp-with-some-constricting-modifiers",
+    "image": "https://assetsio.gnwcdn.com/warhammer-40k-space-marine-2-decimation.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-11-26T17:58:30.000Z"
   },
   {
     "id": "10a51d1d7f767576",
