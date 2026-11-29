@@ -1,4 +1,16 @@
 {
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/ss_935ddb59f90bc2c21c706132cb9b446fe7851c19.1920x1080.jpg?t=1777975568::kingdom come: deliverance 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, authentic in-game screenshot from Kingdom Come: Deliverance 2, showcasing the first-person medieval combat and detailed armor relevant to the article's",
+    "checkedAt": "2026-11-29T22:02:11.299Z"
+  },
+  "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art from Red Dead Redemption 2, which is the main subject of the headline discussing its new Steam player peak and connection to Rockstar Games. The",
+    "checkedAt": "2026-11-29T22:01:36.216Z"
+  },
   "https://assets-prd.ignimgs.com/2026/11/03/celebrating-40-years-of-bethesda-game-studios-7-46-screenshot-1793718533009.png?width=1280&format=jpg&auto=webp&quality=80::the elder scrolls 6": {
     "ok": true,
     "score": 9,
@@ -598,6 +610,24 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/y5xF7f7D3uyVohVFgjxb7U.png::kingdom come: deliverance 2": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Prokop Jirsa, which fits the developer interview article, but the composition is poor, featuring a distracting and unrelated 'Disk Cleanup' YouTube-style graphic",
+    "checkedAt": "2026-11-29T22:02:06.039Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/WcjUWGKChMoMQDoCxmjz3P.jpg::kingdom come: deliverance 2": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a screenshot from Control (Dr. Darling video), which is completely unrelated to Kingdom Come: Deliverance 2 or its lead designer.",
+    "checkedAt": "2026-11-29T22:01:49.865Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/XKY9pisTdLbT5yFKC8c73k.png::kingdom come: deliverance 2": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a person in front of unrelated concept art and a large green 'Disk Cleanup' graphic with a software logo, which has nothing to do with Kingdom Come: Deliverance ",
+    "checkedAt": "2026-11-29T22:01:46.144Z"
   },
   "https://static0.polygonimages.com/wordpress%2Fwp-content%2Fuploads%2F2024%2F08%2FOli-Welsh-Green-Purple-1.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:5-switc-2-relea": {
     "ok": false,
