@@ -36,3 +36,7 @@ export interface NewsArticle {
   image: string;
   publishedAt: string;
 }
+
+export interface FeedArticle extends Omit<NewsArticle, "content" | "highlights"> {
+  readMinutes: number;
+}

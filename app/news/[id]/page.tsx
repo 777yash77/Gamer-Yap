@@ -5,7 +5,11 @@ import { Suspense } from "react";
 import ArticleThumbnail from "@/components/ArticleThumbnail";
 import BookmarkButton from "@/components/BookmarkButton";
 import ShareButton from "@/components/ShareButton";
-import { getAllIndexedArticles, getFrontPageArticles } from "@/lib/news-store";
+import {
+  estimateReadMinutes,
+  getAllIndexedArticles,
+  getFrontPageArticles,
+} from "@/lib/news-store";
 import {
   ALL_GRAVITY,
   computeGravityScore,
@@ -53,16 +57,6 @@ function formatUtcTimestamp(isoString: string): string {
     timeZone: "UTC",
     timeZoneName: "short",
   }).format(date);
-}
-
-function estimateReadMinutes(article: NewsArticle): number {
-  const fullText = [
-    article.summary,
-    ...(article.content || []),
-    article.socialPulse?.summary || "",
-  ].join(" ");
-  const words = fullText.trim().split(/\s+/).filter(Boolean).length;
-  return Math.max(1, Math.round(words / 180));
 }
 
 export function generateStaticParams() {

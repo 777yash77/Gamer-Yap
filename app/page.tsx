@@ -1,7 +1,7 @@
 import NewsFeed from "@/components/NewsFeed";
-import { getFrontPageArticles } from "@/lib/news-store";
+import { getFeedArticles } from "@/lib/news-store";
 
 export default function HomePage() {
-  const articles = getFrontPageArticles();
+  const articles = getFeedArticles();
   return <NewsFeed articles={articles} />;
 }

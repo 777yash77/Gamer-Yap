@@ -12,7 +12,7 @@ import {
   pickDiverseStories,
   TRENDING_GRAVITY,
 } from "@/lib/ranking";
-import type { GameScale, NewsArticle, NewsCategory, SocialPulse } from "@/types/news";
+import type { FeedArticle, GameScale, NewsCategory, SocialPulse } from "@/types/news";
 
 type FilterTab =
   | "All"
@@ -25,6 +25,8 @@ type FilterTab =
 const MAX_TRENDING_AGE_MS = 24 * 60 * 60 * 1000;
 const MAX_ALL_AGE_MS = 72 * 60 * 60 * 1000;
 const MAX_ALL_COUNT = 60;
+const INITIAL_GRID_BATCH = 12;
+const GRID_BATCH_STEP = 12;
 
 const FILTER_TABS: FilterTab[] = [
   "All",
@@ -134,23 +136,7 @@ function formatRelativeTime(isoString: string, nowMs: number): string {
   return formatUtcDate(isoString);
 }
 
-function estimateReadMinutes(article: NewsArticle): number {
-  const fullText = [
-    article.summary,
-    ...(article.content || []),
-    article.socialPulse?.summary || "",
-  ].join(" ");
-  const words = fullText.trim().split(/\s+/).filter(Boolean).length;
-  return Math.max(1, Math.round(words / 180));
-}
-
-function TimestampLabel({ publishedAt }: { publishedAt: string }) {
-  const nowMs = useSyncExternalStore(
-    subscribeMinuteClock,
-    getClientNowSnapshot,
-    getServerNowSnapshot
-  );
-
+function TimestampLabel({ publishedAt, nowMs }: { publishedAt: string; nowMs: number }) {
   const label =
     nowMs > 0
       ? formatRelativeTime(publishedAt, nowMs)
@@ -167,13 +153,7 @@ function TimestampLabel({ publishedAt }: { publishedAt: string }) {
   );
 }
 
-function EditionDate({ fallbackMs }: { fallbackMs: number }) {
-  const nowMs = useSyncExternalStore(
-    subscribeMinuteClock,
-    getClientNowSnapshot,
-    getServerNowSnapshot
-  );
-
+function EditionDate({ fallbackMs, nowMs }: { fallbackMs: number; nowMs: number }) {
   const label = useMemo(() => {
     const target =
       nowMs > 0
@@ -195,7 +175,7 @@ function EditionDate({ fallbackMs }: { fallbackMs: number }) {
   );
 }
 
-function MetaLine({ article }: { article: NewsArticle }) {
+function MetaLine({ article, nowMs }: { article: FeedArticle; nowMs: number }) {
   const categoryColor =
     CATEGORY_TEXT_ACCENT[article.category] || "text-zinc-700 dark:text-zinc-300";
   const dotColor =
@@ -207,9 +187,8 @@ function MetaLine({ article }: { article: NewsArticle }) {
     <div className="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[11px] tracking-wider uppercase">
       {article.gameScale && (
         <span
-          className={`rounded px-1.5 py-0.5 text-[10px] font-bold ${
-            SCALE_STYLES[article.gameScale]
-          }`}
+          className={`rounded px-1.5 py-0.5 text-[10px] font-bold ${SCALE_STYLES[article.gameScale]
+            }`}
         >
           {article.gameScale}
         </span>
@@ -236,7 +215,7 @@ function MetaLine({ article }: { article: NewsArticle }) {
       <span className="text-zinc-300 dark:text-zinc-700">/</span>
       <span className={`font-semibold ${sourceColor}`}>{article.source}</span>
       <span className="text-zinc-300 dark:text-zinc-700">/</span>
-      <TimestampLabel publishedAt={article.publishedAt} />
+      <TimestampLabel publishedAt={article.publishedAt} nowMs={nowMs} />
     </div>
   );
 }
@@ -244,20 +223,22 @@ function MetaLine({ article }: { article: NewsArticle }) {
 function CardFooterActions({
   article,
   ctaLabel = "Read Full Story",
+  prefetch = true,
 }: {
-  article: NewsArticle;
+  article: FeedArticle;
   ctaLabel?: string;
+  prefetch?: boolean;
 }) {
-  const readMins = estimateReadMinutes(article);
   return (
     <div className="flex items-center justify-between gap-2">
       <Link
         href={`/news/${article.id}`}
+        prefetch={prefetch}
         className="group/link inline-flex items-center gap-2 text-xs font-semibold tracking-wider text-zinc-900 uppercase transition-colors hover:text-[#d91b38] dark:text-zinc-100 dark:hover:text-[#ff2e4c]"
       >
         <span>{ctaLabel}</span>
         <span className="font-mono text-[10px] font-normal text-zinc-500">
-          ({readMins}m)
+          ({article.readMinutes}m)
         </span>
         <svg
           className="h-3.5 w-3.5 text-[#e11d3a] transition-transform duration-200 group-hover/link:translate-x-1 dark:text-[#ff2e4c]"
@@ -301,7 +282,7 @@ function CardFooterActions({
   );
 }
 
-function LeadStory({ article }: { article: NewsArticle }) {
+function LeadStory({ article, nowMs }: { article: FeedArticle; nowMs: number }) {
   const headBadge = article.isControversy
     ? `HEADNEWS • ${article.controversyAngle || "CONTROVERSY"}`
     : article.gameScale === "AAA"
@@ -327,7 +308,7 @@ function LeadStory({ article }: { article: NewsArticle }) {
         </span>
       </Link>
 
-      <MetaLine article={article} />
+      <MetaLine article={article} nowMs={nowMs} />
 
       <h2 className="font-display mt-3 text-2xl leading-[1.1] font-extrabold tracking-[-0.025em] text-zinc-950 sm:text-3xl lg:text-[2.15rem] dark:text-white">
         <Link
@@ -349,9 +330,8 @@ function LeadStory({ article }: { article: NewsArticle }) {
               Social Media Pulse
             </span>
             <span
-              className={`rounded border px-1.5 py-0.5 font-mono text-[10px] font-bold uppercase ${
-                SENTIMENT_STYLES[article.socialPulse.sentiment]
-              }`}
+              className={`rounded border px-1.5 py-0.5 font-mono text-[10px] font-bold uppercase ${SENTIMENT_STYLES[article.socialPulse.sentiment]
+                }`}
             >
               {article.socialPulse.sentiment}
             </span>
@@ -369,27 +349,29 @@ function LeadStory({ article }: { article: NewsArticle }) {
   );
 }
 
-function TopRailItem({ article }: { article: NewsArticle }) {
+function TopRailItem({ article, nowMs }: { article: FeedArticle; nowMs: number }) {
   return (
     <article className="group py-5 first:pt-0 last:pb-0">
       <div className="flex gap-4">
         <Link
           href={`/news/${article.id}`}
+          prefetch={false}
           className="relative mt-0.5 aspect-[16/9] w-28 shrink-0 overflow-hidden rounded-md border border-zinc-200 bg-zinc-900 sm:w-36 dark:border-white/[0.08] dark:bg-zinc-950"
         >
           <ArticleThumbnail
             src={article.image}
             alt={article.title}
-            sizes="140px"
+            sizes="144px"
             className="transition-transform duration-500 ease-out group-hover:scale-105"
           />
         </Link>
 
         <div className="min-w-0 flex-1">
-          <MetaLine article={article} />
+          <MetaLine article={article} nowMs={nowMs} />
           <h3 className="font-display mt-1.5 text-[16px] leading-snug font-bold tracking-[-0.015em] text-zinc-900 dark:text-zinc-100">
             <Link
               href={`/news/${article.id}`}
+              prefetch={false}
               className="transition-colors group-hover:text-[#d91b38] dark:group-hover:text-white"
             >
               {article.title}
@@ -403,7 +385,7 @@ function TopRailItem({ article }: { article: NewsArticle }) {
       </p>
 
       <div className="mt-3">
-        <CardFooterActions article={article} />
+        <CardFooterActions article={article} prefetch={false} />
       </div>
     </article>
   );
@@ -411,9 +393,11 @@ function TopRailItem({ article }: { article: NewsArticle }) {
 
 function SocialPulseCard({
   article,
+  nowMs,
   onSelectGame,
 }: {
-  article: NewsArticle;
+  article: FeedArticle;
+  nowMs: number;
   onSelectGame: (game: string) => void;
 }) {
   const pulse = article.socialPulse;
@@ -426,6 +410,7 @@ function SocialPulseCard({
         <div className="mb-4 flex flex-col gap-4 sm:flex-row sm:items-start">
           <Link
             href={`/news/${article.id}`}
+            prefetch={false}
             className="relative aspect-[16/9] w-full shrink-0 overflow-hidden rounded-lg bg-zinc-900 sm:w-44 dark:bg-zinc-950"
           >
             <ArticleThumbnail
@@ -440,9 +425,8 @@ function SocialPulseCard({
             <div className="mb-2 flex flex-wrap items-center gap-2">
               {article.gameScale && (
                 <span
-                  className={`rounded px-1.5 py-0.5 font-mono text-[10px] font-bold uppercase ${
-                    SCALE_STYLES[article.gameScale]
-                  }`}
+                  className={`rounded px-1.5 py-0.5 font-mono text-[10px] font-bold uppercase ${SCALE_STYLES[article.gameScale]
+                    }`}
                 >
                   {article.gameScale}
                 </span>
@@ -463,12 +447,13 @@ function SocialPulseCard({
                   {article.gameTitle}
                 </button>
               )}
-              <TimestampLabel publishedAt={article.publishedAt} />
+              <TimestampLabel publishedAt={article.publishedAt} nowMs={nowMs} />
             </div>
 
             <h3 className="font-display text-lg leading-snug font-bold tracking-[-0.02em] text-zinc-950 dark:text-white">
               <Link
                 href={`/news/${article.id}`}
+                prefetch={false}
                 className="transition-colors group-hover:text-[#d91b38] dark:group-hover:text-zinc-200"
               >
                 {article.title}
@@ -521,7 +506,7 @@ function SocialPulseCard({
       </div>
 
       <div className="mt-4 border-t border-zinc-200 pt-3.5 dark:border-white/[0.07]">
-        <CardFooterActions article={article} ctaLabel="Read Full Breakdown" />
+        <CardFooterActions article={article} ctaLabel="Read Full Breakdown" prefetch={false} />
       </div>
     </article>
   );
@@ -529,9 +514,11 @@ function SocialPulseCard({
 
 function UpcomingGameCard({
   article,
+  nowMs,
   onSelectGame,
 }: {
-  article: NewsArticle;
+  article: FeedArticle;
+  nowMs: number;
   onSelectGame: (game: string) => void;
 }) {
   return (
@@ -539,6 +526,7 @@ function UpcomingGameCard({
       <div>
         <Link
           href={`/news/${article.id}`}
+          prefetch={false}
           className="relative mb-3.5 block aspect-[16/9] w-full overflow-hidden rounded-lg bg-zinc-900 dark:bg-zinc-950"
         >
           <ArticleThumbnail
@@ -562,9 +550,8 @@ function UpcomingGameCard({
         <div className="mb-2 flex flex-wrap items-center gap-2 font-mono text-[11px] uppercase">
           {article.gameScale && (
             <span
-              className={`rounded px-1.5 py-0.5 text-[10px] font-bold ${
-                SCALE_STYLES[article.gameScale]
-              }`}
+              className={`rounded px-1.5 py-0.5 text-[10px] font-bold ${SCALE_STYLES[article.gameScale]
+                }`}
             >
               {article.gameScale}
             </span>
@@ -581,12 +568,13 @@ function UpcomingGameCard({
           <span className="text-zinc-400 dark:text-zinc-700">/</span>
           <span className="text-zinc-600 dark:text-zinc-400">{article.source}</span>
           <span className="text-zinc-400 dark:text-zinc-700">/</span>
-          <TimestampLabel publishedAt={article.publishedAt} />
+          <TimestampLabel publishedAt={article.publishedAt} nowMs={nowMs} />
         </div>
 
         <h3 className="font-display text-[17px] leading-[1.25] font-bold tracking-[-0.02em] text-zinc-950 dark:text-zinc-100">
           <Link
             href={`/news/${article.id}`}
+            prefetch={false}
             className="transition-colors group-hover:text-indigo-700 dark:group-hover:text-indigo-300"
           >
             {article.title}
@@ -599,18 +587,19 @@ function UpcomingGameCard({
       </div>
 
       <div className="mt-4 border-t border-zinc-200 pt-3 dark:border-white/[0.07]">
-        <CardFooterActions article={article} />
+        <CardFooterActions article={article} prefetch={false} />
       </div>
     </article>
   );
 }
 
-function EditorialCard({ article }: { article: NewsArticle }) {
+function EditorialCard({ article, nowMs }: { article: FeedArticle; nowMs: number }) {
   return (
     <article className="group flex flex-col justify-between rounded-xl border border-zinc-200/90 bg-white p-4 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-300 hover:shadow-md dark:border-white/[0.07] dark:bg-[#12141a] dark:shadow-none dark:hover:border-white/[0.16] dark:hover:bg-[#151820]">
       <div>
         <Link
           href={`/news/${article.id}`}
+          prefetch={false}
           className="relative mb-4 block aspect-[16/9] w-full overflow-hidden rounded-lg bg-zinc-900 dark:bg-zinc-950"
         >
           <ArticleThumbnail
@@ -620,17 +609,18 @@ function EditorialCard({ article }: { article: NewsArticle }) {
             className="transition-transform duration-500 ease-out group-hover:scale-[1.04]"
           />
           {article.socialPulse && (
-            <span className="absolute top-2.5 left-2.5 rounded bg-black/80 px-2 py-0.5 font-mono text-[10px] font-semibold tracking-wider text-zinc-100 uppercase backdrop-blur-sm">
+            <span className="absolute top-2.5 left-2.5 rounded bg-black/85 px-2 py-0.5 font-mono text-[10px] font-semibold tracking-wider text-zinc-100 uppercase">
               {article.socialPulse.sentiment}
             </span>
           )}
         </Link>
 
-        <MetaLine article={article} />
+        <MetaLine article={article} nowMs={nowMs} />
 
         <h3 className="font-display mt-2.5 text-[18px] leading-[1.25] font-bold tracking-[-0.02em] text-zinc-950 dark:text-zinc-100">
           <Link
             href={`/news/${article.id}`}
+            prefetch={false}
             className="transition-colors group-hover:text-[#d91b38] dark:group-hover:text-white"
           >
             {article.title}
@@ -643,17 +633,18 @@ function EditorialCard({ article }: { article: NewsArticle }) {
       </div>
 
       <div className="mt-5 border-t border-zinc-200 pt-3.5 dark:border-white/[0.07]">
-        <CardFooterActions article={article} />
+        <CardFooterActions article={article} prefetch={false} />
       </div>
     </article>
   );
 }
 
-export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
+export default function NewsFeed({ articles }: { articles: FeedArticle[] }) {
   const [activeTab, setActiveTab] = useState<FilterTab>("All");
   const [sourceFilter, setSourceFilter] = useState<string>("All Sources");
   const [gameFilter, setGameFilter] = useState<string>("");
   const [searchQuery, setSearchQuery] = useState("");
+  const [visibleGridCount, setVisibleGridCount] = useState(INITIAL_GRID_BATCH);
   const searchInputRef = useRef<HTMLInputElement>(null);
 
   const { savedIds } = useBookmarks();
@@ -679,9 +670,9 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
       nowMs === 0
         ? articles
         : articles.filter((a) => {
-            const ms = new Date(a.publishedAt).getTime();
-            return !Number.isNaN(ms) && nowMs - ms <= MAX_ALL_AGE_MS;
-          });
+          const ms = new Date(a.publishedAt).getTime();
+          return !Number.isNaN(ms) && nowMs - ms <= MAX_ALL_AGE_MS;
+        });
 
     const sortedAll = [...within72h]
       .sort(
@@ -800,12 +791,10 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
       }
       if (!query) return true;
 
-      const bodyText = (article.content || []).join(" ").toLowerCase();
       const socialText = (article.socialPulse?.summary || "").toLowerCase();
       return (
         article.title.toLowerCase().includes(query) ||
         article.summary.toLowerCase().includes(query) ||
-        bodyText.includes(query) ||
         socialText.includes(query) ||
         (article.gameTitle || "").toLowerCase().includes(query) ||
         article.source.toLowerCase().includes(query)
@@ -889,9 +878,34 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
     };
   }, [filteredArticles, trendingArticles, showEditorialSpread]);
 
+  function handleTabChange(tab: FilterTab) {
+    setActiveTab(tab);
+    setVisibleGridCount(INITIAL_GRID_BATCH);
+  }
+
+  function handleSourceChange(source: string) {
+    setSourceFilter(source);
+    setVisibleGridCount(INITIAL_GRID_BATCH);
+  }
+
   function handleSelectGame(gameName: string) {
     setGameFilter((prev) => (prev === gameName ? "" : gameName));
+    setVisibleGridCount(INITIAL_GRID_BATCH);
   }
+
+  function resetAllFilters() {
+    setActiveTab("All");
+    setSourceFilter("All Sources");
+    setGameFilter("");
+    setSearchQuery("");
+    setVisibleGridCount(INITIAL_GRID_BATCH);
+  }
+
+  const visibleGridArticles = useMemo(
+    () => gridArticles.slice(0, visibleGridCount),
+    [gridArticles, visibleGridCount]
+  );
+  const remainingGridCount = Math.max(0, gridArticles.length - visibleGridArticles.length);
 
   return (
     <div id="top" className="py-6">
@@ -900,7 +914,7 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
         {/* Row 1: Dateline, Story Count, Jump Links & Search */}
         <div className="flex flex-col justify-between gap-4 pb-4 md:flex-row md:items-center">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-            <EditionDate fallbackMs={latestPublishedMs} />
+            <EditionDate fallbackMs={latestPublishedMs} nowMs={nowMs} />
             <span className="text-zinc-400 dark:text-zinc-700">•</span>
             <span className="font-mono text-[11px] tracking-wider text-zinc-600 uppercase dark:text-zinc-400">
               {counts.All} Stories
@@ -942,7 +956,10 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
               id="news-search"
               type="search"
               value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
+              onChange={(e) => {
+                setSearchQuery(e.target.value);
+                setVisibleGridCount(INITIAL_GRID_BATCH);
+              }}
               placeholder="Search AAA games, rumors..."
               className="w-full rounded-lg border border-zinc-300 bg-white py-2 pr-9 pl-9 text-sm text-zinc-900 placeholder:text-zinc-400 focus:border-[#ff2e4c] focus:outline-none dark:border-white/[0.09] dark:bg-[#12141a] dark:text-zinc-100 dark:placeholder:text-zinc-500 dark:focus:border-[#ff2e4c]/70"
             />
@@ -968,20 +985,18 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
                 role="tab"
                 type="button"
                 aria-selected={isActive}
-                onClick={() => setActiveTab(tab)}
-                className={`inline-flex cursor-pointer items-center gap-1.5 border-b-2 px-3 py-2.5 text-sm font-semibold transition-colors ${
-                  isActive
-                    ? "border-[#e11d3a] text-zinc-950 dark:border-[#ff2e4c] dark:text-white"
-                    : "border-transparent text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-100"
-                }`}
+                onClick={() => handleTabChange(tab)}
+                className={`inline-flex cursor-pointer items-center gap-1.5 border-b-2 px-3 py-2.5 text-sm font-semibold transition-colors ${isActive
+                  ? "border-[#e11d3a] text-zinc-950 dark:border-[#ff2e4c] dark:text-white"
+                  : "border-transparent text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-100"
+                  }`}
               >
                 <span>{tab}</span>
                 <span
-                  className={`font-mono text-[11px] ${
-                    isActive
-                      ? "text-[#e11d3a] dark:text-[#ff2e4c]"
-                      : "text-zinc-400 dark:text-zinc-600"
-                  }`}
+                  className={`font-mono text-[11px] ${isActive
+                    ? "text-[#e11d3a] dark:text-[#ff2e4c]"
+                    : "text-zinc-400 dark:text-zinc-600"
+                    }`}
                 >
                   {counts[tab]}
                 </span>
@@ -1000,7 +1015,7 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
               {gameFilter && (
                 <button
                   type="button"
-                  onClick={() => setGameFilter("")}
+                  onClick={() => handleSelectGame("")}
                   className="cursor-pointer rounded-md bg-[#e11d3a] px-2.5 py-1 font-mono text-[11px] font-semibold text-white dark:bg-[#ff2e4c]"
                 >
                   {gameFilter} ×
@@ -1031,12 +1046,11 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
                 <button
                   key={source}
                   type="button"
-                  onClick={() => setSourceFilter(source)}
-                  className={`cursor-pointer rounded-md px-2.5 py-1 font-mono text-[11px] font-medium transition-colors ${
-                    isSelected
-                      ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950"
-                      : "bg-zinc-200/75 text-zinc-700 hover:bg-zinc-300/80 hover:text-zinc-950 dark:bg-white/[0.04] dark:text-zinc-400 dark:hover:bg-white/[0.08] dark:hover:text-zinc-200"
-                  }`}
+                  onClick={() => handleSourceChange(source)}
+                  className={`cursor-pointer rounded-md px-2.5 py-1 font-mono text-[11px] font-medium transition-colors ${isSelected
+                    ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950"
+                    : "bg-zinc-200/75 text-zinc-700 hover:bg-zinc-300/80 hover:text-zinc-950 dark:bg-white/[0.04] dark:text-zinc-400 dark:hover:bg-white/[0.08] dark:hover:text-zinc-200"
+                    }`}
                 >
                   {source}
                 </button>
@@ -1061,12 +1075,7 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
           </p>
           <button
             type="button"
-            onClick={() => {
-              setActiveTab("All");
-              setSourceFilter("All Sources");
-              setGameFilter("");
-              setSearchQuery("");
-            }}
+            onClick={resetAllFilters}
             className="mt-5 cursor-pointer rounded-md bg-[#e11d3a] px-4 py-2 text-xs font-semibold tracking-wider text-white uppercase transition hover:bg-[#be123c] dark:bg-[#ff2e4c] dark:hover:bg-[#e11d3a]"
           >
             {activeTab === "Saved" ? "Browse All Stories" : "Reset Filters"}
@@ -1080,7 +1089,7 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
               className="grid grid-cols-1 gap-8 border-b border-zinc-200 pb-10 lg:grid-cols-12 lg:gap-10 dark:border-white/[0.08]"
             >
               <div className="lg:col-span-7">
-                <LeadStory article={leadArticle} />
+                <LeadStory article={leadArticle} nowMs={nowMs} />
               </div>
 
               <aside
@@ -1101,7 +1110,7 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
 
                 <div className="divide-y divide-zinc-200 dark:divide-white/[0.08]">
                   {railArticles.map((article) => (
-                    <TopRailItem key={article.id} article={article} />
+                    <TopRailItem key={article.id} article={article} nowMs={nowMs} />
                   ))}
                 </div>
               </aside>
@@ -1130,7 +1139,7 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
 
                 <button
                   type="button"
-                  onClick={() => setActiveTab("Trending")}
+                  onClick={() => handleTabChange("Trending")}
                   className="cursor-pointer font-mono text-xs font-semibold text-zinc-600 uppercase transition-colors hover:text-[#d91b38] dark:text-zinc-400 dark:hover:text-white"
                 >
                   View All Trending ({counts.Trending}) →
@@ -1142,6 +1151,7 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
                   <SocialPulseCard
                     key={article.id}
                     article={article}
+                    nowMs={nowMs}
                     onSelectGame={handleSelectGame}
                   />
                 ))}
@@ -1171,7 +1181,7 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
 
                 <button
                   type="button"
-                  onClick={() => setActiveTab("Upcoming")}
+                  onClick={() => handleTabChange("Upcoming")}
                   className="cursor-pointer font-mono text-xs font-semibold text-zinc-600 uppercase transition-colors hover:text-indigo-700 dark:text-zinc-400 dark:hover:text-indigo-300"
                 >
                   View All Upcoming &amp; Rumors ({counts.Upcoming}) →
@@ -1183,6 +1193,7 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
                   <UpcomingGameCard
                     key={article.id}
                     article={article}
+                    nowMs={nowMs}
                     onSelectGame={handleSelectGame}
                   />
                 ))}
@@ -1230,29 +1241,52 @@ export default function NewsFeed({ articles }: { articles: NewsArticle[] }) {
 
               {activeTab === "Trending" ? (
                 <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
-                  {gridArticles.map((article) => (
+                  {visibleGridArticles.map((article) => (
                     <SocialPulseCard
                       key={article.id}
                       article={article}
+                      nowMs={nowMs}
                       onSelectGame={handleSelectGame}
                     />
                   ))}
                 </div>
               ) : activeTab === "Upcoming" ? (
                 <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-                  {gridArticles.map((article) => (
+                  {visibleGridArticles.map((article) => (
                     <UpcomingGameCard
                       key={article.id}
                       article={article}
+                      nowMs={nowMs}
                       onSelectGame={handleSelectGame}
                     />
                   ))}
                 </div>
               ) : (
                 <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-                  {gridArticles.map((article) => (
-                    <EditorialCard key={article.id} article={article} />
+                  {visibleGridArticles.map((article) => (
+                    <EditorialCard key={article.id} article={article} nowMs={nowMs} />
                   ))}
+                </div>
+              )}
+
+              {remainingGridCount > 0 && (
+                <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+                  <button
+                    type="button"
+                    onClick={() => setVisibleGridCount((c) => c + GRID_BATCH_STEP)}
+                    className="cursor-pointer rounded-lg border border-zinc-300 bg-white px-5 py-2.5 font-mono text-xs font-semibold tracking-wider text-zinc-900 uppercase shadow-xs transition-colors hover:border-[#e11d3a] hover:text-[#d91b38] dark:border-white/[0.12] dark:bg-white/[0.04] dark:text-zinc-100 dark:shadow-none dark:hover:border-[#ff2e4c]/70 dark:hover:bg-[#ff2e4c]/10 dark:hover:text-white"
+                  >
+                    Load {Math.min(GRID_BATCH_STEP, remainingGridCount)} More ({remainingGridCount} remaining)
+                  </button>
+                  {remainingGridCount > GRID_BATCH_STEP && (
+                    <button
+                      type="button"
+                      onClick={() => setVisibleGridCount(gridArticles.length)}
+                      className="cursor-pointer rounded-lg px-4 py-2.5 font-mono text-xs font-medium tracking-wider text-zinc-500 uppercase transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white"
+                    >
+                      Show All
+                    </button>
+                  )}
                 </div>
               )}
             </section>

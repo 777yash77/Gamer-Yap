@@ -27,6 +27,9 @@ export default function ArticleThumbnail({
       alt={alt}
       fill
       priority={priority}
+      loading={priority ? "eager" : "lazy"}
+      decoding={priority ? "sync" : "async"}
+      fetchPriority={priority ? "high" : "auto"}
       sizes={sizes}
       referrerPolicy="no-referrer"
       className={`object-cover ${className}`}

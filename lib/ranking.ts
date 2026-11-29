@@ -1,4 +1,6 @@
-import type { NewsArticle } from "@/types/news";
+import type { FeedArticle, NewsArticle } from "@/types/news";
+
+export type RankableArticle = NewsArticle | FeedArticle;
 
 export const ALL_GRAVITY = 1.05;
 export const TRENDING_GRAVITY = 1.35;
@@ -18,7 +20,7 @@ const TOPIC_STOP_WORDS = new Set([
  * controversy/social heat, and rumor momentum against age decay.
  */
 export function computeGravityScore(
-  article: NewsArticle,
+  article: RankableArticle,
   referenceNowMs: number,
   gravity = ALL_GRAVITY
 ): number {
@@ -64,7 +66,7 @@ export function computeGravityScore(
 /**
  * Deterministic fallback timestamp for SSR so server & initial hydration match cleanly.
  */
-export function getLatestPublishedMs(articles: NewsArticle[]): number {
+export function getLatestPublishedMs(articles: RankableArticle[]): number {
   let latest = 0;
   for (const a of articles) {
     const ms = new Date(a.publishedAt).getTime();
@@ -75,7 +77,7 @@ export function getLatestPublishedMs(articles: NewsArticle[]): number {
   return latest;
 }
 
-function getTopicTokens(article: NewsArticle): Set<string> {
+function getTopicTokens(article: RankableArticle): Set<string> {
   const gameWords = new Set(
     (article.gameTitle || "")
       .toLowerCase()
@@ -107,7 +109,7 @@ function getTopicTokens(article: NewsArticle): Set<string> {
   return tokens;
 }
 
-export function areSameTopicArticles(a: NewsArticle, b: NewsArticle): boolean {
+export function areSameTopicArticles(a: RankableArticle, b: RankableArticle): boolean {
   const tokensA = getTopicTokens(a);
   const tokensB = getTopicTokens(b);
   if (tokensA.size === 0 || tokensB.size === 0) return false;
@@ -131,24 +133,24 @@ export function areSameTopicArticles(a: NewsArticle, b: NewsArticle): boolean {
  * Selects up to `limit` diverse stories from a gravity-sorted pool,
  * avoiding duplicate event coverage across sections and capping repeats per game inside each section.
  */
-export function pickDiverseStories(
-  candidates: NewsArticle[],
+export function pickDiverseStories<T extends RankableArticle>(
+  candidates: T[],
   limit: number,
   options: {
     excludeIds?: Set<string>;
-    avoidTopicsOf?: NewsArticle[];
-    seedSameSection?: NewsArticle[];
+    avoidTopicsOf?: T[];
+    seedSameSection?: T[];
     maxPerGame?: number;
   } = {}
-): NewsArticle[] {
+): T[] {
   const {
     excludeIds,
     avoidTopicsOf = [],
     seedSameSection = [],
     maxPerGame = 2,
   } = options;
-  const chosen: NewsArticle[] = [];
-  const topicBaseline: NewsArticle[] = [...avoidTopicsOf, ...seedSameSection];
+  const chosen: T[] = [];
+  const topicBaseline: T[] = [...avoidTopicsOf, ...seedSameSection];
   const gameCounts = new Map<string, number>();
 
   for (const existing of seedSameSection) {

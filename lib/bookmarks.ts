@@ -30,12 +30,33 @@ function readIdsFromStorage(): string[] {
   }
 }
 
+const listeners = new Set<() => void>();
+let isListening = false;
+
+function notifyAll() {
+  for (const listener of listeners) {
+    listener();
+  }
+}
+
+function handleWindowEvent() {
+  notifyAll();
+}
+
 function subscribeBookmarks(callback: () => void) {
-  window.addEventListener(BOOKMARK_EVENT, callback);
-  window.addEventListener("storage", callback);
+  listeners.add(callback);
+  if (!isListening && typeof window !== "undefined") {
+    isListening = true;
+    window.addEventListener(BOOKMARK_EVENT, handleWindowEvent);
+    window.addEventListener("storage", handleWindowEvent);
+  }
   return () => {
-    window.removeEventListener(BOOKMARK_EVENT, callback);
-    window.removeEventListener("storage", callback);
+    listeners.delete(callback);
+    if (listeners.size === 0 && isListening && typeof window !== "undefined") {
+      isListening = false;
+      window.removeEventListener(BOOKMARK_EVENT, handleWindowEvent);
+      window.removeEventListener("storage", handleWindowEvent);
+    }
   };
 }
 
