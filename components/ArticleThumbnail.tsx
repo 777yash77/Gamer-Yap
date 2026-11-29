@@ -26,10 +26,10 @@ export default function ArticleThumbnail({
       src={activeSrc}
       alt={alt}
       fill
-      priority={priority}
-      loading={priority ? "eager" : "lazy"}
+      preload={priority}
+      loading={priority ? undefined : "lazy"}
       decoding={priority ? "sync" : "async"}
-      fetchPriority={priority ? "high" : "auto"}
+      fetchPriority={priority ? "high" : undefined}
       sizes={sizes}
       referrerPolicy="no-referrer"
       className={`object-cover ${className}`}
