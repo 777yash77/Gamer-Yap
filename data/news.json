@@ -100,8 +100,60 @@
     "importance": 8,
     "source": "VGC",
     "url": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough",
-    "image": "https://assetsio.gnwcdn.com/gta-6-vice-city-car-interior-1.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "image": "https://assetsio.gnwcdn.com/gta-6-vice-city-car-interior-1.jpeg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-28T23:14:55.000Z"
+  },
+  {
+    "id": "3432b82511d97769",
+    "title": "Rockstar Admits Players Might 'Reject' GTA 6's New Morality System",
+    "summary": "Rockstar North co-studio head Rob Nelson acknowledges that GTA 6's new morality system and criminal profile might face rejection from some players. The feature tracks casualties during jobs, dividing fans who are accustomed to the series' traditional lack of moral consequences.",
+    "content": [
+      "Grand Theft Auto 6 introduces a notable shift for the franchise by incorporating a morality system tied to player casualties during missions. The mechanic tracks how many bystanders are harmed, a departure from the historical expectation of embracing total lack of consequences in past titles.",
+      "This criminal profile feature has sparked division among players. While some appreciate how it humanizes protagonists Jason and Lucia—who are framed as needing money to escape a difficult situation rather than building a violent criminal empire—others find the restriction jarring.",
+      "Rockstar North co-studio head Rob Nelson admitted in an interview with Video Games Chronicle that he was initially nervous about the reception. When a preview by GTA YouTube creator TGG highlighted the mechanic, Nelson defended it by stating that it does not change everything, but rather changes what GTA can be.",
+      "Nelson describes the mechanic as an additive system designed to open up new choices and decisions. Although the consequences for hurting your criminal profile are slim and easy to reverse, Nelson openly expects that some players will reject the mechanic entirely.",
+      "For players chasing the classic lawless experience, the game also implements strict mechanics like an inescapable six-star wanted level. Ultimately, the system is designed to alter player behavior for those who choose to engage with it, prompting greater care during shootouts."
+    ],
+    "highlights": [
+      "GTA 6 features a new morality system and criminal profile tracking casualties during missions.",
+      "Rockstar North co-studio head Rob Nelson admitted he was nervous about player response to the feature.",
+      "The system is designed to humanize protagonists Jason and Lucia rather than encourage pure bloodlust.",
+      "Rockstar expects some players to reject the mechanic, though consequences for a bad profile are slim."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "The addition of a morality system in Grand Theft Auto 6 has sparked intense debate across social media platforms. Some players praise the mechanic for adding depth and humanizing the protagonists, while traditionalists argue that it interferes with the chaotic sandbox freedom the series is known for.",
+      "viewpoints": [
+        {
+          "stance": "Praising the Immersion",
+          "detail": "Supporters argue that tracking civilian casualties adds a refreshing layer of strategy and realism to missions. It encourages tactical gunplay reminiscent of stealth games rather than mindless destruction."
+        },
+        {
+          "stance": "Resisting Restrictions",
+          "detail": "Critics feel that penalizing players for accidental bystander deaths goes against the core identity of Grand Theft Auto. They believe sandbox games should not punish players for chaotic gameplay."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Upcoming",
+    "isControversy": true,
+    "controversyAngle": "Morality System Backlash",
+    "isTrending": true,
+    "importance": 9,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be",
+    "image": "https://cdn.mos.cms.futurecdn.net/vFb5EmxDHT3kC7agWHpMcL-1920-80.png",
+    "publishedAt": "2026-11-28T20:46:21.000Z"
   },
   {
     "id": "9bfbbb1eeb5efdf0",
@@ -153,7 +205,7 @@
     "importance": 8,
     "source": "Rock Paper Shotgun",
     "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
-    "image": "https://assetsio.gnwcdn.com/subnautica-2-tar-trek.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "image": "https://assetsio.gnwcdn.com/subnautica-2-tar-trek.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-28T22:52:00.000Z"
   },
   {
@@ -203,7 +255,7 @@
     "importance": 7,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/where-to-find-the-gold-pegassi-lustrous-toros-in-gta-6",
-    "image": "https://cdn.mos.cms.futurecdn.net/AcdJAwhDDrMcgdCiMZLoN6-1920-80.jpg",
+    "image": "https://insider-gaming.com/wp-content/uploads/2026/11/where-to-find-the-gold-pegassi-lustrous-toros-in-gta-6-1024x576.png",
     "publishedAt": "2026-11-28T19:35:05.000Z"
   },
   {
@@ -253,7 +305,7 @@
     "importance": 7,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-mythic-achievement-unlocked",
-    "image": "https://cdn.mos.cms.futurecdn.net/vFb5EmxDHT3kC7agWHpMcL-1920-80.png",
+    "image": "https://insider-gaming.com/wp-content/uploads/2026/11/gta-6-mythic.jpg",
     "publishedAt": "2026-11-28T20:23:48.000Z"
   },
   {
@@ -305,7 +357,7 @@
     "importance": 10,
     "source": "Polygon",
     "url": "https://www.polygon.com/gta-6-rockstar-questioning-launch",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cal_hampton_03.jpg",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cal_hampton_03.jpg?w=1200&h=675&fit=crop",
     "publishedAt": "2026-11-28T16:40:06.000Z"
   },
   {
@@ -356,8 +408,60 @@
     "importance": 10,
     "source": "Polygon",
     "url": "https://www.polygon.com/gta-6-launch-week-expectations",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/boobie_ike_01.jpg",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/boobie_ike_01.jpg?w=1200&h=675&fit=crop",
     "publishedAt": "2026-11-28T16:01:18.000Z"
+  },
+  {
+    "id": "00fc02d505ab6c38",
+    "title": "World of Warcraft Forever Publisher Netease Bans Raid Log Screening in China",
+    "summary": "Chinese publisher Netease has implemented strict ground rules against using unofficial player performance logs to screen or recruit raid members in World of Warcraft Forever. The move aims to protect casual and new players from elitism, sparking global debates over whether Blizzard should enforce similar rules on international servers.",
+    "content": [
+      "World of Warcraft Forever is approaching a major milestone with the launch of its very first raids, bringing together groups of ten to 40 players to tackle challenging max-level encounters. Set to release on Wednesday December 9, or Thursday December 10 in China, the inaugural raids include the ten-player Barrow Deeps, the 20-player Hyjal Summit, and the 40-player showdown in Onyxia's Lair. Participants must reach level 60 and complete complex prerequisites like the Drakefire Amulet quest to take part in these demanding challenges.",
+      "When raids launch, finding a group often relies on third-party combat tracking sites such as WarcraftLogs and RaiderIO to investigate previous player performance. While this helps raid leaders vet potential members, it routinely leads to gatekeeping, elitism, and extreme difficulty for new players trying to break into the raiding scene. With the launch of Forever, communities have debated whether Blizzard should rethink its tolerance of these external performance metrics.",
+      "Addressing these concerns directly, Chinese publisher Netease published a statement on World of Warcraft Forever's regional site emphasizing a clean gaming environment and the recreation of the original Vanilla WoW era. Netease prohibited collecting or using player data without express consent, banning custom tags or ranking statistics that disrupt normal recruitment. Raid leaders are explicitly forbidden from using unofficial game data to screen or evaluate raid members through private messages, hints, or code words.",
+      "Players caught violating these anti-screening rules face strict punishments, starting with a minimum seven-day suspension for a first infraction and increasing penalties for repeat offenses. This regional approach builds on historical precedent, as RaiderIO data has shown the Chinese WoW API has remained largely unavailable since 2016 without express user permission.",
+      "While Netease's crackdown has reignited global conversations, removing performance logs entirely remains unlikely given the wider fanbase's obsession with personal tracking metrics. Some community members point to Square Enix's Final Fantasy XIV as a balanced alternative, where third-party metrics are technically ignored unless players use that data to harass or call out others, offering a potential middle ground for Blizzard to consider globally."
+    ],
+    "highlights": [
+      "Netease banned using unofficial player logs to screen or recruit raid members for WoW Forever in China.",
+      "Violators face a minimum 7-day suspension for a first infraction, scaling up for repeat offenses.",
+      "The first World of Warcraft Forever raids launch on December 9, featuring encounters like Onyxia's Lair.",
+      "The move has sparked global debate over whether Blizzard should adopt similar anti-log regulations worldwide."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players are heavily split on Netease's decision, with casual gamers praising the protection against toxic elitism and gatekeeping during group recruitment. Conversely, hardcore raiders and min-maxers argue that performance logs are vital for vetting unknown players and ensuring group success in difficult content.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Ban Accessibility",
+          "detail": "Many players believe banning log-checking opens up the raiding scene to newcomers and casuals who are otherwise unfairly locked out by strict requirements. They argue it fosters a much healthier, less toxic environment reminiscent of classic MMORPG eras."
+        },
+        {
+          "stance": "Anti-Ban Efficiency",
+          "detail": "Hardcore raiders argue that screening tools are essential for evaluating competence and avoiding time-wasting wipes with unprepared players. They feel restricting third-party data strips away objective player accountability."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "World of Warcraft",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "December 9, 2024",
+    "isControversy": true,
+    "controversyAngle": "Raid Log Ban",
+    "isTrending": true,
+    "importance": 8,
+    "source": "PCGamesN",
+    "url": "https://www.pcgamesn.com/world-of-warcraft/forever-raid-logs-restricted-netease",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/world-of-warcraft-forever-raid-logs-netease-wow-china-group-leaders.jpg",
+    "publishedAt": "2026-11-28T16:37:11.000Z"
   },
   {
     "id": "795cfe14bd4941ec",
@@ -409,7 +513,7 @@
     "importance": 7,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-lucia-naked-glitches-sex",
-    "image": "https://cdn.mos.cms.futurecdn.net/cSMhCzgd23bambkhDRa2C3-1920-80.jpg",
+    "image": "https://insider-gaming.com/wp-content/uploads/2026/11/All-GTA-6-Lucia-Naked-Glitches-Sex-Guides.jpg",
     "publishedAt": "2026-11-28T18:17:20.000Z"
   },
   {
@@ -460,7 +564,7 @@
     "importance": 10,
     "source": "VGC",
     "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6",
-    "image": "https://cdn.mos.cms.futurecdn.net/3DrBjzAVG2ardmUJ5SjaQn-1920-80.jpg",
+    "image": "https://assetsio.gnwcdn.com/car-gta-6.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-28T16:10:06.000Z"
   },
   {
@@ -563,7 +667,7 @@
     "importance": 6,
     "source": "Polygon",
     "url": "https://www.polygon.com/werecleaner-steam-free-stealth-game",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-werecleaner-rec.jpg",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-werecleaner-rec.jpg?w=1200&h=675&fit=crop",
     "publishedAt": "2026-11-28T23:00:17.000Z"
   },
   {
@@ -615,7 +719,7 @@
     "importance": 6,
     "source": "Rock Paper Shotgun",
     "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
-    "image": "https://assetsio.gnwcdn.com/of-the-world.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "image": "https://assetsio.gnwcdn.com/of-the-world.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-28T21:26:40.000Z"
   },
   {
@@ -717,7 +821,7 @@
     "importance": 7,
     "source": "Polygon",
     "url": "https://www.polygon.com/yooka-laylee-and-the-impossible-lair-no-xbox-port",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/impossible-lair.png",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/impossible-lair.png?w=1200&h=675&fit=crop",
     "publishedAt": "2026-11-28T15:34:28.000Z"
   },
   {
@@ -769,59 +873,59 @@
     "importance": 8,
     "source": "Rock Paper Shotgun",
     "url": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
-    "image": "https://assetsio.gnwcdn.com/the-botanist-and-the-translator.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "image": "https://assetsio.gnwcdn.com/the-botanist-and-the-translator.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-28T16:52:10.000Z"
   },
   {
-    "id": "d4f32b8606cbd397",
-    "title": "PS5 Release Schedule Goes Into Overdrive With 25+ Games Arriving Next Week",
-    "summary": "Following the launch of GTA 6, next week's PlayStation 5 and PS Plus release lineup is stacked with over 25 titles. Major highlights include Dragon Quest Monsters: The Withered World and Rayman Legends Retold.",
+    "id": "acc6736779e106f7",
+    "title": "Well Dweller Is The 2026 Metroidvania Hit You Should Play Right Now",
+    "summary": "Developed by Kyle Thompson, the newly released Metroidvania Well Dweller has achieved an overwhelming 98% positive rating on Steam across over 2,000 reviews. Serving as a tighter, bite-sized alternative to massive titles like Hollow Knight: Silksong, the game combines dark fairy-tale themes with accessible difficulty options.",
     "content": [
-      "With Grand Theft Auto 6 now out in the wild, the video game release schedule is shifting into overdrive. Next week brings a massive wave of titles to the PlayStation 5 and PS Plus libraries, offering plenty of variety for players looking for their next gaming adventure.",
-      "Among the heavy hitters arriving next week are Dragon Quest Monsters: The Withered World and Rayman Legends Retold, both bringing significant franchise recognition to the platform. These headliners are expected to draw major attention from fans of classic series and retro-inspired revivals alike.",
-      "Other notable releases rounding out the packed schedule include the JRPG-inspired Edge of Memories and the visually striking Hela: of Mice & Magic. These titles add further depth to a surprisingly busy launch window following the holiday blockbuster rush.",
-      "In addition to standalone storefront releases, subscribers will also receive their latest batch of PS Plus Essential games. Most notably, the lineup features the inclusion of Tony Hawk’s Pro Skater 3 + 4, giving classic skateboarding fans a major treat for their monthly subscription."
+      "Following its September release, Well Dweller has become a massive hit on Steam, currently holding a 98% 'overwhelmingly positive' rating based on over 2,000 user reviews. Created by solo developer Kyle Thompson, the game follows a bird named Glimmer whose family is captured by a ruthless hunter under orders from a queen who hunts birds personally. Armed only with a menacing note left behind, Glimmer embarks on a dark fairy-tale adventure starting from his home inside a skull at the bottom of a well.",
+      "While Glimmer himself sports a cute design with large googly eyes, the surrounding world is deeply unsettling, featuring landscapes dotted with skeletons and flora protruding from empty eye sockets. The atmosphere leans heavily into dark fantasy, highlighted by ominous touches like gravestones popping up immediately after defeating a boss. The game's first major boss, The Groundskeeper, serves as a serious challenge for players looking for a test of skill.",
+      "Fortunately, Well Dweller includes flexible difficulty options to ensure players do not hit an insurmountable wall. Exploration remains a core pillar of the Metroidvania experience, with Glimmer gradually unlocking new traversal skills such as using a matchstick as a springboard and riding gusts of air to navigate hidden areas and shortcuts. These mechanics help players uncover diverse biomes throughout the compact map.",
+      "Kyle Thompson has established a reliable cadence of releasing well-received Metroidvanias every two years, following up previous titles like Sheepo, Islets, and Crypt Custodian. Unlike massive adventures that demand dozens of hours to complete, Well Dweller offers a tightly paced, bite-sized experience lasting around 11 hours. This focused length prevents the game from wearing out its welcome while securing its status as one of 2026's standout indie releases."
     ],
     "highlights": [
-      "Over 25 new games heading to PS5 and PS Plus next week",
-      "Major titles include Dragon Quest Monsters: The Withered World and Rayman Legends Retold",
-      "Tony Hawk’s Pro Skater 3 + 4 leading the new PS Plus Essential lineup",
-      "Includes indie and JRPG highlights like Edge of Memories and Hela: of Mice & Magic"
+      "Well Dweller achieved a 98% overwhelmingly positive rating on Steam with over 2,000 user reviews.",
+      "The game offers a bite-sized experience taking roughly 11 hours to complete.",
+      "Developer Kyle Thompson included helpful difficulty options that accommodate players seeking a more accessible challenge.",
+      "Players unlock fresh exploration skills like matchstick springboards and air-gust flying."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
-        "X / Twitter",
+        "Steam",
         "Reddit",
-        "YouTube"
+        "X / Twitter"
       ],
-      "summary": "Gamers on social media are expressing excitement over the surprisingly packed release schedule, particularly celebrating the inclusion of Tony Hawk’s Pro Skater 3 + 4 on PS Plus. Many players are also discussing the heavy-hitting lineup of titles like Rayman Legends Retold arriving right on the heels of GTA 6.",
+      "summary": "Players on Steam and social media are overwhelmingly praising Well Dweller for its charming art style, smooth traversal mechanics, and respectful runtime compared to bloated AAA titles. Many are celebrating developer Kyle Thompson's consistent output, while others appreciate the inclusion of customizable difficulty settings that make the Metroidvania genre more approachable.",
       "viewpoints": [
         {
-          "stance": "PS Plus Value Praise",
-          "detail": "Subscribers are thrilled to see Tony Hawk’s Pro Skater 3 + 4 headlining the essential games, calling it a huge win for retro sports fans. Many noted that the monthly subscription continues to deliver strong value right after the holiday season."
+          "stance": "Praise for Pacing and Length",
+          "detail": "Gamers are heavily praising the game's tight 11-hour runtime, noting that it provides a complete and satisfying Metroidvania adventure without dragging on or demanding massive time commitments. Fans appreciate having a high-quality indie title that respects their time compared to 50-hour epics."
         },
         {
-          "stance": "Packed Schedule Shock",
-          "detail": "Commenters expressed surprise at how busy the release calendar remains even after the launch of massive blockbusters like GTA 6. Players are debating which titles to prioritize with so many games dropping at once."
+          "stance": "Appreciation for Accessibility",
+          "detail": "Community members frequently highlight the inclusion of difficulty options as a major win for the genre, allowing players who might struggle with punishing boss fights to still enjoy the exploration and story. This approach has drawn favorable comparisons to other recent releases like Mio: Memories in Orbit."
         }
       ]
     },
-    "category": "Console",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
+    "category": "PC",
+    "gameTitle": "Well Dweller",
+    "gameScale": "Indie",
+    "fanbaseScore": 6,
+    "isUpcoming": false,
     "isRumor": false,
-    "releaseWindow": "November 30th to December 6th",
+    "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": true,
     "importance": 6,
-    "source": "Push Square",
-    "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-30th-6th-december",
-    "image": "https://assetsio.gnwcdn.com/gta-6-lucia-duffle-bag-low-angle-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-11-28T12:00:00.000Z"
+    "source": "Polygon",
+    "url": "https://www.polygon.com/well-dweller-silksong-replacement",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3699590/2c675d65378a8e5c88cba0e9e46c8655d87c1f8d/ss_2c675d65378a8e5c88cba0e9e46c8655d87c1f8d.1920x1080.jpg?t=1790314621",
+    "publishedAt": "2026-11-28T19:12:42.000Z"
   },
   {
     "id": "f44aa50c926475e2",
@@ -870,7 +974,7 @@
     "importance": 9,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-chapter-5-mission-list-every-mission-in-gta-6-chapter-5-in-order",
-    "image": "https://cdn.mos.cms.futurecdn.net/2bsbrPohC2jrFUKms54Zqi-1920-80.jpg",
+    "image": "https://insider-gaming.com/wp-content/uploads/2026/11/gta-6-chapter-5-mission-list-in-order-1024x576.png",
     "publishedAt": "2026-11-27T22:26:01.000Z"
   },
   {
@@ -920,7 +1024,7 @@
     "importance": 7,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/how-to-enter-cheats-in-gta-6",
-    "image": "https://cdn.mos.cms.futurecdn.net/pgTwJvucXFLqqu5Xn4TNQV-1920-80.jpg",
+    "image": "https://insider-gaming.com/wp-content/uploads/2026/11/gta-6-how-to-enter-cheats.jpg",
     "publishedAt": "2026-11-27T21:50:16.000Z"
   },
   {
@@ -972,7 +1076,7 @@
     "importance": 9,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/will-gta-6-get-story-dlc",
-    "image": "https://cdn.mos.cms.futurecdn.net/F6NfiFhTdSZ9LHZd57UqmV-1920-80.jpg",
+    "image": "https://insider-gaming.com/wp-content/uploads/2026/11/will-gta-6-get-a-story-dlc-1024x576.png",
     "publishedAt": "2026-11-27T19:34:00.000Z"
   },
   {
@@ -1023,7 +1127,7 @@
     "importance": 10,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-hard-drive-ending",
-    "image": "https://cdn.mos.cms.futurecdn.net/2HUivXKYzQZKroxZJb5DHM-1920-80.jpg",
+    "image": "https://insider-gaming.com/wp-content/uploads/2026/11/whats-on-the-hard-drive-in-gta-6-ending-1024x576.png",
     "publishedAt": "2026-11-27T19:14:29.000Z"
   },
   {
@@ -1074,7 +1178,7 @@
     "importance": 10,
     "source": "Push Square",
     "url": "https://www.pushsquare.com/features/poll-what-review-score-would-you-give-gta-6",
-    "image": "https://cdn.mos.cms.futurecdn.net/qP2t3NgyYc4YTtxyNnMSoK-1920-80.jpg",
+    "image": "https://assetsio.gnwcdn.com/car-gta-6.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-27T17:00:00.000Z"
   },
   {
@@ -1176,7 +1280,7 @@
     "importance": 9,
     "source": "Polygon",
     "url": "https://www.polygon.com/gta-6-brainwashing-president-easter-egg-walkthrough",
-    "image": "https://cdn.mos.cms.futurecdn.net/g9bnGJtDpK5Zh73wQtSzBe-1920-80.jpg",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta6_guide_killthepresident_lead1.jpg?w=1600&h=900&fit=crop",
     "publishedAt": "2026-11-27T20:02:54.000Z"
   },
   {
@@ -1279,8 +1383,60 @@
     "importance": 8,
     "source": "VGC",
     "url": "https://www.videogameschronicle.com/guide/gta-6-find-cars-wyman-mission-walkthrough",
-    "image": "https://cdn.mos.cms.futurecdn.net/he79YK28p3viRdnY2Hduej-1920-80.jpg",
+    "image": "https://assets-prd.ignimgs.com/2026/11/27/ps5dualsenseedgegta-1795807155102.jpg",
     "publishedAt": "2026-11-27T19:45:19.000Z"
+  },
+  {
+    "id": "a7604c7da51ca240",
+    "title": "GTA 6 PC Mods: Five Ways Fans Want to Fix Rockstar's Blockbuster at Launch",
+    "summary": "As PC players await a release date for Grand Theft Auto 6, the community is already looking ahead to how mods could improve Rockstar's latest title. From removing aggressive vignette lighting effects to easing police sensitivity and adding robust auto-saves, here are five potential changes PC modders could bring to Leonida.",
+    "content": [
+      "Grand Theft Auto 6 is widely celebrated as a phenomenal game, but it still comes with its fair share of player frustrations. Because the title is currently a console-only release, PC players must wait to experience the fictional state of Leonida. However, once the PC community finally gets their hands on Rockstar's blockbuster, they will undoubtedly produce a wave of GTA 6 mods designed to tweak and improve the experience.",
+      "One major visual gripe focuses on the game's lighting and strange HDR behavior. Many players report that GTA 6 is quite dark, often featuring a distracting vignette effect that darkens the edges of the screen depending on the in-game weather and time of day. Because Rockstar provides no native setting to tone down or disable this feature, a PC mod removing the vignette entirely would create much more consistent visuals.",
+      "Gameplay mechanics also present prime targets for future PC modifications. GTA 6 leans heavily into realism, restricting players from stealing tracked cars early on, making police remember player appearances, and causing lost vehicles or weapons upon death and arrest. Modders could easily introduce tweaks that keep vehicles where players left them or preserve weapons in inventories, making robberies significantly more forgiving.",
+      "Progression tracking and saving have also sparked headaches across social media, with streamers and content creators losing hours of progress due to the game's strict auto-save rules during free-roam exploration. A dedicated save mod could trigger progress saves after open-world activities like side quests, robberies, and shopping trips. Additionally, players hoping to commit crimes in peace have called for mods that dial down police sensitivity and wanted-level escalation, preventing helicopters from swarming over minor offenses.",
+      "Finally, missing quality-of-life features like mission replayability have left fans wanting more. Unlike previous Grand Theft Auto titles that let players replay any mission on demand, GTA 6 currently lacks this option, barring players from easily revisiting favorite moments like the Chapter One night-out drive. While fans continue to hope that Rockstar will officially reveal a GTA 6 PC release date soon, the modding community is primed to fix these pain points at launch."
+    ],
+    "highlights": [
+      "PC players are eyeing future mods to fix visual issues like the unadjustable vignette lighting effect.",
+      "Proposed quality-of-life mods include persistent vehicle locations and weapons after death or arrest.",
+      "A custom auto-save mod could prevent loss of progress during open-world free-roam exploration.",
+      "Fans hope for mods to tone down aggressive police wanted-level sensitivity and restore mission replayability."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Social media is buzzing with anticipation and discussion surrounding GTA 6, particularly as console players share their gameplay experiences and PC enthusiasts brainstorm potential mods. While some community members debate technical milestones—such as reports of the game running on Linux—others focus on troubleshooting gameplay frustrations like saving mechanics and police AI.",
+      "viewpoints": [
+        {
+          "stance": "Eager for PC Freedom",
+          "detail": "PC enthusiasts are excited to utilize mods to bypass restrictive console design choices, such as harsh save systems and aggressive police AI. They believe community-made patches will quickly turn the game into the ultimate sandbox experience."
+        },
+        {
+          "stance": "Skeptical of Technical Hype",
+          "detail": "Some community commentators urge caution regarding viral technical claims and hyperbole surrounding early platform performance tests. They emphasize that navigating menus or early missions differs greatly from running a massive open-world game flawlessly."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 9,
+    "source": "PCGamesN",
+    "url": "https://www.pcgamesn.com/grand-theft-auto-vi/gta-6-mods",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-mods.jpg",
+    "publishedAt": "2026-11-27T17:01:27.000Z"
   },
   {
     "id": "85d20f09ffa22751",
@@ -1384,7 +1540,7 @@
     "importance": 7,
     "source": "VGC",
     "url": "https://www.videogameschronicle.com/blog/podcast/podcast-gta-6-smashed-records-but-will-other-games-benefit",
-    "image": "https://cdn.mos.cms.futurecdn.net/CQTzhRbNRKLtjyYiPMkaDh-1920-80.jpg",
+    "image": "https://assets-prd.ignimgs.com/2026/11/26/gta-6-robbery-1795698467947.jpg",
     "publishedAt": "2026-11-27T14:15:44.000Z"
   },
   {
@@ -1586,7 +1742,7 @@
     "importance": 8,
     "source": "VGC",
     "url": "https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-may-have-been-cancelled-as-developer-drops-hints-they-were-working-on-it",
-    "image": "https://upload.wikimedia.org/wikipedia/en/5/5f/The_Simpsons_Hit_and_Run_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "image": "https://assets-prd.ignimgs.com/2026/03/13/simpsons-hit-and-run-remake-1677768262562-1773425381087.png",
     "publishedAt": "2026-11-27T12:53:49.000Z"
   },
   {
@@ -1687,7 +1843,7 @@
     "importance": 8,
     "source": "VGC",
     "url": "https://www.videogameschronicle.com/guide/gta-6-hell-mission-guide-how-to-get-a-permanent-health-boost",
-    "image": "https://cdn.mos.cms.futurecdn.net/X5bwnU4v3okUuzcqFbJz63-1920-80.jpg",
+    "image": "https://assetsio.gnwcdn.com/gta-6-pipework-meeting-mandy.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-27T14:07:57.000Z"
   },
   {
@@ -1790,7 +1946,7 @@
     "importance": 9,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-review-21.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "image": "https://assetsio.gnwcdn.com/GTA-6-review-21.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-27T11:31:00.000Z"
   },
   {
@@ -1896,6 +2052,57 @@
     "publishedAt": "2026-11-27T15:16:38.000Z"
   },
   {
+    "id": "b2142640d338d794",
+    "title": "Team Cherry Presents and Studio Stobie Announce Moody Platform Adventure Radio Rain",
+    "summary": "Team Cherry has launched a new publishing label, Team Cherry Presents, and announced its very first project: a moody platform adventure titled Radio Rain. Developed by Studio Stobie, the game brings an atmospheric experience to PC players.",
+    "content": [
+      "Team Cherry, the acclaimed developer behind Hollow Knight, has officially expanded its operations by establishing a new publishing label known as Team Cherry Presents. This exciting move allows the studio to support external projects and bring fresh creative visions to the gaming landscape while continuing their own development efforts.",
+      "The inaugural title announced under this new publishing initiative is Radio Rain, a moody platform adventure game crafted by independent developer Studio Stobie. While concrete gameplay details are still emerging, the title's atmospheric presentation has already captured the attention of fans who appreciate Team Cherry's distinct design sensibilities.",
+      "Radio Rain has been confirmed for release on PC platforms, though a definitive release date or window has not yet been shared by the developers. Studio Stobie is expected to reveal more about the game's mechanics, story, and visual style in the coming months as development progresses.",
+      "The announcement marks a significant milestone for Team Cherry, transitioning the indie powerhouse into a publisher capable of uplifting other talented creators. Gamers and industry watchers are eager to see what other unique titles might join the Team Cherry Presents roster in the future."
+    ],
+    "highlights": [
+      "Team Cherry launches a new publishing label called Team Cherry Presents.",
+      "Studio Stobie reveals their moody platform adventure game, Radio Rain.",
+      "The title has been officially announced for PC platforms.",
+      "Further details regarding gameplay and release dates are expected soon."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Fans are overwhelmingly excited about Team Cherry expanding into publishing, drawing immediate parallels to their previous work on Hollow Knight. Social media discussions are focused on the moody aesthetic of Radio Rain and what this new publishing label means for future indie games.",
+      "viewpoints": [
+        {
+          "stance": "Trust in Team Cherry",
+          "detail": "Many players believe that any label backed by Team Cherry will maintain exceptionally high quality standards. Fans are thrilled to see the studio use their success to elevate smaller developers like Studio Stobie."
+        },
+        {
+          "stance": "Aesthetic Curiosity",
+          "detail": "Community members are heavily dissecting the moody and atmospheric presentation teased in the announcement. Gamers are eager to see how Studio Stobie's gameplay mechanics will complement the atmospheric tone."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Radio Rain",
+    "gameScale": "AA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "To be announced",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Gematsu",
+    "url": "https://www.gematsu.com/2026/11/team-cherry-presents-and-studio-stobie-announce-moody-platform-adventure-game-radio-rain-for-pc",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960150/2523c1983b021ab1c10fa8fc03ea9166a8cba4bc/ss_2523c1983b021ab1c10fa8fc03ea9166a8cba4bc.1920x1080.jpg?t=1795792131",
+    "publishedAt": "2026-11-27T15:08:06.000Z"
+  },
+  {
     "id": "1711d5197b9529b9",
     "title": "Microsoft's GitHub Deletes Post Celebrating Open-Source PS5 to PC Port Effort for GTA 6",
     "summary": "Microsoft-owned platform GitHub sparked intense online discussion after posting and quickly deleting a tweet celebrating an open-source project attempting to port PlayStation 5 executables to PC using Grand Theft Auto 6. The bizarre social media slip-up immediately drew shock from the gaming community due to Take-Two Interactive's notoriously aggressive legal stance on unauthorized game ports.",
@@ -1994,59 +2201,8 @@
     "importance": 9,
     "source": "Rock Paper Shotgun",
     "url": "https://www.rockpapershotgun.com/this-isnt-a-sign-to-retreat-rockstars-historic-union-vote-has-failed-with-75-voting-against-but-the-organisers-are-going-to-keep-fighting",
-    "image": "https://assetsio.gnwcdn.com/gta-6-art.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "image": "https://assetsio.gnwcdn.com/gta-6-art.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-26T16:39:40.000Z"
-  },
-  {
-    "id": "e3e25e724d87073b",
-    "title": "Ubisoft Denies GenAI Pitch Mandate Following Report on Internal Developer Pressure",
-    "summary": "Ubisoft has pushed back against a new report claiming its developers must explain why they are not using generative AI in game pitches. While management encourages exploring AI and established the Motherbrain studio division, the company insists technology adoption remains optional.",
-    "content": [
-      "Ubisoft has denied claims that it is forcing developers to integrate generative AI into new game pitches as an absolute rule. The publisher's official statement follows an investigative report by Vertical Slice, which alleged that internal game pitching processes now require developers to either outline how genAI will accelerate production or provide a detailed justification for why the technology is unsuitable.",
-      "According to anonymous staff cited in the report, Ubisoft management revealed the procedural shift during an internal presentation, marking what employees described as a notable attitude shift. Sources indicated that workers feel increasingly cornered by the heavy push toward generative AI, though they acknowledged that management has stopped short of issuing a strict blanket mandate requiring genAI in every project.",
-      "In response to the report, Ubisoft issued an official statement emphasizing that technology usage is up to individual teams. The company stated that while it encourages teams to explore where AI can bring value, projects are not required to use generative AI. Instead, teams must determine whether the tech makes sense for the specific game and player experience they want to create.",
-      "This internal debate arrives against a backdrop of aggressive corporate restructuring, studio closures, and widespread layoffs at Ubisoft throughout the year. Recent cuts have impacted hundreds of employees across major subsidiaries including Ubisoft Montreal, Ubisoft Quebec, and several international studios, compounding existing friction over shifting remote work policies that previously triggered strikes in France and Italy."
-    ],
-    "highlights": [
-      "A report claimed Ubisoft pitches require justification if genAI is excluded.",
-      "Ubisoft denied a strict mandate, stating genAI use remains optional.",
-      "The company recently established Motherbrain, a division focused on generative AI experiments.",
-      "Internal tensions follow a year of extensive layoffs, studio closures, and remote work strikes."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers and developers on social media have heavily criticized Ubisoft's push into generative AI, especially given the backdrop of recent studio closures and massive layoffs. Many players feel management is prioritizing automated technology over human creativity and job security, while others view the denial of a strict mandate as mere damage control.",
-      "viewpoints": [
-        {
-          "stance": "Pro-Developer / Anti-AI",
-          "detail": "Commentators argue that forcing developers to justify not using AI creates an unfair pressure environment that undermines authentic creative expression. Critics are especially frustrated by executive investments in AI while hundreds of industry staff face layoffs."
-        },
-        {
-          "stance": "Skeptical of Corporate Denial",
-          "detail": "Many players believe Ubisoft's distinction between a 'mandate' and a 'requirement to justify' is simply semantics designed to soften public backlash. They expect future Ubisoft titles to increasingly feature AI generation regardless of official statements."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "AI Mandate Backlash",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/ubisoft-now-require-their-devs-to-explain-why-they-arent-using-genai-in-game-pitches-claims-report-though-the-assassins-creed-publishers-deny-theyre-mandating-it",
-    "image": "https://assetsio.gnwcdn.com/farcry-tv-series-fx-rob-mac-01.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-11-26T14:57:30.000Z"
   },
   {
     "id": "5612d1c4d88f08ad",
@@ -2151,7 +2307,7 @@
     "importance": 10,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/grand-theft-auto-6-first-week-hours-watched-record",
-    "image": "https://assetsio.gnwcdn.com/gta-6-vice-city-characters-gold-ak-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "image": "https://assetsio.gnwcdn.com/gta-6-vice-city-characters-gold-ak-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-26T15:32:20.000Z"
   },
   {
@@ -2201,7 +2357,7 @@
     "importance": 9,
     "source": "Push Square",
     "url": "https://www.pushsquare.com/news/2026/11/despite-no-disc-gta-6-recorded-the-uks-biggest-physical-launch-since-2019",
-    "image": "https://cdn.mos.cms.futurecdn.net/oPRrJ8oDBSPTpwsNqTZvrj-1920-80.jpg",
+    "image": "https://assetsio.gnwcdn.com/GTA-6-review-5.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-26T18:00:00.000Z"
   },
   {
@@ -2302,7 +2458,7 @@
     "importance": 8,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/ubisoft-reportedly-goes-all-in-on-company-wide-generative-ai-use-and-if-developers-dont-want-to-use-it-they-have-to-explain-why-in-detail",
-    "image": "https://assetsio.gnwcdn.com/Screenshot-2025-01-27-152746.png?width=690&quality=85&format=jpg&auto=webp",
+    "image": "https://assetsio.gnwcdn.com/Screenshot-2025-01-27-152746.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-26T12:15:40.000Z"
   },
   {
@@ -2355,6 +2511,58 @@
     "url": "https://www.pcgamesn.com/forza-horizon-6/custom-designs-ugc-bans",
     "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/forza-horizon-6-ugc-regulations-itasha-and-custom-car-design-rules-playground-games.jpg",
     "publishedAt": "2026-11-26T14:44:18.000Z"
+  },
+  {
+    "id": "65913e5ac6b18cf8",
+    "title": "Rockstar Reveals How GTA 6 Protected Its Biggest Story Secret",
+    "summary": "GTA 6 producer Rob Nelson has discussed how Rockstar managed to keep the game's biggest narrative twist a secret until release day. Nelson also touched upon player pushback regarding the new criminal profiling system and why certain items like chainsaws were excluded.",
+    "content": [
+      "With so much coverage and even multiple major leaks along the road to Grand Theft Auto 6, one massive element of the game's story still managed to surprise everyone completely on release day. Grand Theft Auto 6 Producer Rob Nelson has finally revealed his relief that the team pulled it off, while also reflecting on the game's criminal profile system, increased mission freedom, and how much violence is considered too far for the main characters.",
+      "The major secret involves the revelation that the relationship between Jason and Lucia features an extra anchor: their recently born son, Tomás. While staying with family out of town, the hope his existence creates acts as a massive motivator for the pair to make a life for themselves. Nelson confirmed Rockstar was never going to give this away ahead of time, hoping the audience would keep it under wraps.",
+      "Another focal point of discussion is the new criminal profiling system, which tracks whether your behavior is more that of a clinical professional or a rampaging psychopath. Nelson admitted he anticipated pushback from this feature during early press rounds when creators noticed the morality icon pop up, though he insists it simply opens a new range of choices rather than locking players into a single playstyle.",
+      "Nelson also addressed why certain legacy items and activities did not make the cut, such as chainsaws from GTA Vice City. According to the producer, excluding them was a tone choice rather than a resource constraint, noting that it would have been too much for the game at its realistic fidelity. Similarly, minigames like golf, tennis, and volleyball were left out because they did not fit the protagonists' personalities.",
+      "Finally, Nelson highlighted improvements to game flow, specifically praising the removal of obnoxious or unnecessary fail states from missions. By refining these mechanics, Rockstar aimed to give players a smoother experience while maintaining the high-stakes criminal narrative that defines the franchise."
+    ],
+    "highlights": [
+      "Producer Rob Nelson expressed relief that the secret about Jason and Lucia's son, Tomás, remained intact until release.",
+      "The new criminal profiling system tracks player behavior to determine if they act like professionals or psychopaths.",
+      "Chainsaws were intentionally excluded from player use due to tone considerations rather than resource limits.",
+      "Unnecessary and obnoxious mission fail states have been removed for a smoother gameplay flow."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Community members are actively debating various aspects of Grand Theft Auto 6, from the surprising narrative anchors to the new gameplay mechanics. While many praise the depth of the world and the nuance added to the protagonists, others debate the impacts of the criminal profiling system and the omission of classic features.",
+      "viewpoints": [
+        {
+          "stance": "Praising the Narrative Depth",
+          "detail": "Many players appreciate how the unexpected family dynamic grounds Jason and Lucia, giving them compelling motivations beyond just accumulating wealth. This emotional anchor has helped players connect with the characters on a deeper level during early game moments."
+        },
+        {
+          "stance": "Debating the Criminal Profiling System",
+          "detail": "Some community members worry that tracking player morality and psychopathic behavior might overly restrict traditional chaotic sandbox gameplay. Conversely, others welcome the added depth and the potential for shaping how their specific playthrough unfolds."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 9,
+    "source": "PCGamesN",
+    "url": "https://www.pcgamesn.com/grand-theft-auto-vi/gta-6-biggest-spoiler-rob-nelson",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg",
+    "publishedAt": "2026-11-26T17:19:30.000Z"
   },
   {
     "id": "746a5699fd68e7a6",
@@ -2507,60 +2715,8 @@
     "importance": 7,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/the-witcher-3-patch-40-mods-bugs",
-    "image": "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "image": "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-26T19:20:50.000Z"
-  },
-  {
-    "id": "ff94c0fa575837cf",
-    "title": "How Nintendo Modernised Ocarina Of Time's Iconic Swordfighting In The Remake",
-    "summary": "The Ocarina of Time remake shakes up classic N64 combat by introducing aggressively coordinated enemy groups and modern adjustments. While it keeps traditional sword-and-shield mechanics without stamina meters or complex parry systems, it offers a fascinating look at how 3D action design has evolved.",
-    "content": [
-      "The legacy of 2026 highlights an incredible year for video game swordfighting, with titles like Onimusha: Way of the Sword, Blood of Dawnwalker, and Phantom Blade Zero pushing the envelope. This makes it a fascinating time for The Hero of Time to step back into the fray, given that the original N64 Ocarina of Time practically set the template for modern action-game design.",
-      "Ocarina of Time famously defined lock-on mechanics and circle strafing, drawing its inspiration from a Toei Kyoto Studio Park ninja show witnessed by co-director Toru Osawa and colleagues. Director Yoshiaki Koizumi observed how one enemy attacked while others waited in a queue, solving the challenge of crowd control and giving birth to Z-targeting, which prevented players from being mobbed from all directions.",
-      "Modern players no longer need to be handled with kid gloves, and the Ocarina remake reflects that shift by overhauling encounters. For instance, the Forest Temple's fight against two Wolfos now features aggressive, tankier, and swifter fiends that conduct somersaulting tag-team switchups instead of patiently waiting in the background.",
-      "Despite these enhancements, playing the remake still feels like stepping into a parallel universe untouched by modern Soulslike trends. It omits trendy features like stamina meters, posture gauges, or high-risk parry abilities, leaving players with a cautious, chess-like game of sword-and-shield combat.",
-      "While it avoids the light and heavy attack fussiness or complex input flurries seen in other modern titles, the remake's combat remains laudably true to the original game. It offers simpler mechanics that reward patience and baiting mistakes, proving that classic design principles still hold up brilliantly today."
-    ],
-    "highlights": [
-      "Ocarina of Time originally invented the modern 3D lock-on system inspired by a live ninja show.",
-      "The remake ditches patient enemy queuing, introducing aggressive tag-team tactics for foes like the Wolfos.",
-      "Classic sword-and-shield combat remains intact without modern stamina meters or complex parry mechanics.",
-      "The gameplay delivers a deliberate, chess-like pacing that contrasts sharply with today's fast-paced Soulslikes."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Gamers across social media are fiercely debating the balance between nostalgic fidelity and modern combat innovations in the Ocarina of Time remake. While some fans praise the retention of classic, methodical swordplay without complicated stamina meters, others wish Nintendo had integrated deeper mechanics like advanced parries or dynamic combos found in newer action titles.",
-      "viewpoints": [
-        {
-          "stance": "Praising the Classic Feel",
-          "detail": "Many players love that the game avoids modern Soulslike tropes, keeping combat focused on simple positioning and chess-like patience. They argue that adding excessive stamina and posture meters would ruin the nostalgic charm of the original N64 classic."
-        },
-        {
-          "stance": "Craving Modern Enhancements",
-          "detail": "Other fans feel disappointed by the lack of advanced combat flourishes like directional striking or high-risk parry systems. They believe that keeping the original mechanics too strict misses an opportunity to fully refresh the aging action formula."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "The Legend of Zelda: Ocarina of Time",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/features/talking-point-ocarina-of-time-revolutionised-the-3d-swordfight-but-how-does-the-remake-hold-up-in-a-vintage-year-for-clashing-blades",
-    "image": "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "publishedAt": "2026-11-26T16:00:00.000Z"
   },
   {
     "id": "23e8002a98c119dc",
@@ -2614,58 +2770,6 @@
     "publishedAt": "2026-11-26T23:00:00.000Z"
   },
   {
-    "id": "2bbfeafb2adb31d5",
-    "title": "Fatshark Unleashes Powerful New Mod Tools For Warhammer: Vermintide 2, But Axes Official Versus Servers",
-    "summary": "Fatshark has released a powerful new public version of its internal Stingray developer tools for Warhammer: Vermintide 2, unlocking custom levels, models, and animations. However, the update comes with compromises, including putting a planned weapon pack on hold, shutting down dedicated Versus servers, and introducing an offline progression system for the Modded Realm.",
-    "content": [
-      "Fatshark has released powerful new modding tools for its co-op rat-whacker Warhammer: Vermintide 2, providing players with a public-facing incarnation of the internal Stingray developer tools used by the studio. While the game previously featured a Software Development Kit and a Modding Framework, these older frameworks were largely restricted to code-related adjustments, making the creation of custom assets extremely difficult or impossible.",
-      "The newly released Mod Tools are available to all owners of the game directly through their Steam library under 'Modding Tools' and 'Modding Tools content'. These advanced tools empower modders to edit and create custom levels, models, textures, particles, and animations, though Fatshark acknowledges it will take time for the community to cook up exciting new creations.",
-      "To bring this toolkit to fruition, Fatshark admitted it had to make a few compromises. A previously teased weapon pack and a new level have been put on indefinite hold with no active development, though the studio insists it still wants to return to them eventually. Additionally, the studio announced it is shutting down dedicated Versus servers, transitioning Versus play entirely to community-hosted custom games and the lobby browser alongside the upcoming Gifts of the Wolf Father update in early December.",
-      "To revitalize the game's modded scene, Fatshark is introducing a Modded-only offline progression system. Historically, the modding community was split between the Official Realm—restricted to sanctioned quality-of-life mods—and the Modded Realm, which suffered from a lack of active players due to disabled progression. The new offline system will allow players to earn loot and experience while experimenting with wild custom setups, addressing a major historical pain point.",
-      "The rollout coincides with the Gifts of the Wolf Father update arriving in early December, which will also rework talent balances, update weapon icons, and improve the visibility of rune glows from a distance. Meanwhile, Fatshark admits it no longer has the capacity to keep up with mod approvals for the Official Realm, leaving the future of that side of the ecosystem uncertain."
-    ],
-    "highlights": [
-      "Fatshark has released public Stingray developer tools for Warhammer: Vermintide 2, enabling custom levels, animations, and models.",
-      "A previously announced weapon pack and level have been put on hold to make room for the toolkit.",
-      "Dedicated Versus servers are shutting down in favor of community-hosted custom games.",
-      "A new offline progression system is being added to the Modded Realm to let players earn loot and XP while using heavy mods."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players are ecstatic about the massive potential unlocked by the new Stingray modding tools and the long-awaited offline progression for the Modded Realm. However, a significant portion of the community is frustrated by the shelving of the promised weapon pack and the shuttering of dedicated Versus servers.",
-      "viewpoints": [
-        {
-          "stance": "Modding Enthusiasts Thrilled",
-          "detail": "Many players are celebrating the release of official developer tools, noting it will give Warhammer: Vermintide 2 an incredible second wind through custom campaigns and community content. The addition of offline progression in the Modded Realm is also being praised as a massive win for sandbox freedom."
-        },
-        {
-          "stance": "Frustrated Over Cut Content and Servers",
-          "detail": "Some community members are disappointed that Fatshark put the upcoming weapon pack and level on hold to finish the tools. Others are worried about the closure of dedicated Versus servers, viewing it as a downgrade for competitive co-op matchmaking."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Warhammer: Vermintide 2",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/a-new-era-for-vermintide-2-modding-dawneth-as-fatshark-release-powerful-new-tools-for-custom-levels-models-and-animations",
-    "image": "https://assetsio.gnwcdn.com/vermintide-2.png?width=690&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-11-27T12:52:30.000Z"
-  },
-  {
     "id": "5b0087d0b388ffdc",
     "title": "Warhammer 40,000: Space Marine 2 Decimation Update Drops Weekly Clash, Vanguard Rework, and More",
     "summary": "The latest Decimation update for Warhammer 40,000: Space Marine 2 introduces the new Weekly Clash PvP mode, a fresh Chaos Siege sector challenge, and a substantial rework for the Vanguard class. Players can also unlock new heroic weapons and armor pieces while benefiting from various quality-of-life adjustments.",
@@ -2714,8 +2818,60 @@
     "importance": 7,
     "source": "Rock Paper Shotgun",
     "url": "https://www.rockpapershotgun.com/warhammer-40000-space-marine-2s-latest-updates-introduces-a-weekly-clash-mode-that-shakes-up-pvp-with-some-constricting-modifiers",
-    "image": "https://assetsio.gnwcdn.com/warhammer-40k-space-marine-2-decimation.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "image": "https://assetsio.gnwcdn.com/warhammer-40k-space-marine-2-decimation.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-26T17:58:30.000Z"
+  },
+  {
+    "id": "2bbfeafb2adb31d5",
+    "title": "Fatshark Unleashes Powerful New Mod Tools For Warhammer: Vermintide 2, But Axes Official Versus Servers",
+    "summary": "Fatshark has released a powerful new public version of its internal Stingray developer tools for Warhammer: Vermintide 2, unlocking custom levels, models, and animations. However, the update comes with compromises, including putting a planned weapon pack on hold, shutting down dedicated Versus servers, and introducing an offline progression system for the Modded Realm.",
+    "content": [
+      "Fatshark has released powerful new modding tools for its co-op rat-whacker Warhammer: Vermintide 2, providing players with a public-facing incarnation of the internal Stingray developer tools used by the studio. While the game previously featured a Software Development Kit and a Modding Framework, these older frameworks were largely restricted to code-related adjustments, making the creation of custom assets extremely difficult or impossible.",
+      "The newly released Mod Tools are available to all owners of the game directly through their Steam library under 'Modding Tools' and 'Modding Tools content'. These advanced tools empower modders to edit and create custom levels, models, textures, particles, and animations, though Fatshark acknowledges it will take time for the community to cook up exciting new creations.",
+      "To bring this toolkit to fruition, Fatshark admitted it had to make a few compromises. A previously teased weapon pack and a new level have been put on indefinite hold with no active development, though the studio insists it still wants to return to them eventually. Additionally, the studio announced it is shutting down dedicated Versus servers, transitioning Versus play entirely to community-hosted custom games and the lobby browser alongside the upcoming Gifts of the Wolf Father update in early December.",
+      "To revitalize the game's modded scene, Fatshark is introducing a Modded-only offline progression system. Historically, the modding community was split between the Official Realm—restricted to sanctioned quality-of-life mods—and the Modded Realm, which suffered from a lack of active players due to disabled progression. The new offline system will allow players to earn loot and experience while experimenting with wild custom setups, addressing a major historical pain point.",
+      "The rollout coincides with the Gifts of the Wolf Father update arriving in early December, which will also rework talent balances, update weapon icons, and improve the visibility of rune glows from a distance. Meanwhile, Fatshark admits it no longer has the capacity to keep up with mod approvals for the Official Realm, leaving the future of that side of the ecosystem uncertain."
+    ],
+    "highlights": [
+      "Fatshark has released public Stingray developer tools for Warhammer: Vermintide 2, enabling custom levels, animations, and models.",
+      "A previously announced weapon pack and level have been put on hold to make room for the toolkit.",
+      "Dedicated Versus servers are shutting down in favor of community-hosted custom games.",
+      "A new offline progression system is being added to the Modded Realm to let players earn loot and XP while using heavy mods."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players are ecstatic about the massive potential unlocked by the new Stingray modding tools and the long-awaited offline progression for the Modded Realm. However, a significant portion of the community is frustrated by the shelving of the promised weapon pack and the shuttering of dedicated Versus servers.",
+      "viewpoints": [
+        {
+          "stance": "Modding Enthusiasts Thrilled",
+          "detail": "Many players are celebrating the release of official developer tools, noting it will give Warhammer: Vermintide 2 an incredible second wind through custom campaigns and community content. The addition of offline progression in the Modded Realm is also being praised as a massive win for sandbox freedom."
+        },
+        {
+          "stance": "Frustrated Over Cut Content and Servers",
+          "detail": "Some community members are disappointed that Fatshark put the upcoming weapon pack and level on hold to finish the tools. Others are worried about the closure of dedicated Versus servers, viewing it as a downgrade for competitive co-op matchmaking."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Warhammer: Vermintide 2",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/a-new-era-for-vermintide-2-modding-dawneth-as-fatshark-release-powerful-new-tools-for-custom-levels-models-and-animations",
+    "image": "https://assetsio.gnwcdn.com/vermintide-2.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-11-27T12:52:30.000Z"
   },
   {
     "id": "87119c7504399245",
@@ -2816,7 +2972,7 @@
     "importance": 6,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/gta-6-powerwashing-powerwash-simultor-futurlab",
-    "image": "https://assetsio.gnwcdn.com/gta-powerwash-header-2.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "image": "https://assetsio.gnwcdn.com/gta-powerwash-header-2.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-26T17:07:50.000Z"
   },
   {
@@ -2868,7 +3024,7 @@
     "importance": 9,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/playstation-5-xbox-series-s-x-console-hardware-sales-gta-6",
-    "image": "https://assetsio.gnwcdn.com/gta-6-lucia-duffle-bag-low-angle-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "image": "https://assetsio.gnwcdn.com/gta-6-lucia-duffle-bag-low-angle-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-26T09:40:10.000Z"
   },
   {
@@ -2918,158 +3074,7 @@
     "importance": 7,
     "source": "GameSpot",
     "url": "https://www.gamespot.com/articles/gta-6-furry-rescue-mission-is-a-little-weird-but-the-rewards-are-worth-it",
-    "image": "https://assetsio.gnwcdn.com/GTA_6_Mission_List_4.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "image": "https://assetsio.gnwcdn.com/GTA_6_Mission_List_4.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-26T12:42:42.000Z"
-  },
-  {
-    "id": "e49351508ff3ffc4",
-    "title": "GTA 6 Survey Reveals High Praise, Accidental Cat Punches, and Bizarre After-Effects",
-    "summary": "A recent survey of over 300 Grand Theft Auto 6 players reveals glowing praise for its narrative and world alongside some hilarious and bizarre player statistics. While 30 percent of respondents felt inspired to buy flowers for a loved one, a tragic nine percent accidentally punched a virtual cat.",
-    "content": [
-      "A new survey conducted by Games User Research director Steve Bromley has shed light on how players are experiencing Grand Theft Auto 6. Polling 303 players across the UK and US who had logged at least two hours of playtime, the study provides an informed look at fan sentiment.",
-      "Overall, the polled players gave the blockbuster title an impressive 8.4 out of 10. Breaking down the praise, 42 percent loved the narrative and the central relationship between Jason and Lucia, 38 percent appreciated the lifelike world, and 35 percent enjoyed the sheer freedom to explore and engage in various activities.",
-      "On the flip side, some criticisms emerged from the data. 28 percent of respondents disliked the slow pacing and long cutscenes, 19 percent struggled with car thefts and losing wanted levels, and 18 percent expressed frustration regarding the game's technical performance.",
-      "The survey also uncovered several humorous findings, such as 41 percent wanting to improve their real-life habits, with 30 percent specifically looking to buy flowers for a loved one. However, the virtual feline population suffered, as nine percent of players accidentally punched a cat while trying to pet it, while 61 percent had a similar unfortunate mishap with human NPCs."
-    ],
-    "highlights": [
-      "Polled players gave Grand Theft Auto 6 a strong average rating of 8.4 out of 10.",
-      "42 percent of respondents praised the game's narrative and the dynamic between Jason and Lucia.",
-      "Technical performance and slow pacing drew criticism from 18 and 28 percent of players respectively.",
-      "Nine percent of players confessed to accidentally punching a cat while trying to pet it in-game."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Social media users are heavily discussing the quirky survey statistics, sharing amusement over the accidental cat-punching statistic while debating the game's pacing and technical performance. Many players find the wholesome desire to buy flowers hilarious, contrasting sharply with the game's chaotic open-world nature.",
-      "viewpoints": [
-        {
-          "stance": "Amused by Real-Life Impact",
-          "detail": "Many social media users are cracking jokes about the 30 percent of players wanting to buy flowers after playing a crime simulator. It highlights how immersive open-world details can unexpectedly soften player moods."
-        },
-        {
-          "stance": "Concerned for Virtual Cats",
-          "detail": "Animal lovers on platforms like Reddit and X are jokingly expressing horror over the nine percent of players who accidentally punched a cat. The awkward control layouts that led to these feline accidents have become a widespread meme."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/gta-6-30-percent-buy-flowers-punch-cats",
-    "image": "https://assetsio.gnwcdn.com/cat-gta-6.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-11-26T14:09:10.000Z"
-  },
-  {
-    "id": "c3d8cd82e78707bd",
-    "title": "The Witcher 3 Remastered Ver. 5.02 Update Lands With Switch 2 Mod Fixes",
-    "summary": "CD Projekt Red has officially released The Witcher 3: Wild Hunt - Remastered version 5.02 patch across supported platforms. The new update brings a wide variety of bug fixes spanning gameplay, user interface, quests, and more. Notably, it includes specific improvements for the upcoming hardware iteration, increasing the allowed mod size for players.",
-    "content": [
-      "CD Projekt Red continues to support The Witcher 3: Wild Hunt - Remastered with ongoing updates, deploying version 5.02 today. Players across eligible platforms can now download the patch to experience a cleaner, more stable journey through the Continent.",
-      "The patch notes highlight a broad spectrum of technical improvements. Developers have addressed various issues affecting core gameplay mechanics, fine-tuned the user interface, and resolved frustrating bugs tied to specific quests.",
-      "Of particular interest to Nintendo hardware enthusiasts, the ver. 5.02 update includes targeted adjustments for the platform referred to as Switch 2. Among these platform-specific changes is a welcome increase to the allowed mod size.",
-      "While CD Projekt Red is well past the initial launch window of the original game, this ongoing attention demonstrates a continued commitment to polishing the remastered experience. Players can review the complete set of patch notes directly through community channels or official sources."
-    ],
-    "highlights": [
-      "Version 5.02 update is live now for The Witcher 3: Wild Hunt - Remastered.",
-      "Includes general fixes for gameplay, user interface, and quests.",
-      "Features dedicated improvements for Switch 2 hardware, including a larger mod size limit."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans are pleasantly surprised and excited to see CD Projekt Red continuing to support the remastered version of The Witcher 3 with quality-of-life updates. Discussions on Reddit and social media heavily focus on the Switch 2 specific enhancements, with many players praising the expanded mod size limits. Others are simply pleased to see the developer stamping out lingering quest and UI bugs years after the game's initial release.",
-      "viewpoints": [
-        {
-          "stance": "Continued Support Appreciation",
-          "detail": "Many players express genuine admiration for CD Projekt Red's dedication to keeping the game polished and updated years after launch. It reassures fans that their favorite title remains in active care."
-        },
-        {
-          "stance": "Platform-Specific Excitement",
-          "detail": "Nintendo platform enthusiasts are thrilled to see dedicated upgrades, specifically highlighting the increased mod size limit as a game-changer for portable and hybrid play. The inclusion of hardware-tailored tweaks shows strong attention to detail."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "The Witcher 3: Wild Hunt",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/news/2026/11/the-witcher-3-remastered-ver-5-02-update-is-now-live-here-are-the-full-patch-notes",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1793900434",
-    "publishedAt": "2026-11-26T15:00:00.000Z"
-  },
-  {
-    "id": "cd221b4d2a55c6e1",
-    "title": "GTA 6 PS5 Weather Fix Discovered: How Clearing Your Console Cache Makes Rainstorms Finally Kick In",
-    "summary": "Even after Rockstar rolled out a post-launch patch to fix GTA 6's lack of weather variety, some PlayStation 5 players found they were still stuck in endless sunshine. Fortunately, a newly discovered community workaround involving clearing the console's system cache is successfully forcing the patch to work as intended.",
-    "content": [
-      "Rockstar recently deployed the first post-launch patch for Grand Theft Auto 6, which was designed in part to address complaints regarding a lack of weather variety. While the update helped many players, a notable number of users reported that their games were still suffering from minimal weather changes, blurring the line between intended narrative weather pacing and persistent bugs.",
-      "During the game's review period, Rockstar's vice president of art: lighting and rendering, Owen Shepherd, explained that weather patterns are designed to evolve across chapters. Much like real-world Florida climates, the game starts with generally good weather in early chapters before shifting to more changeable and stormy conditions later on, though localized weather pockets meant some players missed out entirely.",
-      "To combat the lingering post-patch issues, an X user known as @mauricioce85796 discovered a potential workaround specifically for PlayStation 5 players. By booting the console into safe mode and selecting option six to clear the system cache, players have found a way to force the game patch to properly apply its weather updates.",
-      "Gamers across social media have tested the method and shared overwhelmingly positive results, with many reporting being instantly greeted by dramatic thunderstorms upon loading back into Leonida. Importantly, performing a cache clear on the PS5 only deletes temporary system files and will not erase game saves, installed titles, screenshots, or personal account settings.",
-      "As the community continues to dive deep into Leonida with resources like the official IGN guide, beginner tips, and interactive maps, this simple console maintenance trick offers a reliable temporary fix for those struggling to experience GTA 6's full meteorological scope."
-    ],
-    "highlights": [
-      "Rockstar released a post-launch patch targeting GTA 6's weather variety issues.",
-      "Some PS5 players still experienced minimal rain and storms despite the update.",
-      "Clearing the PS5 system cache in safe mode has emerged as a reliable fan-discovered workaround.",
-      "Players report immediately encountering heavy storms after executing the cache clear."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "The community is buzzing with excitement over the simple PS5 cache-clearing trick, with many sharing video clips of dramatic rainstorms finally rolling into Leonida. While a few skeptics initially questioned whether it was merely a placebo effect, a flood of player confirmations has turned the method into a viral success.",
-      "viewpoints": [
-        {
-          "stance": "Ecstatic Workaround Users",
-          "detail": "Many players are thrilled that a simple menu option in safe mode instantly solved their weather stagnation issues without risking saved game data. Seeing immediate thunderstorms roll in has given fans a newfound appreciation for the game's atmospheric lighting and rendering engine."
-        },
-        {
-          "stance": "Cautious Skeptics",
-          "detail": "Some community members remain wary, wondering if the sudden change in weather is simply a coincidence tied to natural chapter progression rather than the cache clear itself. Nevertheless, even skeptics acknowledge that clearing temporary system files is completely harmless to try."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/ps5-workaround-weather-gta-6",
-    "image": "https://upload.wikimedia.org/wikipedia/en/4/46/Grand_Theft_Auto_VI.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "publishedAt": "2026-11-26T11:26:17.000Z"
   }
 ]

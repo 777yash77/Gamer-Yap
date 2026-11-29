@@ -375,7 +375,7 @@ function TopRailItem({ article }: { article: NewsArticle }) {
       <div className="flex gap-4">
         <Link
           href={`/news/${article.id}`}
-          className="relative mt-0.5 h-20 w-28 shrink-0 overflow-hidden rounded-md border border-zinc-200 bg-zinc-900 sm:h-22 sm:w-32 dark:border-white/[0.08] dark:bg-zinc-950"
+          className="relative mt-0.5 aspect-[16/9] w-28 shrink-0 overflow-hidden rounded-md border border-zinc-200 bg-zinc-900 sm:w-36 dark:border-white/[0.08] dark:bg-zinc-950"
         >
           <ArticleThumbnail
             src={article.image}

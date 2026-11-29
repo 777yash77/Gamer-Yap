@@ -199,13 +199,27 @@ function isUsableImageCandidate(url) {
 
 function isLowResThumbnail(url) {
   if (!url) return true;
-  return /[?&](w|width)=([1-3]\d\d)\b/i.test(url);
+  return /[?&](w|width)=([1-5]\d\d)\b/i.test(url);
 }
 
 function upgradeImageResolution(url) {
   if (!url) return url;
   if (/gamespot\.com\/wp-content\/uploads\//i.test(url)) {
     return url.replace(/([?&]w=)\d+/i, "$11200");
+  }
+  if (/assetsio\.gnwcdn\.com\//i.test(url)) {
+    return url.replace(/([?&]width=)(\d+)/i, (_, prefix, num) =>
+      Number(num) < 1200 ? `${prefix}1200` : `${prefix}${num}`
+    );
+  }
+  if (/static0\.polygonimages\.com\//i.test(url)) {
+    if (!/[?&]w=/i.test(url)) {
+      const joiner = url.includes("?") ? "&" : "?";
+      return `${url}${joiner}w=1200&h=675&fit=crop`;
+    }
+    return url.replace(/([?&]w=)(\d+)/i, (_, prefix, num) =>
+      Number(num) < 1200 ? `${prefix}1200` : `${prefix}${num}`
+    );
   }
   return url;
 }
@@ -244,6 +258,17 @@ function extractRssImage(item) {
       : thumb?.$?.url || thumb?._ || thumb?.url || null;
   if (isUsableImageCandidate(thumbCandidate)) {
     return upgradeImageResolution(thumbCandidate.trim());
+  }
+
+  for (const htmlField of [item.contentEncoded, item.dcContent, item.content, item.description]) {
+    if (!htmlField || typeof htmlField !== "string") continue;
+    const imgMatch = htmlField.match(/<img[^>]+src=["']([^"']+)["']/i);
+    if (imgMatch?.[1]) {
+      const candidate = decodeEntities(imgMatch[1].trim());
+      if (isUsableImageCandidate(candidate)) {
+        return upgradeImageResolution(candidate);
+      }
+    }
   }
 
   return "";
@@ -362,51 +387,151 @@ async function fetchJsonWithTimeout(url, options = {}, timeoutMs = 6000) {
   }
 }
 
+const MIN_IMAGE_WIDTH = 640;
+const MIN_IMAGE_HEIGHT = 320;
+const MIN_IMAGE_ASPECT = 1.25;
+const MAX_IMAGE_ASPECT = 2.35;
+
+function parseImageDimensions(buf) {
+  if (!buf || buf.length < 10) return null;
+
+  if (buf.length >= 24 && buf.readUInt32BE(0) === 0x89504e47) {
+    return { w: buf.readUInt32BE(16), h: buf.readUInt32BE(20) };
+  }
+
+  if (buf.length >= 10 && (buf.toString("ascii", 0, 6) === "GIF87a" || buf.toString("ascii", 0, 6) === "GIF89a")) {
+    return { w: buf.readUInt16LE(6), h: buf.readUInt16LE(8) };
+  }
+
+  if (buf.toString("ascii", 0, 4) === "RIFF" && buf.toString("ascii", 8, 12) === "WEBP") {
+    const chunk = buf.toString("ascii", 12, 16);
+    if (chunk === "VP8X" && buf.length >= 30) {
+      return { w: 1 + buf.readUIntLE(24, 3), h: 1 + buf.readUIntLE(27, 3) };
+    }
+    if (chunk === "VP8 " && buf.length >= 30) {
+      return { w: buf.readUInt16LE(26) & 0x3fff, h: buf.readUInt16LE(28) & 0x3fff };
+    }
+    if (chunk === "VP8L" && buf.length >= 25) {
+      const bits = buf.readUInt32LE(21);
+      return { w: (bits & 0x3fff) + 1, h: ((bits >> 14) & 0x3fff) + 1 };
+    }
+  }
+
+  if (buf[0] === 0xff && buf[1] === 0xd8) {
+    let i = 2;
+    while (i + 9 < buf.length) {
+      if (buf[i] !== 0xff) {
+        i++;
+        continue;
+      }
+      const marker = buf[i + 1];
+      if (marker === 0xc0 || marker === 0xc1 || marker === 0xc2) {
+        return { h: buf.readUInt16BE(i + 5), w: buf.readUInt16BE(i + 7) };
+      }
+      if (marker === 0xd9 || marker === 0xda) break;
+      const segLen = buf.readUInt16BE(i + 2);
+      if (segLen < 2) break;
+      i += 2 + segLen;
+    }
+  }
+
+  return null;
+}
+
+async function readImageHeaderDimensions(res, maxBytes = 65536) {
+  if (!res.body) return null;
+  const reader = res.body.getReader();
+  const chunks = [];
+  let totalRead = 0;
+
+  try {
+    while (totalRead < maxBytes) {
+      const { value, done } = await reader.read();
+      if (done || !value) break;
+      chunks.push(Buffer.from(value));
+      totalRead += value.byteLength;
+      const merged = Buffer.concat(chunks);
+      const dims = parseImageDimensions(merged);
+      if (dims) {
+        return dims;
+      }
+    }
+    return parseImageDimensions(Buffer.concat(chunks));
+  } finally {
+    await reader.cancel().catch(() => { });
+  }
+}
+
+const verifiedImageCache = new Map();
+
 async function verifyImageUrl(url) {
   if (!isUsableImageCandidate(url)) return false;
-  try {
-    const imageHeaders = {
-      "User-Agent": REQUEST_HEADERS["User-Agent"],
-      Accept: "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
-      "Sec-Fetch-Dest": "image",
-      "Sec-Fetch-Mode": "no-cors",
-      Range: "bytes=0-4096",
-    };
-
-    let res = await fetchResponseWithTimeout(
-      url,
-      { method: "GET", headers: imageHeaders },
-      6000
-    );
-
-    if (res.status === 416) {
-      await res.body?.cancel().catch(() => { });
-      const { Range: _unused, ...noRangeHeaders } = imageHeaders;
-      void _unused;
-      res = await fetchResponseWithTimeout(
-        url,
-        { method: "GET", headers: noRangeHeaders },
-        6000
-      );
-    }
-
-    const ok = res.ok;
-    const cfMitigated = res.headers.get("cf-mitigated");
-    const contentType = res.headers.get("content-type") || "";
-    const contentRange = res.headers.get("content-range") || "";
-    const totalMatch = contentRange.match(/\/(\d+)$/);
-    const totalBytes = totalMatch
-      ? Number(totalMatch[1])
-      : Number(res.headers.get("content-length") || "0");
-    await res.body?.cancel().catch(() => { });
-
-    if (!ok || cfMitigated) return false;
-    if (!contentType || !contentType.startsWith("image/")) return false;
-    if (totalBytes > 0 && totalBytes < 4000) return false;
-    return true;
-  } catch {
-    return false;
+  if (verifiedImageCache.has(url)) {
+    return verifiedImageCache.get(url);
   }
+  const result = await (async () => {
+    try {
+      const imageHeaders = {
+        "User-Agent": REQUEST_HEADERS["User-Agent"],
+        Accept: "image/jpeg,image/png,image/webp,*/*;q=0.8",
+        "Sec-Fetch-Dest": "image",
+        "Sec-Fetch-Mode": "no-cors",
+        Range: "bytes=0-65535",
+      };
+
+      let res = await fetchResponseWithTimeout(
+        url,
+        { method: "GET", headers: imageHeaders },
+        7000
+      );
+
+      if (res.status === 416) {
+        await res.body?.cancel().catch(() => { });
+        const { Range: _unused, ...noRangeHeaders } = imageHeaders;
+        void _unused;
+        res = await fetchResponseWithTimeout(
+          url,
+          { method: "GET", headers: noRangeHeaders },
+          7000
+        );
+      }
+
+      const ok = res.ok;
+      const cfMitigated = res.headers.get("cf-mitigated");
+      const contentType = res.headers.get("content-type") || "";
+      const contentRange = res.headers.get("content-range") || "";
+      const totalMatch = contentRange.match(/\/(\d+)$/);
+      const totalBytes = totalMatch
+        ? Number(totalMatch[1])
+        : Number(res.headers.get("content-length") || "0");
+
+      if (!ok || cfMitigated || !contentType || !contentType.startsWith("image/") || (totalBytes > 0 && totalBytes < 8000)) {
+        await res.body?.cancel().catch(() => { });
+        return false;
+      }
+
+      const dims = await readImageHeaderDimensions(res);
+      if (!dims || !dims.w || !dims.h) {
+        return false;
+      }
+
+      const aspect = dims.w / dims.h;
+      if (
+        dims.w < MIN_IMAGE_WIDTH ||
+        dims.h < MIN_IMAGE_HEIGHT ||
+        aspect < MIN_IMAGE_ASPECT ||
+        aspect > MAX_IMAGE_ASPECT
+      ) {
+        return false;
+      }
+
+      return true;
+    } catch {
+      return false;
+    }
+  })();
+  verifiedImageCache.set(url, result);
+  return result;
 }
 
 function normalizeTitleText(text) {
@@ -493,6 +618,8 @@ async function findSteamGameImage(query) {
 
       const candidates = [
         appData.screenshots?.[0]?.path_full,
+        appData.screenshots?.[1]?.path_full,
+        appData.background_raw,
         appData.header_image,
       ].filter(Boolean);
 
@@ -545,7 +672,11 @@ async function findWikipediaImage(query) {
         ].filter(Boolean);
 
         for (const img of candidates) {
-          if (isUsableImageCandidate(img) && (await verifyImageUrl(img))) {
+          if (
+            isUsableImageCandidate(img) &&
+            isImageRelevantToGame(img, query, entry.title) &&
+            (await verifyImageUrl(img))
+          ) {
             return img;
           }
         }
@@ -557,24 +688,107 @@ async function findWikipediaImage(query) {
   }
 }
 
-function isImageRelevantToGame(imageUrl, gameTitle) {
-  if (!imageUrl || !gameTitle) return true;
-  const imgLower = imageUrl.toLowerCase();
+const KNOWN_FRANCHISE_SLUG_GROUPS = [
+  { slugs: ["gta", "grand-theft", "grand_theft", "lucia", "vice-city", "vice_city"], match: /\b(grand theft auto|gta|rockstar)\b/ },
+  { slugs: ["witcher", "ciri", "geralt"], match: /\bwitcher\b/ },
+  { slugs: ["farcry", "far-cry", "far_cry"], match: /\bfar\s?cry\b/ },
+  { slugs: ["silksong", "hollow-knight", "hollow_knight", "cherry-time"], match: /\b(silksong|hollow knight|team cherry)\b/ },
+  { slugs: ["elden"], match: /\belden ring\b/ },
+  { slugs: ["fortnite"], match: /\bfortnite\b/ },
+  { slugs: ["minecraft"], match: /\bminecraft\b/ },
+  { slugs: ["valorant"], match: /\bvalorant\b/ },
+  { slugs: ["fable"], match: /\bfable\b/ },
+  { slugs: ["exoprimal"], match: /\bexoprimal\b/ },
+  { slugs: ["zelda", "ocarina"], match: /\b(zelda|ocarina|link|hyrule)\b/ },
+  { slugs: ["pokemon"], match: /\bpok[eé]mon\b/ },
+  { slugs: ["subnautica"], match: /\bsubnautica\b/ },
+  { slugs: ["diablo"], match: /\bdiablo\b/ },
+  { slugs: ["warframe"], match: /\bwarframe\b/ },
+  { slugs: ["cyberpunk"], match: /\bcyberpunk\b/ },
+  { slugs: ["halo"], match: /\bhalo\b/ },
+  { slugs: ["starfield"], match: /\bstarfield\b/ },
+  { slugs: ["fallout"], match: /\bfallout\b/ },
+  { slugs: ["overwatch"], match: /\boverwatch\b/ },
+  { slugs: ["forza"], match: /\bforza\b/ },
+  { slugs: ["simpsons"], match: /\bsimpsons\b/ },
+  { slugs: ["crimson-desert", "crimson_desert"], match: /\bcrimson desert\b/ },
+  { slugs: ["phantom-blade", "phantom_blade"], match: /\bphantom blade\b/ },
+  { slugs: ["space-marine", "space_marine"], match: /\bspace marine\b/ },
+  { slugs: ["dawn-of-war", "dawn_of_war"], match: /\bdawn of war\b/ },
+];
+
+function isOpaqueHashImageUrl(imageUrl) {
+  if (!imageUrl) return true;
+  if (/cdn\.mos\.cms\.futurecdn\.net\//i.test(imageUrl)) return true;
+  let filename = "";
+  try {
+    filename = decodeURIComponent(new URL(imageUrl).pathname.split("/").pop() || "");
+  } catch {
+    filename = imageUrl.split("/").pop() || "";
+  }
+  const stem = filename.replace(/\.[a-z0-9]+$/i, "");
+  return /^[0-9a-f-]{16,}$/i.test(stem) || /^img_\d+$/i.test(stem);
+}
+
+function isUrlFilenameMatchingGame(imageUrl, gameTitle) {
+  if (!imageUrl || !gameTitle) return false;
+  if (isOpaqueHashImageUrl(imageUrl)) return false;
+
+  let pathLower = "";
+  try {
+    pathLower = decodeURIComponent(new URL(imageUrl).pathname).toLowerCase();
+  } catch {
+    pathLower = String(imageUrl).toLowerCase();
+  }
+
   const gameNorm = normalizeTitleText(gameTitle);
   const gameTokens = gameNorm
     .replace(/[^a-z0-9\s]/g, " ")
     .split(/\s+/)
     .filter((w) => w.length >= 4 && !STOP_WORDS.has(w));
-  if (gameTokens.some((tok) => imgLower.includes(tok))) return true;
+  if (gameTokens.some((tok) => pathLower.includes(tok))) return true;
 
-  const commonOtherGameSlugs = [
-    "silksong", "witcher", "fortnite", "minecraft", "valorant", "elden", "gta", "fable", "exoprimal",
-  ];
-  for (const slug of commonOtherGameSlugs) {
-    if (imgLower.includes(slug) && !gameNorm.includes(slug)) {
+  for (const group of KNOWN_FRANCHISE_SLUG_GROUPS) {
+    if (group.match.test(gameNorm) && group.slugs.some((slug) => pathLower.includes(slug))) {
+      return true;
+    }
+  }
+  return false;
+}
+
+function isImageRelevantToGame(imageUrl, gameTitle, articleTitle = "") {
+  if (!imageUrl) return false;
+
+  let imgLower = "";
+  try {
+    imgLower = decodeURIComponent(new URL(imageUrl).pathname).toLowerCase();
+  } catch {
+    imgLower = String(imageUrl).toLowerCase();
+  }
+
+  const hasPrimaryGame = Boolean(gameTitle && gameTitle.trim().length >= 3);
+  const contextNorm = normalizeTitleText(`${gameTitle || ""} ${articleTitle || ""}`);
+  const strictGameNorm = hasPrimaryGame ? normalizeTitleText(gameTitle) : contextNorm;
+  if (
+    /(?:^|[/_-])(tv[-_]?series|tv[-_]?show|movie|film|cosplay)(?:[/_.-]|$)/i.test(imgLower) &&
+    !/\b(tv\s*series|tv\s*show|television|movie|film|cosplay)\b/i.test(contextNorm)
+  ) {
+    return false;
+  }
+
+  for (const group of KNOWN_FRANCHISE_SLUG_GROUPS) {
+    const hasSlug = group.slugs.some((slug) => {
+      const escaped = slug.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      return new RegExp(`(?:^|[/_-])${escaped}(?:[/_0-9-]|\\.|$)`, "i").test(imgLower);
+    });
+    if (hasSlug && !group.match.test(strictGameNorm)) {
       return false;
     }
   }
+
+  if (!gameTitle) return true;
+  if (isUrlFilenameMatchingGame(imageUrl, gameTitle)) return true;
+
   return true;
 }
 
@@ -586,59 +800,54 @@ async function fetchHtmlWithSlashRetry(rawUrl) {
   return await fetchTextWithTimeout(altUrl, { headers: REQUEST_HEADERS }, 9000);
 }
 
-async function findCrossFeedGameImage(gameTitle, imageSearchQuery, feedItems = [], verifiedPool = [], usedImages = new Set()) {
-  const queries = [gameTitle, imageSearchQuery].filter((q) => q && q.length >= 3);
-  if (queries.length === 0) return "";
+async function findCrossFeedGameImage(gameTitle, feedItems = [], verifiedPool = [], usedImages = new Set()) {
+  if (!gameTitle || gameTitle.trim().length < 3) return "";
 
-  const isMatchedByText = (text) =>
-    queries.some((q) => doesTitleMatchGame(text, q)) ||
-    queries.some((q) => {
-      const qTokens = extractTopicTokens(q);
-      const tTokens = extractTopicTokens(text);
-      if (qTokens.size === 0) return false;
-      let shared = 0;
-      for (const tok of qTokens) {
-        if (tTokens.has(tok)) shared++;
-      }
-      return shared >= Math.min(2, qTokens.size) && extractInstallmentNumbers(q).size === 0;
-    });
+  const isAvoidableListicle = (title) =>
+    /\b(every|ranked|best|worst|vs\.?|versus|benchmar|schedule|coming out|next week|free games|playstation plus)\b/i.test(
+      title || ""
+    );
 
-  // 1. Prefer verified editorial images from live RSS feed items matching this exact game
+  // 1. Prefer unused verified editorial images from live RSS feed items matching this exact game
+  //    Never borrow opaque-hash images (e.g. futurecdn.net hashes) whose content cannot be verified from filename.
   const matchingRss = feedItems.filter(
     (it) =>
       (it.image || it.fetchUrl) &&
-      !usedImages.has(it.image) &&
-      (isMatchedByText(it.rawTitle) || isMatchedByText(it.url))
+      doesTitleMatchGame(it.rawTitle, gameTitle) &&
+      !isAvoidableListicle(it.rawTitle)
   );
 
-  for (const item of matchingRss.slice(0, 6)) {
-    let img = item.image;
+  for (const item of matchingRss) {
+    let img = upgradeImageResolution(item.image || "");
     if (!img || isLowResThumbnail(img)) {
       const html = await fetchHtmlWithSlashRetry(item.fetchUrl || item.url);
       const og = html ? extractMetaImageFromHtml(html, item.fetchUrl || item.url) : "";
-      if (og) img = og;
+      if (og) img = upgradeImageResolution(og);
     }
+    if (!img || usedImages.has(img)) continue;
     if (
-      img &&
-      isImageRelevantToGame(img, gameTitle) &&
+      isUrlFilenameMatchingGame(img, gameTitle) &&
+      isImageRelevantToGame(img, gameTitle, item.rawTitle) &&
       (await verifyImageUrl(img))
     ) {
       return img;
     }
   }
 
-  // 2. Next check verified editorial images already retained for the same exact game
+  // 2. Check verified editorial images already retained for the same exact game (must have descriptive filename)
   const sameGamePool = verifiedPool.filter(
     (a) =>
       a.image &&
       !/wikimedia\.org|\/steam\/apps\//i.test(a.image) &&
-      gameTitle &&
-      normalizeTitleText(a.gameTitle || "") === normalizeTitleText(gameTitle)
+      normalizeTitleText(a.gameTitle || "") === normalizeTitleText(gameTitle) &&
+      isUrlFilenameMatchingGame(a.image, gameTitle)
   );
   const unusedSameGame = sameGamePool.find((a) => !usedImages.has(a.image));
-  const picked = unusedSameGame || sameGamePool[0];
-  if (picked && (await verifyImageUrl(picked.image))) {
-    return picked.image;
+  if (unusedSameGame) {
+    const upgraded = upgradeImageResolution(unusedSameGame.image);
+    if (await verifyImageUrl(upgraded)) {
+      return upgraded;
+    }
   }
 
   return "";
@@ -651,35 +860,36 @@ async function resolveStrictRelevantImage(
   options = {}
 ) {
   const { feedItems = [], verifiedPool = [], usedImages = new Set() } = options;
+  const headlineContext = candidate.rawTitle || "";
 
+  const currentImg = upgradeImageResolution(candidate.image || "");
   const currentOk =
-    candidate.image &&
-    isImageRelevantToGame(candidate.image, gameTitle) &&
-    (await verifyImageUrl(candidate.image));
+    currentImg &&
+    isImageRelevantToGame(currentImg, gameTitle, headlineContext) &&
+    (await verifyImageUrl(currentImg));
 
   if (currentOk) {
-    return candidate.image;
+    return currentImg;
   }
 
   // Retry fetching original article page og:image (handles trailing-slash WP URLs)
   if (candidate.fetchUrl || candidate.url) {
     const html = await fetchHtmlWithSlashRetry(candidate.fetchUrl || candidate.url);
     const metaImg = html
-      ? extractMetaImageFromHtml(html, candidate.fetchUrl || candidate.url)
+      ? upgradeImageResolution(extractMetaImageFromHtml(html, candidate.fetchUrl || candidate.url))
       : "";
     if (
       metaImg &&
-      isImageRelevantToGame(metaImg, gameTitle) &&
+      isImageRelevantToGame(metaImg, gameTitle, headlineContext) &&
       (await verifyImageUrl(metaImg))
     ) {
       return metaImg;
     }
   }
 
-  // Look for matching widescreen art from corroborated outlets / feed items
+  // Look for unused game-specific widescreen art from corroborated outlets / feed items
   const crossFeedImg = await findCrossFeedGameImage(
     gameTitle,
-    imageSearchQuery,
     feedItems,
     verifiedPool,
     usedImages
@@ -688,19 +898,72 @@ async function resolveStrictRelevantImage(
     return crossFeedImg;
   }
 
-  for (const query of [gameTitle, imageSearchQuery]) {
-    if (!query) continue;
-    const steamImage = await findSteamGameImage(query);
-    if (steamImage) {
-      return steamImage;
+  if (gameTitle && gameTitle.trim().length >= 3) {
+    // Official Steam store high-res screenshots (guaranteed landscape 16:9 via verifyImageUrl)
+    for (const query of [gameTitle, imageSearchQuery]) {
+      if (!query) continue;
+      const steamImage = await findSteamGameImage(query);
+      if (steamImage) {
+        return steamImage;
+      }
+    }
+
+    // High-res landscape Wikimedia image (strictly >=640px wide, landscape aspect, matching filename)
+    for (const query of [gameTitle, imageSearchQuery]) {
+      if (!query) continue;
+      const wikiImage = await findWikipediaImage(query);
+      if (wikiImage) {
+        return wikiImage;
+      }
     }
   }
 
-  for (const query of [gameTitle, imageSearchQuery]) {
-    if (!query) continue;
-    const wikiImage = await findWikipediaImage(query);
-    if (wikiImage) {
-      return wikiImage;
+  // Last-resort reuse of a verified same-game descriptive editorial image (spread across least-used clean images)
+  if (gameTitle && gameTitle.trim().length >= 3) {
+    const useCounts = new Map();
+    for (const img of usedImages) {
+      if (img) useCounts.set(img, Math.max(1, useCounts.get(img) || 0));
+    }
+    for (const a of verifiedPool) {
+      if (a.image) useCounts.set(a.image, (useCounts.get(a.image) || 0) + 1);
+    }
+    const fallbackUrls = [];
+    const seenFallback = new Set();
+    for (const a of verifiedPool) {
+      const upgraded = upgradeImageResolution(a.image || "");
+      if (
+        !upgraded ||
+        seenFallback.has(upgraded) ||
+        /wikimedia\.org/i.test(upgraded) ||
+        /naked|glitch|sex|cat[-_]gta|powerwash/i.test(upgraded) ||
+        normalizeTitleText(a.gameTitle || "") !== normalizeTitleText(gameTitle) ||
+        !isUrlFilenameMatchingGame(upgraded, gameTitle)
+      ) {
+        continue;
+      }
+      seenFallback.add(upgraded);
+      fallbackUrls.push(upgraded);
+    }
+    for (const item of feedItems) {
+      const upgraded = upgradeImageResolution(item.image || "");
+      if (
+        !upgraded ||
+        seenFallback.has(upgraded) ||
+        /wikimedia\.org/i.test(upgraded) ||
+        /naked|glitch|sex|cat[-_]gta|powerwash/i.test(upgraded) ||
+        !isUrlFilenameMatchingGame(upgraded, gameTitle)
+      ) {
+        continue;
+      }
+      seenFallback.add(upgraded);
+      fallbackUrls.push(upgraded);
+    }
+    fallbackUrls.sort((a, b) => (useCounts.get(a) || 0) - (useCounts.get(b) || 0));
+
+    for (const candidateUrl of fallbackUrls) {
+      if (await verifyImageUrl(candidateUrl)) {
+        return candidateUrl;
+      }
     }
   }
 
@@ -713,8 +976,10 @@ async function enrichArticleFromWeb(candidate) {
     const html = await fetchHtmlWithSlashRetry(targetUrl);
     if (!html) return candidate;
 
-    const metaImage = extractMetaImageFromHtml(html, targetUrl);
-    if (metaImage && (!candidate.image || isLowResThumbnail(candidate.image))) {
+    const metaImage = upgradeImageResolution(extractMetaImageFromHtml(html, targetUrl));
+    const hasPolygonRssImage =
+      candidate.image && /static0\.polygonimages\.com\//i.test(candidate.image);
+    if (metaImage && (!candidate.image || isLowResThumbnail(candidate.image) || hasPolygonRssImage)) {
       candidate.image = metaImage;
     }
 
@@ -1122,7 +1387,7 @@ async function rewriteWithGemini(model, article) {
     "  * summary: Detailed 3-4 sentence elaboration explaining what players are praising, criticizing, or debating on social media right now.",
     "  * viewpoints: 2 distinct perspectives from the community, each with a 'stance' title and a detailed 2-sentence 'detail'.",
     "- category: Best fit from PC, Console, Industry, Reviews.",
-    "- gameTitle: Exact name of the primary video game featured in the headline (e.g. 'Grand Theft Auto 6', 'Hollow Knight: Silksong', 'The Witcher 3'), or empty string if it is hardware, GPU drivers, studio policy, or industry-wide news (do NOT attach an incidental game mentioned in passing).",
+    "- gameTitle: Exact name of the primary video game featured in the headline (e.g. 'Grand Theft Auto 6', 'Hollow Knight: Silksong', 'The Witcher 3'), or empty string if it is hardware, GPU drivers, studio policy, multi-game release roundups (e.g. '25+ PS5 games launching next week'), or industry-wide news (do NOT attach an incidental or name-dropped game).",
     "- imageSearchQuery: Concrete query for finding an accurate game/hardware/studio photo (e.g. 'Grand Theft Auto VI', 'PlayStation 5', 'Hollow Knight Silksong').",
     "- gameScale: Classify the scale of the primary game/studio/platform: 'AAA' (blockbuster studios/publishers/consoles like Rockstar, Sony/PlayStation, Nintendo, Xbox, CDPR, Blizzard, Capcom, Activision, Ubisoft, Square Enix, EA, Nvidia, Valve/Steam), 'AA' (well-known mid-size studios like Team Cherry, Fatshark, CI Games, Auroch Digital), or 'Indie' (small niche indie titles).",
     "- fanbaseScore: Integer 1-10 rating the size and passion of the game/franchise fanbase (9-10 for GTA, Witcher, Zelda, Pokémon, CoD, Elden Ring, Silksong, Resident Evil, Monster Hunter, WoW, FF14, PlayStation/Nintendo/Xbox; 6-8 for popular AA games; 1-5 for small/niche titles).",
@@ -1231,20 +1496,49 @@ async function rewriteWithGemini(model, article) {
   };
 }
 
+async function mapWithConcurrency(items, concurrency, worker) {
+  const results = new Array(items.length);
+  let cursor = 0;
+  async function runner() {
+    while (cursor < items.length) {
+      const idx = cursor++;
+      results[idx] = await worker(items[idx], idx);
+    }
+  }
+  const workers = Array.from({ length: Math.min(concurrency, items.length) }, () => runner());
+  await Promise.all(workers);
+  return results;
+}
+
 async function isExistingArticleImageValid(article) {
-  if (!article.image || !(await verifyImageUrl(article.image))) return false;
-  if (!isImageRelevantToGame(article.image, article.gameTitle)) return false;
+  if (!article.image) return false;
+  if (article.source !== "PC Gamer" && /cdn\.mos\.cms\.futurecdn\.net\//i.test(article.image)) {
+    return false;
+  }
+  if (
+    /\b\d+\+\s+(?:ps5|xbox|switch|pc)\b|\bgames\s+launching\s+next\s+week\b|\brelease\s+schedule\b/i.test(
+      article.title || ""
+    ) &&
+    article.gameTitle
+  ) {
+    return false;
+  }
+  if (!isImageRelevantToGame(article.image, article.gameTitle, article.title)) return false;
+  if (!(await verifyImageUrl(article.image))) return false;
 
   const expected = article.gameTitle || article.title;
   const steamMatch = article.image.match(/\/steam\/apps\/(\d+)\//i);
   if (steamMatch) {
+    if (!article.gameTitle || article.gameTitle.trim().length < 3) {
+      return false;
+    }
     const details = await fetchJsonWithTimeout(
       `https://store.steampowered.com/api/appdetails?appids=${steamMatch[1]}`,
       { headers: { "User-Agent": REQUEST_HEADERS["User-Agent"] } },
       5000
     );
     const appName = details?.[steamMatch[1]]?.data?.name;
-    if (!appName || !doesTitleMatchGame(appName, expected)) {
+    if (!appName || !doesTitleMatchGame(appName, article.gameTitle)) {
       return false;
     }
   }
@@ -1269,6 +1563,61 @@ async function isExistingArticleImageValid(article) {
   return true;
 }
 
+async function validateAndRepairArticles(articles, allFeedItems, extraPool = [], usedImages = new Set()) {
+  const normalized = await mapWithConcurrency(articles, 6, async (article) => {
+    const upgraded = upgradeImageResolution(article.image);
+    const candidateArticle =
+      upgraded && upgraded !== article.image && (await verifyImageUrl(upgraded))
+        ? { ...article, image: upgraded }
+        : article;
+    return {
+      article: candidateArticle,
+      valid: await isExistingArticleImageValid(candidateArticle),
+    };
+  });
+
+  const validList = [];
+  const seenCounts = new Map();
+  const needsRepair = [];
+  for (const { article, valid } of normalized) {
+    const count = seenCounts.get(article.image) || 0;
+    if (valid && count < 2) {
+      seenCounts.set(article.image, count + 1);
+      usedImages.add(article.image);
+      validList.push(article);
+    } else {
+      needsRepair.push(article);
+    }
+  }
+
+  for (const article of needsRepair) {
+    const isMultiGameRoundup = /\b\d+\+\s+(?:ps5|xbox|switch|pc)\b|\bgames\s+launching\s+next\s+week\b|\brelease\s+schedule\b/i.test(
+      article.title || ""
+    );
+    const repairedGameTitle = isMultiGameRoundup ? "" : article.gameTitle;
+    const repaired = await resolveStrictRelevantImage(
+      { rawTitle: article.title, url: article.url, fetchUrl: `${article.url}/`, image: "" },
+      repairedGameTitle,
+      repairedGameTitle || article.title,
+      {
+        feedItems: allFeedItems,
+        verifiedPool: [...validList, ...extraPool],
+        usedImages,
+      }
+    );
+    if (repaired) {
+      seenCounts.set(repaired, (seenCounts.get(repaired) || 0) + 1);
+      usedImages.add(repaired);
+      console.log(`[REPAIR] Replaced inaccurate/blocked/low-res image for "${article.title}".`);
+      validList.push({ ...article, gameTitle: repairedGameTitle, image: repaired });
+    } else {
+      console.log(`[PURGE] Dropped inaccurate-image article "${article.title}".`);
+    }
+  }
+
+  return validList;
+}
+
 async function main() {
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey || apiKey === "your_gemini_api_key_here") {
@@ -1290,14 +1639,12 @@ async function main() {
       !isNoiseItem(a.title) &&
       isUsableImageCandidate(a.image)
   );
-  const retainedArchiveBase = existingArchive.filter(
+  const candidateArchivePool = existingArchive.filter(
     (a) =>
       isWithinHours(a.publishedAt, MAX_ARCHIVE_AGE_MS, nowMs) &&
       !isNoiseItem(a.title) &&
       isUsableImageCandidate(a.image)
   );
-  const archiveExpiredCount = existingArchive.length - retainedArchiveBase.length;
-  const archiveChanged = agedOutToArchive.length > 0 || archiveExpiredCount > 0;
 
   // Fetch feeds, Steam trends, and community pulse first so repair & new matching share the live editorial pool
   const [feedResults, trendingGames, communityThreads] = await Promise.all([
@@ -1342,39 +1689,33 @@ async function main() {
     }
   }
 
-  const validityChecks = await Promise.all(
-    within72h.map(async (article) => ({
-      article,
-      valid: await isExistingArticleImageValid(article),
-    }))
+  const usedExistingImages = new Set();
+  const verifiedExisting = await validateAndRepairArticles(
+    within72h,
+    allFeedItems,
+    [],
+    usedExistingImages
   );
 
-  const goodExisting = validityChecks
-    .filter((x) => x.valid)
-    .map((x) => x.article);
-  const usedExistingImages = new Set(goodExisting.map((a) => a.image));
+  const combinedArchiveCandidates = [...agedOutToArchive, ...candidateArchivePool];
+  const verifiedArchivePool = await validateAndRepairArticles(
+    combinedArchiveCandidates,
+    allFeedItems,
+    verifiedExisting,
+    usedExistingImages
+  );
 
-  const verifiedExisting = [...goodExisting];
-  for (const { article, valid } of validityChecks) {
-    if (valid) continue;
-    const repaired = await resolveStrictRelevantImage(
-      { rawTitle: article.title, url: article.url, fetchUrl: `${article.url}/`, image: "" },
-      article.gameTitle,
-      article.gameTitle || article.title,
-      {
-        feedItems: allFeedItems,
-        verifiedPool: verifiedExisting,
-        usedImages: usedExistingImages,
-      }
-    );
-    if (repaired) {
-      usedExistingImages.add(repaired);
-      console.log(`[REPAIR] Replaced inaccurate/blocked image for "${article.title}".`);
-      verifiedExisting.push({ ...article, image: repaired });
-    } else {
-      console.log(`[PURGE] Dropped inaccurate-image article "${article.title}".`);
-    }
-  }
+  const prevArchiveImageById = new Map(existingArchive.map((a) => [a.id, a.image]));
+  const archiveImageChanges = verifiedArchivePool.filter(
+    (a) => prevArchiveImageById.get(a.id) !== a.image
+  ).length;
+  const archiveExpiredCount = existingArchive.length - candidateArchivePool.length;
+  const archivePurgedCount = combinedArchiveCandidates.length - verifiedArchivePool.length;
+  const archiveChanged =
+    agedOutToArchive.length > 0 ||
+    archiveExpiredCount > 0 ||
+    archivePurgedCount > 0 ||
+    archiveImageChanges > 0;
 
   const retainedExisting = verifiedExisting.map((a) => ({
     ...a,
@@ -1398,7 +1739,7 @@ async function main() {
   }
 
   const seenUrls = new Set(
-    [...retainedExisting, ...agedOutToArchive, ...retainedArchiveBase]
+    [...retainedExisting, ...verifiedArchivePool]
       .map((article) => normalizeUrl(article.url))
       .filter(Boolean)
   );
@@ -1415,7 +1756,7 @@ async function main() {
 
   const trendingCount = retainedExisting.filter((a) => a.isTrending).length;
   console.log(
-    `Loaded ${retainedExisting.length} front (<=72h, ${trendingCount} Trending) + ${retainedArchiveBase.length} archived (<=10d). Mode: ${
+    `Loaded ${retainedExisting.length} front (<=72h, ${trendingCount} Trending) + ${verifiedArchivePool.length} archived (<=10d). Mode: ${
       retainedExisting.length < MIN_TARGET_ARTICLES ? "BOOTSTRAP" : "STEADY"
     } | Target new stories: ${targetNewArticles}.`
   );
@@ -1456,7 +1797,7 @@ async function main() {
       writeJsonArticlesFile(DATA_FILE, nextFront, MAX_STORED_ARTICLES);
       const nextArchive = buildArchiveList(
         nextFront,
-        [...overflowFromFront, ...agedOutToArchive, ...retainedArchiveBase],
+        [...overflowFromFront, ...verifiedArchivePool],
         nowMs
       );
       writeJsonArticlesFile(ARCHIVE_FILE, nextArchive, MAX_ARCHIVE_ARTICLES);
@@ -1481,9 +1822,7 @@ async function main() {
     `Selected pool of ${candidatePool.length} AAA/trending/upcoming candidates out of ${unseenCandidates.length} unseen <=72h items. Enriching text & verifying images...`
   );
 
-  await Promise.allSettled(
-    candidatePool.map((candidate) => enrichArticleFromWeb(candidate))
-  );
+  await mapWithConcurrency(candidatePool, 5, enrichArticleFromWeb);
 
   console.log(`Rewriting up to ${targetNewArticles} verified-image article(s) with ${MODEL_NAME}...`);
 
@@ -1693,7 +2032,7 @@ async function main() {
   const overflowFromFront = ranked.slice(MAX_STORED_ARTICLES);
   const nextArchive = buildArchiveList(
     combined,
-    [...overflowFromFront, ...agedOutToArchive, ...retainedArchiveBase],
+    [...overflowFromFront, ...verifiedArchivePool],
     nowMs
   );
 
@@ -1701,8 +2040,9 @@ async function main() {
   writeJsonArticlesFile(ARCHIVE_FILE, nextArchive, MAX_ARCHIVE_ARTICLES);
 
   const newTrendingCount = combined.filter((a) => a.isTrending).length;
+  const archivedFromThisRun = Math.max(0, nextArchive.length - verifiedArchivePool.length + overflowFromFront.length);
   console.log(
-    `Saved ${rewrittenArticles.length} new article(s) (archived ${overflowFromFront.length + agedOutToArchive.length}, purged >10d: ${archiveExpiredCount}). Front (<=72h): ${combined.length}/${MAX_STORED_ARTICLES} | Trending (<=24h): ${newTrendingCount} | Archive (<=10d): ${nextArchive.length}.`
+    `Saved ${rewrittenArticles.length} new article(s) (archived ${archivedFromThisRun}, purged >10d: ${archiveExpiredCount}). Front (<=72h): ${combined.length}/${MAX_STORED_ARTICLES} | Trending (<=24h): ${newTrendingCount} | Archive (<=10d): ${nextArchive.length}.`
   );
   process.exit(0);
 }
