@@ -1,4 +1,16 @@
 {
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4528640/896568df94966712d3aa020abeff8d1593b931d5/ss_896568df94966712d3aa020abeff8d1593b931d5.1920x1080.jpg?t=1779681690::mouse work": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features in-game artwork from Mouse Work, showcasing a cute aquatics and fishing theme with a clean aesthetic and vibrant background that fits the article well.",
+    "checkedAt": "2026-11-29T14:02:13.609Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/switch2_xc3-ns2e_scrn_shimmer_02.png?fit=crop&w=1200&h=675&fm=webp&q=85::topic:5-switc-2-relea": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a sharp, vibrant in-game screenshot fitting for a general gaming article about upcoming titles on the Switch 2, displaying clear character design and good visual",
+    "checkedAt": "2026-11-29T14:02:03.578Z"
+  },
   "https://kotaku.com/app/uploads/2026/11/ginuwineai-1280x840.jpg::my ride: the ginuwine story game": {
     "ok": true,
     "score": 8,
@@ -556,6 +568,18 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://static0.polygonimages.com/wordpress%2Fwp-content%2Fuploads%2F2024%2F08%2FOli-Welsh-Green-Purple-1.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:5-switc-2-relea": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image is a heavily filtered portrait of a person with high-contrast pink and green color grading, which has no relevance to an article about upcoming Switch 2 games and lacks p",
+    "checkedAt": "2026-11-29T14:01:59.703Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/switch2_xc3-ns2e_scrn_shimmer_02.png?w=1200&h=675&fit=crop&fm=webp&q=85::topic:5-switc-2-relea": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features an anime-style character in a sci-fi setting, which is visually clear and attractive, but the article is an industry/hardware roundup about upcoming Switch 2 gam",
+    "checkedAt": "2026-11-29T14:01:54.963Z"
   },
   "https://assetsio.gnwcdn.com/Gloomwood-Cursed-Fishdogs.png?width=1200&quality=85&format=jpg&auto=webp::kirby: canvas curse": {
     "ok": false,

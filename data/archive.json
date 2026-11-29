@@ -561,6 +561,57 @@
     "publishedAt": "2026-11-26T14:46:52.000Z"
   },
   {
+    "id": "7715cc3b5f5e7c26",
+    "title": "Forza Horizon 6 Dev Admits Flaws Amid Custom Car Design Bans and Moderation Backlash",
+    "summary": "Playground Games has addressed growing community frustration over inconsistent moderation and bans related to custom car liveries and Itasha designs in Forza Horizon 6. The developer acknowledged that there is significant room for improvement, releasing detailed enforcement statistics and promising clearer rules moving forward.",
+    "content": [
+      "One of the standout features of Forza Horizon 6 is its extensive custom car design system, which allows players to share intricate user-generated content (UGC) like Itasha wraps depicting anime and gaming characters. However, as the community has embraced these creative tools, rising tensions have emerged over player bans and the removal of custom liveries due to vague content boundaries.",
+      "In response to community outcry, developer Playground Games has released transparency metrics detailing a recent one-month period where 12.5 million pieces of content were created. Out of 14,000 reported items, enforcement action was taken against a tiny fraction, resulting in 250 warnings, 90 suspensions, and 60 permanent bans primarily for severe violations involving full nudity or sexual content.",
+      "Playground emphasized that human moderators handle all final calls rather than automated AI systems, and that appeals are reviewed by a fresh set of eyes. Despite this human-driven process, the studio admitted that its policies can be difficult to navigate, particularly given the challenge of applying a global 'Everyone' rating standard to regional subcultures like Japanese Itasha art where cultural context varies greatly.",
+      "The studio also clarified that the code of conduct applies equally to private designs that might leak through the Drivatar system, or shared liveries that remain visible even after a creator unpublishes them. Moving forward, Playground Games has committed to delivering clearer guidelines, improved in-game messaging for content removals, and a more transparent appeals process to support the game's creative community."
+    ],
+    "highlights": [
+      "Playground Games addresses player frustrations over custom livery bans and moderation inconsistency.",
+      "Out of 12.5 million creations in a month, only 250 warnings, 90 suspensions, and 60 permanent bans were issued.",
+      "The developer reassures fans that Itasha designs are fully welcome, provided they adhere to global E-rated standards.",
+      "Playground promises clearer rules, updated codes of conduct, and better in-game messaging for appeals."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Steam"
+      ],
+      "summary": "Players have expressed heavy frustration over ambiguous moderation rules that have led to unexpected bans for innocent custom car designs and anime-inspired Itasha liveries. While some community members appreciate the studio's transparency and willingness to share enforcement data, others remain skeptical about the consistency of human moderators applying global E-rated standards.",
+      "viewpoints": [
+        {
+          "stance": "Frustrated Creators",
+          "detail": "Many players who spend hours crafting intricate liveries feel unfairly penalized due to overly broad and unclear UGC guidelines. They argue that strict global age ratings stifle cultural expressions like Itasha designs that are completely harmless in context."
+        },
+        {
+          "stance": "Cautiously Optimistic",
+          "detail": "Some community members welcome Playground Games stepping forward with concrete enforcement numbers and a promise of better communication. They believe that clarifying rules and improving the appeal process is a strong step in the right direction."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Forza Horizon 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "UGC Moderation Bans",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PCGamesN",
+    "url": "https://www.pcgamesn.com/forza-horizon-6/custom-designs-ugc-bans",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/forza-horizon-6-ugc-regulations-itasha-and-custom-car-design-rules-playground-games.jpg",
+    "publishedAt": "2026-11-26T14:44:18.000Z"
+  },
+  {
     "id": "e49351508ff3ffc4",
     "title": "GTA 6 Survey Reveals High Praise, Accidental Cat Punches, and Bizarre After-Effects",
     "summary": "A recent survey of over 300 Grand Theft Auto 6 players reveals glowing praise for its narrative and world alongside some hilarious and bizarre player statistics. While 30 percent of respondents felt inspired to buy flowers for a loved one, a tragic nine percent accidentally punched a virtual cat.",
@@ -710,6 +761,58 @@
     "url": "https://www.gamespot.com/articles/gta-6-furry-rescue-mission-is-a-little-weird-but-the-rewards-are-worth-it",
     "image": "https://assetsio.gnwcdn.com/GTA_6_Mission_List_4.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-26T12:42:42.000Z"
+  },
+  {
+    "id": "b76559ff35e32bd1",
+    "title": "Ubisoft Reportedly Pressures Devs to Use Generative-AI or Justify Refusal in Pitches",
+    "summary": "According to a new report, Ubisoft is deeply pushing generative-AI into its development process by requiring teams pitching new projects to either incorporate the tech or provide detailed justifications for why they are not using it. Anonymous sources reveal that employees feel cornered by leadership's top-down mandate, which management claims will help small agile teams iterate and move faster.",
+    "content": [
+      "Ubisoft is reportedly deepening its integration of generative-AI into the game development pipeline, according to a new Vertical Slice report citing multiple anonymous current employees. The French publisher now expects teams pitching new project ideas to explain how generative-AI will assist in development, and those who choose not to use it must provide a clear justification to higher-ups.",
+      "Sources indicate that pitching a game without generative-AI or without explaining its omission can result in a project failing to receive a greenlight. This pressure is particularly felt by smaller games with tight teams, who must now address leadership's expectations if they want their pitches reviewed. Management reportedly believes the technology is necessary to increase the speed of pitch creation.",
+      "One source quoted from the report stated that using AI was described as essential for maintaining a rapid pace to move fast, iterate, and discard projects to find successful concepts. While some employees noted that gen-AI is not being explicitly mandated to staff outright, others feel cornered and describe the company's stance as viewing the technology as unavoidable, with leadership believing only a minority of their audience rejects it.",
+      "This push aligns with an internal initiative named Motherbrain, which has its own division dedicated to expanding the use of generative-AI and researching how developers can apply it. The push arrives amid ongoing restructuring efforts at Ubisoft that have involved new subsidiaries, the consolidation of major brands into creative houses, studio closures, and multiple rounds of layoffs.",
+      "Describing the current climate, an employee characterized the situation as a top-down nightmare of AI psychosis, noting that leadership has hitched its wagon to the technology and demanded compliance despite already low employee morale."
+    ],
+    "highlights": [
+      "Ubisoft reportedly requires teams pitching new games to explain how they will use generative-AI or justify why they are not.",
+      "Projects lacking a gen-AI plan or proper justification risk failing to get greenlit by company leadership.",
+      "Management claims the technology helps small lean teams iterate faster, while employees report feeling cornered.",
+      "The initiative is backed by Motherbrain, an internal division dedicated to researching and expanding gen-AI use."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Community members and social media users have heavily criticized Ubisoft over the reports, expressing frustration over forced AI adoption amid ongoing industry layoffs. Many players and developers view the requirement as tone-deaf and creatively bankrupt, arguing it undermines human artistry. Meanwhile, a minority of commentators discuss the potential efficiency gains for rapid prototyping, though the prevailing mood remains deeply negative.",
+      "viewpoints": [
+        {
+          "stance": "Anti-AI Developer Frustration",
+          "detail": "Many community members and industry critics argue that forcing generative-AI into pitches demoralizes developers and devalues human creativity. Critics point out that pushing this technology while simultaneously weathering layoffs feels entirely tone-deaf."
+        },
+        {
+          "stance": "Management Efficiency Defense",
+          "detail": "Some industry observers suggest that rapid prototyping tools could theoretically streamline early-stage brainstorming for lean teams. However, even supporters acknowledge that mandating justifications for opting out creates undue pressure on creators."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "AI Mandate Backlash",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/ubisoft-reportedly-goes-all-in-on-company-wide-generative-ai-use-and-if-developers-dont-want-to-use-it-they-have-to-explain-why-in-detail",
+    "image": "https://assetsio.gnwcdn.com/Screenshot-2025-01-27-152746.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-11-26T12:15:40.000Z"
   },
   {
     "id": "87119c7504399245",
