@@ -52,6 +52,57 @@
     "publishedAt": "2026-11-27T12:52:30.000Z"
   },
   {
+    "id": "23e8002a98c119dc",
+    "title": "Path of Exile 2 Boss Slams 'Truly Terrible' Game Reveals and Calls Out Blizzard",
+    "summary": "Path of Exile co-game director Jonathan Rogers recently criticized standard industry livestream practices at a DevGAMM conference, taking a direct jab at Blizzard for withholding the juiciest details until the very end. Rogers argued that game announcements should cut straight to exciting gameplay and core features to maintain player interest.",
+    "content": [
+      "Speaking at the DevGAMM FTW! games industry conference, Path of Exile co-game director Jonathan Rogers shared insights into how Grinding Gear Games handles its seasonal update schedules. Unlike many traditional game developers, GGG cuts straight to showing new gameplay features ahead of any preamble during its announcement livestreams, a strategy Rogers credits as a key driver behind the game's 13-year success.",
+      "According to Rogers, these announcement streams serve a dual purpose beyond mere marketing. They actively help dictate what features and content the development team should focus on with each update, ensuring that every new league is backed by genuinely exciting features that can successfully rally the player base.",
+      "During his presentation, Rogers did not shy away from critiquing broader industry trends, noting that he has witnessed numerous 'truly terrible livestreams for game announcements' before delivering a playful jab directly targeting Blizzard. While major studios often prefer a slower build-up featuring extensive introductions and detailed design breakdowns, Rogers believes holding the best reveals for the end wastes everyone's time.",
+      "Industry observers and journalists note that while traditional build-ups can sometimes drag on during deep-dive statistic reviews, hearing the direct thought process from developers can humanize studios for the audience. Nevertheless, Rogers' underlying message emphasizes that developers must accurately read the room and tailor their presentations to instantly capture community excitement rather than putting viewers to sleep."
+    ],
+    "highlights": [
+      "Path of Exile co-game director Jonathan Rogers criticized standard industry announcement streams at DevGAMM.",
+      "Rogers singled out Blizzard with a direct jab regarding lengthy and delayed game reveals.",
+      "Grinding Gear Games relies on cutting straight to gameplay to test whether a seasonal league concept is exciting enough to build.",
+      "Critics debate whether prolonged developer deep-dives humanize studio teams or simply drag on too long."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Social media users are heavily debating the pacing of modern game developer livestreams, with many players agreeing that traditional update streams often include too much filler. Some community members appreciate the deep dives into stats and humanizing the developers behind the screens, while others strongly prefer Grinding Gear Games' fast-paced, gameplay-first approach.",
+      "viewpoints": [
+        {
+          "stance": "Cut to the Chase",
+          "detail": "Many players agree with Jonathan Rogers that prolonged introductions and delayed reveals waste time and drain excitement. Gamers want to see major gameplay features and new content immediately to decide if an update is worth returning for."
+        },
+        {
+          "stance": "Appreciate the Context",
+          "detail": "Other community members enjoy hearing developer thought processes and detailed statistical breakdowns. They feel this transparency reminds audiences that real humans are building the games and provides valuable insight into design decisions."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Path of Exile 2",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/rpg/blizzard-im-looking-at-you-path-of-exile-2-boss-criticizes-truly-terrible-game-announcements-that-hold-the-juiciest-details-until-the-end",
+    "image": "https://cdn.mos.cms.futurecdn.net/HMRK6xpxefVxP2MDgUaKmG-1920-80.jpg",
+    "publishedAt": "2026-11-26T23:00:00.000Z"
+  },
+  {
     "id": "d10f9b53074a563c",
     "title": "Aeternum Refuses to Delay Metroidvania Again as Team Cherry Announces New 'Cherry Time' Showcase",
     "summary": "Aeternum Game Studios has announced it will not delay its upcoming metroidvania Aeterna Lucis a second time, despite Team Cherry scheduling a major 'Cherry Time' presentation just days before its launch. The studio previously delayed the game by a year to avoid Hollow Knight: Silksong in 2025, but players have waited too long for the new release.",
@@ -658,6 +709,58 @@
     "url": "https://www.ign.com/articles/ps5-workaround-weather-gta-6",
     "image": "https://assets-prd.ignimgs.com/2026/11/26/gtavi-55-1795692345300.jpg?width=1280&format=jpg&auto=webp&quality=80",
     "publishedAt": "2026-11-26T11:26:17.000Z"
+  },
+  {
+    "id": "9d28afe955d9973b",
+    "title": "World of Warcraft Forever Patch Revamps Druids, Paladins, and Hunters While Nerfing Revelation",
+    "summary": "Blizzard's latest World of Warcraft Forever update introduces significant class balance adjustments, buffing specs like Balance Druids, Hunters, and Paladins while nerfing the Revelation enchantment. The patch also brings sweeping changes to Alterac Valley PvP, riding skill acquisition, and multiple dungeon and quest bug fixes.",
+    "content": [
+      "Blizzard has dropped a major patch for its reborn MMORPG World of Warcraft Forever, featuring extensive class balance changes that aim to reshape the current meta. The update brings notable buffs for Boomkin Druids, Hunters, and Paladins, but delivers a significant nerf to spellcasters who relied on the Revelation enchantment. In addition to class adjustments, the patch includes sweeping changes to Alterac Valley PvP, fixes for dungeon and quest bugs, adjusted riding skill availability, and new peace treaties between specific races and factions.",
+      "Balance Druids and Hunters receive considerable attention in the new update. Druids benefit from rectified issues with Hurricane and major talent adjustments, such as Starlight Wrath reducing Starfire's cast time and Moonkin Form bolstering Arcane and Nature damage by 10%. Meanwhile, Hunters receive damage increases after Blizzard discovered that pet melee basic attacks erroneously had a 0% critical strike chance, alongside improved behavior and a crit chance boost for Summoned Hawks.",
+      "Paladins also see improvements, with fixes to Judgments and Exorcism alongside a massive duration increase for Holy Paladins' Oath of Light up to 60 minutes. However, Shamans face a nerf following the removal of a beneficial bug that allowed Chain Lightning to bypass Clearcasting consumption when paired with Maelstrom Weapon stacks. Furthermore, the popular Revelation weapon enchantment has been nerfed, eliminating its ability to proc for every target hit by area-of-effect spells or affect the full duration of channeled spells.",
+      "PvP enthusiasts will notice a substantial overhaul to Alterac Valley, designed to discourage rushing straight for the rival General and instead reward players for capturing objectives. Reputation and Honor payouts have been redistributed, enemy creatures and bosses have been buffed based on remaining objectives, and the long match threshold for bonus payouts has been reduced from 60 to 20 minutes. Additionally, faction alignments have been corrected to prevent inappropriate hostilities between races like Gnomes, Humans, Night Elves, and the Kirin Tor.",
+      "The patch rounds out with a plethora of bug fixes spanning several dungeons and zones. Issues in Blackfathom Deeps and the Temple of Atl'Hakkar have been resolved, Magram Village centaurs now respawn faster, and various quest givers and objects have been repositioned or corrected. Quality-of-life adjustments also ensure that form-freezing talents like The Quick and the Dead function as intended."
+    ],
+    "highlights": [
+      "Balance Druids, Hunters, and Paladins receive major buffs and talent overhauls.",
+      "The Revelation weapon enchantment is nerfed, removing powerful AoE and channeled spell exploits.",
+      "Alterac Valley PvP is rebalanced to reward objective control over rushing the general.",
+      "Numerous dungeon bugs, quest issues, and faction hostility errors have been corrected."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players are actively discussing the patch across community hubs, with Druid and Hunter mains expressing excitement over long-awaited damage buffs and talent reworks. Conversely, spellcasters and Mages are disappointed by the Revelation enchantment nerf, which effectively ends popular and lucrative dungeon farming methods. PvP fans are also debating the Alterac Valley changes, weighing how the new reward structure will alter traditional match pacing.",
+      "viewpoints": [
+        {
+          "stance": "Class Buff Appreciation",
+          "detail": "Druid and Hunter mains are thrilled with the comprehensive talent overhauls and bug fixes that address long-standing damage issues. Players feel these changes make their specs much more viable and engaging in both PvE and PvP content."
+        },
+        {
+          "stance": "Revelation Nerf Frustration",
+          "detail": "Spellcasters and Mages are lamenting the nerf to the Revelation enchantment, which severely curtails efficient AoE and dungeon farming strategies. Critics argue the adjustment removes a fun and rewarding element of high-end character optimization."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "World of Warcraft",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PCGamesN",
+    "url": "https://www.pcgamesn.com/world-of-warcraft/hotfix-patch-notes-revelation-nerf",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/world-of-warcraft-forever-hotfix-patch-notes-nov-26-blizzard-mmorpg-update.jpg",
+    "publishedAt": "2026-11-26T11:18:25.000Z"
   },
   {
     "id": "a3a89cf21c6b99d0",
