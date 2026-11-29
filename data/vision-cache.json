@@ -1,4 +1,16 @@
 {
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/deadlock-update-hotfix-november-28-baba-apollo-buffs-valve-moba.jpg::deadlock": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image directly features the Deadlock character known as the old lady (McGinnis or similar character concept/hero), perfectly matching the article headline about an emergency pa",
+    "checkedAt": "2026-11-29T10:03:26.932Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4541297-hela.jpg?w=1200::topic:xbox-pass-kicks-off": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a charming, high-quality in-game screenshot of a cute mouse character in a natural setting, fitting the 'cozy adventures' theme mentioned in the Xbox Game Pass D",
+    "checkedAt": "2026-11-29T10:03:05.501Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/world-of-warcraft-forever-hotfix-patch-notes-nov-26-blizzard-mmorpg-update.jpg::world of warcraft": {
     "ok": true,
     "score": 8,
@@ -532,6 +544,36 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/11/Rayman-Legends-Retold-Story-PV_11-25-26.jpg::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features Rayman, which is completely unrelated to The Legend of Zelda: Ocarina of Time.",
+    "checkedAt": "2026-11-29T10:02:33.534Z"
+  },
+  "https://assetsio.gnwcdn.com/blood-of-dawnwalker-time-mechanics-not-lock-future-entries-01.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image depicts characters from an unrelated game with a dark fantasy setting against a red background, whereas the article is specifically an opinion piece about the credits seq",
+    "checkedAt": "2026-11-29T10:02:29.570Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/ff14-evercold-torgal-mount-returns-final-fantasy-16-event-limited-time-crossover-mmorpg.jpg::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features characters from Final Fantasy XIV, which is completely unrelated to the article topic about The Legend of Zelda: Ocarina of Time.",
+    "checkedAt": "2026-11-29T10:02:26.880Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/league-of-legends-worlds-2026-lol-esports-interview-chris-greeley-winter.jpg::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 2,
+    "reason": "Although the image is visually appealing high-quality artwork, it depicts a character from League of Legends (Ashe) rather than The Legend of Zelda: Ocarina of Time, making it comp",
+    "checkedAt": "2026-11-29T10:02:17.553Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/11/29/zelda-walmart-tee-10-dollar-blogroll-1795923988977.png?width=1280&format=jpg&auto=webp&quality=80::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features promotional merchandise like a t-shirt and cartoon artwork rather than an in-game screenshot or high-quality key art relevant to the article topic about the cred",
+    "checkedAt": "2026-11-29T10:02:12.096Z"
   },
   "https://assetsio.gnwcdn.com/gta-lucia-psycho.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::grand theft auto 6": {
     "ok": false,

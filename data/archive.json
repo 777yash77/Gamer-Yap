@@ -103,6 +103,58 @@
     "publishedAt": "2026-11-26T23:00:00.000Z"
   },
   {
+    "id": "0888ae6c43571217",
+    "title": "The Witcher 3 Patch 5.02 Adds 40 Cross-Platform Mods and Fixes Bizarre Bugs",
+    "summary": "CD Projekt Red has released an exhaustive new patch for The Witcher 3: Wild Hunt - Remastered across all platforms, fixing numerous game-breaking bugs and introducing 40 new cross-platform mods. The update also addresses persistent lighting issues and features developer hints about the scale of the upcoming Witcher 4.",
+    "content": [
+      "Developer CD Projekt Red has rolled out a new patch for The Witcher 3: Wild Hunt - Remastered on all platforms, squashing dozens of bugs and officially adding 40 cross-platform mods with more promised on the way. In its latest exhaustive list of patch notes for the decade-old game, the studio remarked that a witcher's work is never done.",
+      "Patch 5.02 includes vital bug fixes that previously caused crashes or unintended gameplay behavior. Notable fixes include a bizarre bug that caused time to go backwards indefinitely, another that accidentally left Geralt completely bald, and a fix for PC crashes caused by opening the game with outdated mods.",
+      "When the remastered version first launched, players criticized updated and lifeless lighting. While previous patches targeted these issues, Patch 5.02 continues to iron out various lighting problems across multiple locations and cutscenes, specifically addressing overly bright or dark areas, inconsistent transitions, and flickering.",
+      "Console owners previously lacked access to the full suite of PC mods, but this update expands the selection with 40 new cross-platform additions. These include exciting community creations like glowy eyes for Geralt and a brand new monster hunt.",
+      "Alongside the patch, CD Projekt Red remains hard at work on major sequels including The Witcher 4 and Cyberpunk 2. During a recent earnings call, joint-CEO Michal Nowakowski compared the anticipated technological leap between The Witcher 3 and The Witcher 4 to the transition seen from GTA 5 to GTA 6."
+    ],
+    "highlights": [
+      "Patch 5.02 introduces 40 new cross-platform mods, including glowy eyes for Geralt and a new monster hunt.",
+      "Bizarre bugs have been squashed, including an issue where time went backwards indefinitely and a glitch that made Geralt bald.",
+      "The update continues to address lighting complaints by fixing overly bright or dark areas and flickering transitions.",
+      "CD Projekt Red compared the upcoming technological leap for The Witcher 4 to the jump between GTA 5 and GTA 6."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Steam"
+      ],
+      "summary": "Fans are reacting with immense enthusiasm to the continued support and mod integrations for a decade-old game, praising CDPR for listening to ongoing feedback regarding lighting and quirky bugs. Community discussion is also brimming with anticipation and speculation regarding the recent studio comments comparing The Witcher 4's scope to GTA 6.",
+      "viewpoints": [
+        {
+          "stance": "Mod Support Praise",
+          "detail": "Console players are thrilled to see the cross-platform mod library expand with quality-of-life additions and new content like custom monster hunts. Many are expressing gratitude that the studio continues to invest love and resources into a decade-old single-player experience."
+        },
+        {
+          "stance": "Sequel Excitement",
+          "detail": "Longtime franchise followers are dissecting the studio's earnings call comparisons between The Witcher 4 and GTA 6. This has ignited massive community hype and speculation surrounding the technical ambition of the next major installment."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "The Witcher 3",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/the-witcher-3-patch-40-mods-bugs",
+    "image": "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-11-26T19:20:50.000Z"
+  },
+  {
     "id": "d10f9b53074a563c",
     "title": "Aeternum Refuses to Delay Metroidvania Again as Team Cherry Announces New 'Cherry Time' Showcase",
     "summary": "Aeternum Game Studios has announced it will not delay its upcoming metroidvania Aeterna Lucis a second time, despite Team Cherry scheduling a major 'Cherry Time' presentation just days before its launch. The studio previously delayed the game by a year to avoid Hollow Knight: Silksong in 2025, but players have waited too long for the new release.",
@@ -761,6 +813,57 @@
     "url": "https://www.pcgamesn.com/world-of-warcraft/hotfix-patch-notes-revelation-nerf",
     "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/world-of-warcraft-forever-hotfix-patch-notes-nov-26-blizzard-mmorpg-update.jpg",
     "publishedAt": "2026-11-26T11:18:25.000Z"
+  },
+  {
+    "id": "fb0f7aad6d93ed3f",
+    "title": "Modder Uses AI to Build Unofficial The Last of Us Part 2 Multiplayer Mod",
+    "summary": "An independent modder has launched a brand-new, open-source multiplayer mod called Twelve Weeks for The Last of Us Part 2 Remastered on PC, utilizing generative AI for much of its development. The release arrives on the heels of Sony issuing a cease-and-desist letter to a previous multiplayer mod project, sparking fresh questions about copyright enforcement and whether this new version can evade legal action.",
+    "content": [
+      "Fans of The Last of Us have long mourned the cancellation of Naughty Dog's standalone Factions multiplayer project, which was scrapped as the studio shifted its focus toward other titles like Intergalactic: The Heretic Prophet. The original combat mechanics and mobility introduced in The Last of Us Part 2 left players yearning for an official online experience, prompting community members to take matters into their own hands. While Naughty Dog has hinted at a potential third installment in the franchise and HBO continues production on its hit television series, official multiplayer support remains entirely absent from the package.",
+      "Earlier in the year, a prominent fan project led by creator Speclizer made significant waves before receiving a swift cease-and-desist letter from Sony Interactive Entertainment, ultimately halting its release. Learning from that experience, a new mod titled Twelve Weeks has now been launched specifically for The Last of Us Part 2 Remastered on PC. The project introduces tactical 4v4 team-based combat featuring fan-favorite modes like Supply Raid and Interrogation, alongside new weapons, gadgetry such as molotovs, and brutal execution animations pitting the WLF against the Seraphites.",
+      "Notably, the creator of Twelve Weeks, known as Kellie, has openly admitted to relying heavily on generative AI tools during development. Claude code was reportedly utilized for the majority of the programming and writing of in-game lore dumps, while assets and art were created using Blender. To distance the project from copyright infringement, the GitHub repository features a stern disclaimer stating that the mod is entirely unofficial, non-affiliated, and requires users to supply their own legitimately purchased copy of the game on Steam.",
+      "Whether Sony will step in to shut down Twelve Weeks remains the central question among fans following the release on Nexus Mods. Addressing the community directly, the creator argued that the previous Factions mod likely drew Sony's ire because it was paywalled behind early access tiers, whereas Twelve Weeks is entirely free and open-source. The creator maintains that because the full source code has already been distributed broadly to the public, there is little Sony can do to permanently erase it, even if a takedown notice is eventually issued."
+    ],
+    "highlights": [
+      "A new PC mod named Twelve Weeks brings unofficial 4v4 multiplayer to The Last of Us Part 2 Remastered.",
+      "The creator used generative AI tools like Claude code for development and lore writing, with art crafted in Blender.",
+      "The mod features reworked maps, Supply Raid and Interrogation modes, new weapons, and brutal executions.",
+      "The developer claims the open-source and free nature of the project provides protection against complete suppression."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "The community is engaged in intense discussions regarding the legality of fan projects, the reliance on generative AI for software development, and Sony's strict enforcement of copyright. While many players are eager to finally experience multiplayer action reminiscent of the original Factions mode, others are skeptical about the longevity of open-source projects hosted on public repositories. Commenters frequently debate whether Sony's hesitation to release official PC versions or standalone multiplayer modes actively invites these high-risk fan creations.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Fan Innovation",
+          "detail": "Supporters argue that since Sony and Naughty Dog officially cancelled the standalone multiplayer project, passionate fans have every right to build their own experiences. They praise the open-source nature of Twelve Weeks as a way to preserve community-driven multiplayer concepts regardless of corporate crackdowns."
+        },
+        {
+          "stance": "Skeptical of AI and Platform Risks",
+          "detail": "Critics and observers point out the predictable pattern of developers using vulnerable platforms like GitHub and Discord, which inevitably leads to quick takedowns and project terminations. Additionally, some express reservations regarding the heavy use of generative AI tools in coding and writing lore elements."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "The Last of Us Part 2",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Copyright Takedown Risk",
+    "isTrending": false,
+    "importance": 7,
+    "source": "IGN",
+    "url": "https://www.ign.com/articles/new-multiplayer-mod-for-the-last-of-us-part-2",
+    "image": "https://assets-prd.ignimgs.com/2026/06/22/the-last-of-us-part-2-multiplayer-1782160463542.png?width=1280&format=jpg&auto=webp&quality=80",
+    "publishedAt": "2026-11-26T11:00:06.000Z"
   },
   {
     "id": "a3a89cf21c6b99d0",
