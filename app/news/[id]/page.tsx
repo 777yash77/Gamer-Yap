@@ -26,6 +26,10 @@ const CATEGORY_TEXT_ACCENT: Record<NewsCategory, string> = {
     "text-amber-700 border-amber-300 bg-amber-50 dark:text-amber-400 dark:border-amber-400/30 dark:bg-amber-500/10",
   Reviews:
     "text-emerald-700 border-emerald-300 bg-emerald-50 dark:text-emerald-400 dark:border-emerald-400/30 dark:bg-emerald-500/10",
+  Walkthrough:
+    "text-teal-700 border-teal-300 bg-teal-50 dark:text-teal-400 dark:border-teal-400/30 dark:bg-teal-500/10",
+  "Social Opinions":
+    "text-rose-700 border-rose-300 bg-rose-50 dark:text-rose-400 dark:border-rose-400/30 dark:bg-rose-500/10",
 };
 
 const SENTIMENT_STYLES: Record<SocialPulse["sentiment"], string> = {

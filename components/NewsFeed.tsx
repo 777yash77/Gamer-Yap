@@ -31,13 +31,15 @@ const GRID_BATCH_STEP = 12;
 const FILTER_TABS: FilterTab[] = [
   "All",
   "Trending",
+  "Social Opinions",
+  "Walkthrough",
+  "Reviews",
   "Upcoming",
   "Controversy",
-  "Saved",
   "PC",
   "Console",
   "Industry",
-  "Reviews",
+  "Saved",
 ];
 
 let cachedClientNowMs = 0;
@@ -67,6 +69,8 @@ const CATEGORY_TEXT_ACCENT: Record<NewsCategory, string> = {
   Console: "text-violet-700 dark:text-violet-400",
   Industry: "text-amber-700 dark:text-amber-400",
   Reviews: "text-emerald-700 dark:text-emerald-400",
+  Walkthrough: "text-teal-700 dark:text-teal-400",
+  "Social Opinions": "text-rose-700 dark:text-rose-400",
 };
 
 const CATEGORY_DOT_ACCENT: Record<NewsCategory, string> = {
@@ -74,6 +78,8 @@ const CATEGORY_DOT_ACCENT: Record<NewsCategory, string> = {
   Console: "bg-violet-600 dark:bg-violet-400",
   Industry: "bg-amber-600 dark:bg-amber-400",
   Reviews: "bg-emerald-600 dark:bg-emerald-400",
+  Walkthrough: "bg-teal-600 dark:bg-teal-400",
+  "Social Opinions": "bg-rose-600 dark:bg-rose-400",
 };
 
 const SCALE_STYLES: Record<GameScale, string> = {
@@ -746,13 +752,15 @@ export default function NewsFeed({ articles }: { articles: FeedArticle[] }) {
     const map: Record<FilterTab, number> = {
       All: allArticles.length,
       Trending: trendingSet.size,
+      "Social Opinions": 0,
+      Walkthrough: 0,
+      Reviews: 0,
       Upcoming: 0,
       Controversy: 0,
       Saved: 0,
       PC: 0,
       Console: 0,
       Industry: 0,
-      Reviews: 0,
     };
     for (const article of allArticles) {
       if (article.isUpcoming || article.isRumor) map.Upcoming += 1;
@@ -820,7 +828,9 @@ export default function NewsFeed({ articles }: { articles: FeedArticle[] }) {
   const {
     leadArticle,
     railArticles,
-    trendingPulseArticles,
+    socialOpinionArticles,
+    walkthroughArticles,
+    reviewsArticles,
     upcomingArticles,
     gridArticles,
   } = useMemo(() => {
@@ -828,14 +838,19 @@ export default function NewsFeed({ articles }: { articles: FeedArticle[] }) {
       return {
         leadArticle: null,
         railArticles: [],
-        trendingPulseArticles: [],
+        socialOpinionArticles: [],
+        walkthroughArticles: [],
+        reviewsArticles: [],
         upcomingArticles: [],
         gridArticles: filteredArticles,
       };
     }
 
+    const nonGuideHeadPool = (
+      trendingArticles.length >= 4 ? trendingArticles : filteredArticles
+    ).filter((a) => a.category !== "Walkthrough");
     const headPool =
-      trendingArticles.length >= 4 ? trendingArticles : filteredArticles;
+      nonGuideHeadPool.length >= 4 ? nonGuideHeadPool : filteredArticles;
 
     const lead = headPool[0];
     const usedIds = new Set([lead.id]);
@@ -847,22 +862,63 @@ export default function NewsFeed({ articles }: { articles: FeedArticle[] }) {
     });
     for (const r of rail) usedIds.add(r.id);
 
-    const pulseEligible = headPool.filter(
-      (a) => a.socialPulse && a.socialPulse.viewpoints.length > 0
+    const primaryOpinions = filteredArticles.filter(
+      (a) =>
+        a.category === "Social Opinions" &&
+        a.socialPulse &&
+        a.socialPulse.viewpoints.length > 0
     );
-    const pulseCandidates = pickDiverseStories(pulseEligible, 4, {
-      excludeIds: usedIds,
-      avoidTopicsOf: [lead, ...rail],
-      maxPerGame: 2,
-    });
-    for (const p of pulseCandidates) usedIds.add(p.id);
+    const secondaryOpinions = filteredArticles.filter(
+      (a) =>
+        a.category !== "Walkthrough" &&
+        a.socialPulse &&
+        a.socialPulse.viewpoints.length > 0
+    );
+    const socialCandidates = pickDiverseStories(
+      [...primaryOpinions, ...secondaryOpinions],
+      4,
+      {
+        excludeIds: usedIds,
+        avoidTopicsOf: [lead, ...rail],
+        maxPerGame: 2,
+      }
+    );
+    for (const p of socialCandidates) usedIds.add(p.id);
+
+    const walkthroughCandidates = pickDiverseStories(
+      filteredArticles.filter((a) => a.category === "Walkthrough"),
+      3,
+      {
+        excludeIds: usedIds,
+        avoidTopicsOf: [lead, ...rail, ...socialCandidates],
+        maxPerGame: 3,
+      }
+    );
+    for (const w of walkthroughCandidates) usedIds.add(w.id);
+
+    const reviewCandidates = pickDiverseStories(
+      filteredArticles.filter((a) => a.category === "Reviews"),
+      3,
+      {
+        excludeIds: usedIds,
+        avoidTopicsOf: [lead, ...rail, ...socialCandidates, ...walkthroughCandidates],
+        maxPerGame: 3,
+      }
+    );
+    for (const rv of reviewCandidates) usedIds.add(rv.id);
 
     const upcomingEligible = filteredArticles.filter(
-      (a) => a.isUpcoming || a.isRumor
+      (a) => (a.isUpcoming || a.isRumor) && a.category !== "Walkthrough"
     );
-    const upcomingCandidates = pickDiverseStories(upcomingEligible, 6, {
+    const upcomingCandidates = pickDiverseStories(upcomingEligible, 3, {
       excludeIds: usedIds,
-      avoidTopicsOf: [lead, ...rail, ...pulseCandidates],
+      avoidTopicsOf: [
+        lead,
+        ...rail,
+        ...socialCandidates,
+        ...walkthroughCandidates,
+        ...reviewCandidates,
+      ],
       maxPerGame: 2,
     });
     for (const u of upcomingCandidates) usedIds.add(u.id);
@@ -872,7 +928,9 @@ export default function NewsFeed({ articles }: { articles: FeedArticle[] }) {
     return {
       leadArticle: lead,
       railArticles: rail,
-      trendingPulseArticles: pulseCandidates,
+      socialOpinionArticles: socialCandidates,
+      walkthroughArticles: walkthroughCandidates,
+      reviewsArticles: reviewCandidates,
       upcomingArticles: upcomingCandidates,
       gridArticles: restGrid,
     };
@@ -921,8 +979,16 @@ export default function NewsFeed({ articles }: { articles: FeedArticle[] }) {
             </span>
             {showEditorialSpread && (
               <div className="hidden items-center gap-2 border-l border-zinc-300 pl-3 font-mono text-[11px] text-zinc-500 uppercase xl:flex dark:border-white/[0.1]">
-                <a href="#social-pulse" className="hover:text-[#d91b38] dark:hover:text-white">
-                  Social Pulse
+                <a href="#social-opinions" className="hover:text-[#d91b38] dark:hover:text-white">
+                  Social Opinions
+                </a>
+                <span>•</span>
+                <a href="#walkthrough" className="hover:text-teal-700 dark:hover:text-teal-300">
+                  Walkthrough
+                </a>
+                <span>•</span>
+                <a href="#reviews" className="hover:text-emerald-700 dark:hover:text-emerald-300">
+                  Reviews
                 </a>
                 <span>•</span>
                 <a href="#upcoming-games" className="hover:text-indigo-600 dark:hover:text-indigo-300">
@@ -1117,43 +1183,117 @@ export default function NewsFeed({ articles }: { articles: FeedArticle[] }) {
             </section>
           )}
 
-          {/* Dedicated Trending Games & Social Media Opinions Section */}
-          {showEditorialSpread && trendingPulseArticles.length > 0 && (
+          {/* Dedicated Social Opinions Section ("What Players Are Saying on Social Media") */}
+          {showEditorialSpread && socialOpinionArticles.length > 0 && (
             <section
-              id="social-pulse"
-              aria-label="Trending news and social media opinions"
+              id="social-opinions"
+              aria-label="Social opinions and player reactions"
               className="scroll-mt-24 border-b border-zinc-200 py-10 dark:border-white/[0.08]"
             >
               <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
                 <div>
                   <div className="mb-1.5 flex items-center gap-2">
-                    <span className="h-2.5 w-2.5 bg-[#e11d3a] dark:bg-[#ff2e4c]" />
-                    <h2 className="font-mono text-xs font-bold tracking-widest text-[#d91b38] uppercase dark:text-[#ff2e4c]">
-                      Trending &amp; Social Media Pulse
+                    <span className="h-2.5 w-2.5 bg-rose-600 dark:bg-rose-400" />
+                    <h2 className="font-mono text-xs font-bold tracking-widest text-rose-700 uppercase dark:text-rose-400">
+                      Social Opinions
                     </h2>
                   </div>
                   <p className="font-display text-xl font-extrabold tracking-tight text-zinc-950 sm:text-2xl dark:text-white">
-                    What Gamers Are Saying Across Social Media
+                    What Players Are Saying on Social Media
                   </p>
                 </div>
 
                 <button
                   type="button"
-                  onClick={() => handleTabChange("Trending")}
-                  className="cursor-pointer font-mono text-xs font-semibold text-zinc-600 uppercase transition-colors hover:text-[#d91b38] dark:text-zinc-400 dark:hover:text-white"
+                  onClick={() => handleTabChange("Social Opinions")}
+                  className="cursor-pointer font-mono text-xs font-semibold text-zinc-600 uppercase transition-colors hover:text-rose-700 dark:text-zinc-400 dark:hover:text-rose-300"
                 >
-                  View All Trending ({counts.Trending}) →
+                  View All Social Opinions ({counts["Social Opinions"]}) →
                 </button>
               </div>
 
               <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
-                {trendingPulseArticles.map((article) => (
+                {socialOpinionArticles.map((article) => (
                   <SocialPulseCard
                     key={article.id}
                     article={article}
                     nowMs={nowMs}
                     onSelectGame={handleSelectGame}
                   />
+                ))}
+              </div>
+            </section>
+          )}
+
+          {/* Dedicated Walkthroughs & Guides Section */}
+          {showEditorialSpread && walkthroughArticles.length > 0 && (
+            <section
+              id="walkthrough"
+              aria-label="Game walkthroughs and guides"
+              className="scroll-mt-24 border-b border-zinc-200 py-10 dark:border-white/[0.08]"
+            >
+              <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
+                <div>
+                  <div className="mb-1.5 flex items-center gap-2">
+                    <span className="h-2.5 w-2.5 bg-teal-600 dark:bg-teal-400" />
+                    <h2 className="font-mono text-xs font-bold tracking-widest text-teal-700 uppercase dark:text-teal-400">
+                      Walkthrough
+                    </h2>
+                  </div>
+                  <p className="font-display text-xl font-extrabold tracking-tight text-zinc-950 sm:text-2xl dark:text-white">
+                    Mission Walkthroughs, Secrets &amp; Player Guides
+                  </p>
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => handleTabChange("Walkthrough")}
+                  className="cursor-pointer font-mono text-xs font-semibold text-zinc-600 uppercase transition-colors hover:text-teal-700 dark:text-zinc-400 dark:hover:text-teal-300"
+                >
+                  View All Walkthroughs ({counts.Walkthrough}) →
+                </button>
+              </div>
+
+              <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {walkthroughArticles.map((article) => (
+                  <EditorialCard key={article.id} article={article} nowMs={nowMs} />
+                ))}
+              </div>
+            </section>
+          )}
+
+          {/* Dedicated Reviews & Critical Impressions Section */}
+          {showEditorialSpread && reviewsArticles.length > 0 && (
+            <section
+              id="reviews"
+              aria-label="Game reviews and critical verdicts"
+              className="scroll-mt-24 border-b border-zinc-200 py-10 dark:border-white/[0.08]"
+            >
+              <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
+                <div>
+                  <div className="mb-1.5 flex items-center gap-2">
+                    <span className="h-2.5 w-2.5 bg-emerald-600 dark:bg-emerald-400" />
+                    <h2 className="font-mono text-xs font-bold tracking-widest text-emerald-700 uppercase dark:text-emerald-400">
+                      Reviews
+                    </h2>
+                  </div>
+                  <p className="font-display text-xl font-extrabold tracking-tight text-zinc-950 sm:text-2xl dark:text-white">
+                    Verdicts, Hands-On Impressions &amp; Scores
+                  </p>
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => handleTabChange("Reviews")}
+                  className="cursor-pointer font-mono text-xs font-semibold text-zinc-600 uppercase transition-colors hover:text-emerald-700 dark:text-zinc-400 dark:hover:text-emerald-300"
+                >
+                  View All Reviews ({counts.Reviews}) →
+                </button>
+              </div>
+
+              <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {reviewsArticles.map((article) => (
+                  <EditorialCard key={article.id} article={article} nowMs={nowMs} />
                 ))}
               </div>
             </section>
@@ -1216,11 +1356,17 @@ export default function NewsFeed({ articles }: { articles: FeedArticle[] }) {
                       ? "More Gaming Dispatches"
                       : activeTab === "Trending"
                         ? "Trending News"
-                        : activeTab === "Upcoming"
-                          ? "Upcoming Games & Rumors"
-                          : activeTab === "Saved"
-                            ? "Saved Reading List"
-                            : `${activeTab === "All" ? "All" : activeTab} Dispatches`}
+                        : activeTab === "Social Opinions"
+                          ? "Social Opinions — What Players Are Saying"
+                          : activeTab === "Walkthrough"
+                            ? "Walkthroughs & Guides"
+                            : activeTab === "Reviews"
+                              ? "Game Reviews & Impressions"
+                              : activeTab === "Upcoming"
+                                ? "Upcoming Games & Rumors"
+                                : activeTab === "Saved"
+                                  ? "Saved Reading List"
+                                  : `${activeTab === "All" ? "All" : activeTab} Dispatches`}
                   </h2>
                 </div>
                 <div className="flex items-center gap-4">
@@ -1239,7 +1385,7 @@ export default function NewsFeed({ articles }: { articles: FeedArticle[] }) {
                 </div>
               </div>
 
-              {activeTab === "Trending" ? (
+              {activeTab === "Trending" || activeTab === "Social Opinions" ? (
                 <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
                   {visibleGridArticles.map((article) => (
                     <SocialPulseCard

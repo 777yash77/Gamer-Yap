@@ -1,4 +1,10 @@
-export type NewsCategory = "PC" | "Console" | "Industry" | "Reviews";
+export type NewsCategory =
+  | "PC"
+  | "Console"
+  | "Industry"
+  | "Reviews"
+  | "Walkthrough"
+  | "Social Opinions";
 export type GameScale = "AAA" | "AA" | "Indie";
 
 export interface SocialViewpoint {

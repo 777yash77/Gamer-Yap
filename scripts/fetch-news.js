@@ -20,7 +20,7 @@ const MAX_STEADY_NEW_PER_RUN = 5; // Allow extra replacements when 72h rollover 
 const CANDIDATE_POOL_SIZE = 16;
 const API_DELAY_MS = 4600; // >=4.6s between Gemini API calls (~13 RPM, safe under 15 RPM free quota)
 const VISION_AUDIT_MODE = process.argv.includes("--audit-vision");
-const VALID_CATEGORIES = ["PC", "Console", "Industry", "Reviews"];
+const VALID_CATEGORIES = ["PC", "Console", "Industry", "Reviews", "Walkthrough", "Social Opinions"];
 const VALID_SENTIMENTS = ["Backlash", "Divided", "Hyped", "Heated", "Mixed"];
 const VALID_SCALES = ["AAA", "AA", "Indie"];
 
@@ -1589,9 +1589,56 @@ function buildArchiveList(frontArticles, candidateArchiveItems, nowMs) {
     .slice(0, MAX_ARCHIVE_ARTICLES);
 }
 
+function classifyArticleCategory(rawCategory, title = "", url = "") {
+  const safeTitle = String(title || "");
+  const safeUrl = String(url || "");
+
+  // 1. Check explicit title keywords for Walkthrough / Guides first
+  if (
+    /\b(?:walkthrough|guide:|locations?\s+and\s+guide|how\s+to\s+(?:complete|unlock|solve|find|get|enter)|mission\s+list|easter\s+egg|mystery\s+ending|secret\s+.*\bmission\b|money\s+glitch|duplication\s+exploit|weather\s+fix|secret\s+controls|big\s+rewards)\b/i.test(
+      safeTitle
+    )
+  ) {
+    return "Walkthrough";
+  }
+
+  // 2. Check genuine Game Reviews & critical verdicts
+  if (
+    (/\b(?:review\b|hands-on|metacritic|verdict|live\s+up\s+to\b|should\s+play\s+right\s+now|nightclub\s+scene)\b/i.test(
+      safeTitle
+    ) ||
+      rawCategory === "Reviews") &&
+    !/\b(?:walkthrough|guide)\b/i.test(safeTitle) &&
+    !/\/(?:guide|guides)\//i.test(safeUrl)
+  ) {
+    return "Reviews";
+  }
+
+  // 3. Check Social Opinions (player/fan reactions, Reddit/X buzz, surveys, community backlash/debates)
+  if (
+    rawCategory === "Social Opinions" ||
+    /\b(?:reddit\s+sparks|community\s+debate|fans?\s+(?:furious|angry|want\s+to\s+fix)|players?\s+(?:react|slam|divided|debate|upset)|slapped\s+with\s+backlash|moderation\s+backlash|might\s+'reject'|survey\s+reveals|dumpster\s+fire|vibe-coding|is\s+a\s+tragedy\s+because|immersive\s+roleplay)\b/i.test(
+      safeTitle
+    )
+  ) {
+    return "Social Opinions";
+  }
+
+  // 4. Catch remaining URL-based guide pages when not an explicit rumor/debate headline
+  if (
+    (/\/(?:guide|guides)\//i.test(safeUrl) ||
+      /\bwalkthrough\b|how-to-enter-cheats|how-to-gta-6-money-glitch/i.test(safeUrl)) &&
+    !/\b(?:rumou?r|debate|reddit|backlash|furious)\b/i.test(safeTitle)
+  ) {
+    return "Walkthrough";
+  }
+
+  return VALID_CATEGORIES.includes(rawCategory) ? rawCategory : "Industry";
+}
+
 async function rewriteWithGemini(model, article) {
   const prompt = [
-    "You are the lead editor of Gamer Yap, covering AAA blockbusters, beloved fan-favorite franchises, upcoming game announcements & rumors, player social media reactions, and industry controversies.",
+    "You are the lead editor of Gamer Yap, covering AAA blockbusters, beloved fan-favorite franchises, upcoming game announcements & rumors, player social media reactions, walkthrough guides, reviews, and industry controversies.",
     "Rewrite the source story below into strict JSON matching the schema. Base ALL facts strictly on the provided source material and community notes—never fabricate fake quotes or rumors.",
     "- title: Punchy, high-curiosity editorial headline (max 110 chars). Frame active controversies, upcoming reveals, or credible rumors clearly.",
     "- summary: Crisp 2-3 sentence overview capturing what happened and why gamers care.",
@@ -1602,7 +1649,13 @@ async function rewriteWithGemini(model, article) {
     "  * viralPlatforms: 1 to 4 platforms where discussion is happening (e.g. 'X / Twitter', 'Reddit', 'Steam', 'YouTube', 'Discord', 'Lemmy').",
     "  * summary: Detailed 3-4 sentence elaboration explaining what players are praising, criticizing, or debating on social media right now.",
     "  * viewpoints: 2 distinct perspectives from the community, each with a 'stance' title and a detailed 2-sentence 'detail'.",
-    "- category: Best fit from PC, Console, Industry, Reviews.",
+    "- category: Pick the exact topic from PC, Console, Industry, Reviews, Walkthrough, Social Opinions:",
+    "  * Walkthrough: Mission walkthroughs, how-to guides, collectible/car locations, Easter egg solutions, puzzle/secret unlocks, glitches, or gameplay fixes. NEVER put walkthroughs or guides under Reviews, PC, or Console.",
+    "  * Reviews: Game reviews, critical hands-on impressions, review scores/Metacritic coverage, and 'worth playing' evaluations.",
+    "  * Social Opinions: Stories driven by what players/fans are saying on Reddit, X/Twitter, Steam, polls/surveys, backlash, fan wishlists, or community debates.",
+    "  * PC: PC hardware, GPU drivers, PC ports, Steam/modding updates, or PC-centric announcements.",
+    "  * Console: PlayStation, Xbox, Nintendo console news, hardware, exclusives, or platform updates.",
+    "  * Industry: Studio/publisher announcements, layoffs, unions, business metrics, legal/AI policies.",
     "- gameTitle: Exact name of the primary video game featured in the headline (e.g. 'Grand Theft Auto 6', 'Hollow Knight: Silksong', 'The Witcher 3'), or empty string if it is hardware, GPU drivers, studio policy, multi-game release roundups (e.g. '25+ PS5 games launching next week'), or industry-wide news (do NOT attach an incidental or name-dropped game).",
     "- imageSearchQuery: Concrete query for finding an accurate game/hardware/studio photo (e.g. 'Grand Theft Auto VI', 'PlayStation 5', 'Hollow Knight Silksong').",
     "- gameScale: Classify the scale of the primary game/studio/platform: 'AAA' (blockbuster studios/publishers/consoles like Rockstar, Sony/PlayStation, Nintendo, Xbox, CDPR, Blizzard, Capcom, Activision, Ubisoft, Square Enix, EA, Nvidia, Valve/Steam), 'AA' (well-known mid-size studios like Team Cherry, Fatshark, CI Games, Auroch Digital), or 'Indie' (small niche indie titles).",
@@ -1636,9 +1689,7 @@ async function rewriteWithGemini(model, article) {
     throw new Error("Gemini returned incomplete JSON payload");
   }
 
-  const category = VALID_CATEGORIES.includes(parsed.category)
-    ? parsed.category
-    : "Industry";
+  const category = classifyArticleCategory(parsed.category, parsed.title, article.url);
 
   const gameScale = VALID_SCALES.includes(parsed.gameScale)
     ? parsed.gameScale
@@ -1780,10 +1831,13 @@ async function validateAndRepairArticles(
 
   const normalized = await mapWithConcurrency(articles, 6, async (article) => {
     const upgraded = upgradeImageResolution(article.image);
+    const nextCategory = classifyArticleCategory(article.category, article.title, article.url);
+    const withCategory =
+      nextCategory !== article.category ? { ...article, category: nextCategory } : article;
     const candidateArticle =
       upgraded && upgraded !== article.image && (await verifyImageUrl(upgraded))
-        ? { ...article, image: upgraded }
-        : article;
+        ? { ...withCategory, image: upgraded }
+        : withCategory;
     return {
       article: candidateArticle,
       valid: await isExistingArticleImageValid(candidateArticle),
@@ -1968,10 +2022,11 @@ async function main() {
     { visionModel, visionCache, visionAuditBudget: 2 }
   );
 
-  const prevArchiveImageById = new Map(existingArchive.map((a) => [a.id, a.image]));
-  const archiveImageChanges = verifiedArchivePool.filter(
-    (a) => prevArchiveImageById.get(a.id) !== a.image
-  ).length;
+  const prevArchiveById = new Map(existingArchive.map((a) => [a.id, a]));
+  const archiveImageChanges = verifiedArchivePool.filter((a) => {
+    const prev = prevArchiveById.get(a.id);
+    return prev && (prev.image !== a.image || prev.category !== a.category);
+  }).length;
   const archiveExpiredCount = existingArchive.length - candidateArchivePool.length;
   const archivePurgedCount = combinedArchiveCandidates.length - verifiedArchivePool.length;
   const archiveChanged =
@@ -1988,7 +2043,7 @@ async function main() {
 
   const repairedImageCount = retainedExisting.filter((a) => {
     const prev = existingArticles.find((e) => e.id === a.id);
-    return Boolean(prev && prev.image !== a.image);
+    return Boolean(prev && (prev.image !== a.image || prev.category !== a.category));
   }).length;
 
   const purgedCount = existingArticles.length - retainedExisting.length;

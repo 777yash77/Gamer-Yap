@@ -103,6 +103,56 @@
     "publishedAt": "2026-11-26T17:30:00.000Z"
   },
   {
+    "id": "bff955a2d9ba465f",
+    "title": "PowerWash Simulator Devs Review GTA 6's Boat Washing Activity",
+    "summary": "Eurogamer asked the developers behind PowerWash Simulator 2 to critique the powerwashing minigame featured in Grand Theft Auto 6's Chapter 1. The FuturLab team shared humorous and detailed feedback, praising the satisfying sounds and visuals while docking points for missing protective gear, soap, and the iconic completion \"ding.\"",
+    "content": [
+      "During the Chapter 1 Down to Earth mission in Grand Theft Auto 6, protagonist Jason takes a nozzle to clean Brian's boat. Though the powerwashing activity is a brief, one-off gag in Rockstar's massive open-world game, it caught the attention of the experts at FuturLab, the studio behind PowerWash Simulator 2. When asked to evaluate Jason's technique, a large portion of the FuturLab development team eagerly joined in to provide professional critiques.",
+      "The team generally commended Rockstar's attention to detail regarding the audiovisual feedback of a clean surface. Lead game designer Nick McCarthy praised the sounds and feel of the shiny flat surface, but lamented the absence of the genre's signature completion noise, giving it a \"0/10\" rating for lacking 200 percent more layers of muck and a proper \"ding.\" Senior programmer Will Dyball echoed the sentiment, noting that while the visuals and feel were satisfying, it missed the crucial audio cue.",
+      "Several developers pointed out rookie operational mistakes in Jason's method. 3D artist Eilidh Norris and programmer Jordan Lewis both criticized the lack of soap and failure to upgrade washers or purchase proper nozzles, with Lewis noting Jason made the job harder than necessary. Safety concerns were also raised by 3D artist Rory Peace and data principal Russell Young, who both expressed alarm at Jason's lack of protective overalls and proper personal protective equipment.",
+      "On the other hand, game designer Sam Jenkins expressed delight that the art of powerwashing is gaining mainstream representation, though they felt the dirt on the boat was too scarce. Suggestions for improvement ranged from leaving the boat in a flooded warehouse for 30 years to adding crushed fruit festival remnants and squid ink. Senior QA tester Paul Comse offered a positive verdict, joking that they love unwinding from powerwashing in real life by powerwashing in GTA, ultimately rating Jason's efforts a \"7.8/10, too much water.\""
+    ],
+    "highlights": [
+      "FuturLab developers humorously critiqued Jason's boat-washing technique in GTA 6.",
+      "Team members praised the satisfying visual and audio design but lamented the missing completion \"ding.\"",
+      "Developers pointed out rookie mistakes like lacking soap, PPE, and proper nozzle upgrades."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players online are enthusiastically reacting to the unexpected crossover critique between Rockstar and FuturLab. Fans find the developers' meticulous breakdown of Jason's virtual powerwashing safety gear and technique hilarious, further fueling excitement for the game's release details.",
+      "viewpoints": [
+        {
+          "stance": "Appreciative of the Crossover",
+          "detail": "Fans love seeing an indie-adjacent studio like FuturLab humorously engage with a massive AAA blockbuster like GTA 6. It highlights the fun, unexpected corners of game development culture."
+        },
+        {
+          "stance": "Demanding Proper Mechanics",
+          "detail": "Some community members jokingly leaned into the developer feedback, agreeing that a true powerwashing minigame needs proper soap, nozzles, and safety equipment to be taken seriously."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/gta-6-powerwashing-powerwash-simultor-futurlab",
+    "image": "https://assetsio.gnwcdn.com/gta-powerwash-header-2.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-11-26T17:07:50.000Z"
+  },
+  {
     "id": "d23df75e19084542",
     "title": "HARK THE GHOUL Launches January 21, 2027 Across All Major Platforms",
     "summary": "Dungeon crawler Hark the Ghoul has officially locked in a release date of January 21, 2027. The game is scheduled to launch simultaneously across PlayStation 5, Xbox Series, Switch 2, Switch, and PC.",
@@ -285,7 +335,7 @@
         }
       ]
     },
-    "category": "Console",
+    "category": "Social Opinions",
     "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
     "fanbaseScore": 10,
@@ -386,7 +436,7 @@
         }
       ]
     },
-    "category": "Console",
+    "category": "Walkthrough",
     "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
     "fanbaseScore": 10,
@@ -401,6 +451,58 @@
     "url": "https://www.gamespot.com/articles/gta-6-furry-rescue-mission-is-a-little-weird-but-the-rewards-are-worth-it",
     "image": "https://assetsio.gnwcdn.com/GTA_6_Mission_List_4.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-26T12:42:42.000Z"
+  },
+  {
+    "id": "87119c7504399245",
+    "title": "Team Ninja Defends AI in Quality Assurance While Insisting Creative Choices Must Remain Human",
+    "summary": "Team Ninja producers Kohei Shibata and Masakazu Hirayama recently discussed the studio's development philosophy, addressing how they balance challenging action design with modern tool usage. While the studio employs AI to handle repetitive quality assurance tasks and streamline workflows, they firmly maintain that the core creative elements and fun factor must be crafted by human hands.",
+    "content": [
+      "Team Ninja producers Kohei Shibata and Masakazu Hirayama recently spoke during an interview with INVEN Global at GCON 2026 in South Korea about their approach to game design and the integration of emerging technologies. Best known for their work on the Nioh and Wo Long series, the developers touched on the fine line between difficult and unfair game design, emphasizing the importance of precise control responsiveness and player movement.",
+      "Shibata described Nioh as samurai action rooted in stillness, movement, and observation, while Hirayama characterized Wo Long as aggressive Chinese martial arts action where attack and defense seamlessly flow. Both producers stressed that reducing friction between a player's action and the game's consequence is essential to ensuring that failure feels fair to the player rather than the fault of the software.",
+      "Transitioning to the topic of industry technology, the conversation shifted toward how Koei Tecmo and Team Ninja approach artificial intelligence. While various studios across the industry have adopted vastly different stances on AI, Team Ninja has chosen a measured compromise by implementing the technology specifically for quality assurance and verification tasks.",
+      "According to Shibata, utilizing AI to shorten repetitive task times allows the studio to redirect saved hours toward elevating the overall quality of the game. However, both producers were careful to draw a firm line, asserting that the fundamental task of deciding how to craft a game and making it enjoyable must remain entirely in human hands.",
+      "The ongoing debate surrounding AI in game development touches on broader concerns about job security and audience tolerance across the industry. While automated QA testing has historical roots predating modern generative AI, studios like Capcom and Team Ninja continue to evaluate how to balance efficiency with preserving the human element of game creation."
+    ],
+    "highlights": [
+      "Team Ninja producers explain the design philosophies behind Nioh and Wo Long at GCON 2026.",
+      "The studio currently uses AI exclusively for repetitive quality assurance and verification workflows.",
+      "Producers emphasize that creative choices and what makes a game fun must always be done by humans.",
+      "The industry remains divided on acceptable AI use as studios balance development efficiency with job security concerns."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers and industry observers on social media are split over Team Ninja's approach to artificial intelligence. While some users appreciate the studio's pragmatic distinction between using automation for boring QA tasks versus actual creative design, others remain deeply suspicious of any adoption of AI tools given broader concerns about industry job displacement.",
+      "viewpoints": [
+        {
+          "stance": "Pragmatic Acceptance",
+          "detail": "Some community members argue that using AI strictly for automated bug checking and quality assurance is a harmless way to save developer time without compromising artistic integrity. They believe that distinguishing between backend optimization and creative generation is the right path forward for major studios."
+        },
+        {
+          "stance": "Deep Skepticism",
+          "detail": "Other players and industry advocates remain wary, arguing that opening the door to AI tools in any capacity sets a slippery slope for game development studios. They worry that administrative adoption of these technologies will inevitably lead to reduced headcounts and threaten jobs across the sector."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "AI Tool Backlash",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/team-ninja-ai-qa-difficulty-nioh-wo-long-koei-temco-capcom-2001000539",
+    "image": "https://kotaku.com/app/uploads/2026/11/Wo-Long-Danfu-1280x720.jpg",
+    "publishedAt": "2026-11-26T11:30:49.000Z"
   },
   {
     "id": "cd221b4d2a55c6e1",
@@ -437,7 +539,7 @@
         }
       ]
     },
-    "category": "Console",
+    "category": "Walkthrough",
     "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
     "fanbaseScore": 10,
@@ -591,7 +693,7 @@
         }
       ]
     },
-    "category": "Console",
+    "category": "Walkthrough",
     "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
     "fanbaseScore": 10,
@@ -1107,7 +1209,7 @@
         }
       ]
     },
-    "category": "PC",
+    "category": "Social Opinions",
     "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
     "fanbaseScore": 10,
@@ -1210,7 +1312,7 @@
         }
       ]
     },
-    "category": "Console",
+    "category": "Social Opinions",
     "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
     "fanbaseScore": 10,
@@ -1313,7 +1415,7 @@
         }
       ]
     },
-    "category": "PC",
+    "category": "Social Opinions",
     "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
     "fanbaseScore": 10,
