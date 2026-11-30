@@ -1,5 +1,108 @@
 [
   {
+    "id": "34dc3f365297955b",
+    "title": "GTA 6 Receives Massive Patch on PS5 and Xbox Series X/S Addressing AI and Police Bugs",
+    "summary": "Grand Theft Auto 6 has received a major update on current-gen consoles introducing extensive fixes for NPC behavior, police Wanted systems, and mission progression blockers. The patch arrives as players also discuss broader community topics online, including Linux compatibility reports and technical exploits.",
+    "content": [
+      "Grand Theft Auto 6 has just received a big new patch on PlayStation 5 and Xbox Series X/S, delivering a substantial set of technical improvements and adjustments for players across both platforms.",
+      "The 30th November GTA 6 patch includes considerably more bug fixes than last week's update, with several dedicated sections covering areas like player behavior, partner behavior, NPC AI, store and clothing bugs, as well as fixes for the police and Wanted system.",
+      "In addition to ambient world improvements, the patch also includes fixes for several progression blockers affecting both optional quests and main missions, helping to smooth out the overall gameplay experience.",
+      "Meanwhile, the community has been actively discussing the game across various platforms, ranging from technical reports regarding Linux compatibility to ongoing debates about AI and tech exploits in the wider ecosystem.",
+      "For players looking to master Rockstar's complex, systems-heavy open-world game, resources like the Eurogamer GTA 6 walkthrough offer handy guides on obscure features the game doesn't explicitly explain, such as fast travel, vehicle flipping, and headlight controls."
+    ],
+    "highlights": [
+      "Major new patch released for GTA 6 on PS5 and Xbox Series X/S.",
+      "Includes dedicated fixes for NPC AI, partner behavior, and clothing bugs.",
+      "Resolves multiple progression blockers for both main missions and optional quests.",
+      "Addresses issues within the police and Wanted system."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Community discussions are split between technical milestones like Linux compatibility and broader philosophical debates regarding AI usage and tech security. While some users express satisfaction at seeing big tech face pressure from exploits, others remain skeptical about the hyperbole surrounding preliminary software tests.",
+      "viewpoints": [
+        {
+          "stance": "Schadenfreude Toward Tech Giants",
+          "detail": "Some community members feel a petty sense of satisfaction watching big tech companies experience system intrusions and pressures after having AI forced upon them. They argue that if major corporations break rules to build their products, using those same vectors against them is fair game."
+        },
+        {
+          "stance": "Skepticism Over Technical Claims",
+          "detail": "Other users warn against extreme hyperbole in community threads, noting that claims of running complex games 'glitchless' often mask early-stage instability. They point out that experimental ports frequently encounter crashes shortly after passing initial menus."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 8,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
+    "image": "https://assetsio.gnwcdn.com/GTA6_5nov-(9).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+    "publishedAt": "2026-11-30T11:17:20.000Z"
+  },
+  {
+    "id": "097c9de82d460892",
+    "title": "How To Use GTA 6 Mod Menu on PS5: Jailbreak Setup & Features Explained",
+    "summary": "Grand Theft Auto 6 lacks official mod support, but tech-savvy users have created an impressive mod menu utilizing jailbroken PS5 consoles. The comprehensive tool allows players to spawn items, manipulate characters, and control the game completely.",
+    "content": [
+      "Grand Theft Auto 6 does not feature an official Director Mode or built-in mod support, yet creators have successfully developed a functional mod menu using jailbroken PlayStation 5 consoles as a foundation. While running unauthorized modifications carries risks, thousands of players are actively seeking instructions on how to install and operate the system on current hardware.",
+      "The newly developed mod menu is surprisingly advanced, evolving from an early concept into a robust integration within GTA 6. Users can spawn virtually any item, assume control of different characters, and completely manipulate the game environment to suit their preferences.",
+      "A mandatory prerequisite for running the mod menu is having a jailbroken PlayStation 5 console. Although Rockstar Games and PlayStation continuously patch security vulnerabilities to block unauthorized software, dedicated modders continue to bypass these system defenses.",
+      "Once the necessary jailbreak software and payload managers are successfully installed via USB, players can open the mod menu in GTA 6 by pressing L3 and Square simultaneously. The interface appears on the right side of the screen, granting access to an extensive suite of cheats and spawn options.",
+      "Future game updates from Rockstar Games will likely conflict with these unauthorized tools, much like previous major performance patches. Players experimenting with modifications should expect potential compatibility issues as the developer continues to update the game."
+    ],
+    "highlights": [
+      "GTA 6 mod menu requires a jailbroken PS5 console to operate.",
+      "Players can trigger the menu in-game by pressing L3 and Square.",
+      "Features include a full spawn menu, character control, and cheat options.",
+      "Future game patches from Rockstar may disrupt current mod compatibility."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "Discord",
+        "YouTube"
+      ],
+      "summary": "Community discussions are heavily split between awe at the technical achievement of bypassing PS5 security and warnings regarding potential console bans or instability. Some users view the hacking efforts as a win against big tech restrictions, while others remain skeptical about the long-term stability of running unvetted code on modern hardware.",
+      "viewpoints": [
+        {
+          "stance": "Impressed by Technology",
+          "detail": "Many community members express amazement at how quickly developers built a fully functional mod menu for a modern AAA console release. They view it as a triumph of reverse engineering over restrictive platform ecosystems."
+        },
+        {
+          "stance": "Cautious Skepticism",
+          "detail": "Other players warn that jailbreaking current-gen hardware is risky and likely to result in permanent console bans or severe game crashes. They argue that risking a PS5 for unofficial cheats is not worth the hassle."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/gta-6-mod-menu-how-to-use-mods-in-gta",
+    "image": "https://insider-gaming.com/wp-content/uploads/2026/11/image-97-1024x571.png",
+    "publishedAt": "2026-11-30T11:23:50.000Z"
+  },
+  {
     "id": "fd46e83ba4e3a748",
     "title": "Sekiro: No Defeat Anime Confirms January 2027 Streaming Release as an Eight-Episode Series",
     "summary": "Crunchyroll has announced that the Sekiro: No Defeat anime adaptation will stream globally in January 2027 as an eight-episode weekly series rather than a film. Producer Tetsushi Suzuki apologized for the confusion, explaining that the theatrical release was an edited preview of the longer television cut.",
@@ -661,7 +764,7 @@
     "releaseWindow": "2025",
     "isControversy": true,
     "controversyAngle": "Online Harassment",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain",
@@ -976,57 +1079,6 @@
     "publishedAt": "2026-11-28T21:08:49.000Z"
   },
   {
-    "id": "b606a1b752d7be40",
-    "title": "Will Nitrome's 'Mouse Work' Pay Off As A Switch 2 Joy-Con Mouse Launch Gamble?",
-    "summary": "Nitrome is bringing Mouse Work, a unique pointing-and-clicking minigame adventure utilizing the Switch 2 Joy-Con mouse controls, to the platform this December. Following development kit delays and high anticipation since the April 2025 reveal, the studio is betting big on becoming the system's spiritual successor to Snipperclips.",
-    "content": [
-      "From the minute that the Switch 2 was officially revealed, a game like Mouse Work felt like a natural fit. Designed as a Mouse Mode-focused minigame adventure, the title requires players to flip the Joy-Con 2 on its side to help a group of little mice gather their hard-earned cheddar.",
-      "The game was initially revealed in the days immediately following the major Switch 2 showcase Direct back in April 2025. Developer Nitrome, known for previous titles like Bomb Chicken and Gunbrick, quickly highlighted the game's potential to serve as the system's definitive Snipperclips stand-in for local multiplayer fun.",
-      "After a lengthy wait marked by development kit delays and silence from the studio, Mouse Work has finally secured an official release date. Ahead of its December 7th launch, the developers opened up about the challenges of working with the new hardware, Nintendo inspirations, and the implementation of Game-Key Cards.",
-      "Co-founder Matthew Annal discussed what players can expect from the pointing-and-clicking party experience in a recent interview, shedding light on the unique risks and design choices behind developing for Nintendo's new console architecture."
-    ],
-    "highlights": [
-      "Mouse Work launches on December 7th for the Nintendo Switch 2.",
-      "The game utilizes the novel Joy-Con 2 Mouse Mode for pointing-and-clicking gameplay.",
-      "Developer Nitrome aims to position the title as the system's spiritual successor to Snipperclips.",
-      "Development faced hurdles due to early dev-kit delays."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Nintendo Life",
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans on social media are expressing high excitement for the unique use of the Switch 2's new Joy-Con mouse functionality. Many are drawing favorable comparisons to classic puzzle games like Snipperclips, though some express cautious curiosity regarding how well the physical sideways Joy-Con tracking will perform in practice.",
-      "viewpoints": [
-        {
-          "stance": "Innovative Control Potential",
-          "detail": "Many players are thrilled to see developers utilizing novel console features like the Joy-Con 2 Mouse Mode right out of the gate. Fans believe this could lead to creative party games that capture the magic of past Nintendo console gimmicks."
-        },
-        {
-          "stance": "Cautious Optimism",
-          "detail": "Some community members are waiting to see hands-on reviews to ensure the sideways Joy-Con tracking feels accurate and comfortable for longer gaming sessions. There is mild apprehension about whether minigame-heavy titles can maintain long-term engagement."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Mouse Work",
-    "gameScale": "AA",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "7th December 2025",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4528640/896568df94966712d3aa020abeff8d1593b931d5/ss_896568df94966712d3aa020abeff8d1593b931d5.1920x1080.jpg?t=1779681690",
-    "publishedAt": "2026-11-29T13:00:00.000Z"
-  },
-  {
     "id": "c042cb170b6e9562",
     "title": "Did Grand Theft Auto 6 Actually Live Up to the Unbelievable Hype?",
     "summary": "Thirteen years after the initial wait began, Grand Theft Auto 6 has finally launched to astronomical sales and rave critical reviews, alongside a wave of predictable internet backlash. While critics praise its grand open-world design, players are deeply divided between reviewing bombing campaigns and cultural debates.",
@@ -1178,6 +1230,57 @@
     "url": "https://insider-gaming.com/where-to-find-the-gold-pegassi-lustrous-toros-in-gta-6",
     "image": "https://insider-gaming.com/wp-content/uploads/2026/11/where-to-find-the-gold-pegassi-lustrous-toros-in-gta-6-1024x576.png",
     "publishedAt": "2026-11-28T19:35:05.000Z"
+  },
+  {
+    "id": "b606a1b752d7be40",
+    "title": "Will Nitrome's 'Mouse Work' Pay Off As A Switch 2 Joy-Con Mouse Launch Gamble?",
+    "summary": "Nitrome is bringing Mouse Work, a unique pointing-and-clicking minigame adventure utilizing the Switch 2 Joy-Con mouse controls, to the platform this December. Following development kit delays and high anticipation since the April 2025 reveal, the studio is betting big on becoming the system's spiritual successor to Snipperclips.",
+    "content": [
+      "From the minute that the Switch 2 was officially revealed, a game like Mouse Work felt like a natural fit. Designed as a Mouse Mode-focused minigame adventure, the title requires players to flip the Joy-Con 2 on its side to help a group of little mice gather their hard-earned cheddar.",
+      "The game was initially revealed in the days immediately following the major Switch 2 showcase Direct back in April 2025. Developer Nitrome, known for previous titles like Bomb Chicken and Gunbrick, quickly highlighted the game's potential to serve as the system's definitive Snipperclips stand-in for local multiplayer fun.",
+      "After a lengthy wait marked by development kit delays and silence from the studio, Mouse Work has finally secured an official release date. Ahead of its December 7th launch, the developers opened up about the challenges of working with the new hardware, Nintendo inspirations, and the implementation of Game-Key Cards.",
+      "Co-founder Matthew Annal discussed what players can expect from the pointing-and-clicking party experience in a recent interview, shedding light on the unique risks and design choices behind developing for Nintendo's new console architecture."
+    ],
+    "highlights": [
+      "Mouse Work launches on December 7th for the Nintendo Switch 2.",
+      "The game utilizes the novel Joy-Con 2 Mouse Mode for pointing-and-clicking gameplay.",
+      "Developer Nitrome aims to position the title as the system's spiritual successor to Snipperclips.",
+      "Development faced hurdles due to early dev-kit delays."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Nintendo Life",
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans on social media are expressing high excitement for the unique use of the Switch 2's new Joy-Con mouse functionality. Many are drawing favorable comparisons to classic puzzle games like Snipperclips, though some express cautious curiosity regarding how well the physical sideways Joy-Con tracking will perform in practice.",
+      "viewpoints": [
+        {
+          "stance": "Innovative Control Potential",
+          "detail": "Many players are thrilled to see developers utilizing novel console features like the Joy-Con 2 Mouse Mode right out of the gate. Fans believe this could lead to creative party games that capture the magic of past Nintendo console gimmicks."
+        },
+        {
+          "stance": "Cautious Optimism",
+          "detail": "Some community members are waiting to see hands-on reviews to ensure the sideways Joy-Con tracking feels accurate and comfortable for longer gaming sessions. There is mild apprehension about whether minigame-heavy titles can maintain long-term engagement."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Mouse Work",
+    "gameScale": "AA",
+    "fanbaseScore": 6,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "7th December 2025",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Nintendo Life",
+    "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4528640/896568df94966712d3aa020abeff8d1593b931d5/ss_896568df94966712d3aa020abeff8d1593b931d5.1920x1080.jpg?t=1779681690",
+    "publishedAt": "2026-11-29T13:00:00.000Z"
   },
   {
     "id": "09ab08cce066c7e1",
@@ -1743,58 +1846,6 @@
     "publishedAt": "2026-11-27T19:14:29.000Z"
   },
   {
-    "id": "cc935c1f303dbef5",
-    "title": "Valve Drops Emergency Deadlock Patch to Buff Baba and Apollo",
-    "summary": "Valve has released an emergency hotfix for Deadlock to boost Baba and Apollo following major reworks in a previous update. The rapid adjustments aim to balance out heroes who were left struggling after substantial mechanical changes.",
-    "content": [
-      "Valve has deployed a new Deadlock update that, while relatively short on patch notes, brings crucial improvements to two of the MOBA's most distinct characters. Competitive balance remains a major hurdle for developers, and following a massive overhaul that shook up the roster, both Apollo and Baba players have received welcome buffs.",
-      "Ever since the City Never Sleeps update, Valve has kept up immense momentum with holiday events and sweeping balance passes. However, the sweeping changes left Baba and her fellow hero Apollo struggling with unintended fallouts from their recent reworks, prompting this swift hotfix.",
-      "Baba faced heavy rebalancing in the previous update that shortened her Threadsap spirit steal, made her heavy stomp more vulnerable, and increased her ultimate charge time. To compensate for hitting her a bit too hard, Valve has shaved two seconds off Threadsap's cooldown and increased its spirit damage bonus, alongside giving Granny Longlegs faster heavy melee attacks and improved spirit scaling.",
-      "Meanwhile, Apollo underwent a complete overhaul of his Riposte mechanic, moving away from bullet-triggering to reflect projectiles and deflect abilities instead. The new hotfix adjusts Riposte further by allowing it to proc off melee hits, dropping its cooldown by two seconds, and increasing its rank-two debuff duration bonus.",
-      "The Deadlock minor hotfix is live now, representing the changes Valve deemed essential enough to rush directly into the live game. While more tweaks could arrive as players adjust to the ongoing roster shakeups, players can look forward to a planned item and shop rework on the horizon."
-    ],
-    "highlights": [
-      "Valve releases an emergency hotfix for Deadlock targeting Baba and Apollo.",
-      "Baba receives cooldown reductions on Threadsap and massive spirit scaling buffs to her heavy melee.",
-      "Apollo's Riposte mechanic now procs off melee hits with lowered cooldowns and enhanced debuff durations.",
-      "The hotfix is live now as Valve monitors ongoing hero balance following recent massive overhauls."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Players are actively discussing the rapid balance changes on community platforms, with many expressing relief that Valve is listening to feedback. While some fans appreciate the swift intervention for struggling characters, others debate whether further adjustments are still necessary for the rest of the roster.",
-      "viewpoints": [
-        {
-          "stance": "Appreciative of Quick Hotfixes",
-          "detail": "Many players are praising Valve for stepping in quickly to rescue characters who were over-nerfed or left awkward after massive reworks. They argue that fast turnaround times on balance issues keep the meta healthy and responsive."
-        },
-        {
-          "stance": "Cautious About Balance Churn",
-          "detail": "Other members of the community worry that constant, rapid overhauls make it difficult to master heroes whose mechanics keep shifting. They hope future updates will settle on a stable baseline rather than swinging wildly between buffs and nerfs."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Deadlock",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "PCGamesN",
-    "url": "https://www.pcgamesn.com/deadlock/hotfix-patch-notes-baba-apollo-buffs",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/deadlock-update-hotfix-november-28-baba-apollo-buffs-valve-moba.jpg",
-    "publishedAt": "2026-11-28T14:34:44.000Z"
-  },
-  {
     "id": "9b56e02377795b06",
     "title": "Will GTA 6 Get Story DLC? Inside Rockstar's Post-Launch Plans and Rumors",
     "summary": "Gamers and industry analysts are eagerly speculating on whether Grand Theft Auto 6 will receive post-launch story DLC following its upcoming release. While details remain scarce, community discussions are heating up regarding Rockstar's historical approach to single-player expansions versus their heavy focus on online multiplayer content.",
@@ -1895,6 +1946,58 @@
     "url": "https://insider-gaming.com/gta-6-chapter-5-mission-list-every-mission-in-gta-6-chapter-5-in-order",
     "image": "https://insider-gaming.com/wp-content/uploads/2026/11/gta-6-chapter-5-mission-list-in-order-1024x576.png",
     "publishedAt": "2026-11-27T22:26:01.000Z"
+  },
+  {
+    "id": "cc935c1f303dbef5",
+    "title": "Valve Drops Emergency Deadlock Patch to Buff Baba and Apollo",
+    "summary": "Valve has released an emergency hotfix for Deadlock to boost Baba and Apollo following major reworks in a previous update. The rapid adjustments aim to balance out heroes who were left struggling after substantial mechanical changes.",
+    "content": [
+      "Valve has deployed a new Deadlock update that, while relatively short on patch notes, brings crucial improvements to two of the MOBA's most distinct characters. Competitive balance remains a major hurdle for developers, and following a massive overhaul that shook up the roster, both Apollo and Baba players have received welcome buffs.",
+      "Ever since the City Never Sleeps update, Valve has kept up immense momentum with holiday events and sweeping balance passes. However, the sweeping changes left Baba and her fellow hero Apollo struggling with unintended fallouts from their recent reworks, prompting this swift hotfix.",
+      "Baba faced heavy rebalancing in the previous update that shortened her Threadsap spirit steal, made her heavy stomp more vulnerable, and increased her ultimate charge time. To compensate for hitting her a bit too hard, Valve has shaved two seconds off Threadsap's cooldown and increased its spirit damage bonus, alongside giving Granny Longlegs faster heavy melee attacks and improved spirit scaling.",
+      "Meanwhile, Apollo underwent a complete overhaul of his Riposte mechanic, moving away from bullet-triggering to reflect projectiles and deflect abilities instead. The new hotfix adjusts Riposte further by allowing it to proc off melee hits, dropping its cooldown by two seconds, and increasing its rank-two debuff duration bonus.",
+      "The Deadlock minor hotfix is live now, representing the changes Valve deemed essential enough to rush directly into the live game. While more tweaks could arrive as players adjust to the ongoing roster shakeups, players can look forward to a planned item and shop rework on the horizon."
+    ],
+    "highlights": [
+      "Valve releases an emergency hotfix for Deadlock targeting Baba and Apollo.",
+      "Baba receives cooldown reductions on Threadsap and massive spirit scaling buffs to her heavy melee.",
+      "Apollo's Riposte mechanic now procs off melee hits with lowered cooldowns and enhanced debuff durations.",
+      "The hotfix is live now as Valve monitors ongoing hero balance following recent massive overhauls."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Players are actively discussing the rapid balance changes on community platforms, with many expressing relief that Valve is listening to feedback. While some fans appreciate the swift intervention for struggling characters, others debate whether further adjustments are still necessary for the rest of the roster.",
+      "viewpoints": [
+        {
+          "stance": "Appreciative of Quick Hotfixes",
+          "detail": "Many players are praising Valve for stepping in quickly to rescue characters who were over-nerfed or left awkward after massive reworks. They argue that fast turnaround times on balance issues keep the meta healthy and responsive."
+        },
+        {
+          "stance": "Cautious About Balance Churn",
+          "detail": "Other members of the community worry that constant, rapid overhauls make it difficult to master heroes whose mechanics keep shifting. They hope future updates will settle on a stable baseline rather than swinging wildly between buffs and nerfs."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Deadlock",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "PCGamesN",
+    "url": "https://www.pcgamesn.com/deadlock/hotfix-patch-notes-baba-apollo-buffs",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/deadlock-update-hotfix-november-28-baba-apollo-buffs-valve-moba.jpg",
+    "publishedAt": "2026-11-28T14:34:44.000Z"
   },
   {
     "id": "42dfdbc90f5ef373",
@@ -2150,58 +2253,6 @@
     "publishedAt": "2026-11-27T20:02:54.000Z"
   },
   {
-    "id": "88a86b831327ebed",
-    "title": "Hollow Knight Voice Actor Reveals Hand-Drawn Plant Puzzle Game Published by Team Cherry",
-    "summary": "Makoto Koji, the voice actor for Hollow Knight: Silksong's Hornet, is developing a delightful hand-drawn planet mystery puzzle game titled The Botanist and the Translator. Team Cherry is stepping up to publish the title alongside news of Silksong's upcoming free Sea of Sorrow expansion arriving next month.",
-    "content": [
-      "It has been a little over a year since Hollow Knight: Silksong finally launched following years of anticipation, and yesterday brought news that its first free expansion, Sea of Sorrow, is scheduled to launch next month. However, the Cherry Time presentation also showcased a brand-new project: The Botanist and the Translator. This hand-drawn mystery puzzle game about alien flora is being developed by Makoto Koji, the voice actor behind Silksong's iconic character Hornet.",
-      "In The Botanist and the Translator, players control Hatti, a botanist, and Oliver, her translator who resembles a caterpillar. The duo investigates an alien planet covered in a thick, sticky pollen to uncover why all the local plants are behaving strangely. Hatti's gameplay involves sketching flora and solving point-and-click style puzzle minigames, while Oliver handles communication with the planet's strange critters through a rhythm-based translation mechanic.",
-      "The game's visual identity draws heavily from Koji's background as a children's book illustrator, creating an engrossing and charming aesthetic. Players can also hear Team Cherry's influence in the whimsical gibberish voice acting featured throughout the project. This gives the title a very sweet and familiar atmosphere for fans of Team Cherry's previous work.",
-      "Team Cherry is taking on publishing duties for The Botanist and the Translator, showcasing a supportive initiative following their own heavy workloads around Silksong. Currently, there is no exact release date attached to the game, leaving fans to hope its development won't mirror the lengthy wait of Silksong. In the meantime, players can wishlist the game on Steam."
-    ],
-    "highlights": [
-      "The Botanist and the Translator is a hand-drawn alien planet mystery puzzle game developed by Silksong Hornet voice actor Makoto Koji.",
-      "Players switch between Hatti the botanist for puzzle-solving and Oliver the caterpillar for rhythm-based critter translation.",
-      "Team Cherry is officially publishing the title, bringing their distinct charm and gibberish voice acting style to the project.",
-      "Hollow Knight: Silksong is also receiving its first free expansion, Sea of Sorrow, next month."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Steam",
-        "YouTube"
-      ],
-      "summary": "Fans are expressing immense excitement over Makoto Koji's new project and Team Cherry's publisher initiative. The charming children's book art style and unique dual-character gameplay mechanics have quickly captured the community's attention, while others humorously worry about potential development delays similar to Silksong.",
-      "viewpoints": [
-        {
-          "stance": "Art Style Appreciation",
-          "detail": "Fans are overwhelmingly praising the gorgeous hand-drawn aesthetics and Koji's background as a children's book illustrator. Many feel the visual identity brings a refreshing and cozy vibe to the puzzle genre."
-        },
-        {
-          "stance": "Development Timeline Jokes",
-          "detail": "Community members are playfully joking about whether the game will suffer from a Silksong-length development cycle. Despite the lack of a release date, enthusiasm remains exceptionally high across all platforms."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "The Botanist and the Translator",
-    "gameScale": "Indie",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
-    "image": "https://assetsio.gnwcdn.com/the-botanist-and-the-translator.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-11-28T16:52:10.000Z"
-  },
-  {
     "id": "26b2236e32a8dd4e",
     "title": "Warframe's Massive Tau Update Arrives This December",
     "summary": "Digital Extremes has officially announced that Warframe's highly anticipated Tau update will launch on Wednesday, December 9. Featuring an entirely new star system, a noir-inspired planetary setting, new game modes, and fresh narrative content, developers describe it as the biggest swing yet for the shape of the game.",
@@ -2303,6 +2354,58 @@
     "url": "https://www.videogameschronicle.com/blog/podcast/podcast-gta-6-smashed-records-but-will-other-games-benefit",
     "image": "https://assets-prd.ignimgs.com/2026/11/26/gta-6-robbery-1795698467947.jpg?width=1280&format=jpg&auto=webp&quality=80",
     "publishedAt": "2026-11-27T14:15:44.000Z"
+  },
+  {
+    "id": "88a86b831327ebed",
+    "title": "Hollow Knight Voice Actor Reveals Hand-Drawn Plant Puzzle Game Published by Team Cherry",
+    "summary": "Makoto Koji, the voice actor for Hollow Knight: Silksong's Hornet, is developing a delightful hand-drawn planet mystery puzzle game titled The Botanist and the Translator. Team Cherry is stepping up to publish the title alongside news of Silksong's upcoming free Sea of Sorrow expansion arriving next month.",
+    "content": [
+      "It has been a little over a year since Hollow Knight: Silksong finally launched following years of anticipation, and yesterday brought news that its first free expansion, Sea of Sorrow, is scheduled to launch next month. However, the Cherry Time presentation also showcased a brand-new project: The Botanist and the Translator. This hand-drawn mystery puzzle game about alien flora is being developed by Makoto Koji, the voice actor behind Silksong's iconic character Hornet.",
+      "In The Botanist and the Translator, players control Hatti, a botanist, and Oliver, her translator who resembles a caterpillar. The duo investigates an alien planet covered in a thick, sticky pollen to uncover why all the local plants are behaving strangely. Hatti's gameplay involves sketching flora and solving point-and-click style puzzle minigames, while Oliver handles communication with the planet's strange critters through a rhythm-based translation mechanic.",
+      "The game's visual identity draws heavily from Koji's background as a children's book illustrator, creating an engrossing and charming aesthetic. Players can also hear Team Cherry's influence in the whimsical gibberish voice acting featured throughout the project. This gives the title a very sweet and familiar atmosphere for fans of Team Cherry's previous work.",
+      "Team Cherry is taking on publishing duties for The Botanist and the Translator, showcasing a supportive initiative following their own heavy workloads around Silksong. Currently, there is no exact release date attached to the game, leaving fans to hope its development won't mirror the lengthy wait of Silksong. In the meantime, players can wishlist the game on Steam."
+    ],
+    "highlights": [
+      "The Botanist and the Translator is a hand-drawn alien planet mystery puzzle game developed by Silksong Hornet voice actor Makoto Koji.",
+      "Players switch between Hatti the botanist for puzzle-solving and Oliver the caterpillar for rhythm-based critter translation.",
+      "Team Cherry is officially publishing the title, bringing their distinct charm and gibberish voice acting style to the project.",
+      "Hollow Knight: Silksong is also receiving its first free expansion, Sea of Sorrow, next month."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Steam",
+        "YouTube"
+      ],
+      "summary": "Fans are expressing immense excitement over Makoto Koji's new project and Team Cherry's publisher initiative. The charming children's book art style and unique dual-character gameplay mechanics have quickly captured the community's attention, while others humorously worry about potential development delays similar to Silksong.",
+      "viewpoints": [
+        {
+          "stance": "Art Style Appreciation",
+          "detail": "Fans are overwhelmingly praising the gorgeous hand-drawn aesthetics and Koji's background as a children's book illustrator. Many feel the visual identity brings a refreshing and cozy vibe to the puzzle genre."
+        },
+        {
+          "stance": "Development Timeline Jokes",
+          "detail": "Community members are playfully joking about whether the game will suffer from a Silksong-length development cycle. Despite the lack of a release date, enthusiasm remains exceptionally high across all platforms."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "The Botanist and the Translator",
+    "gameScale": "Indie",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
+    "image": "https://assetsio.gnwcdn.com/the-botanist-and-the-translator.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-11-28T16:52:10.000Z"
   },
   {
     "id": "a7604c7da51ca240",
@@ -2563,56 +2666,6 @@
     "publishedAt": "2026-11-27T15:00:00.000Z"
   },
   {
-    "id": "ad38344d38ccc061",
-    "title": "Microsoft-Owned GitHub Deletes Post Celebrating Unofficial GTA 6 PS5 Emulator",
-    "summary": "GitHub quickly deleted a social media post celebrating the success of an unofficial PS5 emulator running GTA 6 on PC via rewritten executables. The post sparked intense debate over the legalities of unofficial ports and whether it might pressure Rockstar regarding an official PC release.",
-    "content": [
-      "Microsoft-owned development platform GitHub recently found itself in hot water after publishing a post celebrating the rapid success of AnyPS5, a PS5 emulator used for making unofficial PC ports of console games. The platform highlighted the project's soaring popularity following the alleged leak of a Grand Theft Auto 6 executable, noting that the repository had rapidly surpassed 58,000 stars since its August launch.",
-      "The now-deleted promotional tweet and accompanying video explicitly discussed rewriting game executables so that Windows and Linux systems could run them directly. A presenter in the video even joked about contributors getting their coding agents to help improve performance, while posing the loaded question of whether changing where and how games run crosses a legal line.",
-      "The post drew immediate scrutiny, likely raising the eyebrows of legal teams at Rockstar Games and publisher Take-Two, who historically move swiftly to crack down on unofficial ports and leaked assets. Shortly after the controversy erupted online, GitHub wiped the post from existence, though screenshots and community discussions had already preserved the blunder.",
-      "Industry observers are now wondering whether the threat of bodged community recreations might push Rockstar to shorten the gap between the console release and its anticipated official Windows launch, previously rumored for early next year. While an official Rockstar port would undoubtedly rake in a massive fortune, publishers remain fiercely protective of their intellectual property and launch schedules."
-    ],
-    "highlights": [
-      "GitHub deleted a social media post celebrating the AnyPS5 emulator's success with GTA 6.",
-      "The project rewrites console executables to run directly on Windows and Linux operating systems.",
-      "The viral post openly questioned the legal boundaries of changing where and how games run.",
-      "The incident has sparked fresh debates about unofficial ports and Rockstar's eventual official PC launch."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Gamers and developers on social media are heavily divided over GitHub's blunder, with some finding amusement in Big Tech and major publishers facing pressure from open-source projects. Others are skeptical about the actual performance of these emulators, noting that claims of running games 'glitchless' are often massively exaggerated.",
-      "viewpoints": [
-        {
-          "stance": "Anti-Corporate Satisfaction",
-          "detail": "Some community members admitted to taking a petty satisfaction in seeing Big Tech and major publishers face disruption from open-source hacking efforts. They argue that corporations have pushed aggressive tech down consumer throats for years, so seeing it turned around feels fair."
-        },
-        {
-          "stance": "Skeptical of Emulation Claims",
-          "detail": "Other users cautioned against buying into the hype, pointing out that terms like running a game 'glitchless' usually just mean passing the main menu before crashing. They believe the community's excitement often relies on extreme hyperbole regarding current emulation capabilities."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Early next year",
-    "isControversy": true,
-    "controversyAngle": "Emulator Legal Debate",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/does-changing-where-games-run-cross-a-legal-line-microsoft-owned-github-ask-in-now-deleted-post-celebrating-gta-6s-effect-on-pc-port-focused-ps5-emulator",
-    "image": "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-11-27T11:27:40.000Z"
-  },
-  {
     "id": "ab300f6709453ee7",
     "title": "Can You Get Six Stars in GTA 6 Using Just One Bullet? We Tested It",
     "summary": "IGN put Grand Theft Auto 6's open-world companion mechanics to the test by firing a single bullet and hiding behind a restaurant fridge for an hour. While the experiment proved that AI companions are completely invincible in free-roam and can rack up five stars, it ultimately broke the game's logic and required a grenade to finally trigger the elusive sixth star.",
@@ -2715,6 +2768,57 @@
     "publishedAt": "2026-11-27T12:53:49.000Z"
   },
   {
+    "id": "941e2f6e781836e5",
+    "title": "Rockstar Has 'Not Had a Lot of Conversations' About Setting GTA Outside the US",
+    "summary": "Rockstar co-studio head Rob Nelson has cast doubt on whether a future Grand Theft Auto game will ever leave the United States. While Nelson previously offered a classic 'never say never' stance, he confirmed to Eurogamer that the team has rarely discussed international settings.",
+    "content": [
+      "Could a future Grand Theft Auto game ever be set outside of the United States? While a recent interview with The Guardian featured co-studio head Rob Nelson quipping 'Never say never,' a follow-up conversation with Eurogamer suggests an international setting remains highly unlikely.",
+      "When asked about Rockstar's enduring infatuation with the US across both Grand Theft Auto and Red Dead Redemption, Nelson pointed out that the country's constant evolution provides endless inspiration and works naturally from a gameplay perspective. More conclusively, Nelson admitted that the studio has 'not had a lot of conversations over doing it anywhere else.'",
+      "Despite leaving a sliver of hope open with his previous remarks, Nelson's assertion that 'there's still so much to do in America' strongly indicates that future iterations of the franchise will remain stateside. When building GTA 6, choosing the setting was one of the earliest decisions Rockstar made, with Florida ultimately winning out because it hadn't been revisited recently.",
+      "Nelson explained that Florida was selected because it serves as an ideal backdrop to reflect contemporary America, offering a wide range of craziness and variety in experience. Early research trips to the state directly shaped the game's characters, mechanics, and interactive world design, cementing the fictionalized Leonida as the definitive home for the upcoming blockbuster."
+    ],
+    "highlights": [
+      "Rockstar co-studio head Rob Nelson says the studio has rarely discussed setting GTA outside the US.",
+      "The US remains the favored setting because it is constantly changing and fits Rockstar's gameplay goals.",
+      "Choosing Florida for GTA 6 was one of the earliest decisions made by the development team.",
+      "Early research trips to Florida heavily influenced the game's characters, world, and mechanics."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are generally unsurprised by Rockstar's commitment to the US, viewing the satirical take on American culture as the core DNA of the franchise. While many agree that American cities provide the best canvas for the series' unique brand of chaos, a vocal group of international players continues to express a strong desire to see a modern GTA set in London, Tokyo, or other global metropolises.",
+      "viewpoints": [
+        {
+          "stance": "American Satire is Essential",
+          "detail": "Many fans argue that Grand Theft Auto's biting satire of American culture, media, and politics is too integral to the franchise's identity to move overseas. Without the US backdrop, supporters believe the game would lose a massive part of its narrative charm and satirical edge."
+        },
+        {
+          "stance": "Desire for Global Settings",
+          "detail": "Conversely, some players feel that staying exclusively in the United States limits the franchise's creative potential after decades of exploring American cities. These fans argue that a fully realized international location, such as a major European or Asian city, would offer a fresh and exciting gameplay experience."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Coming Soon",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/gta-outside-usa-unlikely-rockstar-not-had-conversations-over-anywhere-else",
+    "image": "https://assetsio.gnwcdn.com/GTA-6-review-5.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-11-27T16:46:00.000Z"
+  },
+  {
     "id": "31e9a53eb2e8abc8",
     "title": "Balatro Meets Burnout in Steam's Latest Overwhelmingly Positive Sleeper Hit",
     "summary": "Driving Rogue is a casual PC racing game blending arcade-style drifting with roguelike card mechanics, winning over Steam users with its bite-sized adrenaline rushes. Released on September 17, 2026, the game offers a neon-soaked palate cleanser for players looking for something different from massive AAA blockbusters.",
@@ -2767,55 +2871,54 @@
     "publishedAt": "2026-11-29T01:00:17.000Z"
   },
   {
-    "id": "941e2f6e781836e5",
-    "title": "Rockstar Has 'Not Had a Lot of Conversations' About Setting GTA Outside the US",
-    "summary": "Rockstar co-studio head Rob Nelson has cast doubt on whether a future Grand Theft Auto game will ever leave the United States. While Nelson previously offered a classic 'never say never' stance, he confirmed to Eurogamer that the team has rarely discussed international settings.",
+    "id": "72107aa799180326",
+    "title": "GTA 6 Lucia Actress Manni L. Perez Breaks Silence After Launch",
+    "summary": "Manni L. Perez, the actress behind GTA 6 protagonist Lucia, has thanked fans for their overwhelming support following the game's November launch. Perez revealed that bringing the character to life took nearly a decade of dedicated work.",
     "content": [
-      "Could a future Grand Theft Auto game ever be set outside of the United States? While a recent interview with The Guardian featured co-studio head Rob Nelson quipping 'Never say never,' a follow-up conversation with Eurogamer suggests an international setting remains highly unlikely.",
-      "When asked about Rockstar's enduring infatuation with the US across both Grand Theft Auto and Red Dead Redemption, Nelson pointed out that the country's constant evolution provides endless inspiration and works naturally from a gameplay perspective. More conclusively, Nelson admitted that the studio has 'not had a lot of conversations over doing it anywhere else.'",
-      "Despite leaving a sliver of hope open with his previous remarks, Nelson's assertion that 'there's still so much to do in America' strongly indicates that future iterations of the franchise will remain stateside. When building GTA 6, choosing the setting was one of the earliest decisions Rockstar made, with Florida ultimately winning out because it hadn't been revisited recently.",
-      "Nelson explained that Florida was selected because it serves as an ideal backdrop to reflect contemporary America, offering a wide range of craziness and variety in experience. Early research trips to the state directly shaped the game's characters, mechanics, and interactive world design, cementing the fictionalized Leonida as the definitive home for the upcoming blockbuster."
+      "Manni L. Perez – the actress who plays Lucia in GTA 6 – has thanked fans for their support in her first message since the game’s release last week. The star, who is rapidly approaching one million subscribers on Instagram, revealed that bringing the protagonist to life took almost a decade of work, and that it has been a whirlwind since the title's release on 19th November.",
+      "Perez, whose life is about to change permanently, thanked fans for the beautiful messages and the positive reception to the game. Writing on her Instagram Story, she expressed her deep gratitude for the journey and the community's response.",
+      "Perez has been nominated for Best Performance at next month’s The Game Awards. Her performance as Lucia has been widely praised by critics and fans alike for being funny, warm, and filled with energy.",
+      "The sheer scale of the performance is remarkable, noting the massive volume of recorded dialogue delivered by both protagonists throughout the massive open-world adventure."
     ],
     "highlights": [
-      "Rockstar co-studio head Rob Nelson says the studio has rarely discussed setting GTA outside the US.",
-      "The US remains the favored setting because it is constantly changing and fits Rockstar's gameplay goals.",
-      "Choosing Florida for GTA 6 was one of the earliest decisions made by the development team.",
-      "Early research trips to Florida heavily influenced the game's characters, world, and mechanics."
+      "Manni L. Perez shares first message to fans since GTA 6's release.",
+      "Brought Lucia to life over the course of nearly a decade.",
+      "Nominated for Best Performance at upcoming Game Awards."
     ],
     "socialPulse": {
-      "sentiment": "Mixed",
+      "sentiment": "Hyped",
       "viralPlatforms": [
         "X / Twitter",
-        "Reddit",
-        "YouTube"
+        "Instagram",
+        "Reddit"
       ],
-      "summary": "Fans on social media are generally unsurprised by Rockstar's commitment to the US, viewing the satirical take on American culture as the core DNA of the franchise. While many agree that American cities provide the best canvas for the series' unique brand of chaos, a vocal group of international players continues to express a strong desire to see a modern GTA set in London, Tokyo, or other global metropolises.",
+      "summary": "Fans are heavily celebrating Manni L. Perez's heartfelt message and praising her stellar performance as Lucia in GTA 6. Social media is filled with congratulatory messages regarding her Game Awards nomination and appreciation for the nearly ten years of work she poured into the role.",
       "viewpoints": [
         {
-          "stance": "American Satire is Essential",
-          "detail": "Many fans argue that Grand Theft Auto's biting satire of American culture, media, and politics is too integral to the franchise's identity to move overseas. Without the US backdrop, supporters believe the game would lose a massive part of its narrative charm and satirical edge."
+          "stance": "Performance Appreciation",
+          "detail": "Fans are expressing immense admiration for the depth and warmth Perez brought to Lucia, noting that the massive amount of dialogue truly anchors the game's story. Many agree that her Game Awards nomination is thoroughly deserved."
         },
         {
-          "stance": "Desire for Global Settings",
-          "detail": "Conversely, some players feel that staying exclusively in the United States limits the franchise's creative potential after decades of exploring American cities. These fans argue that a fully realized international location, such as a major European or Asian city, would offer a fresh and exciting gameplay experience."
+          "stance": "Dedication Recognition",
+          "detail": "Community members are highlighting the nearly ten-year development cycle and thanking the actors for their long-term commitment to delivering such an iconic franchise entry."
         }
       ]
     },
-    "category": "Console",
+    "category": "Social Opinions",
     "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
     "fanbaseScore": 10,
-    "isUpcoming": true,
+    "isUpcoming": false,
     "isRumor": false,
-    "releaseWindow": "Coming Soon",
+    "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
     "importance": 8,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/gta-outside-usa-unlikely-rockstar-not-had-conversations-over-anywhere-else",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-review-5.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-11-27T16:46:00.000Z"
+    "source": "Push Square",
+    "url": "https://www.pushsquare.com/news/2026/11/life-has-been-a-whirlwind-gta-6s-lucia-actress-says-thank-you-to-fans",
+    "image": "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-11-27T13:45:00.000Z"
   },
   {
     "id": "b9ca55d39bfd4de7",
@@ -2867,56 +2970,6 @@
     "url": "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584",
     "image": "https://kotaku.com/app/uploads/2026/11/ginuwineai-1280x840.jpg",
     "publishedAt": "2026-11-28T22:26:42.000Z"
-  },
-  {
-    "id": "72107aa799180326",
-    "title": "GTA 6 Lucia Actress Manni L. Perez Breaks Silence After Launch",
-    "summary": "Manni L. Perez, the actress behind GTA 6 protagonist Lucia, has thanked fans for their overwhelming support following the game's November launch. Perez revealed that bringing the character to life took nearly a decade of dedicated work.",
-    "content": [
-      "Manni L. Perez – the actress who plays Lucia in GTA 6 – has thanked fans for their support in her first message since the game’s release last week. The star, who is rapidly approaching one million subscribers on Instagram, revealed that bringing the protagonist to life took almost a decade of work, and that it has been a whirlwind since the title's release on 19th November.",
-      "Perez, whose life is about to change permanently, thanked fans for the beautiful messages and the positive reception to the game. Writing on her Instagram Story, she expressed her deep gratitude for the journey and the community's response.",
-      "Perez has been nominated for Best Performance at next month’s The Game Awards. Her performance as Lucia has been widely praised by critics and fans alike for being funny, warm, and filled with energy.",
-      "The sheer scale of the performance is remarkable, noting the massive volume of recorded dialogue delivered by both protagonists throughout the massive open-world adventure."
-    ],
-    "highlights": [
-      "Manni L. Perez shares first message to fans since GTA 6's release.",
-      "Brought Lucia to life over the course of nearly a decade.",
-      "Nominated for Best Performance at upcoming Game Awards."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Instagram",
-        "Reddit"
-      ],
-      "summary": "Fans are heavily celebrating Manni L. Perez's heartfelt message and praising her stellar performance as Lucia in GTA 6. Social media is filled with congratulatory messages regarding her Game Awards nomination and appreciation for the nearly ten years of work she poured into the role.",
-      "viewpoints": [
-        {
-          "stance": "Performance Appreciation",
-          "detail": "Fans are expressing immense admiration for the depth and warmth Perez brought to Lucia, noting that the massive amount of dialogue truly anchors the game's story. Many agree that her Game Awards nomination is thoroughly deserved."
-        },
-        {
-          "stance": "Dedication Recognition",
-          "detail": "Community members are highlighting the nearly ten-year development cycle and thanking the actors for their long-term commitment to delivering such an iconic franchise entry."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Push Square",
-    "url": "https://www.pushsquare.com/news/2026/11/life-has-been-a-whirlwind-gta-6s-lucia-actress-says-thank-you-to-fans",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-11-27T13:45:00.000Z"
   },
   {
     "id": "d062af43d2cd05cd",
@@ -3021,56 +3074,5 @@
     "url": "https://www.pcgamer.com/games/rpg/queens-domain-review",
     "image": "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg",
     "publishedAt": "2026-11-28T15:00:00.000Z"
-  },
-  {
-    "id": "a956a6130ae83067",
-    "title": "Rockstar Discusses GTA 6's Biggest Prologue Twist and Early Alternatives",
-    "summary": "Rockstar Games managed to keep Grand Theft Auto 6's major prologue plot revelation completely secret until launch. Head of development Rob Nelson revealed that the studio debated alternative approaches to Jason and Lucia having a young child before committing to the risky narrative choice.",
-    "content": [
-      "Players diving into the first 20 minutes of Grand Theft Auto 6 encounter a hugely significant plot revelation involving protagonists Jason and Lucia. In the game's prologue, Lucia is shown abandoning her young child, Tomás, in order to rob a store at gunpoint. It is an astonishing moment that immediately lends Lucia complex character depth and establishes genuine human stakes for both protagonists.",
-      "Speaking to Eurogamer in an interview shortly before the game's release, Rockstar head of development Rob Nelson discussed keeping the secret under wraps despite numerous leaks leading up to launch. Nelson expressed gratitude that the twist remained a surprise, noting that the subversion of expectations was entirely intentional to shift the context of the story within the first 10 to 15 minutes.",
-      "Giving the protagonists this kind of narrative weight ran counter to the straight-to-the-action thrills of previous GTA titles, making it a hotly debated topic within the studio during development. Multiple times throughout the process, team members questioned if the child could instead be a little sister or someone else, voicing concerns that players would feel too guilty having a good time in Vice City. However, Nelson and the team decided the tension was vital for the story's power.",
-      "To help players understand Lucia's difficult decision, the game explores her backstory further in later chapters through flashbacks and dialogue. The narrative reveals that she did not know she was pregnant at the time, and explains that Tomás is safely cared for by her stable, loving aunt. This core narrative choice ultimately shaped the entire arc of Jason and Lucia's characters and their personal cycle-breaking motivations."
-    ],
-    "highlights": [
-      "Rockstar successfully kept GTA 6's major prologue twist a secret until launch.",
-      "The opening twist involves Lucia abandoning her young child Tomás to commit a robbery.",
-      "Studio developers debated changing the child to a relative to lessen player guilt.",
-      "The narrative choice establishes genuine human stakes and shapes the character arcs."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Community discussions cover a mix of praise for the game's narrative risks and debates over technical performance and studio practices. While many players appreciate the deeper storytelling and human stakes introduced with Jason and Lucia, others voice concerns regarding optimization and broader industry controversies.",
-      "viewpoints": [
-        {
-          "stance": "Narrative Appreciation",
-          "detail": "Many players praise Rockstar for taking genuine narrative risks and introducing deeper emotional stakes into the franchise's story. They find the prologue twist adds a refreshing layer of complexity to the protagonists compared to previous entries."
-        },
-        {
-          "stance": "Technical and Industry Concerns",
-          "detail": "Other community members focus discussions on reported performance metrics and ongoing studio controversies surrounding development practices. These users debate the broader implications of optimization and corporate culture while evaluating the game's launch."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-review-21.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-11-27T11:31:00.000Z"
   }
 ]

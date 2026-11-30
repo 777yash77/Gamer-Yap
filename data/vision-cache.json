@@ -1,4 +1,16 @@
 {
+  "https://insider-gaming.com/wp-content/uploads/2026/11/image-97-1024x571.png::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from Grand Theft Auto 6 clearly showing a mod menu interface on the right side of the screen, perfectly matching the headline about using a mod m",
+    "checkedAt": "2026-11-30T12:02:15.123Z"
+  },
+  "https://assetsio.gnwcdn.com/GTA6_5nov-(9).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality in-game promotional or screenshot art from Grand Theft Auto 6 showing characters on motorcycles indoors, which fits the update headline perfectly an",
+    "checkedAt": "2026-11-30T12:02:01.208Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/path-of-exile-2-jonathan-rogers-1-0-interview-future-plans-ggg-arpg.jpg::path of exile 2": {
     "ok": true,
     "score": 9,
@@ -676,6 +688,18 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://insider-gaming.com/wp-content/uploads/2026/11/gta-6-mod-menu.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts a character that appears to be from a different game or franchise (potentially Resident Evil or similar), not Grand Theft Auto 6, and is extremely dark and muddy.",
+    "checkedAt": "2026-11-30T12:02:09.816Z"
+  },
+  "https://assetsio.gnwcdn.com/GTA6_5nov-(9).jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is visually well-composed and clear, it depicts a scene from Grand Theft Auto Online / GTA V involving motorcycle riders indoors rather than Grand Theft Auto 6, ",
+    "checkedAt": "2026-11-30T12:01:56.793Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637650/ss_031800eb49e2c1da5d8a31f8fe0bbb64544c2d0a.1920x1080.jpg?t=1775105127::final fantasy xv": {
     "ok": false,
