@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/XUibMxV6viKMp8vQzgpUSc-1920-80.jpg::quake": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features John Romero, who is the subject of the headline discussing Quake and Doom. It is a clear, professional portrait that fits the story well.",
+    "checkedAt": "2026-11-30T06:02:07.412Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg?t=1762888662::sekiro: shadows die twice": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art from Sekiro: Shadows Die Twice, portraying a dynamic samurai-action combat scene that fits the theme of the article perfectly.",
+    "checkedAt": "2026-11-30T06:01:53.301Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg::queen's domain": {
     "ok": true,
     "score": 8,
@@ -640,6 +652,30 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg?t=1762888662::sekiro: shadows die twice": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although this is a stunning and high-quality screenshot from Sekiro: Shadows Die Twice, the article headline specifically discusses an anime announcement from Crunchyroll regarding",
+    "checkedAt": "2026-11-30T06:01:48.303Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/7.jpeg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::sekiro: shadows die twice": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is visually striking and features anime action, it depicts an unrelated anime/franchise rather than Sekiro: Shadows Die Twice, making it topically irrelevant for",
+    "checkedAt": "2026-11-30T06:01:43.796Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/15977804/cover.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::sekiro: shadows die twice": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is a high-quality key art from Sekiro: Shadows Die Twice, it is not relevant to the headline which discusses a Crunchyroll samurai-action anime format change, ma",
+    "checkedAt": "2026-11-30T06:01:38.752Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/15977804/cover.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::sekiro: shadows die twice": {
+    "ok": false,
+    "score": 3,
+    "reason": "While the image is visually stunning and depicts Sekiro, the article is specifically about a Crunchyroll samurai-action anime format change rather than Sekiro: Shadows Die Twice it",
+    "checkedAt": "2026-11-30T06:01:34.510Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/jack-reacher-in-season-4.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::topic:reach-star-offic-revea": {
     "ok": false,
