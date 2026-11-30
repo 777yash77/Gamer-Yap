@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg::queen's domain": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a striking, stylized in-game screenshot or character art fitting for 'Queen's Domain', showcasing sharp composition and good visual detail that makes an engaging",
+    "checkedAt": "2026-11-30T04:02:22.903Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/A5SeDT4A9p7LLg5uujEnm8-1920-80.jpg::fallout": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official high-quality key art from the Fallout franchise showing Dogmeat being petted outside the Red Rocket truck stop, making it perfectly relevant to the head",
+    "checkedAt": "2026-11-30T04:01:36.460Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1795526138::star wars": {
     "ok": true,
     "score": 8,
@@ -628,6 +640,42 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/jack-reacher-in-season-4.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::topic:reach-star-offic-revea": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a live-action still from the Reacher TV series, which violates the rule against using live-action TV show or actor photos for general gaming and entertainment ne",
+    "checkedAt": "2026-11-30T04:02:13.375Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23224411/RCHR_S1_UT_104_210603_MAHSHA_00102R.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:reach-star-offic-revea": {
+    "ok": false,
+    "score": 2,
+    "reason": "The headline is about the Reacher star discussing Lee Child books, which is a TV/book entertainment news topic rather than general gaming or hardware, and the image depicts a live-",
+    "checkedAt": "2026-11-30T04:02:08.640Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23224411/RCHR_S1_UT_104_210603_MAHSHA_00102R.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:reach-star-offic-revea": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features actors from a live-action TV show (Reacher), whereas the publication is Gamer Yap and the topic is general gaming/industry related to a book adaptation, making i",
+    "checkedAt": "2026-11-30T04:02:04.200Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/ff14-evercold-torgal-mount-returns-final-fantasy-16-event-limited-time-crossover-mmorpg.jpg::final fantasy 15": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features characters from Final Fantasy XIV, not Final Fantasy 15, making it topically irrelevant despite being visually clear.",
+    "checkedAt": "2026-11-30T04:01:55.142Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/stellaris-willpower-dlc-final-developer-blog-paradox-4x-strategy-game.jpg::final fantasy 15": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts a space station from Stellaris, which is entirely unrelated to the article topic about Final Fantasy 15.",
+    "checkedAt": "2026-11-30T04:01:50.664Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/final-fantasy-14-cross-server-travel.jpg::final fantasy 15": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a character from Final Fantasy 14 (specifically the Cinematic Trailer for the Dawntrail expansion featuring the Viper job), whereas the article is about Final Fa",
+    "checkedAt": "2026-11-30T04:01:46.021Z"
   },
   "https://kotaku.com/app/uploads/2025/03/245526aac0e918cb958d1cb426944441.jpg::star wars": {
     "ok": false,
