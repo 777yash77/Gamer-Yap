@@ -53,6 +53,55 @@
     "publishedAt": "2026-11-28T12:14:57.000Z"
   },
   {
+    "id": "92abff66bd941005",
+    "title": "Playtonic Slapped with Backlash After Skipping Xbox for Yooka-Laylee and the Impossible Lair Definitive Edition",
+    "summary": "Developer Playtonic has sparked significant outrage among Xbox owners by announcing that the upcoming Definitive Edition of Yooka-Laylee and the Impossible Lair will skip Xbox Series X and S entirely. The studio cited prohibitive porting costs and technical challenges as the primary reason for prioritizing PlayStation 5, Nintendo Switch 2, and PC.",
+    "content": [
+      "Developer Playtonic has come under fire from Xbox owners after confirming that an Xbox Series X and S version of the upcoming Yooka-Laylee and the Impossible Lair Definitive Edition has been completely ruled out. The next-gen upgrade is scheduled to launch on December 15 for PC, PlayStation 5, and Nintendo Switch 2, leaving Xbox players stranded despite the original 2018 game launching on Xbox One alongside other platforms.",
+      "In an official online statement, the UK-based studio explained that limited resources forced them to make difficult choices. Playtonic stated that technical challenges and the financial costs of creating the updated version meant they could not commit to additional platforms for the foreseeable future, apologizing to affected fans and acknowledging the frustration caused by the decision.",
+      "Although Playtonic did not elaborate on exact metrics, community members and industry observers quickly deduced that low historical sales or engagement on Xbox hardware likely made the port economically unviable. Players speculated that the studio simply weighed the cost of developing an Xbox version against the projected return on investment and concluded the numbers did not add up.",
+      "The announcement has provoked a harsh reaction from disgruntled Xbox fans, many of whom view the snub as a betrayal after supporting the developer from the beginning. Several users expressed deep frustration over being excluded from a free upgrade path offered to players on competing platforms, with some vowing to boycott Playtonic's future games entirely."
+    ],
+    "highlights": [
+      "Yooka-Laylee and the Impossible Lair Definitive Edition launches on December 15 for PC, PS5, and Switch 2.",
+      "Developer Playtonic confirmed the Xbox Series X and S versions are skipped due to prohibitive costs and technical hurdles.",
+      "Fans on Xbox reacted with anger, calling the decision a betrayal and threatening boycotts against future titles."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Social media is flooded with angry reactions from Xbox users who feel abandoned by Playtonic after supporting the studio's earlier releases. Players are heavily debating whether low Xbox sales justify skipping the platform, with many expressing deep frustration that competing systems receive the upgrade while they are left out.",
+      "viewpoints": [
+        {
+          "stance": "Betrayed Xbox Fans",
+          "detail": "Many players feel personally insulted that Xbox owners are being left behind despite supporting the studio since the original release. Fans argue that skipping the platform entirely is a slap in the face and vow to boycott future Playtonic games."
+        },
+        {
+          "stance": "Pragmatic Observers",
+          "detail": "Other members of the community suggest that low sales numbers on Xbox hardware forced the studio's hand financially. These observers argue that a small studio cannot justify sinking resources into a version of the game that will not turn a profit."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Yooka-Laylee and the Impossible Lair",
+    "gameScale": "AA",
+    "fanbaseScore": 6,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "December 15",
+    "isControversy": true,
+    "controversyAngle": "Platform Skip Backlash",
+    "isTrending": false,
+    "importance": 7,
+    "source": "IGN",
+    "url": "https://www.ign.com/articles/yooka-laylee-and-the-impossible-lair-no-xbox-release",
+    "image": "https://assets-prd.ignimgs.com/2026/11/27/6b0d6376bff30cb4e649a1581056b45e655a6609-1795815459268.jpg?width=1280&format=jpg&auto=webp&quality=80",
+    "publishedAt": "2026-11-27T21:42:49.000Z"
+  },
+  {
     "id": "22cdf3e42c984ed0",
     "title": "Hollow Knight: Silksong DLC Sea of Sorrow Arrives in Two Weeks as Team Cherry Teases More",
     "summary": "Team Cherry has officially confirmed that the Sea of Sorrow DLC for Hollow Knight: Silksong will launch in just two weeks on December 11. The free expansion sends protagonist Hornet into watery depths, and the developer also used its showcase to highlight other projects from fellow Australian developers.",
@@ -256,6 +305,57 @@
     "url": "https://www.gamespot.com/articles/xbox-game-pass-kicks-off-december-with-horror-cozy-adventures-and-more",
     "image": "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4541297-hela.jpg?w=1200",
     "publishedAt": "2026-11-27T10:58:44.000Z"
+  },
+  {
+    "id": "0ea742d331874c70",
+    "title": "The Witcher 3 Patch 5.02 Fixes Werewolf Bug, Lighting, and Nerfs Aard Builds",
+    "summary": "CD Projekt Red has released patch 5.02 for The Witcher 3 Remastered, addressing a game-breaking werewolf health regeneration bug and various lighting issues. The update also introduces balance changes by nerfing certain signs and reducing stamina regeneration in combat.",
+    "content": [
+      "Players who struggled with notoriously difficult werewolf fights in The Witcher 3 Remastered can breathe a sigh of relief. Patch 5.02 fixes an issue where werewolves could regenerate health far too quickly on higher difficulty settings, rendering them virtually impossible to defeat for some users.",
+      "The update also targets technical issues that plagued the game's visuals since its next-gen release. Patch notes confirm fixes for various lighting issues across multiple locations and cutscenes, resolving overly dark interiors, washed-out flashbang areas, inconsistent transitions, and flickering. Additionally, the patch delivers optimizations for Path Tracing and Ray Reconstruction, including improved lighting, shadows, hair rendering, and water effects.",
+      "On the gameplay front, CD Projekt Red implemented balance adjustments to certain Witcher signs and mutations. While the remastered version initially introduced powerful buffs to signs, patch 5.02 walks back some of that dominance—such as reducing the Catalyst skill's bonus to Aard and Igni intensity by 10% and decreasing stamina regeneration during combat.",
+      "Completing long-running achievements has also been made easier with this update. Players who struggled to finalize their Gwent card collections because Zoltan Chivay's card failed to appear can now find it in the correct location under the Hanged Man's Tree in Velen."
+    ],
+    "highlights": [
+      "Patch 5.02 fixes a bug where werewolves regenerated health too quickly on high difficulties.",
+      "Lighting issues, including dark interiors and Path Tracing hair flickering, have been resolved.",
+      "Combat balance changes reduce the potency of certain Aard and Igni sign builds.",
+      "The Zoltan Chivay Gwent card now correctly spawns under the Hanged Man's Tree in Velen."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "Steam"
+      ],
+      "summary": "Players are largely thrilled about the werewolf bug fix and lighting improvements, but the single-player skill nerfs have sparked debate. Some fans argue that nerfing abilities in a single-player game is unnecessary, while others believe rebalancing prevents future content from being completely trivialized.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Fixes & Lighting",
+          "detail": "Community members are heavily praising the removal of the unbeatable werewolf bug and the much-needed cleanup of erratic lighting and Path Tracing glitches. Completing the Gwent collection is another major win celebrated by completionists."
+        },
+        {
+          "stance": "Skeptical of Nerfs",
+          "detail": "Some players feel frustrated that single-player character builds are being weakened after launch. Critics argue that powerful builds are part of the fun in a solo RPG experience."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "The Witcher 3",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Singleplayer Skill Nerfs",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/the-witcher/witcher-3-remastered-patch-has-lighting-fixes-sign-nerfs-and-gets-rid-of-a-nasty-werewolf-bug",
+    "image": "https://cdn.mos.cms.futurecdn.net/JG6brzcCtL4wRDdMBaAvf6.jpg",
+    "publishedAt": "2026-11-27T04:27:55.000Z"
   },
   {
     "id": "23e8002a98c119dc",
@@ -1021,7 +1121,7 @@
     "importance": 6,
     "source": "Nintendo Life",
     "url": "https://www.nintendolife.com/news/2026/11/the-witcher-3-remastered-ver-5-02-update-is-now-live-here-are-the-full-patch-notes",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1793900434",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006530/e6adbc6674a2cd6ae9dd59917a1ce3bf8c219e48/ss_e6adbc6674a2cd6ae9dd59917a1ce3bf8c219e48.1920x1080.jpg?t=1793185970",
     "publishedAt": "2026-11-26T15:00:00.000Z"
   },
   {

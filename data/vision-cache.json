@@ -1,4 +1,16 @@
 {
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1795526138::star wars": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Star Wars iconography (desert landscape, crashed Star Cruiser, speeders) fitting the Star Wars franchise well, and the composition is bright, dynamic, and visual",
+    "checkedAt": "2026-11-30T02:02:15.194Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006530/e6adbc6674a2cd6ae9dd59917a1ce3bf8c219e48/ss_e6adbc6674a2cd6ae9dd59917a1ce3bf8c219e48.1920x1080.jpg?t=1793185970::the witcher 3: wild hunt": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an in-game screenshot of Geralt from The Witcher 3 using the Igni sign or a protective shield against a monster, making it directly relevant to the article and v",
+    "checkedAt": "2026-11-30T02:01:38.610Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/Lniqu8a87y9qE9LHy43r3F-1920-80.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -256,12 +268,6 @@
     "score": 8,
     "reason": "The image is an in-game screenshot from Retail Hell depicting a spooky checkout counter scene, making it both topically relevant and visually engaging for the article.",
     "checkedAt": "2026-11-29T05:26:21.721Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1793900434::the witcher 3: wild hunt": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an in-game screenshot from The Witcher 3: Wild Hunt featuring Geralt in a scenic landscape, perfectly matching the article topic. It is sharp, well-composed, vibrant, ",
-    "checkedAt": "2026-11-29T05:26:18.307Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058660/5b0e4283073fca82f3cfbd6b7990416663dcf7bd/ss_5b0e4283073fca82f3cfbd6b7990416663dcf7bd.1920x1080.jpg?t=1795726221::hark the ghoul": {
     "ok": true,
@@ -623,6 +629,36 @@
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
   },
+  "https://kotaku.com/app/uploads/2025/03/245526aac0e918cb958d1cb426944441.jpg::star wars": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows Xbox consoles and controllers, which is hardware, whereas the article is about leaked footage of a cancelled Star Wars game (Project Orca). Therefore it is not topi",
+    "checkedAt": "2026-11-30T02:02:10.540Z"
+  },
+  "https://kotaku.com/app/uploads/2024/11/9965a243e22eef65f2eb5a4c2e41498d.jpg::star wars": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Commander Shepard from Mass Effect, which is completely unrelated to the Star Wars franchise and the cancelled Project Orca article.",
+    "checkedAt": "2026-11-30T02:02:06.128Z"
+  },
+  "https://kotaku.com/app/uploads/2025/08/skate4.jpg::star wars": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts a skateboarding game (likely EA's Skate), which is completely unrelated to the article headline about a cancelled Star Wars game, Project Orca.",
+    "checkedAt": "2026-11-30T02:02:01.276Z"
+  },
+  "https://kotaku.com/app/uploads/2026/11/starwarshansoloshrug-1170x675.jpg::star wars": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows a live-action actor (Harrison Ford as Han Solo from the films) rather than gameplay or art from the cancelled Star Wars video game Project Orca.",
+    "checkedAt": "2026-11-30T02:01:56.988Z"
+  },
+  "https://kotaku.com/app/uploads/2026/11/starwarshansoloshrug.jpg::star wars": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a live-action shot of Han Solo from the Star Wars films, which violates the rule against using live-action movie/TV show photos for a gaming news article about a",
+    "checkedAt": "2026-11-30T02:01:52.378Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/y5xF7f7D3uyVohVFgjxb7U.png::kingdom come: deliverance 2": {
     "ok": false,
     "score": 3,
@@ -712,6 +748,12 @@
     "score": 2,
     "reason": "The image features characters and graphics that do not resemble Grand Theft Auto 6 characters like Lucia or Jason, making it irrelevant to the article topic.",
     "checkedAt": "2026-11-29T05:28:14.949Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1793900434::the witcher 3: wild hunt": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an in-game screenshot from The Witcher 3: Wild Hunt featuring Geralt in a scenic landscape, perfectly matching the article topic. It is sharp, well-composed, vibrant, ",
+    "checkedAt": "2026-11-29T05:26:18.307Z"
   },
   "https://cdn.mos.cms.futurecdn.net/SK9qm2fZ6UsQLxkoi24YSG-1920-80.jpg::hollow knight: silksong": {
     "ok": false,
