@@ -53,6 +53,57 @@
     "publishedAt": "2026-11-28T12:14:57.000Z"
   },
   {
+    "id": "22cdf3e42c984ed0",
+    "title": "Hollow Knight: Silksong DLC Sea of Sorrow Arrives in Two Weeks as Team Cherry Teases More",
+    "summary": "Team Cherry has officially confirmed that the Sea of Sorrow DLC for Hollow Knight: Silksong will launch in just two weeks on December 11. The free expansion sends protagonist Hornet into watery depths, and the developer also used its showcase to highlight other projects from fellow Australian developers.",
+    "content": [
+      "Team Cherry has fresh Hollow Knight: Silksong DLC news, courtesy of a 'Cherry Time' special presentation that confirmed the release date for the previously teased Sea of Sorrow update. Fans will not have to wait much longer to jump back into the Metroidvania, as the new expansion arrives in just two weeks on Friday, December 11.",
+      "Sea of Sorrow serves as the first expansion since the launch of Hollow Knight: Silksong, returning players to Pharloom and protagonist Hornet for a fresh aquatic adventure. True to its accessible pricing philosophy, Team Cherry confirmed that this new DLC will be completely free for everyone who already owns the base game.",
+      "Prior to the big reveal, Team Cherry used the presentation to spotlight projects from three fellow Australian developers. These include Rohan Fraser's hand-drawn robot adventure Blokkan: Secret of the Walking City, Lucas Stobie's pixel-art side-scrolling platformer Radio Rain, and Makoto Koji's duo exploration game The Botanist and The Translator.",
+      "Team Cherry described the upcoming high-sea adventure as an expansion unlike any they have done before, praising the ongoing process of expanding the gothic, buggy world of Silksong. A fresh trailer capped off the presentation, showing off high-octane battles, gorgeous new environments, and what appears to be a fishing mechanic."
+    ],
+    "highlights": [
+      "Hollow Knight: Silksong DLC Sea of Sorrow launches on Friday, December 11.",
+      "The expansion is completely free for all owners of the base game.",
+      "Hornet returns for a new adventure plunging into watery depths in Pharloom.",
+      "Team Cherry also highlighted upcoming indie projects from fellow Australian developers during the stream."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans are overwhelmingly thrilled about the surprise two-week turnaround for the Sea of Sorrow DLC, praising Team Cherry for keeping the expansion completely free. Community discussions are heavily focused on the new aquatic environments, high-octane combat snippets, and the amusing inclusion of a potential fishing mechanic in the new trailer.",
+      "viewpoints": [
+        {
+          "stance": "Praises Free DLC Model",
+          "detail": "Community members are commending Team Cherry for delivering a substantial expansion at no additional cost to base game owners. Many noted that this generosity is rare in the modern gaming landscape."
+        },
+        {
+          "stance": "Excited for New Mechanics",
+          "detail": "Players are dissecting the new trailer frame by frame, expressing extreme excitement over the oceanic theme and the mysterious addition of fishing gameplay. The return of Hornet in a fresh setting has reignited massive engagement across forums."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Hollow Knight: Silksong",
+    "gameScale": "AA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "December 11",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "PCGamesN",
+    "url": "https://www.pcgamesn.com/hollow-knight-silksong/sea-of-sorrow-release-date",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/hollow-knight-silksong-dlc-sea-of-sorrow-release-date-cherry-time-live-stream.jpg",
+    "publishedAt": "2026-11-27T15:16:38.000Z"
+  },
+  {
     "id": "b2142640d338d794",
     "title": "Team Cherry Presents and Studio Stobie Announce Moody Platform Adventure Radio Rain",
     "summary": "Team Cherry has launched a new publishing label, Team Cherry Presents, and announced its very first project: a moody platform adventure titled Radio Rain. Developed by Studio Stobie, the game brings an atmospheric experience to PC players.",
@@ -309,6 +360,56 @@
     "url": "https://www.pcgamer.com/games/rts/dawn-of-war-4s-campaigns-differ-based-on-your-choices-which-character-you-choose-and-what-decisions-you-make-with-them-lead-down-different-experiences-of-an-overlapping-story",
     "image": "https://cdn.mos.cms.futurecdn.net/7S4FeArt6VyoGLPMzxWzD9-1920-80.jpg",
     "publishedAt": "2026-11-26T22:30:59.000Z"
+  },
+  {
+    "id": "1711d5197b9529b9",
+    "title": "Microsoft's GitHub Deletes Post Celebrating Open-Source PS5 to PC Port Effort for GTA 6",
+    "summary": "Microsoft-owned platform GitHub sparked intense online discussion after posting and quickly deleting a tweet celebrating an open-source project attempting to port PlayStation 5 executables to PC using Grand Theft Auto 6. The bizarre social media slip-up immediately drew shock from the gaming community due to Take-Two Interactive's notoriously aggressive legal stance on unauthorized game ports.",
+    "content": [
+      "Microsoft-owned developer platform GitHub recently stirred controversy by publishing a message on X that celebrated the success of AnyPS5, an open-source project aiming to enable PS5 executables to run natively on PC. The post explicitly linked this technical milestone to efforts surrounding Grand Theft Auto 6, asking followers if changing where games run crosses a legal line while declaring it 'GTA VImas'.",
+      "The promotional post was accompanied by a video demonstrating how the project rewrites game executables for Windows and Linux systems. Although the project's primary hurdle has been performance, contributors have actively encouraged community members to assist with the porting process. The post was swiftly deleted following widespread attention, but not before capturing the eyes of stunned observers across the industry.",
+      "The core astonishment stems from the fact that a major corporate entity like GitHub—owned by Microsoft—would publicly spotlight and question the legality of an emulator project targeting Rockstar and Sony hardware. Take-Two Interactive has historically pursued aggressive legal actions against recompiled versions and unofficial ports of its titles. Observers noted the supreme irony that earlier PC porting efforts had even relied on leaked Xbox builds.",
+      "Community reactions ranged from sheer disbelief to accusations that an unmonitored AI tool or careless social media manager was behind the blunder. Commenters joked about corporate oversight, while industry watchers speculated that representatives from Take-Two and Sony likely reached out behind closed doors. Both GitHub and Take-Two have been contacted for comment regarding the deleted promotional material."
+    ],
+    "highlights": [
+      "GitHub posted and deleted a tweet celebrating the AnyPS5 open-source porting project.",
+      "The deleted post explicitly highlighted efforts to get Grand Theft Auto 6 running on PC.",
+      "Take-Two Interactive is notoriously aggressive regarding unauthorized ports and recompilations.",
+      "Observers expressed shock that Microsoft-owned GitHub would spotlight such legal gray areas."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Social media users and forum contributors were baffled by GitHub's blunder, criticizing the corporate social media team for openly taunting powerful publishers like Rockstar and Sony. Many users joked about whether an unvetted AI tool was running the corporate account, while others debated the exact legal implications of open-source console emulation projects.",
+      "viewpoints": [
+        {
+          "stance": "Corporate Carelessness",
+          "detail": "Many users expressed complete shock that a Microsoft-owned platform would openly highlight software designed to strip platform exclusives. Commentators suggested the social media manager experienced a massive lapse in judgment or failed to understand the legal ramifications."
+        },
+        {
+          "stance": "Open Source Advocacy",
+          "detail": "Some community members defended the technical achievement of the AnyPS5 repository passing tens of thousands of stars. They viewed the tool as a fascinating preservation and emulation milestone regardless of corporate publishing pressures."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": true,
+    "controversyAngle": "Unauthorized Port Promotion",
+    "isTrending": false,
+    "importance": 8,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/microsofts-github-posts-message-celebrating-efforts-to-port-playstation-5-version-of-grand-theft-auto-6-to-pc-then-quickly-deletes-it",
+    "image": "https://cdn.mos.cms.futurecdn.net/fcoJMA24BgZGj8SXahRBLF-1920-80.jpg",
+    "publishedAt": "2026-11-26T22:29:06.000Z"
   },
   {
     "id": "0888ae6c43571217",
