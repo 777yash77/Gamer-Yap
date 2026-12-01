@@ -1,4 +1,22 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/tanuki-pon-s-summer.png?w=1200&h=675&fit=crop&fm=webp&q=85::topic:anime-deliv-sims-takin": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image perfectly matches the headline about anime delivery simulators, featuring a charming anime-style animal character delivering mail on a bicycle. It has clean lines, vibran",
+    "checkedAt": "2026-12-01T12:02:13.556Z"
+  },
+  "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Saber-Shipping-Yard-scaled.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a stunning, high-resolution in-game screenshot from Grand Theft Auto 6 depicting a harbor and cityscape that fits the context of an illegal operation guide well, featu",
+    "checkedAt": "2026-12-01T12:02:05.208Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/11/Hark-Ghoul_11-26-26.jpg::hark the ghoul": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art with the exact title 'Hark the Ghoul' clearly displayed, making it highly relevant to the release date announcement. It is visually striking, vi",
+    "checkedAt": "2026-12-01T12:01:51.777Z"
+  },
   "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -484,12 +502,6 @@
     "score": 9,
     "reason": "The image features official-style GTA 6 key art combined with a humorous cat element that directly matches the article headline about cat puns and survey highlights, making it both",
     "checkedAt": "2026-11-29T05:26:25.885Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058660/5b0e4283073fca82f3cfbd6b7990416663dcf7bd/ss_5b0e4283073fca82f3cfbd6b7990416663dcf7bd.1920x1080.jpg?t=1795726221::hark the ghoul": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot matching the dark, retro aesthetic of Hark the Ghoul, showing HUD elements, enemies, and atmosphere, making it a great choice for the article thu",
-    "checkedAt": "2026-11-29T05:26:12.155Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4/ss_b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4.1920x1080.jpg?t=1793261976::phantom blade zero": {
     "ok": true,
@@ -1102,6 +1114,12 @@
     "score": 9,
     "reason": "The image is an in-game screenshot from The Witcher 3: Wild Hunt featuring Geralt in a scenic landscape, perfectly matching the article topic. It is sharp, well-composed, vibrant, ",
     "checkedAt": "2026-11-29T05:26:18.307Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058660/5b0e4283073fca82f3cfbd6b7990416663dcf7bd/ss_5b0e4283073fca82f3cfbd6b7990416663dcf7bd.1920x1080.jpg?t=1795726221::hark the ghoul": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot matching the dark, retro aesthetic of Hark the Ghoul, showing HUD elements, enemies, and atmosphere, making it a great choice for the article thu",
+    "checkedAt": "2026-11-29T05:26:12.155Z"
   },
   "https://cdn.mos.cms.futurecdn.net/SK9qm2fZ6UsQLxkoi24YSG-1920-80.jpg::hollow knight: silksong": {
     "ok": false,
