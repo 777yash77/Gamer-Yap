@@ -207,6 +207,58 @@
     "publishedAt": "2026-11-28T19:12:42.000Z"
   },
   {
+    "id": "2eea79d9d034d551",
+    "title": "Queen's Domain Review: The Finest Metroidvania Ever Made in Full 3D",
+    "summary": "Queen's Domain has been hailed as a generational masterpiece and arguably the finest metroidvania ever created, rivaling legendary titles like Hollow Knight and Metroid Prime. Developed by just two people at Freshly Baked Games and retailing for twenty dollars, the 3D adventure delivers a mysterious, interconnected world that has captivated players with its sense of pure exploration.",
+    "content": [
+      "Queen's Domain is a 3D metroidvania developed by Freshly Baked Games, a two-person team excluding QA and marketing. After spending around 50 hours completing four endings, all 52 achievements, and extensive collectible hunting, critics have praised it as the best game of its style in both 2D and 3D. The game casts players as a prince searching for his father on a distant archipelago after the elder royal set out to slay an ancient evil.",
+      "The game embraces a peak 'show, don't tell' philosophy, featuring light lore books and notes alongside environmental storytelling. Shared enemy types and hidden end-game shortcuts imply deep historical connections between disparate zones, offering an X-factor of partially-explained fictional history reminiscent of Dark Souls or Metroid Prime. The interconnected world of the Isle of Neasied is noted as a mechanical marvel, crafted so tightly that co-developer Eric Berger revealed only a single instance of two zones clipping into each other if loaded simultaneously.",
+      "While the title has won over many players, its lack of guidance, retro first-person melee combat, and challenging opening 30 to 60 minutes have tested some players' patience before movement-centric powerups kick in. Despite these hurdles, nearly 10 percent of players on Steam have pursued its more demanding obscure endings—a remarkably high completion rate for such a challenging indie project. For players struggling with the initial pacing, the game even features an unexpected cheat code for a semi-automatic Soviet battle rifle to help push through.",
+      "The world design avoids traditional teleportation systems in favor of meticulously constructed level layouts that fit together like puzzle pieces. It includes hidden one-way shortcuts leading to terrifying endgame areas reminiscent of Elden Ring's infamous Caelid teleporter chest, hazing careless players while rewarding careful navigation. Retailing for twenty dollars, it stands as a rare triumph that manages the magic of a sprawling metroidvania in full 3D."
+    ],
+    "highlights": [
+      "Developed by a two-person team at Freshly Baked Games and priced at twenty dollars.",
+      "Features a seamlessly interconnected 3D world with virtually no zone clipping or fast travel systems.",
+      "Achieved high completion rates on Steam with nearly 10 percent of players unlocking its demanding third ending.",
+      "Delivers deep environmental storytelling and environmental design comparable to Dark Souls and Metroid Prime."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players on social media are overwhelmingly praising Queen's Domain for its incredible world design, sense of genuine discovery, and incredible value at a twenty-dollar price point. While some users debate the punishing difficulty and slow opening hours, the community is largely sharing tips, celebrating rare achievement completions, and expressing amazement that such a massive 3D metroidvania was built by just two developers.",
+      "viewpoints": [
+        {
+          "stance": "Masterpiece of Exploration",
+          "detail": "Fans argue that the game delivers an unmatched sense of pure adventure and organic discovery without relying on modern hand-holding or fast travel. Many point to the brilliant level design and hidden shortcuts as some of the most rewarding moments in modern gaming."
+        },
+        {
+          "stance": "Brutal Early Difficulty",
+          "detail": "Some community members note that the initial hour can feel frustrating and opaque due to the lack of early movement abilities and retro melee combat. However, seasoned players encourage newcomers to persevere, noting that the experience drastically opens up once key mechanics are unlocked."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Queen's Domain",
+    "gameScale": "Indie",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/rpg/queens-domain-review",
+    "image": "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg",
+    "publishedAt": "2026-11-28T15:00:00.000Z"
+  },
+  {
     "id": "85d20f09ffa22751",
     "title": "Survival Crafting Hit Tinkerlands Launches Free Weekend and Massive Seas of Fortune Playtest",
     "summary": "Survival crafting game Tinkerlands has launched a free weekend allowing players to try out the entire game alongside its massive Seas of Fortune update playtest. Developer Endless Coffee is offering full access to the sandbox RPG until November 30, accompanied by a 35% discount extending through December 10.",
@@ -258,6 +310,58 @@
     "url": "https://www.pcgamesn.com/tinkerlands/free-weekend-seas-of-fortune-playtest",
     "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/tinkerlands-update-seas-of-fortune-free-weekend-playtest.jpg",
     "publishedAt": "2026-11-28T12:14:57.000Z"
+  },
+  {
+    "id": "d062af43d2cd05cd",
+    "title": "New Phantom Blade Zero Update Drops Combat Assists, Performance Tweaks, and Fixes",
+    "summary": "Developer S-Game has released a new update for Phantom Blade Zero, bringing combat assist settings, performance improvements, and bug fixes to the wuxia action game. The patch addresses memory usage, weapon scaling, progression blockers, and introduces quality-of-life options for targeting and movement.",
+    "content": [
+      "Developer S-Game has released a substantial update for Phantom Blade Zero, introducing dozens of improvements to enhance the game's movement, targeting, and accessibility. The patch notes detail enhanced movement and targeting mechanisms, new camera assist settings, and updated weapon and skill descriptions designed to make the wuxia epic smoother and more approachable.",
+      "The update includes significant technical optimizations, reducing both video and system memory usage, particularly during cutscenes and snowy areas. Players should experience improved performance across demanding boss fights and reduced stuttering from visual effects, alongside a specific fix for artifacting in clouds on AMD Radeon RX 9000 GPUs.",
+      "On the balance front, the patch rectifies unintended skill behaviors, such as correcting an exploit where the War Wagon's Earthshaking Slam could repeatedly stack damage to one-shot enemies. Adjustments were also made to the Bastion shield's Sha-Chi restoration, Dance Fan damage bonuses, Nuo Mask cost reductions, and stagger damage on Fatal Execution, accompanied by clearer tooltips.",
+      "Progression-blocking bugs and rare technical glitches have also been targeted, including fixes for bosses that would occasionally stop fighting, invisible enemies, and missing quest rewards. Items previously locked out from reaching 100% completion will now automatically restore upon loading, ensuring players can properly collect finite resources.",
+      "Update 1.0304629 is live now on Steam, though S-Game warns that third-party mods may be incompatible and should be uninstalled prior to downloading. The developer also provided troubleshooting steps for clearing and recompiling the shader cache to resolve any potential post-update crashes or stuttering."
+    ],
+    "highlights": [
+      "New combat assist settings and camera options improve accessibility and targeting.",
+      "Memory optimizations reduce stuttering and enhance performance in cutscenes and snowy regions.",
+      "Balance changes fix skill exploits like the War Wagon damage stacking issue.",
+      "Quest blockers and item collection bugs have been resolved, restoring missing progression items."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players are reacting very positively to the latest patch, praising S-Game for quickly addressing performance issues and refining combat fluidity. The addition of new combat assists and accessibility toggles has sparked lively discussions among fans tackling challenging boss encounters. Meanwhile, modders are sharing workarounds and discussing compatibility adjustments following the developer's warning about third-party mods.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Quality-of-Life",
+          "detail": "Fans appreciate the new camera and targeting assists, noting they make demanding boss fights feel much fairer without sacrificing the game's core challenge. The memory optimizations and stutter reductions have also received widespread acclaim from PC players."
+        },
+        {
+          "stance": "Modding Concerns",
+          "detail": "Some community members expressed mild frustration regarding the warning that third-party mods may be incompatible with the new patch. However, players are actively collaborating on platforms like Steam to help each other clean out old files and recompile shader caches successfully."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Phantom Blade Zero",
+    "gameScale": "AA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "PCGamesN",
+    "url": "https://www.pcgamesn.com/phantom-blade-zero/update-improved-performance-camera-assist",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/phantom-blade-zero-update-wuxia-action-game-improvements-patch-notes.jpg",
+    "publishedAt": "2026-11-28T11:22:09.000Z"
   },
   {
     "id": "ced032024bd1fb80",

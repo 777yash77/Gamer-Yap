@@ -50,6 +50,108 @@
     "publishedAt": "2026-12-01T02:00:00.000Z"
   },
   {
+    "id": "63e01ffa466f88e0",
+    "title": "LA Noire 2 Theories Heat Up After Fans Dig Into GTA 6 Credits",
+    "summary": "Fans are speculating that a sequel to LA Noire might be in development after analyzing the credits of Grand Theft Auto 6. Video Games Deluxe, founded by original LA Noire creative director Brendan McNamara and acquired by Rockstar, was only listed under special thanks without specific job titles.",
+    "content": [
+      "Theories about a potential sequel to LA Noire are continuing to heat up after fans identified an interesting distinction within GTA 6's credits. Earlier this year, fans began to wonder what Rockstar's next game could be, and perhaps the most surprising conclusion some of them came to was that it might be a successor to LA Noire. This was partially thanks to a rumor from 2023 which retroactively gained some credibility thanks to accurate GTA 6 information.",
+      "The 2011 detective game was primarily developed by an Australian studio known as Team Bondi, with the assistance of Rockstar Games, who also published the game. Sadly, Team Bondi collapsed shortly after LA Noire's release. Although there were attempts to make a really exciting spiritual successor set in Shanghai, it died early in its development.",
+      "Some of the team, including creative director Brendan McNamara, went on to found a studio known as Video Games Deluxe, which was eventually acquired by Rockstar Games in early 2025. Many assumed this was a team that was being ushered in as a support studio to help with the heavy load of GTA 6. While that may be true, Reddit users noticed that the team is exclusively credited under the special thanks section of the game's credits and none of their job titles are mentioned.",
+      "Some believe this is because they could be working on a different game, potentially an LA Noire sequel or successor. Rockstar has also said that it plans to make games faster after creating so many tools, systems, and pipelines for GTA 6. Perhaps Rockstar Australia has spent the last year and a half preparing Rockstar's next game so the team could smoothly transition to it after GTA 6."
+    ],
+    "highlights": [
+      "Fans spotted unique studio placement in GTA 6 credits fueling sequel rumors.",
+      "Video Games Deluxe was acquired by Rockstar Games in early 2025.",
+      "Studio head Brendan McNamara is known as a storyteller with an itch to write.",
+      "Rockstar previously stated plans to make future games faster using new tools."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Fans on social media are actively debating what the curious special thanks credit for Video Games Deluxe truly means for Rockstar's future pipeline. While hopeful players are excited at the prospect of an LA Noire sequel or spiritual successor, others remain skeptical about reading too much into standard game credits.",
+      "viewpoints": [
+        {
+          "stance": "Sequel Believer",
+          "detail": "Fans argue that a prominent storyteller like Brendan McNamara wouldn't just be brought on to serve as a standard support studio head for polish work. The unique credit placement strongly suggests they were busy working on an entirely separate project like an LA Noire successor."
+        },
+        {
+          "stance": "Skeptical Observer",
+          "detail": "Other community members warn against over-analyzing credit blocks, noting that support studios often receive unique groupings or special mentions. They believe it is too early to definitively tie these credits to a brand new announcement."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": true,
+    "releaseWindow": "Rumor / TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "IGN",
+    "url": "https://www.ign.com/articles/la-noire-2-theories-heat-up-after-fans-dig-into-gta-6-credits",
+    "image": "https://assets-prd.ignimgs.com/2026/07/07/la-noire-cover-art-1783462785433.jpg?width=1280&format=jpg&auto=webp&quality=80",
+    "publishedAt": "2026-12-01T00:14:36.000Z"
+  },
+  {
+    "id": "23fc308912e9bb9e",
+    "title": "How to Find and Steal the Buckingham Jubilee in GTA 6",
+    "summary": "This walkthrough details where to find the elusive Buckingham Jubilee SUV for Randy's vehicle request list in GTA 6. Players can secure a guaranteed spawn on Starfish Island, though escaping the neighborhood security and advanced tracker will trigger a police chase.",
+    "content": [
+      "Randy's rare GTA 6 car wishlist includes the Buckingham Jubilee, a luxury Rolls-Royce lookalike reserved for the wealthiest income brackets in Vice City. While the SUV occasionally spawns organically across areas like Ocean Beach, Capris, Waning Sands, and the Decor District, players looking for a guaranteed find can head straight to Starfish Island.",
+      "The target vehicle sits in an open driveway at a mansion located on the northwest side of Starfish Island. Players can slip past the neighborhood security easily as long as they avoid lingering, allowing them to grab the SUV while the homeowners remain in the backyard.",
+      "Securing the vehicle comes with a catch due to the Jubilee's advanced tracker. While driving out of the property is straightforward, passing the private neighborhood gate security on the way out sets off an alarm and immediately triggers a police chase.",
+      "Visiting this single Starfish Island location yields multiple rewards for completionists. A Gilded Dubsta from Randy's list is always parked in the garage, and a Pegassi Infernus frequently spawns on the right side of the house after stealing the initial vehicles.",
+      "Randy pays $17,215 for a pristine Buckingham Jubilee, plus an additional $5,000 condition bonus. However, vehicular damage—such as running into poles or an 18-wheeler—will reduce the final payout accordingly."
+    ],
+    "highlights": [
+      "Guaranteed Buckingham Jubilee spawn located on the northwest side of Starfish Island.",
+      "The vehicle features an advanced tracker that triggers a police chase when passing gate security.",
+      "A Gilded Dubsta is also always parked in the garage of the same mansion.",
+      "Randy pays up to $17,215 base price plus a $5,000 pristine condition bonus for the SUV."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players online are diving deep into early gameplay mechanics, vehicle checklists, and technical rumors surrounding the highly anticipated title. Discussions range from tracking down rare side-content objectives like Randy's vehicle requests to debating early Linux emulation and performance claims.",
+      "viewpoints": [
+        {
+          "stance": "Guide Enthusiast",
+          "detail": "Players love mapping out efficient routes to knock out multiple rare vehicle collection requests in a single run. Finding guaranteed luxury spawns makes completing secondary lists much more manageable."
+        },
+        {
+          "stance": "Technical Skeptic",
+          "detail": "Community members frequently express doubt regarding hyperbole around early performance claims and supposed glitchless Linux emulation. Many prefer to wait for hands-on verification once the game officially launches."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location",
+    "image": "https://cdn.mos.cms.futurecdn.net/GaQgjPPGzuzrnCHdL4xVym-1920-80.jpg",
+    "publishedAt": "2026-12-01T00:43:30.000Z"
+  },
+  {
     "id": "e0914d1b301b46b9",
     "title": "Rockstar Plans to Speed Up Future Game Development Using GTA 6's Foundation",
     "summary": "According to Bloomberg journalist Jason Schreier, Rockstar Games intends to leverage the tools and systems built for Grand Theft Auto 6 to accelerate future development cycles. The studio hopes to replicate the rapid output seen during the PlayStation 2 era by iterating directly on existing architecture rather than starting from scratch.",
@@ -407,58 +509,6 @@
     "publishedAt": "2026-11-30T19:00:45.000Z"
   },
   {
-    "id": "382de06037342078",
-    "title": "Rockstar Patches Out GTA 6 Xbox 60fps Glitch, Ending Hopes for Current-Gen High Framerates",
-    "summary": "Rockstar Games has released update 01.003.000, eliminating a popular glitch that allowed Xbox Series X and S players to unlock GTA 6's framerate. The fix confirms that current-generation consoles cannot stably handle the blockbuster's complex simulations at 60fps.",
-    "content": [
-      "Shortly after launch, Grand Theft Auto 6 players discovered a clever workaround that unlocked the game's frame rate on Xbox Series X and S consoles. However, developer Rockstar Games has officially patched out the exploit with the arrival of GTA 6 update 01.003.000.",
-      "Rockstar addressed the fix directly in the official patch notes, noting they had fixed an issue that resulted in an incorrect framerate on Xbox Series X and S consoles after resuming the game. The workaround required booting the title with the Xbox set to 60Hz, returning to the home page, switching to 120Hz mode, launching another game, and using Quick Resume to force GTA 6 to boot with an unlocked framerate.",
-      "Despite the clever workaround, the game struggled heavily to maintain smooth performance when the glitch was active. GTA 6 could only hit 60fps when players were swimming in the water and looking straight up at the sky, while typical gameplay peaked around 40fps alongside performance dips in busy areas.",
-      "GTA 6's performance has remained a massive talking point since launch, particularly because the game targets 30fps on all consoles, including the PS5 Pro. Rockstar previously explained that the PS5 Pro's CPU is simply not powerful enough to run the title's complex simulations at 60fps, meaning players must look toward future PC ports or next-gen hardware for higher framerates.",
-      "Meanwhile, Take-Two is actively fighting a wave of unofficial AI-accelerated PC ports popping up online. Former Rockstar technical director Obbe Vermeij noted that AI recompilation tools might cause Rockstar to release an official PC port earlier than its historical timelines, though nothing has been officially confirmed."
-    ],
-    "highlights": [
-      "Rockstar update 01.003.000 fixes the Xbox Series X/S framerate glitch.",
-      "The exploit required a specific sequence involving Quick Resume and a 120Hz display mode.",
-      "With the glitch patched, current-generation consoles remain locked to a 30fps target.",
-      "Take-Two is fighting unofficial AI-accelerated GTA 6 PC ports emerging online."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Gamers on social media are heavily discussing the patched Xbox glitch, with many debating the technical limitations of current-generation consoles. While some players are disappointed that the 60fps workaround is gone, others argue the glitch was never a stable solution to begin with.",
-      "viewpoints": [
-        {
-          "stance": "Disappointed by Performance Caps",
-          "detail": "Some fans feel let down that current-generation consoles like the PS5 Pro and Xbox Series X cannot deliver a 60fps experience for a major release. They hoped the glitch would serve as a viable temporary fix until official ports arrived."
-        },
-        {
-          "stance": "Realistic About Hardware Limits",
-          "detail": "Other community members point out that the glitch never ran stably anyway, maxing out at 40fps during regular gameplay. They argue that Rockstar had no choice but to patch an unstable workaround that risked crashing systems."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 8,
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch",
-    "image": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-18-1796059994242.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "publishedAt": "2026-11-30T17:41:04.000Z"
-  },
-  {
     "id": "432b35f2253b1c73",
     "title": "GTA 6 Soundtrack Shatters Billboard History as Sales Surpass 50 Million",
     "summary": "Grand Theft Auto 6 continues to shatter records by selling over 50 million copies and making music history. Its companion album has debuted at number one on the Billboard 200, marking the first time a video game soundtrack has ever topped the chart.",
@@ -509,6 +559,58 @@
     "url": "https://www.polygon.com/gta-6-album-billboard-200-chart",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/real-dimez-gta-6.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-11-30T16:25:01.000Z"
+  },
+  {
+    "id": "382de06037342078",
+    "title": "Rockstar Patches Out GTA 6 Xbox 60fps Glitch, Ending Hopes for Current-Gen High Framerates",
+    "summary": "Rockstar Games has released update 01.003.000, eliminating a popular glitch that allowed Xbox Series X and S players to unlock GTA 6's framerate. The fix confirms that current-generation consoles cannot stably handle the blockbuster's complex simulations at 60fps.",
+    "content": [
+      "Shortly after launch, Grand Theft Auto 6 players discovered a clever workaround that unlocked the game's frame rate on Xbox Series X and S consoles. However, developer Rockstar Games has officially patched out the exploit with the arrival of GTA 6 update 01.003.000.",
+      "Rockstar addressed the fix directly in the official patch notes, noting they had fixed an issue that resulted in an incorrect framerate on Xbox Series X and S consoles after resuming the game. The workaround required booting the title with the Xbox set to 60Hz, returning to the home page, switching to 120Hz mode, launching another game, and using Quick Resume to force GTA 6 to boot with an unlocked framerate.",
+      "Despite the clever workaround, the game struggled heavily to maintain smooth performance when the glitch was active. GTA 6 could only hit 60fps when players were swimming in the water and looking straight up at the sky, while typical gameplay peaked around 40fps alongside performance dips in busy areas.",
+      "GTA 6's performance has remained a massive talking point since launch, particularly because the game targets 30fps on all consoles, including the PS5 Pro. Rockstar previously explained that the PS5 Pro's CPU is simply not powerful enough to run the title's complex simulations at 60fps, meaning players must look toward future PC ports or next-gen hardware for higher framerates.",
+      "Meanwhile, Take-Two is actively fighting a wave of unofficial AI-accelerated PC ports popping up online. Former Rockstar technical director Obbe Vermeij noted that AI recompilation tools might cause Rockstar to release an official PC port earlier than its historical timelines, though nothing has been officially confirmed."
+    ],
+    "highlights": [
+      "Rockstar update 01.003.000 fixes the Xbox Series X/S framerate glitch.",
+      "The exploit required a specific sequence involving Quick Resume and a 120Hz display mode.",
+      "With the glitch patched, current-generation consoles remain locked to a 30fps target.",
+      "Take-Two is fighting unofficial AI-accelerated GTA 6 PC ports emerging online."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Gamers on social media are heavily discussing the patched Xbox glitch, with many debating the technical limitations of current-generation consoles. While some players are disappointed that the 60fps workaround is gone, others argue the glitch was never a stable solution to begin with.",
+      "viewpoints": [
+        {
+          "stance": "Disappointed by Performance Caps",
+          "detail": "Some fans feel let down that current-generation consoles like the PS5 Pro and Xbox Series X cannot deliver a 60fps experience for a major release. They hoped the glitch would serve as a viable temporary fix until official ports arrived."
+        },
+        {
+          "stance": "Realistic About Hardware Limits",
+          "detail": "Other community members point out that the glitch never ran stably anyway, maxing out at 40fps during regular gameplay. They argue that Rockstar had no choice but to patch an unstable workaround that risked crashing systems."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 8,
+    "source": "IGN",
+    "url": "https://www.ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch",
+    "image": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-18-1796059994242.jpg?width=1280&format=jpg&auto=webp&quality=80",
+    "publishedAt": "2026-11-30T17:41:04.000Z"
   },
   {
     "id": "7317bf006b8af769",
@@ -1436,58 +1538,6 @@
     "publishedAt": "2026-11-29T18:00:00.000Z"
   },
   {
-    "id": "11f6576a8f625f3e",
-    "title": "Ubisoft Buries $500,000 Real-Life Treasure in Caribbean for Assassin's Creed Hunt",
-    "summary": "Ubisoft has launched a real-life international treasure hunt in the Caribbean featuring a chest filled with pure gold and a crystal skull worth $500,000 total. Fans who purchase access can solve a series of puzzles to locate the prize in a campaign inspired by Assassin's Creed Black Flag Resynced.",
-    "content": [
-      "Ubisoft has buried a real treasure chest worth $500,000 somewhere in the Caribbean, challenging Assassin's Creed fans to track it down. Titled Gold & Crystal - The Lost Treasure of Edward Kenway, the international treasure hunt is run in partnership with Unsolved Hunts and launched on 24th November.",
-      "Inside the hidden chest lies $350,000 in pure gold coins minted near Bordeaux by VeraValor alongside a precious-metals specialist, as well as a crystal skull valued at $150,000. The skull was hand-carved from a single block of crystal by French master lapidary Hervé Obligi and is set with a Mexican fire opal.",
-      "The hunt is open to adults in eligible countries with entry starting at £34.99, which grants full access to the puzzle challenges and an equal chance of winning. While collector's editions cost up to £199.99 and include themed items and games, Ubisoft has stressed that paying more yields no gameplay advantages.",
-      "Participants must successfully solve the puzzles to deduce the exact geographical location and submit it to the organizers. Official solutions have already been legally deposited with judicial officers Grassin & Associés.",
-      "The event arrives alongside the massive success of Assassin's Creed Black Flag Resynced, which sold over 3.5 million copies in its first two weeks and exceeded publisher expectations. While critical reviews noted the game modernizes the classic successfully, it also faced minor critiques for adding unnecessary modern franchise elements."
-    ],
-    "highlights": [
-      "Ubisoft hid a real-life $500,000 treasure chest in the Caribbean.",
-      "The prize includes $350,000 in pure gold and a $150,000 crystal skull.",
-      "Puzzle entries start at £34.99 with no pay-to-win advantages.",
-      "Assassin's Creed Black Flag Resynced sold over 3.5 million copies in two weeks."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing immense excitement over the real-life pirate treasure hunt, comparing it to classic legendary adventures. While most are thrilled by the scale of the $500,000 prize, others are playfully debating the difficulty of the puzzles and the entry fee requirements.",
-      "viewpoints": [
-        {
-          "stance": "Thrilled Adventurers",
-          "detail": "Many community members love the creative marketing campaign, stating that a real-life pirate treasure hunt fits the Assassin's Creed theme perfectly."
-        },
-        {
-          "stance": "Skeptical Players",
-          "detail": "Some users have raised questions about the entry fee structure and the sheer difficulty of finding a chest hidden somewhere in the entire Caribbean region."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Assassin's Creed Black Flag Resynced",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
-    "image": "https://assetsio.gnwcdn.com/black-flag-resynced-screen-crop-sowrd-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-11-29T15:51:50.000Z"
-  },
-  {
     "id": "6035da8ae241399e",
     "title": "GTA 6 took years to make largely because of how Jason and Lucia hold objects",
     "summary": "Rockstar Games animation director Mike Jones recently shed light on why Grand Theft Auto 6 took so long to develop, pointing to the immense complexity of animating Jason and Lucia's interactions with everyday items. Jones revealed that the studio built multiple versions for every single item interaction depending on which hands are free, adding months of painstaking work to the production cycle.",
@@ -1538,6 +1588,58 @@
     "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain",
     "image": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
     "publishedAt": "2026-11-29T10:49:23.000Z"
+  },
+  {
+    "id": "11f6576a8f625f3e",
+    "title": "Ubisoft Buries $500,000 Real-Life Treasure in Caribbean for Assassin's Creed Hunt",
+    "summary": "Ubisoft has launched a real-life international treasure hunt in the Caribbean featuring a chest filled with pure gold and a crystal skull worth $500,000 total. Fans who purchase access can solve a series of puzzles to locate the prize in a campaign inspired by Assassin's Creed Black Flag Resynced.",
+    "content": [
+      "Ubisoft has buried a real treasure chest worth $500,000 somewhere in the Caribbean, challenging Assassin's Creed fans to track it down. Titled Gold & Crystal - The Lost Treasure of Edward Kenway, the international treasure hunt is run in partnership with Unsolved Hunts and launched on 24th November.",
+      "Inside the hidden chest lies $350,000 in pure gold coins minted near Bordeaux by VeraValor alongside a precious-metals specialist, as well as a crystal skull valued at $150,000. The skull was hand-carved from a single block of crystal by French master lapidary Hervé Obligi and is set with a Mexican fire opal.",
+      "The hunt is open to adults in eligible countries with entry starting at £34.99, which grants full access to the puzzle challenges and an equal chance of winning. While collector's editions cost up to £199.99 and include themed items and games, Ubisoft has stressed that paying more yields no gameplay advantages.",
+      "Participants must successfully solve the puzzles to deduce the exact geographical location and submit it to the organizers. Official solutions have already been legally deposited with judicial officers Grassin & Associés.",
+      "The event arrives alongside the massive success of Assassin's Creed Black Flag Resynced, which sold over 3.5 million copies in its first two weeks and exceeded publisher expectations. While critical reviews noted the game modernizes the classic successfully, it also faced minor critiques for adding unnecessary modern franchise elements."
+    ],
+    "highlights": [
+      "Ubisoft hid a real-life $500,000 treasure chest in the Caribbean.",
+      "The prize includes $350,000 in pure gold and a $150,000 crystal skull.",
+      "Puzzle entries start at £34.99 with no pay-to-win advantages.",
+      "Assassin's Creed Black Flag Resynced sold over 3.5 million copies in two weeks."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing immense excitement over the real-life pirate treasure hunt, comparing it to classic legendary adventures. While most are thrilled by the scale of the $500,000 prize, others are playfully debating the difficulty of the puzzles and the entry fee requirements.",
+      "viewpoints": [
+        {
+          "stance": "Thrilled Adventurers",
+          "detail": "Many community members love the creative marketing campaign, stating that a real-life pirate treasure hunt fits the Assassin's Creed theme perfectly."
+        },
+        {
+          "stance": "Skeptical Players",
+          "detail": "Some users have raised questions about the entry fee structure and the sheer difficulty of finding a chest hidden somewhere in the entire Caribbean region."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Assassin's Creed Black Flag Resynced",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
+    "image": "https://assetsio.gnwcdn.com/black-flag-resynced-screen-crop-sowrd-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-11-29T15:51:50.000Z"
   },
   {
     "id": "1da13d4549797fd1",
@@ -2971,109 +3073,5 @@
     "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
     "image": "https://assetsio.gnwcdn.com/of-the-world.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-11-28T21:26:40.000Z"
-  },
-  {
-    "id": "d062af43d2cd05cd",
-    "title": "New Phantom Blade Zero Update Drops Combat Assists, Performance Tweaks, and Fixes",
-    "summary": "Developer S-Game has released a new update for Phantom Blade Zero, bringing combat assist settings, performance improvements, and bug fixes to the wuxia action game. The patch addresses memory usage, weapon scaling, progression blockers, and introduces quality-of-life options for targeting and movement.",
-    "content": [
-      "Developer S-Game has released a substantial update for Phantom Blade Zero, introducing dozens of improvements to enhance the game's movement, targeting, and accessibility. The patch notes detail enhanced movement and targeting mechanisms, new camera assist settings, and updated weapon and skill descriptions designed to make the wuxia epic smoother and more approachable.",
-      "The update includes significant technical optimizations, reducing both video and system memory usage, particularly during cutscenes and snowy areas. Players should experience improved performance across demanding boss fights and reduced stuttering from visual effects, alongside a specific fix for artifacting in clouds on AMD Radeon RX 9000 GPUs.",
-      "On the balance front, the patch rectifies unintended skill behaviors, such as correcting an exploit where the War Wagon's Earthshaking Slam could repeatedly stack damage to one-shot enemies. Adjustments were also made to the Bastion shield's Sha-Chi restoration, Dance Fan damage bonuses, Nuo Mask cost reductions, and stagger damage on Fatal Execution, accompanied by clearer tooltips.",
-      "Progression-blocking bugs and rare technical glitches have also been targeted, including fixes for bosses that would occasionally stop fighting, invisible enemies, and missing quest rewards. Items previously locked out from reaching 100% completion will now automatically restore upon loading, ensuring players can properly collect finite resources.",
-      "Update 1.0304629 is live now on Steam, though S-Game warns that third-party mods may be incompatible and should be uninstalled prior to downloading. The developer also provided troubleshooting steps for clearing and recompiling the shader cache to resolve any potential post-update crashes or stuttering."
-    ],
-    "highlights": [
-      "New combat assist settings and camera options improve accessibility and targeting.",
-      "Memory optimizations reduce stuttering and enhance performance in cutscenes and snowy regions.",
-      "Balance changes fix skill exploits like the War Wagon damage stacking issue.",
-      "Quest blockers and item collection bugs have been resolved, restoring missing progression items."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players are reacting very positively to the latest patch, praising S-Game for quickly addressing performance issues and refining combat fluidity. The addition of new combat assists and accessibility toggles has sparked lively discussions among fans tackling challenging boss encounters. Meanwhile, modders are sharing workarounds and discussing compatibility adjustments following the developer's warning about third-party mods.",
-      "viewpoints": [
-        {
-          "stance": "Praise for Quality-of-Life",
-          "detail": "Fans appreciate the new camera and targeting assists, noting they make demanding boss fights feel much fairer without sacrificing the game's core challenge. The memory optimizations and stutter reductions have also received widespread acclaim from PC players."
-        },
-        {
-          "stance": "Modding Concerns",
-          "detail": "Some community members expressed mild frustration regarding the warning that third-party mods may be incompatible with the new patch. However, players are actively collaborating on platforms like Steam to help each other clean out old files and recompile shader caches successfully."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Phantom Blade Zero",
-    "gameScale": "AA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "PCGamesN",
-    "url": "https://www.pcgamesn.com/phantom-blade-zero/update-improved-performance-camera-assist",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/phantom-blade-zero-update-wuxia-action-game-improvements-patch-notes.jpg",
-    "publishedAt": "2026-11-28T11:22:09.000Z"
-  },
-  {
-    "id": "2eea79d9d034d551",
-    "title": "Queen's Domain Review: The Finest Metroidvania Ever Made in Full 3D",
-    "summary": "Queen's Domain has been hailed as a generational masterpiece and arguably the finest metroidvania ever created, rivaling legendary titles like Hollow Knight and Metroid Prime. Developed by just two people at Freshly Baked Games and retailing for twenty dollars, the 3D adventure delivers a mysterious, interconnected world that has captivated players with its sense of pure exploration.",
-    "content": [
-      "Queen's Domain is a 3D metroidvania developed by Freshly Baked Games, a two-person team excluding QA and marketing. After spending around 50 hours completing four endings, all 52 achievements, and extensive collectible hunting, critics have praised it as the best game of its style in both 2D and 3D. The game casts players as a prince searching for his father on a distant archipelago after the elder royal set out to slay an ancient evil.",
-      "The game embraces a peak 'show, don't tell' philosophy, featuring light lore books and notes alongside environmental storytelling. Shared enemy types and hidden end-game shortcuts imply deep historical connections between disparate zones, offering an X-factor of partially-explained fictional history reminiscent of Dark Souls or Metroid Prime. The interconnected world of the Isle of Neasied is noted as a mechanical marvel, crafted so tightly that co-developer Eric Berger revealed only a single instance of two zones clipping into each other if loaded simultaneously.",
-      "While the title has won over many players, its lack of guidance, retro first-person melee combat, and challenging opening 30 to 60 minutes have tested some players' patience before movement-centric powerups kick in. Despite these hurdles, nearly 10 percent of players on Steam have pursued its more demanding obscure endings—a remarkably high completion rate for such a challenging indie project. For players struggling with the initial pacing, the game even features an unexpected cheat code for a semi-automatic Soviet battle rifle to help push through.",
-      "The world design avoids traditional teleportation systems in favor of meticulously constructed level layouts that fit together like puzzle pieces. It includes hidden one-way shortcuts leading to terrifying endgame areas reminiscent of Elden Ring's infamous Caelid teleporter chest, hazing careless players while rewarding careful navigation. Retailing for twenty dollars, it stands as a rare triumph that manages the magic of a sprawling metroidvania in full 3D."
-    ],
-    "highlights": [
-      "Developed by a two-person team at Freshly Baked Games and priced at twenty dollars.",
-      "Features a seamlessly interconnected 3D world with virtually no zone clipping or fast travel systems.",
-      "Achieved high completion rates on Steam with nearly 10 percent of players unlocking its demanding third ending.",
-      "Delivers deep environmental storytelling and environmental design comparable to Dark Souls and Metroid Prime."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players on social media are overwhelmingly praising Queen's Domain for its incredible world design, sense of genuine discovery, and incredible value at a twenty-dollar price point. While some users debate the punishing difficulty and slow opening hours, the community is largely sharing tips, celebrating rare achievement completions, and expressing amazement that such a massive 3D metroidvania was built by just two developers.",
-      "viewpoints": [
-        {
-          "stance": "Masterpiece of Exploration",
-          "detail": "Fans argue that the game delivers an unmatched sense of pure adventure and organic discovery without relying on modern hand-holding or fast travel. Many point to the brilliant level design and hidden shortcuts as some of the most rewarding moments in modern gaming."
-        },
-        {
-          "stance": "Brutal Early Difficulty",
-          "detail": "Some community members note that the initial hour can feel frustrating and opaque due to the lack of early movement abilities and retro melee combat. However, seasoned players encourage newcomers to persevere, noting that the experience drastically opens up once key mechanics are unlocked."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Queen's Domain",
-    "gameScale": "Indie",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/rpg/queens-domain-review",
-    "image": "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg",
-    "publishedAt": "2026-11-28T15:00:00.000Z"
   }
 ]
