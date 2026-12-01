@@ -1,4 +1,22 @@
 {
+  "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Lucia from Grand Theft Auto 6 sitting in a car, perfectly aligning with the article's focus on a GTA 6 walkthrough. Visually, it is sharp, well-composed, feature",
+    "checkedAt": "2026-12-01T10:02:08.703Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/baybnPu24xjdbVRFtW4UPU-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image shows a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character aiming a scoped rifle outdoors, which is a perfect fit for a hunting guide article.",
+    "checkedAt": "2026-12-01T10:01:45.186Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/11/Retail-Hell_11-26-26.jpg::retail hell": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is the official key art/title screen for 'Retail Hell', directly matching the headline and game title. It features striking, high-quality horror-themed illustration work ",
+    "checkedAt": "2026-12-01T10:01:32.171Z"
+  },
   "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -466,12 +484,6 @@
     "score": 9,
     "reason": "The image features official-style GTA 6 key art combined with a humorous cat element that directly matches the article headline about cat puns and survey highlights, making it both",
     "checkedAt": "2026-11-29T05:26:25.885Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4174310/be934c5369a3cdb422b2762e69a6d6fa4ac1141c/ss_be934c5369a3cdb422b2762e69a6d6fa4ac1141c.1920x1080.jpg?t=1795675145::retail hell": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from Retail Hell depicting a spooky checkout counter scene, making it both topically relevant and visually engaging for the article.",
-    "checkedAt": "2026-11-29T05:26:21.721Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058660/5b0e4283073fca82f3cfbd6b7990416663dcf7bd/ss_5b0e4283073fca82f3cfbd6b7990416663dcf7bd.1920x1080.jpg?t=1795726221::hark the ghoul": {
     "ok": true,
@@ -1078,6 +1090,12 @@
     "score": 2,
     "reason": "The image features characters and graphics that do not resemble Grand Theft Auto 6 characters like Lucia or Jason, making it irrelevant to the article topic.",
     "checkedAt": "2026-11-29T05:28:14.949Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4174310/be934c5369a3cdb422b2762e69a6d6fa4ac1141c/ss_be934c5369a3cdb422b2762e69a6d6fa4ac1141c.1920x1080.jpg?t=1795675145::retail hell": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from Retail Hell depicting a spooky checkout counter scene, making it both topically relevant and visually engaging for the article.",
+    "checkedAt": "2026-11-29T05:26:21.721Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1793900434::the witcher 3: wild hunt": {
     "ok": true,
