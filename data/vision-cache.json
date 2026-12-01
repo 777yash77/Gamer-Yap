@@ -1,4 +1,16 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-saw-trap-5.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The screenshot shows a character in a tense, cinematic red-lit environment that fits the Saw Easter egg theme described in the headline for GTA 6. The composition is atmospheric an",
+    "checkedAt": "2026-12-01T00:02:24.681Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/11/30/gta-6-fan-survey-shows-players-would-give-up-pets-1796074878354.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clear in-game screenshot/cutscene from Grand Theft Auto 6, featuring characters interacting with a dog indoors, making it directly relevant to the article. Visually,",
+    "checkedAt": "2026-12-01T00:02:02.725Z"
+  },
   "https://insider-gaming.com/wp-content/uploads/2026/11/IMG_9492.jpeg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -778,6 +790,30 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-saw-trap-2.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image shows a map of an island region with names like Moreau and East Lummox County, which does not correspond to Grand Theft Auto 6 or its map regions, making it irrelevant an",
+    "checkedAt": "2026-12-01T00:02:20.023Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-saw-trap.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image is relevant to GTA 6 and appears to depict the referenced Saw trap Easter egg, but it is far too dark and muddy, making it visually unappealing as a website thumbnail.",
+    "checkedAt": "2026-12-01T00:02:17.660Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-saw-trap.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image clearly depicts an in-game scene related to the requested Grand Theft Auto 6 Easter egg context, but the lighting is extremely muddy and dark, making the subject difficul",
+    "checkedAt": "2026-12-01T00:02:09.709Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/11/30/gta-6-jason-fire-1796076907877.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a character from Watch Dogs, not Grand Theft Auto 6, making it irrelevant to the article topic.",
+    "checkedAt": "2026-12-01T00:01:50.873Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-helmet.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": false,
