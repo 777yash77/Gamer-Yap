@@ -1,4 +1,10 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-jasopn-lucia-bank-robbery.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official-looking promotional screenshot from Grand Theft Auto 6 depicting a bank robbery scene, which matches the headline about gameplay achievements. However, the",
+    "checkedAt": "2026-12-01T22:02:02.024Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/shit-beast-1-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -916,6 +922,30 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/ultimate_edition_hawk_and_little_morgan_revolvers_01.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows a person holding a large scoped revolver, which is unrelated to Grand Theft Auto 6 and contradicts the article's headline about a nonlethal run.",
+    "checkedAt": "2026-12-01T22:01:57.319Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/gta-6-couple-with-gun.jpg?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features AI-generated characters that do not resemble Lucia and Jason from GTA 6, making it irrelevant and misleading for an official Grand Theft Auto article.",
+    "checkedAt": "2026-12-01T22:01:52.382Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jason_and_lucia_02.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is visually clean and well-composed, it depicts characters and a setting from a completely different game or generic shooter rather than Grand Setup Auto 6, maki",
+    "checkedAt": "2026-12-01T22:01:47.428Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jason_and_lucia_02.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features generic characters holding assault rifles in front of a bank vault, which does not depict Grand Theft Auto 6 characters or its specific art style, making it irre",
+    "checkedAt": "2026-12-01T22:01:43.628Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/11/IMG_95051.jpg::grand theft auto 6": {
     "ok": false,
