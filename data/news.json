@@ -102,6 +102,59 @@
     "publishedAt": "2026-12-01T23:11:11.000Z"
   },
   {
+    "id": "6f9f959ef6437bbf",
+    "title": "GTA 6 Player Successfully Completes Entire Game With Zero Kills",
+    "summary": "A dedicated Grand Theft Auto 6 player has officially pulled off a completely nonlethal playthrough of the blockbuster title. Achieving zero logged kills required around 45 hours of gameplay, strategic save-scumming, and clever use of in-game mechanics.",
+    "content": [
+      "While many players accept early on that a bloodless run of Grand Theft Auto 6 is nearly impossible, one dedicated fan has proven otherwise. According to reports, a player named Gabriel Harry has officially finished GTA 6 without logging a single kill in his in-game statistics.",
+      "The impressive feat took Harry roughly 45 hours on the game clock to accomplish. Achieving this milestone required a massive amount of patience, heavy reliance on save-scumming, and frequent reloads during tricky missions to ensure errant kills never permanently registered on his stats screen.",
+      "Harry credited his personal love for the Hitman series as the main inspiration behind attempting a pacifist run in Leonida. He noted that certain scripted combat moments, such as a late Chapter 1 encounter involving an airboat propeller, do not count against player statistics.",
+      "To get through more hectic missions without pulling the trigger himself, Harry utilized tactics like hanging back to let police officers eliminate targets. Additional strategies included leveraging the game's focus system and carefully managing environmental hazards to avoid accidental drownings or wildlife attacks.",
+      "With Harry having primarily mainlined the core game nonlethally, the gaming community is now left wondering who will be brave enough to attempt a 100% nonlethal completion. Fans discussing the run can share their own playstyles and strategies through community channels like the Insider Gaming Discord."
+    ],
+    "highlights": [
+      "Player Gabriel Harry finished GTA 6 with zero logged kills.",
+      "The pacifist run took around 45 hours of game time and heavy save-scumming.",
+      "Scripted environmental kills, such as boat propellers, do not count against player stats.",
+      "Strategies included letting police take out targets and utilizing the focus system."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord",
+        "YouTube"
+      ],
+      "summary": "Players across social media are expressing immense respect and astonishment over the dedication required to pull off a pacifist run in a massive open-world crime sandbox. Many are debating the true definition of a nonlethal run given scripted events, while others are inspired to try the challenge themselves. The discussion has sparked widespread excitement around the game's hidden depth and player freedom.",
+      "viewpoints": [
+        {
+          "stance": "Impressed by Dedication",
+          "detail": "Many community members are praising the sheer patience and ingenuity required to navigate restrictive missions without breaking stats. Players view this as a massive achievement that echoes classic stealth game challenges."
+        },
+        {
+          "stance": "Skeptical of Mechanics",
+          "detail": "Some users argue that relying heavily on save-scumming and ignoring scripted narrative kills takes away from the purity of a true pacifist run. However, most agree that working around the game's heavy combat focus is still an incredible feat."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/gta-6-nonlethal-run-confirmed",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-28-2.jpg?w=1200",
+    "publishedAt": "2026-12-01T22:16:23.000Z"
+  },
+  {
     "id": "3e1dce47a4379841",
     "title": "GTA 6 Player Completes World's First Fully Nonlethal Playthrough",
     "summary": "Less than two weeks after launch, a dedicated fan has completed the first known nonlethal playthrough of Grand Theft Auto 6. Utilizing the game's new yellow-highlighted hit indicators and emergent combat options, player Gabriel Harry finished the story with zero kills recorded.",
@@ -307,6 +360,56 @@
     "publishedAt": "2026-12-01T18:30:20.000Z"
   },
   {
+    "id": "b65d433bc0a3a6f6",
+    "title": "Tech Experts Confirm There Is No GTA 6 Graphics Downgrade — It Is Just Cloudy",
+    "summary": "Recent online claims suggesting Rockstar downgraded Grand Theft Auto 6's graphics in a patch have been thoroughly debunked by tech experts. Digital Foundry tested the footage and found that the perceived downgrade is actually just the result of intended weather fixes and dynamic lighting variations.",
+    "content": [
+      "Ever since Grand Theft Auto 6's first patch was released, a theory about an apparent graphics \"downgrade\" emerged online. However, it turns out that there was actually no downgrade at all, and rather, the weather just started changing more frequently as intended by the developers.",
+      "After hearing about the controversy, the tech experts at Digital Foundry put the supposed downgrade to the test by comparing footage from patch 1.002.002 to their original launch footage. According to DF, shadows, global illumination, textures, and crowd density are all completely unchanged over the launch build, with the only real difference being weather frequency.",
+      "Rockstar released patch 1.002.002 on November 23, with one of the headline changes being a fix for an issue that resulted in the weather not changing for extended periods. Due to the way the game's Ray Traced Global Illumination works, a cloudy day dramatically alters lighting, which accounts for the bulk of the visual differences players noticed.",
+      "Furthermore, Digital Foundry noted that Grand Theft Auto 6 does not save the exact weather conditions when loading a save file, meaning players load into different weather patterns naturally. Shortly after, Rockstar released patch 1.003.000, which addressed performance issues by killing a first-person glitch and an unlocked frame rate glitch on Xbox Series X, continuing a focus on gameplay bug fixes rather than stealth graphical changes."
+    ],
+    "highlights": [
+      "Digital Foundry tests confirm zero graphical downgrade in GTA 6 patch 1.002.002.",
+      "Shadows, textures, global illumination, and crowd density remain completely unchanged.",
+      "Weather changes more often post-patch, which directly impacts the game's dynamic RTGI lighting.",
+      "Subsequent patch 1.003.000 focused heavily on squashing gameplay and frame rate glitches."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Players online initially expressed panic and skepticism regarding potential stealth downgrades by Rockstar after installing recent patches. While many community members pointed out that lighting variations and dynamic weather easily explain the perceived visual differences, others remain hyper-vigilant about game performance and technical updates.",
+      "viewpoints": [
+        {
+          "stance": "Skeptical Observer",
+          "detail": "Some players quickly assumed that performance patches meant the studio was quietly reducing graphical fidelity to improve frame rates. They argued that lighting shifts were too drastic to be a coincidence."
+        },
+        {
+          "stance": "Tech-Savvy Defender",
+          "detail": "Other community members and technical analysts defended the game, explaining how dynamic weather and ray tracing naturally alter perceived visuals between different load states. They urged players to look at actual asset comparisons rather than relying on isolated screenshots."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Graphics Downgrade Rumor",
+    "isTrending": true,
+    "importance": 7,
+    "source": "IGN",
+    "url": "https://www.ign.com/articles/there-is-no-gta-6-graphics-downgrade-tech-experts-say-its-just-cloudy",
+    "image": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-55-1796143641187.jpg?width=1280&format=jpg&auto=webp&quality=80",
+    "publishedAt": "2026-12-01T16:48:14.000Z"
+  },
+  {
     "id": "e394c6d40eeecacd",
     "title": "Grand Theft Auto 6 Console Launch Dented Steam Revenue, While AI Slop Forces Valve to Cancel Next Fest",
     "summary": "Rockstar's massive console-exclusive launch of Grand Theft Auto 6 pulled high-spending PC players away from Steam, resulting in a 2.7% revenue drop for November 2026. Meanwhile, an overwhelming influx of low-effort AI game submissions has forced Valve to cancel the upcoming February 2027 edition of Next Fest.",
@@ -356,56 +459,6 @@
     "url": "https://www.gamespot.com/articles/gta-6-console-launch-took-a-chunk-out-of-steams-november-revenue-analyst-says",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-11.jpg?w=1200",
     "publishedAt": "2026-12-01T17:09:37.000Z"
-  },
-  {
-    "id": "b65d433bc0a3a6f6",
-    "title": "Tech Experts Confirm There Is No GTA 6 Graphics Downgrade — It Is Just Cloudy",
-    "summary": "Recent online claims suggesting Rockstar downgraded Grand Theft Auto 6's graphics in a patch have been thoroughly debunked by tech experts. Digital Foundry tested the footage and found that the perceived downgrade is actually just the result of intended weather fixes and dynamic lighting variations.",
-    "content": [
-      "Ever since Grand Theft Auto 6's first patch was released, a theory about an apparent graphics \"downgrade\" emerged online. However, it turns out that there was actually no downgrade at all, and rather, the weather just started changing more frequently as intended by the developers.",
-      "After hearing about the controversy, the tech experts at Digital Foundry put the supposed downgrade to the test by comparing footage from patch 1.002.002 to their original launch footage. According to DF, shadows, global illumination, textures, and crowd density are all completely unchanged over the launch build, with the only real difference being weather frequency.",
-      "Rockstar released patch 1.002.002 on November 23, with one of the headline changes being a fix for an issue that resulted in the weather not changing for extended periods. Due to the way the game's Ray Traced Global Illumination works, a cloudy day dramatically alters lighting, which accounts for the bulk of the visual differences players noticed.",
-      "Furthermore, Digital Foundry noted that Grand Theft Auto 6 does not save the exact weather conditions when loading a save file, meaning players load into different weather patterns naturally. Shortly after, Rockstar released patch 1.003.000, which addressed performance issues by killing a first-person glitch and an unlocked frame rate glitch on Xbox Series X, continuing a focus on gameplay bug fixes rather than stealth graphical changes."
-    ],
-    "highlights": [
-      "Digital Foundry tests confirm zero graphical downgrade in GTA 6 patch 1.002.002.",
-      "Shadows, textures, global illumination, and crowd density remain completely unchanged.",
-      "Weather changes more often post-patch, which directly impacts the game's dynamic RTGI lighting.",
-      "Subsequent patch 1.003.000 focused heavily on squashing gameplay and frame rate glitches."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Players online initially expressed panic and skepticism regarding potential stealth downgrades by Rockstar after installing recent patches. While many community members pointed out that lighting variations and dynamic weather easily explain the perceived visual differences, others remain hyper-vigilant about game performance and technical updates.",
-      "viewpoints": [
-        {
-          "stance": "Skeptical Observer",
-          "detail": "Some players quickly assumed that performance patches meant the studio was quietly reducing graphical fidelity to improve frame rates. They argued that lighting shifts were too drastic to be a coincidence."
-        },
-        {
-          "stance": "Tech-Savvy Defender",
-          "detail": "Other community members and technical analysts defended the game, explaining how dynamic weather and ray tracing naturally alter perceived visuals between different load states. They urged players to look at actual asset comparisons rather than relying on isolated screenshots."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Graphics Downgrade Rumor",
-    "isTrending": true,
-    "importance": 7,
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/there-is-no-gta-6-graphics-downgrade-tech-experts-say-its-just-cloudy",
-    "image": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-55-1796143641187.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "publishedAt": "2026-12-01T16:48:14.000Z"
   },
   {
     "id": "f52c966a5c91deff",
@@ -561,6 +614,57 @@
     "publishedAt": "2026-12-01T14:44:29.000Z"
   },
   {
+    "id": "b73681079051b967",
+    "title": "GTA 6 Players Are Already Pulling Off Ridiculously Stylish Heists Across Leonida",
+    "summary": "Less than two weeks after launch, Grand Theft Auto 6 players are discovering creative heist mechanics and ingenious getaway methods across Leonida. From towing getaways to baiting gang wars, the community is showcasing mind-blowing tactics.",
+    "content": [
+      "Less than two weeks after launch, creative Grand Theft Auto 6 players are already mastering the game's open-world mechanics to pull off remarkably stylish heists across Leonida. While robbing businesses and holding up banks is straightforward, escaping unscathed with full loot bags is the true challenge. Players across social media have risen to the occasion, sharing elaborate getaway tactics that rival any Hollywood heist film.",
+      "Among the standout strategies are coordinated character getaways. Redditor AuthenticWeeb demonstrated a method where Jason waits in a truck far from the target while Lucia flees on a bike after a robbery, hopping directly into the back of the truck for a clean escape out of police sight. Similarly, streamer NickEh30 utilized a tow truck to haul Lucia's getaway car away after a bank job, followed by an outfit swap to throw off the pursuing cops completely.",
+      "Other players are turning the environment against law enforcement. One viral clip showed a player successfully luring police into a hostile gang's territory, instigating an intense crossfire that distracts the authorities and allows for an easy escape. Meanwhile, streamer CashNasty improvised a water escape by carjacking a vehicle towing a boat, driving straight off the coast into the ocean, and jumping onto the vessel just as the police chased them into the water.",
+      "The community's resourcefulness extends to pure style and unorthodox tools. Solo runs have surfaced featuring players executing clean jewelry store robberies and walking away calmly while smoking a cigarette, while another player managed to clean out an entire store using only a six-pack of beer and an apple. IGN's official Grand Theft Auto 6 guide features comprehensive walkthroughs, beginner tips, and an interactive map of Leonida for players looking to pull off their own stunts."
+    ],
+    "highlights": [
+      "Players are sharing elaborate, movie-style getaway strategies within weeks of launch.",
+      "Clever tactics include towing getaway cars, baiting gang-police fights, and impromptu boat escapes.",
+      "Streamers and community members have pulled off stealthy solo jewelry store robberies using unorthodox items.",
+      "IGN offers an official Grand Theft Auto 6 guide with walkthroughs, beginner tips, and an interactive Leonida map."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players across social media are expressing sheer amazement and excitement at the level of emergent gameplay and creative freedom present in GTA 6. Discussions highlight the impressive ingenuity of community-discovered heist strategies, with many sharing clips of hilarious or brilliantly executed getaways.",
+      "viewpoints": [
+        {
+          "stance": "Awestruck by Creativity",
+          "detail": "Fans are thrilled to see how quickly the community has learned to bend heist and police evasion mechanics to their will. Many argue that these emergent player-driven moments are what make open-world sandbox games truly special."
+        },
+        {
+          "stance": "Eager Experimentation",
+          "detail": "Players are actively taking inspiration from viral clips shared by streamers and Redditors to try out complex multi-character getaways in their own playthroughs. The enthusiasm is driving a wave of experimentation across Leonida."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 8,
+    "source": "IGN",
+    "url": "https://www.ign.com/articles/gta-6-players-share-best-heists-getaways",
+    "image": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-18-1796133698825.jpg?width=1280&format=jpg&auto=webp&quality=80",
+    "publishedAt": "2026-12-01T14:01:45.000Z"
+  },
+  {
     "id": "e05ed1e1a430ff5a",
     "title": "England to introduce a game design GCSE by 2028 so students can build GTA 7",
     "summary": "The UK government has announced a comprehensive curriculum overhaul in England that will introduce a new game design GCSE by 2028. Education Secretary Lucy Powell framed the addition around helping young people build future blockbusters rather than just playing them, while also unveiling a broader funding package for the games industry.",
@@ -610,6 +714,56 @@
     "url": "https://www.rockpapershotgun.com/england-schools-will-get-a-game-design-gcse-from-2028-so-young-people-can-get-started-on-building-gta-7-rather-than-just-playing-gta-6",
     "image": "https://assetsio.gnwcdn.com/Game-Design-GCSE.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-01T15:28:30.000Z"
+  },
+  {
+    "id": "c0d1a1fcd5c98369",
+    "title": "Deadly Premonition Creator Swery Might Quit GTA 6 Over Brutal NPC Road Rage",
+    "summary": "Cult game creator Hidetaka Suehiro, known as Swery, has shared his humorous struggles with Grand Theft Auto 6, admitting that aggressive NPC motorists are wearing him down. Despite praising the game's visuals and depth upon its November 19 launch, Swery revealed that the relentless swearing, honking, and road rage are making him consider stopping his playthrough.",
+    "content": [
+      "Since GTA 6 burst onto consoles on November 19, game developers have been sharing their impressions of Rockstar’s long-awaited tour-de-force. This includes Japanese game creator and writer Hidetaka Suehiro, AKA Swery65, known for eccentric cult titles like the Deadly Premonition series. Swery initially praised the game in Japanese and English, highlighting its excellent character modelling, appealing depth, and realistic feel.",
+      "However, after spending long hours exploring Leonida, the novelty began to wear off. By November 26, after dealing with a series of exhausting real-life errands, Swery tweeted that he was completely wiped out from driving and skipped playing for the night. By November 29, the game's aggressive traffic started taking a heavier toll on his patience.",
+      "Swery confessed that he was in Chapter 3 of GTA 6 when the motorists truly began getting to him. He noted that driving around resulted in NPCs swearing, honking, and even chasing him in their cars, which wore him down so much that he questioned whether he could keep playing. While turning off subtitles helped slightly, the audio abuse remained a hurdle.",
+      "Other players and commentators noted that the intense road rage serves as an exaggerated yet realistic simulation of driving through major American cities like Miami. Swery's complaints add a humorous twist given his own history of creating eccentric, janky games populated by odd characters. Meanwhile, other industry figures like Naughty Dog’s Michael Barcley have also praised GTA 6, comparing its technological leap to a Bugatti Veyron and lauding its dynamic environmental lighting."
+    ],
+    "highlights": [
+      "Deadly Premonition creator Swery65 admitted that aggressive NPC road rage in GTA 6 is wearing him down.",
+      "Swery reached Chapter 3 before expressing doubt about whether he can continue playing due to NPC swearing and car chases.",
+      "Other industry developers, such as Naughty Dog's Michael Barcley, have praised the game's dynamic lighting and technical fidelity.",
+      "Commentators pointed out that the aggressive driving accurately mirrors the chaotic reality of traversing locations like Miami."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Players are heavily debating the realism and frustration of GTA 6's NPC behavior and traffic AI. While some find the aggressive road rage and chaotic drivers an immersive reflection of modern city driving, others sympathize with Swery regarding how exhausting the constant hostility can be during gameplay.",
+      "viewpoints": [
+        {
+          "stance": "Immersive Realism",
+          "detail": "Many players believe the aggressive NPC driving AI successfully captures the chaotic and unhinged energy of real-life Florida traffic. They praise Rockstar for making the world feel unpredictable and aggressively alive."
+        },
+        {
+          "stance": "Exhausting Hostility",
+          "detail": "Other players agree with Swery that constant honking, swearing, and unprovoked car chases can become genuinely wearing over long play sessions. They argue that sometimes the AI's hostility crosses the line from fun challenge to tedious annoyance."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "IGN",
+    "url": "https://www.ign.com/articles/swery-says-he-might-have-to-stop-playing-gta-6-because-of-npc-road-rage",
+    "image": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-15-1796129075003.jpg?width=1280&format=jpg&auto=webp&quality=80",
+    "publishedAt": "2026-12-01T12:46:07.000Z"
   },
   {
     "id": "2da3b1ec09eaa0ce",
@@ -662,56 +816,6 @@
     "url": "https://www.videogameschronicle.com/guide/gta-6-challenging-tank-trophy-guide-how-to-steal-a-rhino-tank",
     "image": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-18-1796133698825.jpg?width=1280&format=jpg&auto=webp&quality=80",
     "publishedAt": "2026-12-01T17:21:12.000Z"
-  },
-  {
-    "id": "c0d1a1fcd5c98369",
-    "title": "Deadly Premonition Creator Swery Might Quit GTA 6 Over Brutal NPC Road Rage",
-    "summary": "Cult game creator Hidetaka Suehiro, known as Swery, has shared his humorous struggles with Grand Theft Auto 6, admitting that aggressive NPC motorists are wearing him down. Despite praising the game's visuals and depth upon its November 19 launch, Swery revealed that the relentless swearing, honking, and road rage are making him consider stopping his playthrough.",
-    "content": [
-      "Since GTA 6 burst onto consoles on November 19, game developers have been sharing their impressions of Rockstar’s long-awaited tour-de-force. This includes Japanese game creator and writer Hidetaka Suehiro, AKA Swery65, known for eccentric cult titles like the Deadly Premonition series. Swery initially praised the game in Japanese and English, highlighting its excellent character modelling, appealing depth, and realistic feel.",
-      "However, after spending long hours exploring Leonida, the novelty began to wear off. By November 26, after dealing with a series of exhausting real-life errands, Swery tweeted that he was completely wiped out from driving and skipped playing for the night. By November 29, the game's aggressive traffic started taking a heavier toll on his patience.",
-      "Swery confessed that he was in Chapter 3 of GTA 6 when the motorists truly began getting to him. He noted that driving around resulted in NPCs swearing, honking, and even chasing him in their cars, which wore him down so much that he questioned whether he could keep playing. While turning off subtitles helped slightly, the audio abuse remained a hurdle.",
-      "Other players and commentators noted that the intense road rage serves as an exaggerated yet realistic simulation of driving through major American cities like Miami. Swery's complaints add a humorous twist given his own history of creating eccentric, janky games populated by odd characters. Meanwhile, other industry figures like Naughty Dog’s Michael Barcley have also praised GTA 6, comparing its technological leap to a Bugatti Veyron and lauding its dynamic environmental lighting."
-    ],
-    "highlights": [
-      "Deadly Premonition creator Swery65 admitted that aggressive NPC road rage in GTA 6 is wearing him down.",
-      "Swery reached Chapter 3 before expressing doubt about whether he can continue playing due to NPC swearing and car chases.",
-      "Other industry developers, such as Naughty Dog's Michael Barcley, have praised the game's dynamic lighting and technical fidelity.",
-      "Commentators pointed out that the aggressive driving accurately mirrors the chaotic reality of traversing locations like Miami."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Players are heavily debating the realism and frustration of GTA 6's NPC behavior and traffic AI. While some find the aggressive road rage and chaotic drivers an immersive reflection of modern city driving, others sympathize with Swery regarding how exhausting the constant hostility can be during gameplay.",
-      "viewpoints": [
-        {
-          "stance": "Immersive Realism",
-          "detail": "Many players believe the aggressive NPC driving AI successfully captures the chaotic and unhinged energy of real-life Florida traffic. They praise Rockstar for making the world feel unpredictable and aggressively alive."
-        },
-        {
-          "stance": "Exhausting Hostility",
-          "detail": "Other players agree with Swery that constant honking, swearing, and unprovoked car chases can become genuinely wearing over long play sessions. They argue that sometimes the AI's hostility crosses the line from fun challenge to tedious annoyance."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/swery-says-he-might-have-to-stop-playing-gta-6-because-of-npc-road-rage",
-    "image": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-15-1796129075003.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "publishedAt": "2026-12-01T12:46:07.000Z"
   },
   {
     "id": "83a9dd71f454cac2",
@@ -1737,58 +1841,6 @@
     "publishedAt": "2026-11-30T19:00:45.000Z"
   },
   {
-    "id": "f981e4c87865c9eb",
-    "title": "How to Find and Hunt Giant River Rats for Bret Vogel in GTA 6 Hunting Missions",
-    "summary": "This walkthrough guide covers where to locate giant river rats, known as nutria, during Bret Vogel's Chapter 2 hunting missions in GTA 6. Players will learn which weapon to use, how to track animal trails, and what dangers to avoid in the swamps.",
-    "content": [
-      "If you are trying to find a nutria in GTA 6 hunting missions for Bret Vogel, which begin in Chapter 2, there are a few different spots to look. Nutria is one of the animals listed in the third series of hunting missions, Target Deck 3, called Cane Toad Venom Glands, and Bret will mark a few zones in Buckskin Swamp to get you started.",
-      "First, equip your Wortham W-22 small game rifle from your vehicle or gun locker. Bret made this weapon available to you after your intro hunting mission, Adrenal Glands and Venison, and you can access your gun locker from his Killtelligence office or most gun stores to add it to your vehicle trunk or equip it.",
-      "I recommend heading to Bret's marker in East Buckskin Swamp to quickly find some nutria to hunt. Nutria are semiaquatic so hunt along the edges of the water surrounding the zone for the best results, keeping an eye out for where the land meets the water.",
-      "Use focus mode to spot animal trails, and if you haven't encountered and studied a nutria before, its trail will show up on your screen simply as Rodent. Use your Wortham W-22 rifle to hunt the nutria for a pristine kill, aiming in focus mode so your bullet hits the head or heart before carrying the carcass to your vehicle.",
-      "While in this same portion of Buckskin Swamp, you can also find the other two animals on Bret's target deck, including nile monitors and the much more challenging cane toad. Watch out for gators and snapping turtles while exploring the area."
-    ],
-    "highlights": [
-      "Nutria hunting missions become available starting in Chapter 2 for Bret Vogel.",
-      "Equip the Wortham W-22 small game rifle to secure a pristine kill.",
-      "Search the edges of the water in East Buckskin Swamp and follow Rodent trails using focus mode.",
-      "Beware of local wildlife hazards like gators and snapping turtles in the swamp zones."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players are sharing walkthrough tips, discussing hidden mechanics, and exchanging strategies for completing wildlife challenges in the game. Discussions highlight the intricate detail of the open-world ecosystem and the humorous community threads surrounding early performance reports.",
-      "viewpoints": [
-        {
-          "stance": "Immersed in Wildlife",
-          "detail": "Many players love the depth of the hunting mechanics and the realistic behavior of animals in the swamp environments. They enjoy tracking specific targets like the nutria and dealing with environmental threats."
-        },
-        {
-          "stance": "Skeptical Port Reports",
-          "detail": "Some community members express heavy skepticism over early platform execution claims, arguing that hyperbole surrounds early game stability reports. They prefer to wait for official hands-on verification before trusting performance milestones."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-nutria-how-to-find",
-    "image": "https://cdn.mos.cms.futurecdn.net/baybnPu24xjdbVRFtW4UPU-1920-80.jpg",
-    "publishedAt": "2026-12-01T00:25:21.000Z"
-  },
-  {
     "id": "bfb6ba00972cdc2c",
     "title": "Missing Features In Grand Theft Auto 6: Darts, Katanas, And More Left Out",
     "summary": "While Grand Theft Auto 6 has earned widespread praise as a masterpiece, long-time fans are noticing several classic franchise features missing from the experience. Rockstar Games deliberately omitted activities like bowling, dars, and rampages to fit the narrative and realism of protagonists Jason and Lucia.",
@@ -1889,6 +1941,58 @@
     "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
     "image": "https://assetsio.gnwcdn.com/GTA6_5nov-(9).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
     "publishedAt": "2026-11-30T11:17:20.000Z"
+  },
+  {
+    "id": "f981e4c87865c9eb",
+    "title": "How to Find and Hunt Giant River Rats for Bret Vogel in GTA 6 Hunting Missions",
+    "summary": "This walkthrough guide covers where to locate giant river rats, known as nutria, during Bret Vogel's Chapter 2 hunting missions in GTA 6. Players will learn which weapon to use, how to track animal trails, and what dangers to avoid in the swamps.",
+    "content": [
+      "If you are trying to find a nutria in GTA 6 hunting missions for Bret Vogel, which begin in Chapter 2, there are a few different spots to look. Nutria is one of the animals listed in the third series of hunting missions, Target Deck 3, called Cane Toad Venom Glands, and Bret will mark a few zones in Buckskin Swamp to get you started.",
+      "First, equip your Wortham W-22 small game rifle from your vehicle or gun locker. Bret made this weapon available to you after your intro hunting mission, Adrenal Glands and Venison, and you can access your gun locker from his Killtelligence office or most gun stores to add it to your vehicle trunk or equip it.",
+      "I recommend heading to Bret's marker in East Buckskin Swamp to quickly find some nutria to hunt. Nutria are semiaquatic so hunt along the edges of the water surrounding the zone for the best results, keeping an eye out for where the land meets the water.",
+      "Use focus mode to spot animal trails, and if you haven't encountered and studied a nutria before, its trail will show up on your screen simply as Rodent. Use your Wortham W-22 rifle to hunt the nutria for a pristine kill, aiming in focus mode so your bullet hits the head or heart before carrying the carcass to your vehicle.",
+      "While in this same portion of Buckskin Swamp, you can also find the other two animals on Bret's target deck, including nile monitors and the much more challenging cane toad. Watch out for gators and snapping turtles while exploring the area."
+    ],
+    "highlights": [
+      "Nutria hunting missions become available starting in Chapter 2 for Bret Vogel.",
+      "Equip the Wortham W-22 small game rifle to secure a pristine kill.",
+      "Search the edges of the water in East Buckskin Swamp and follow Rodent trails using focus mode.",
+      "Beware of local wildlife hazards like gators and snapping turtles in the swamp zones."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players are sharing walkthrough tips, discussing hidden mechanics, and exchanging strategies for completing wildlife challenges in the game. Discussions highlight the intricate detail of the open-world ecosystem and the humorous community threads surrounding early performance reports.",
+      "viewpoints": [
+        {
+          "stance": "Immersed in Wildlife",
+          "detail": "Many players love the depth of the hunting mechanics and the realistic behavior of animals in the swamp environments. They enjoy tracking specific targets like the nutria and dealing with environmental threats."
+        },
+        {
+          "stance": "Skeptical Port Reports",
+          "detail": "Some community members express heavy skepticism over early platform execution claims, arguing that hyperbole surrounds early game stability reports. They prefer to wait for official hands-on verification before trusting performance milestones."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-nutria-how-to-find",
+    "image": "https://cdn.mos.cms.futurecdn.net/baybnPu24xjdbVRFtW4UPU-1920-80.jpg",
+    "publishedAt": "2026-12-01T00:25:21.000Z"
   },
   {
     "id": "f0495d2c14a6e77f",
@@ -2406,56 +2510,6 @@
     "publishedAt": "2026-11-30T04:08:17.000Z"
   },
   {
-    "id": "d26b0da94853a40e",
-    "title": "Anime Delivery Sims Are Taking Over Gaming After GTA 6",
-    "summary": "Cozy delivery simulators focusing on mundane errands and point-A-to-point-B mechanics are rapidly carving out a massive niche in the gaming space. Despite fetch quests traditionally being derided by players, these new delivery games are finding surprising success and enthusiastic audiences.",
-    "content": [
-      "Cozy gaming comes in all shapes and sizes, ranging from classic farming simulators to games where players manage their own bakeries. Carving out a new niche within the cozy genre are games built around what might seem like a boring mechanic at first blush: delivering things from point A to point B, from person to person.",
-      "Several delivery simulators have officially launched in recent months, with even more titles scheduled to be released next year. These games are essentially all about running errands for strangers, an activity that, on the surface, seems terribly mundane to many casual players.",
-      "While making deliveries is typically viewed as an annoying weekend chore in real life and a derided fetch quest in traditional video games, players are finding themselves increasingly drawn to the relaxing and low-stakes nature of these titles.",
-      "The surprising surge in popularity highlights a broader shift in player preferences toward simplicity and comfort within gaming. As studios continue to roll out these quirky delivery simulators, fans are eagerly embracing the shift away from high-stress blockbusters."
-    ],
-    "highlights": [
-      "Cozy delivery simulators are rapidly growing in popularity.",
-      "Gameplay centers around mundane errands and point-to-point deliveries.",
-      "Multiple titles have launched recently with more scheduled for next year.",
-      "Players are embracing the simplicity despite fetch quests traditionally being criticized."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Community discussions are heavily focused on the unexpected rise of cozy delivery games, with players debating whether mundane mechanics actually make for good gameplay. While some gamers praise the relaxing simplicity and stress-free environment, others remain skeptical about the lack of deep gameplay loops.",
-      "viewpoints": [
-        {
-          "stance": "Cozy Appeal",
-          "detail": "Many players love the low-stress nature of delivery sims as a refreshing break from intense AAA blockbusters. Running simple errands offers a genuine sense of relaxation after a long day."
-        },
-        {
-          "stance": "Fetch Quest Fatigue",
-          "detail": "Some community members argue that glorifying fetch quests is a step backward for game design. They feel these titles rely too heavily on mundane mechanics that get boring quickly."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "",
-    "gameScale": "Indie",
-    "fanbaseScore": 5,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 4,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/cozy-games-week-delivery-sims-rising-popularity",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/tanuki-pon-s-summer.png?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-01T12:00:18.000Z"
-  },
-  {
     "id": "90d412d369334d6b",
     "title": "How GTA 6 Finally Won Over a Life-Long Grand Theft Auto Skeptic",
     "summary": "A longtime video game critic who previously avoided the Grand Theft Auto series due to sluggish controls and cynical tone shares how GTA 6 changed their mind. Featuring a transformative new tone, a deep character-driven relationship between Jason and Lucia, and vibrant world-building, the blockbuster title has redefined expectations for open-world role-playing.",
@@ -2713,6 +2767,56 @@
     "publishedAt": "2026-11-30T13:42:55.000Z"
   },
   {
+    "id": "d26b0da94853a40e",
+    "title": "Anime Delivery Sims Are Taking Over Gaming After GTA 6",
+    "summary": "Cozy delivery simulators focusing on mundane errands and point-A-to-point-B mechanics are rapidly carving out a massive niche in the gaming space. Despite fetch quests traditionally being derided by players, these new delivery games are finding surprising success and enthusiastic audiences.",
+    "content": [
+      "Cozy gaming comes in all shapes and sizes, ranging from classic farming simulators to games where players manage their own bakeries. Carving out a new niche within the cozy genre are games built around what might seem like a boring mechanic at first blush: delivering things from point A to point B, from person to person.",
+      "Several delivery simulators have officially launched in recent months, with even more titles scheduled to be released next year. These games are essentially all about running errands for strangers, an activity that, on the surface, seems terribly mundane to many casual players.",
+      "While making deliveries is typically viewed as an annoying weekend chore in real life and a derided fetch quest in traditional video games, players are finding themselves increasingly drawn to the relaxing and low-stakes nature of these titles.",
+      "The surprising surge in popularity highlights a broader shift in player preferences toward simplicity and comfort within gaming. As studios continue to roll out these quirky delivery simulators, fans are eagerly embracing the shift away from high-stress blockbusters."
+    ],
+    "highlights": [
+      "Cozy delivery simulators are rapidly growing in popularity.",
+      "Gameplay centers around mundane errands and point-to-point deliveries.",
+      "Multiple titles have launched recently with more scheduled for next year.",
+      "Players are embracing the simplicity despite fetch quests traditionally being criticized."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Community discussions are heavily focused on the unexpected rise of cozy delivery games, with players debating whether mundane mechanics actually make for good gameplay. While some gamers praise the relaxing simplicity and stress-free environment, others remain skeptical about the lack of deep gameplay loops.",
+      "viewpoints": [
+        {
+          "stance": "Cozy Appeal",
+          "detail": "Many players love the low-stress nature of delivery sims as a refreshing break from intense AAA blockbusters. Running simple errands offers a genuine sense of relaxation after a long day."
+        },
+        {
+          "stance": "Fetch Quest Fatigue",
+          "detail": "Some community members argue that glorifying fetch quests is a step backward for game design. They feel these titles rely too heavily on mundane mechanics that get boring quickly."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "",
+    "gameScale": "Indie",
+    "fanbaseScore": 5,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 4,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/cozy-games-week-delivery-sims-rising-popularity",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/tanuki-pon-s-summer.png?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-01T12:00:18.000Z"
+  },
+  {
     "id": "11f6576a8f625f3e",
     "title": "Ubisoft Buries $500,000 Real-Life Treasure in Caribbean for Assassin's Creed Hunt",
     "summary": "Ubisoft has launched a real-life international treasure hunt in the Caribbean featuring a chest filled with pure gold and a crystal skull worth $500,000 total. Fans who purchase access can solve a series of puzzles to locate the prize in a campaign inspired by Assassin's Creed Black Flag Resynced.",
@@ -2967,107 +3071,5 @@
     "url": "https://kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1795526138",
     "publishedAt": "2026-11-29T18:00:35.000Z"
-  },
-  {
-    "id": "0e201f0d3450d11a",
-    "title": "Path of Exile 2 Director 1.0 Interview: Divination Cards, Claws, and Crafting Goals",
-    "summary": "Path of Exile 2 Game Director Jonathan Rogers has outlined Grinding Gear Games' 1.0 priorities, addressing missing features like Divination Cards, build progression, and crafting systems. As the action RPG prepares for its full 1.0 launch and transition to free-to-play, Rogers admits that balancing and certain community-requested features had to take a backseat.",
-    "content": [
-      "With the 1.0 release of Path of Exile 2 approaching in less than two weeks, Game Director Jonathan Rogers has shared details about what made the cut for launch and what the studio plans to deliver in the future. Rather than a finish line, the 1.0 update marks the start of PoE 2 running concurrently with its predecessor, with both titles receiving alternating seasonal updates. Speaking in a group interview shared by YouTuber 'Dreamcore' during a playtest in Munich, Rogers discussed build progression, missing elements like Divination Cards, and the state of crafting.",
-      "Completing the game's campaign became an absolute mandatory requirement for the team, forcing GGG to cut other desired elements such as fine-tuning balance and introducing Divination Cards. Rogers admitted that cutting Divination Cards was disappointing, explaining that they were an easy target when development became overwhelming, though he confirmed they will happen eventually. Meanwhile, other additions like claws remain uncertain since they do not currently fit into any specific class weapon types and would require a classless weapon system.",
-      "On the topic of items and crafting, Rogers expressed surprise at the initial negative player response to the early access item system, prompting the introduction of a drop protection system. This drop protection ensures a minimum drop floor for rare and unique items to avoid bad feelings without needing to inflate baseline drop rates. Rogers noted he is relatively happy with the current state of ground loot and crafting, acknowledging that while item-centric crafting can be intimidating, visibility for possible item mods is something the studio might explore in the future.",
-      "Addressing skill balance and development bottlenecks, Rogers explained that many skills underperforming in the endgame cannot simply be fixed by buffing numbers because they are fundamentally not designed correctly. While GGG has long-standing designs for skill reworks, programming budgets and the prioritization of fixing subpar unique items took precedence. Additionally, the team intentionally designed some skills to appear later in the campaign to make character progression feel like ongoing enhancement rather than an early, locked-in trajectory."
-    ],
-    "highlights": [
-      "Divination Cards were cut due to tight 1.0 development deadlines but are officially confirmed to arrive in a future update.",
-      "A new drop protection system guarantees minimum drop values for rare and unique items without inflating baseline drop rates.",
-      "Claws are currently unlikely to be added soon as they do not fit cleanly into the existing class-associated weapon archetypes."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "YouTube",
-        "X / Twitter"
-      ],
-      "summary": "Players across social media are having mixed conversations regarding GGG's 1.0 priorities and Jonathan Rogers' interview revelations. While many veterans are disappointed by the postponement of long-requested features like Divination Cards and specific skill reworks, others are praising the transparency and the introduction of drop protection systems to mitigate bad luck.",
-      "viewpoints": [
-        {
-          "stance": "Appreciative of Transparency",
-          "detail": "Some fans believe that Jonathan Rogers being upfront about development bottlenecks and missed features builds solid trust with the community. They appreciate knowing why certain elements like Divination Cards were delayed rather than left in radio silence."
-        },
-        {
-          "stance": "Frustrated by Missing Features",
-          "detail": "Other players feel let down by the omission of foundational quality-of-life additions and endgame skill balance adjustments for the 1.0 launch. They argue that features like Divination Cards are essential for targeted farming and mitigating bad RNG."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Path of Exile 2",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Upcoming 1.0 release",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "PCGamesN",
-    "url": "https://www.pcgamesn.com/path-of-exile-2/1-0-priorities-and-future-plans-interview",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/path-of-exile-2-jonathan-rogers-1-0-interview-future-plans-ggg-arpg.jpg",
-    "publishedAt": "2026-11-29T13:29:11.000Z"
-  },
-  {
-    "id": "ed45be9e9b2977e2",
-    "title": "5 Switch 2 Games Releasing in December 2026 You Cannot Miss",
-    "summary": "December 2026 features a diverse lineup of titles for the Switch 2, including major first-party enhancements, third-party ports, and long-awaited franchise returns. Highlights include Xenoblade Chronicles 3 Switch 2 Edition, a reimagined Rayman Legends, Remothered: Tormented Fathers' conclusion, Monster Hunter, and Professor Layton and The New World of Steam.",
-    "content": [
-      "December is traditionally a wind-down period in the video game release calendar following the busy holiday rush, but the late-year schedule still holds notable surprises. While it may not reach the massive stature of last year's surprise Metroid Prime 4: Beyond release, December 2026 brings an important mix of first-party upgrades, massive ports, and nostalgic franchise returns.",
-      "Monolith Soft and Nintendo's acclaimed 2022 RPG is receiving the definitive treatment with Xenoblade Chronicles 3 Switch 2 Edition. Offering improved resolution and performance alongside a brand-new hero and the Heroes' Vault mode, this release builds up anticipation ahead of next year's Xenoblade Genesis.",
-      "Ubisoft is delivering a deeply expanded version of its 2013 platformer with a reimagined take on Rayman Legends, adding a whole new realm, fresh levels, musical stages, and unique challenges. Meanwhile, Stormind Games concludes its Remothered survival horror trilogy with a giallo-influenced adventure utilizing retrocognition, mirror abilities, and moth manipulation.",
-      "Capcom continues its hardware rollout by bringing its major current-gen monster hunting hit to the Switch 2, setting the stage for the Ascendance expansion arriving next year. Additionally, puzzle fans are receiving a momentous treat with Professor Layton and The New World of Steam, marking the first mainline entry in 13 years and a direct sequel to the original trilogy.",
-      "These five titles round out a surprisingly robust December for Nintendo's ecosystem, bridging the gap between past handheld classics and modern hardware capabilities. Whether players are looking for high-end tactical RPGs, intricate puzzle adventures, or atmospheric horror, the final month of 2026 offers distinct experiences across various genres."
-    ],
-    "highlights": [
-      "Xenoblade Chronicles 3 Switch 2 Edition adds performance boosts, a new hero, and the Heroes' Vault mode.",
-      "Ubisoft's reimagined Rayman Legends features a brand-new realm, fresh musical stages, and challenges.",
-      "Capcom brings its major Monster Hunter hit to the Switch 2 ahead of the Ascendance expansion.",
-      "Professor Layton and The New World of Steam marks the franchise's first mainline entry in 13 years."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers on social media are expressing immense excitement over the surprise return of long-dormant franchises like Professor Layton alongside major upgrades for contemporary RPG favorites. Discussions focus heavily on the technical leaps expected from the Switch 2 editions and the sheer volume of content packed into titles like the Rayman Legends reimagining.",
-      "viewpoints": [
-        {
-          "stance": "Professor Layton Return Celebration",
-          "detail": "Fans are ecstatic that the iconic puzzle series is finally making a comeback after a 13-year hiatus. Many are eager to see how the new steampunk setting and puzzle design hold up without the late Akira Tago."
-        },
-        {
-          "stance": "Switch 2 Port Expectations",
-          "detail": "Players are debating how well demanding modern titles like Monster Hunter will scale and perform on Nintendo's hardware. Optimism remains high given the strong track record of recent handheld adaptations."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "December 2026",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/new-nintendo-switch-2-games-december-2026",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/switch2_xc3-ns2e_scrn_shimmer_02.png?fit=crop&w=1200&h=675&fm=webp&q=85",
-    "publishedAt": "2026-11-29T13:00:18.000Z"
   }
 ]
