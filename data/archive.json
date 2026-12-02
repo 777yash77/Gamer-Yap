@@ -355,6 +355,57 @@
     "publishedAt": "2026-11-29T14:53:25.000Z"
   },
   {
+    "id": "0d3aa3828402771e",
+    "title": "John Romero Praises Modern Doom, But Asks Microsoft When Quake Will Finally Get Some Love",
+    "summary": "Legendary shooter co-creator John Romero has voiced high praise for id Software's modern direction under Hugo Martin, but he also urged Microsoft to bring back the dormant Quake franchise. Meanwhile, recent studio layoffs and early corporate announcements have left fans and industry observers wary about the actual fate of unconfirmed projects.",
+    "content": [
+      "Doom co-creator John Romero recently expressed strong admiration for how id Software has carried the iconic franchise forward in modern installments like Doom Eternal and Doom: The Dark Ages. Speaking on the FRVR podcast, Romero lauded game director Hugo Martin as an incredible designer who understands how to rally a team and capture the elusive essence of the original 1993 classic.",
+      "While Romero believes that id Software is currently making excellent creative decisions and successfully exploring different variations of the same core theme, he also argued that the Quake series deserves attention. Describing Quake as a really good IP with a distinct design, Romero stated that the franchise should not be thrown away and left unutilized.",
+      "Romero's comments arrive amid a backdrop of broader industry anxiety, particularly regarding Microsoft and Xbox's recent handling of its studios. Following massive layoffs that impacted a large portion of id Software employees, Xbox leadership has begun teasing early-stage projects like a new id Software game directed by Hugo Martin and Wolfenstein 3 via social media announcements.",
+      "Observers and commentators have expressed wariness over these early announcements, pointing out that Xbox has previously demonstrated a willingness to shut down or cancel projects abruptly. Furthermore, Romero himself recently faced funding hurdles after Microsoft pulled support for his own current project, though Romero Games has since secured a new publisher to continue development with a leaner team."
+    ],
+    "highlights": [
+      "John Romero praised id Software and game director Hugo Martin for successfully capturing the true essence of Doom in modern releases.",
+      "The legendary co-creator argued that Quake is a valuable IP with a unique design that should not be abandoned by Microsoft.",
+      "Xbox recently teased early-stage titles including a new id Software game and Wolfenstein 3 in the wake of significant studio layoffs.",
+      "Industry analysts remain cautious about these early announcements due to Xbox's history of sudden project cancellations and shifting corporate strategies."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans are heavily divided and nostalgic regarding the discussion of classic id Software franchises, celebrating Romero's endorsement of modern Doom while echoing his desire for a true Quake revival. At the same time, community members on social media are expressing strong skepticism and frustration toward Xbox's corporate management, pointing to recent layoffs and premature teasers as causes for concern.",
+      "viewpoints": [
+        {
+          "stance": "Nostalgic Revivalist",
+          "detail": "Many classic FPS fans enthusiastically agree with Romero that Quake has been sidelined for too long and desperately needs a high-profile modern installment. They argue that its unique Lovecraftian aesthetic and fast-paced arena movement offer something distinct from modern Doom."
+        },
+        {
+          "stance": "Skeptical Corporate Watcher",
+          "detail": "Other community members are cynical about Xbox teasing early-in-development games right after executing massive layoffs across its studios. They feel these announcements are premature marketing ploys rather than guarantees of stable, long-term development."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Quake",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": true,
+    "controversyAngle": "Studio Layoffs and Early Teasers",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away",
+    "image": "https://cdn.mos.cms.futurecdn.net/XUibMxV6viKMp8vQzgpUSc-1920-80.jpg",
+    "publishedAt": "2026-11-29T13:43:47.000Z"
+  },
+  {
     "id": "0e201f0d3450d11a",
     "title": "Path of Exile 2 Director 1.0 Interview: Divination Cards, Claws, and Crafting Goals",
     "summary": "Path of Exile 2 Game Director Jonathan Rogers has outlined Grinding Gear Games' 1.0 priorities, addressing missing features like Divination Cards, build progression, and crafting systems. As the action RPG prepares for its full 1.0 launch and transition to free-to-play, Rogers admits that balancing and certain community-requested features had to take a backseat.",
@@ -506,6 +557,58 @@
     "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4528640/896568df94966712d3aa020abeff8d1593b931d5/ss_896568df94966712d3aa020abeff8d1593b931d5.1920x1080.jpg?t=1779681690",
     "publishedAt": "2026-11-29T13:00:00.000Z"
+  },
+  {
+    "id": "6035da8ae241399e",
+    "title": "GTA 6 took years to make largely because of how Jason and Lucia hold objects",
+    "summary": "Rockstar Games animation director Mike Jones recently shed light on why Grand Theft Auto 6 took so long to develop, pointing to the immense complexity of animating Jason and Lucia's interactions with everyday items. Jones revealed that the studio built multiple versions for every single item interaction depending on which hands are free, adding months of painstaking work to the production cycle.",
+    "content": [
+      "One of the standout impressions of Grand Theft Auto 6 is its tactile nature, featuring nuanced animations of players picking up items, using phones, and moving objects in and out of vehicles. Rockstar Games animation director Mike Jones has addressed the monumental effort behind these digital details on multiple occasions.",
+      "Speaking with GamesRadar prior to launch, Jones noted that representing the various ways Jason and Lucia interact with the world required countless hours. He highlighted mundane actions like opening a door with a hip while carrying drinks, stating that such details took months of development to perfect.",
+      "Jones recently expanded on the subject on Bluesky after a post from game designer Sam Barlow regarding characters carrying multiple bags in Leonida. Jones explained that the studio created three distinct versions for all item interactions: one for when both hands are free, one for the right hand, and one for the left.",
+      "According to Jones, programming every interaction to cope with these conditions made the overall game logic much easier, though it was a massive pain to execute. This extreme level of systemic depth was also replicated for crouching mechanics in certain scenarios.",
+      "This incredible attention to detail extends across the entire title, with Rockstar implementing a dedicated team just to ensure different body types share animations smoothly, alongside allowing players to enter more than a quarter of Leonida's 5,588 buildings."
+    ],
+    "highlights": [
+      "Rockstar created three separate animation versions for every item interaction based on hand availability.",
+      "Developing nuanced movement animations, such as opening doors with a hip while carrying items, took months of work.",
+      "The extreme depth of interaction logic was occasionally replicated for crouching states as well.",
+      "Players will be able to enter more than a quarter of the 5,588 buildings scattered across Leonida."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Bluesky"
+      ],
+      "summary": "The community is currently split between marveling at Rockstar's unprecedented technical dedication to animations and expressing intense frustration over toxic social media behavior. Discussions have also centered around a reported incident involving a writer deleting their X account due to online hate, sparking fierce debate about platform toxicity and industry accountability.",
+      "viewpoints": [
+        {
+          "stance": "Technical Appreciation",
+          "detail": "Many players are amazed by the staggering level of animation fidelity and the sheer amount of developer time poured into mundane interactions. Fans argue that this obsessive attention to detail is precisely why Rockstar games stand apart from the rest of the industry."
+        },
+        {
+          "stance": "Community Toxicity Concern",
+          "detail": "Other community members have expressed deep concern over the toxic environment surrounding high-profile game developers on social media. Commenters debated platform safety measures and the heavy toll that online harassment takes on creative talent within the industry."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2025",
+    "isControversy": true,
+    "controversyAngle": "Online Harassment",
+    "isTrending": false,
+    "importance": 9,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain",
+    "image": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
+    "publishedAt": "2026-11-29T10:49:23.000Z"
   },
   {
     "id": "422b564322dc8d23",
