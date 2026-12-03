@@ -1,4 +1,22 @@
 {
+  "https://assets-prd.ignimgs.com/2026/12/03/hybgs05wyaaefo7-1796257537251.jpeg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image depicts a hooded character with a weapon in front of a fiery background, fitting the Grand Theft Auto theme regarding a third protagonist discussion, and features vibrant",
+    "checkedAt": "2026-12-03T04:02:04.186Z"
+  },
+  "https://assetsio.gnwcdn.com/State-of-decay-3-jugg.png?width=1200&quality=85&format=jpg&auto=webp::state of decay 3": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game cinematic screenshot from State of Decay 3 featuring a survivor silhouetted against a terrifying mutated zombie creature. It is highly relevant to the game ",
+    "checkedAt": "2026-12-03T04:01:54.939Z"
+  },
+  "https://assetsio.gnwcdn.com/sam-houser-rockstar-absurd-ventures.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:dan-house-absur-ventu": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Dan Houser, directly relevant to the article about his studio Absurd Ventures announcing a new game. The photo is clean, professional, and well-lit, making it a ",
+    "checkedAt": "2026-12-03T04:01:41.193Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/gta-6-lucia-martini-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1042,6 +1060,12 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/State-of-Decay-3.jpg?w=1200::state of decay 3": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features an older bearded character holding a rifle, which appears to be from Far Cry 6 (Antón Castillo's uncle or a similar character) rather than State of Decay 3. Ther",
+    "checkedAt": "2026-12-03T04:01:50.488Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-jason_9MumaLo.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": false,
