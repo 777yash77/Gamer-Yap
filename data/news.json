@@ -1,5 +1,106 @@
 [
   {
+    "id": "10eac2c3354b0763",
+    "title": "GTA 6 Vibe Coders Are Yelling At AI Chatbots To Port The Game",
+    "summary": "Gamers on social media are utilizing AI chatbots and unhinged prompts in attempts to port Grand Theft Auto 6 to PC and Linux faster. The community remains deeply divided over the ethics of using AI tools to circumvent traditional development pipelines.",
+    "content": [
+      "As the community awaits official word on a PC release for Grand Theft Auto 6, some tech-savvy fans have taken matters into their own hands using unconventional methods. Armed with AI chatbots and highly aggressive prompts, a cohort of internet coders are attempting to force the blockbuster title onto alternative platforms.",
+      "Recent viral discussions highlighted claims that the game is allegedly running glitchless on Linux, sparking widespread debate across Reddit and other platforms. However, community members quickly pointed out the massive hyperbole in these claims, noting that getting through a main menu before crashing is a far cry from a stable port.",
+      "The phenomenon has highlighted a complex sentiment among gamers regarding artificial intelligence. While many are normally staunch critics of AI technologies being pushed by major tech corporations, some admit to feeling a sense of petty satisfaction in seeing those same tools weaponized by the community.",
+      "Skeptics within the threads remain unimpressed, arguing that standard emulation and porting efforts would eventually happen regardless of AI intervention. As the fourth quarter approaches, the community continues to buzz over these eccentric attempts to outpace official studio timelines."
+    ],
+    "highlights": [
+      "Gamers use unhinged AI prompts to attempt unofficial PC and Linux ports.",
+      "Online claims of the game running 'glitchless' on Linux spark skepticism.",
+      "Community members debate the irony of using AI against Big Tech.",
+      "Skeptics argue natural porting efforts would happen without AI prompts."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "Discord"
+      ],
+      "summary": "Social media users are heavily split over the use of AI chatbots for unofficial game ports. While some view it as a clever and ironic use of technology against large corporations, others criticize the hyperbole and the ethical implications of relying on AI tools.",
+      "viewpoints": [
+        {
+          "stance": "Pro-AI Subversion",
+          "detail": "Some users express satisfaction at seeing AI tools shoved down consumers' throats being turned against major tech ecosystems. They argue that if corporations break rules to build these models, users are justified in utilizing them."
+        },
+        {
+          "stance": "Skeptical Realism",
+          "detail": "Other community members point out massive exaggerations in technical claims, noting that reports of the game running glitchless are greatly exaggerated. They believe standard community efforts would achieve results without relying on hype-driven AI prompts."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": true,
+    "controversyAngle": "AI Porting Debate",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/gta-6-vibecoders-are-yelling-at-ai-chatbots-to-port-the-game-to-pc-faster-and-smarter-with-unhinged-prompts-2001003295",
+    "image": "https://kotaku.com/app/uploads/2026/12/vibe-codes-1-1280x732.jpg",
+    "publishedAt": "2026-12-03T16:00:14.000Z"
+  },
+  {
+    "id": "833c463ac7d4e44f",
+    "title": "GTA 6 Dominates Japan's Physical Charts While Switch 2 Reclaims Hardware Crown",
+    "summary": "Grand Theft Auto 6 has secured the number one spot on Japan's physical sales chart for the second consecutive week, defying the usual struggles Western titles face in the region. Meanwhile, the hardware charts shifted back as the Switch 2 reclaimed the top position from the PS5.",
+    "content": [
+      "Grand Theft Auto 6 continues its impressive run by claiming the best-selling physical game spot in Japan for a second week in a row. Western titles traditionally face an uphill battle when trying to capture the Japanese market, making Rockstar's early success a notable achievement for the blockbuster release.",
+      "According to Famitsu's weekly sales data, the physical code-in-a-box PS5 version of the game sits comfortably at number one, keeping the entire top 5 software chart identical to the previous week. Combined sales over its first two weeks have reached 248,883 physical copies in the region.",
+      "While these figures represent a strong showing for a Western game, they remain well behind record-breaking domestic titles like The Legend of Zelda: Ocarina of Time remake, which previously pulled in 688,000 physical copies. Furthermore, GTA 6 stands as the only PS5 entry in a top 10 chart otherwise dominated by Switch and Switch 2 software.",
+      "In the hardware market, the dynamic shifted back after a brief spike. Following the launch of GTA 6, the PS5 temporarily outsold the Switch 2, but the Switch 2 has now returned to the top spot in the latest weekly hardware rankings across Japan."
+    ],
+    "highlights": [
+      "GTA 6 is the top-selling physical game in Japan for two consecutive weeks.",
+      "The game has sold 248,883 physical copies in Japan during its first two weeks.",
+      "Switch 2 reclaimed the top hardware spot after the PS5's temporary surge.",
+      "GTA 6 remains the only PS5 title in a software chart dominated by Nintendo platforms."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Community discussions highlight a mix of amusement over Western software succeeding in a traditionally local market, alongside heavy skepticism regarding internet performance claims. Users are also actively debating platform-specific optimization and the general state of current-gen console sales.",
+      "viewpoints": [
+        {
+          "stance": "Surprised Market Penetration",
+          "detail": "Some fans express surprise at how well a massive Western sandbox game is holding its ground at the top of the physical charts in Japan. They note that it breaks historical trends for typical Rockstar releases in the region."
+        },
+        {
+          "stance": "Skeptical Performance Claims",
+          "detail": "Other community members push back against hyperbolic technical claims circulating online regarding how the game runs on alternative operating systems. They argue that early-stage boot successes are often exaggerated as fully stable gameplay."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart",
+    "image": "https://assetsio.gnwcdn.com/gta-6-nicole-cartel-heist-outcome-1.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-03T13:51:59.000Z"
+  },
+  {
     "id": "fb476f3545ea9e48",
     "title": "GTA 6 Features Over 1,000 Enterable Buildings After Years of Field Research",
     "summary": "Rockstar Games has confirmed that Grand Theft Auto 6 will feature more than 1,000 enterable buildings and over 100 unique bars across Leonida. The studio reportedly stopped adding new locations roughly a year ago to focus on polishing the massive open world.",
@@ -461,108 +562,6 @@
     "publishedAt": "2026-12-02T20:47:19.000Z"
   },
   {
-    "id": "3133aeff7d5266d9",
-    "title": "How to Find Arthur Morgan's Iconic Cowboy Hat in GTA 6",
-    "summary": "Players exploring the world of GTA 6 can find a subtle nod to Red Dead Redemption 2 by purchasing Arthur Morgan's famous cowboy hat. The item is tucked away at a yard sale in Kelly County during Chapter 2 for a small fee of $35.",
-    "content": [
-      "Grand Theft Auto 6 is packed with hidden secrets and fun references scattered throughout the state of Leonida, ranging from unique apartments to themed beach houses. Among the most popular Easter eggs discovered so far is a direct nod to Arthur Morgan, the beloved protagonist of Rockstar's Red Dead Redemption 2. Players looking to channel their inner cowboy can purchase and wear Arthur's iconic hat for themselves.",
-      "According to player testing and in-game findings, the cowboy hat becomes available once you reach Chapter 2 of the game. The location is conveniently situated in the neighborhood where most of the early action takes place, specifically at a yard sale on the southern edge of Port Gellhorn in Kelly County.",
-      "Players must visit the location during daytime hours, though some reports indicate the yard sale does not appear every single day, requiring multiple visits. You will know you have found the right spot when you spot the balloons and a cardboard cutout of a cowboy figure near the displays.",
-      "At the back of the yard sale, near a couch with a guitar case resting on it, sits Arthur's hat. Interacting with the item allows players to purchase the Genuine Cowboy Hat for just $35. The hat is an exact replica of the RDR2 version, featuring the characteristic double rope banding and a rope tassel at the back."
-    ],
-    "highlights": [
-      "Arthur Morgan's hat can be found at a yard sale in Kelly County's Port Gellhorn.",
-      "The Easter egg becomes available once players reach Chapter 2 of the game.",
-      "Visiting during daytime hours is required, and players may need to check back multiple times.",
-      "The hat costs $35 and features the exact double rope banding and tassel from Red Dead Redemption 2."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Fans are sharing their excitement over the dense level of detail and classic Rockstar Easter eggs hidden across Leonida. The Red Dead Redemption 2 reference has sparked widespread discussion regarding other potential crossover secrets buried in the massive open world.",
-      "viewpoints": [
-        {
-          "stance": "Easter Egg Appreciation",
-          "detail": "Fans love the subtle crossover between Rockstar's biggest franchises, praising the attention to detail on the hat's model. Finding these small nods makes exploring the vast open world feel rewarding and nostalgic."
-        },
-        {
-          "stance": "Hunting Secrets",
-          "detail": "Players are actively collaborating online to document all unique items and locations tied to past Rockstar titles. The community is eager to discover what other hidden surprises are waiting to be uncovered in Leonida."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/arthur-morgans-hat-gta-6",
-    "image": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "publishedAt": "2026-12-02T22:16:42.000Z"
-  },
-  {
-    "id": "ec2b12e322a5724d",
-    "title": "DOOM and Wolfenstein Vets Discuss Porting The Ascent to Switch 2 and Tease New Game No Law",
-    "summary": "Developer Neon Giant discusses bringing its acclaimed cyberpunk action-RPG, The Ascent: Ultimate Edition, to Nintendo's Switch 2 hardware with the help of Dreamloop. In an interview with Nintendo Life, the studio reflects on its history, the new Legacy Patch improvements, and its upcoming first-person project, No Law.",
-    "content": [
-      "As part of the lineup for the Switch 2, developer Neon Giant is launching The Ascent: Ultimate Edition onto Nintendo's hybrid system with assistance from Finnish partner Dreamloop. Originally debuting in 2021, the twin-stick cyberpunk action-shooter RPG drops players into a corporate collapse within a vast megacity.",
-      "Founded in Uppsala, Sweden in 2018 by industry veterans Arcade Berg and Tor Frick, Neon Giant has grown significantly over the past nine years. The core team members average around 20 years of experience working on major blockbusters like Gears of War, Bulletstorm, Wolfenstein, DOOM, and the Far Cry series.",
-      "The Switch 2 release arrives as a digital-only Ultimate Edition that includes the base game, all major DLC packs such as Cyber Heist, CyberSec Pack, and Cyber Warrior Pack, alongside improvements from the November Legacy Patch. The port features full support for solo play and local or online co-op for up to four players across both docked and handheld modes.",
-      "While Dreamloop handled the heavy lifting of porting the title to Nintendo's new hardware, Neon Giant has remained focused on developing its next title, No Law. Unlike the isometric perspective of The Ascent, No Law takes place on the pavement in Port Desire at eye level, offering a more intimate cyberpunk world."
-    ],
-    "highlights": [
-      "The Ascent: Ultimate Edition arrives on Switch 2 with the base game, all major DLCs, and the Legacy Patch on day one.",
-      "Developer Neon Giant was founded by industry veterans with experience on DOOM, Wolfenstein, and Gears of War.",
-      "Partner studio Dreamloop handled the Switch 2 porting process to tune controls and support handheld and docked co-op.",
-      "The studio is concurrently developing its upcoming first-person cyberpunk game, No Law."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Nintendo Life",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Fans on social media are expressing excitement over seeing The Ascent finally arrive on Nintendo's new hardware with all of its DLC intact. Many players are praising the studio's transparency regarding the port's performance and expressing curiosity about the upcoming first-person project No Law.",
-      "viewpoints": [
-        {
-          "stance": "Switch 2 Port Excitement",
-          "detail": "Players are thrilled to finally play the ultimate edition of the game on a portable Nintendo system with full co-op support. Many note that the inclusion of all major DLC and the Legacy Patch makes this the definitive handheld version to pick up."
-        },
-        {
-          "stance": "Curiosity for No Law",
-          "detail": "Fans are actively discussing the studio's shift to a first-person perspective for their next cyberpunk project, Port Desire. The promise of a more grounded, intimate world has generated significant community interest."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "The Ascent",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "December 2026",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/features/doom-gears-wolfenstein-vets-behind-no-law-on-porting-cyberpunk-action-rpg-the-ascent-to-switch-2",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979690/ss_8632397359039045fc6c638f843272bf775b7efa.1920x1080.jpg?t=1795056640",
-    "publishedAt": "2026-12-03T02:05:00.000Z"
-  },
-  {
     "id": "0184bb0e1c7568ab",
     "title": "Take-Two Purges 11 Unofficial GTA 6 PC Ports From GitHub Over Leaked Console Binaries",
     "summary": "Take-Two has forced eleven unofficial projects offline via GitHub DMCA takedowns, citing fears that users are attempting to decompile leaked console builds into unauthorized PC ports. The copyright raid highlights publisher anxieties surrounding leaked console binaries ahead of any official Windows release.",
@@ -615,6 +614,57 @@
     "publishedAt": "2026-12-02T17:21:50.000Z"
   },
   {
+    "id": "3133aeff7d5266d9",
+    "title": "How to Find Arthur Morgan's Iconic Cowboy Hat in GTA 6",
+    "summary": "Players exploring the world of GTA 6 can find a subtle nod to Red Dead Redemption 2 by purchasing Arthur Morgan's famous cowboy hat. The item is tucked away at a yard sale in Kelly County during Chapter 2 for a small fee of $35.",
+    "content": [
+      "Grand Theft Auto 6 is packed with hidden secrets and fun references scattered throughout the state of Leonida, ranging from unique apartments to themed beach houses. Among the most popular Easter eggs discovered so far is a direct nod to Arthur Morgan, the beloved protagonist of Rockstar's Red Dead Redemption 2. Players looking to channel their inner cowboy can purchase and wear Arthur's iconic hat for themselves.",
+      "According to player testing and in-game findings, the cowboy hat becomes available once you reach Chapter 2 of the game. The location is conveniently situated in the neighborhood where most of the early action takes place, specifically at a yard sale on the southern edge of Port Gellhorn in Kelly County.",
+      "Players must visit the location during daytime hours, though some reports indicate the yard sale does not appear every single day, requiring multiple visits. You will know you have found the right spot when you spot the balloons and a cardboard cutout of a cowboy figure near the displays.",
+      "At the back of the yard sale, near a couch with a guitar case resting on it, sits Arthur's hat. Interacting with the item allows players to purchase the Genuine Cowboy Hat for just $35. The hat is an exact replica of the RDR2 version, featuring the characteristic double rope banding and a rope tassel at the back."
+    ],
+    "highlights": [
+      "Arthur Morgan's hat can be found at a yard sale in Kelly County's Port Gellhorn.",
+      "The Easter egg becomes available once players reach Chapter 2 of the game.",
+      "Visiting during daytime hours is required, and players may need to check back multiple times.",
+      "The hat costs $35 and features the exact double rope banding and tassel from Red Dead Redemption 2."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Fans are sharing their excitement over the dense level of detail and classic Rockstar Easter eggs hidden across Leonida. The Red Dead Redemption 2 reference has sparked widespread discussion regarding other potential crossover secrets buried in the massive open world.",
+      "viewpoints": [
+        {
+          "stance": "Easter Egg Appreciation",
+          "detail": "Fans love the subtle crossover between Rockstar's biggest franchises, praising the attention to detail on the hat's model. Finding these small nods makes exploring the vast open world feel rewarding and nostalgic."
+        },
+        {
+          "stance": "Hunting Secrets",
+          "detail": "Players are actively collaborating online to document all unique items and locations tied to past Rockstar titles. The community is eager to discover what other hidden surprises are waiting to be uncovered in Leonida."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/arthur-morgans-hat-gta-6",
+    "image": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg?width=1280&format=jpg&auto=webp&quality=80",
+    "publishedAt": "2026-12-02T22:16:42.000Z"
+  },
+  {
     "id": "1bf9e53c9b93f322",
     "title": "Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else",
     "summary": "Players exploring GTA 6 are dealing with fixed display features like vignetting while community discussions also focus on Linux compatibility rumors. Gamers are weighing in heavily on technical performance and broader industry trends across social media.",
@@ -664,6 +714,57 @@
     "url": "https://kotaku.com/stop-playing-now-and-change-these-gta-6-settings-before-you-do-anything-else-2001002685",
     "image": "https://kotaku.com/app/uploads/2026/11/Grand-Theft-Auto-VI_20261026150619-1280x720.jpg",
     "publishedAt": "2026-12-02T19:30:38.000Z"
+  },
+  {
+    "id": "ec2b12e322a5724d",
+    "title": "DOOM and Wolfenstein Vets Discuss Porting The Ascent to Switch 2 and Tease New Game No Law",
+    "summary": "Developer Neon Giant discusses bringing its acclaimed cyberpunk action-RPG, The Ascent: Ultimate Edition, to Nintendo's Switch 2 hardware with the help of Dreamloop. In an interview with Nintendo Life, the studio reflects on its history, the new Legacy Patch improvements, and its upcoming first-person project, No Law.",
+    "content": [
+      "As part of the lineup for the Switch 2, developer Neon Giant is launching The Ascent: Ultimate Edition onto Nintendo's hybrid system with assistance from Finnish partner Dreamloop. Originally debuting in 2021, the twin-stick cyberpunk action-shooter RPG drops players into a corporate collapse within a vast megacity.",
+      "Founded in Uppsala, Sweden in 2018 by industry veterans Arcade Berg and Tor Frick, Neon Giant has grown significantly over the past nine years. The core team members average around 20 years of experience working on major blockbusters like Gears of War, Bulletstorm, Wolfenstein, DOOM, and the Far Cry series.",
+      "The Switch 2 release arrives as a digital-only Ultimate Edition that includes the base game, all major DLC packs such as Cyber Heist, CyberSec Pack, and Cyber Warrior Pack, alongside improvements from the November Legacy Patch. The port features full support for solo play and local or online co-op for up to four players across both docked and handheld modes.",
+      "While Dreamloop handled the heavy lifting of porting the title to Nintendo's new hardware, Neon Giant has remained focused on developing its next title, No Law. Unlike the isometric perspective of The Ascent, No Law takes place on the pavement in Port Desire at eye level, offering a more intimate cyberpunk world."
+    ],
+    "highlights": [
+      "The Ascent: Ultimate Edition arrives on Switch 2 with the base game, all major DLCs, and the Legacy Patch on day one.",
+      "Developer Neon Giant was founded by industry veterans with experience on DOOM, Wolfenstein, and Gears of War.",
+      "Partner studio Dreamloop handled the Switch 2 porting process to tune controls and support handheld and docked co-op.",
+      "The studio is concurrently developing its upcoming first-person cyberpunk game, No Law."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Nintendo Life",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Fans on social media are expressing excitement over seeing The Ascent finally arrive on Nintendo's new hardware with all of its DLC intact. Many players are praising the studio's transparency regarding the port's performance and expressing curiosity about the upcoming first-person project No Law.",
+      "viewpoints": [
+        {
+          "stance": "Switch 2 Port Excitement",
+          "detail": "Players are thrilled to finally play the ultimate edition of the game on a portable Nintendo system with full co-op support. Many note that the inclusion of all major DLC and the Legacy Patch makes this the definitive handheld version to pick up."
+        },
+        {
+          "stance": "Curiosity for No Law",
+          "detail": "Fans are actively discussing the studio's shift to a first-person perspective for their next cyberpunk project, Port Desire. The promise of a more grounded, intimate world has generated significant community interest."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "The Ascent",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "December 2026",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Nintendo Life",
+    "url": "https://www.nintendolife.com/features/doom-gears-wolfenstein-vets-behind-no-law-on-porting-cyberpunk-action-rpg-the-ascent-to-switch-2",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979690/ss_8632397359039045fc6c638f843272bf775b7efa.1920x1080.jpg?t=1795056640",
+    "publishedAt": "2026-12-03T02:05:00.000Z"
   },
   {
     "id": "6fcbc3f7bfdf783a",
@@ -719,57 +820,6 @@
     "publishedAt": "2026-12-02T18:48:47.000Z"
   },
   {
-    "id": "1907b5fe9c6faed3",
-    "title": "GTA 6 Nova Auto Junkyard Safe Code: How to Find and Open the Safe",
-    "summary": "Discover how to find and open the safe at the Nova Auto Junkyard in Grand Theft Auto 6, complete with the correct combination code. This guide also covers where to locate other valuable items like the Marabunta Grande KZ-59 assault rifle and Albany Teniente Manana lowrider.",
-    "content": [
-      "Players hunting for loot in Grand Theft Auto 6 can track down the Nova Auto Junkyard safe inside the garage office at the M7 compound in Hamlet. Located in Mariana County in the north-eastern part of Hamlet close to the Layin' Ink tattoo parlour, players can spot the compound by looking for the Robbery Opportunity marker on their map. Once discovered, players can approach the yard and begin the M7 robbery.",
-      "The correct combination to unlock the safe is 7777. Players do not need to find a separate note for the code to work, as it is a set combination where the number is written on the wall directly behind the safe and can also be found on the number plate of the Albany Teniente Manana parked nearby. Simply enter this code into the keypad to unlock the safe and collect the cash inside.",
-      "Opening the safe is only part of the robbery, as the junkyard contains other unique valuables worth collecting before leaving the compound. The first of these is a unique Marabunta Grande KZ-59 assault rifle, found underneath the large metal awning on the north side of the junkyard near a blue shipping container and a workbench, displayed inside an open weapon case.",
-      "The third major valuable at the location is an Albany Teniente Manana lowrider, which is parked right inside the garage next to the office safe. Collecting the cash from the safe, the KZ-59 assault rifle, and the lowrider makes this M7 compound a worthwhile stop for players looking to collect every valuable item in the area."
-    ],
-    "highlights": [
-      "The Nova Auto Junkyard safe code combination is 7777.",
-      "The safe is located inside the garage office at the M7 compound in Hamlet.",
-      "Players can also find a unique Marabunta Grande KZ-59 assault rifle under the north side metal awning.",
-      "An Albany Teniente Manana lowrider is parked inside the garage next to the safe."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players are eagerly sharing location guides and discussing the best ways to complete robberies and find hidden loot across the map. The community is heavily engaged in trading walkthrough tips, weapon locations, and secret details found within the game world.",
-      "viewpoints": [
-        {
-          "stance": "Guide Hunters Appreciate Quick Solutions",
-          "detail": "Many players love having straightforward answers for safe codes and weapon locations without having to search endlessly. This helps streamline the exploration experience for completionists."
-        },
-        {
-          "stance": "Excited for Hidden Details",
-          "detail": "Fans are enjoying discovering environmental storytelling elements like seeing the safe combination hidden on nearby license plates and walls. These small touches add a lot of depth to the open world."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/gta-6-nova-auto-junkyard-safe-code",
-    "image": "https://kotaku.com/app/uploads/2026/12/gta-6-lucia-martini-1280x720.jpg",
-    "publishedAt": "2026-12-03T01:36:53.000Z"
-  },
-  {
     "id": "5762194d649b70c2",
     "title": "Dan Houser's Absurd Ventures Announces Second AAA Open-World Game Before the First",
     "summary": "Rockstar co-founder Dan Houser's studio Absurd Ventures has announced a second AAA open-world game, a comedy-satire set in the Absurdaverse, even though its first project is still in development. Korean publisher Smilegate is backing the new title, which is being developed at the studio's Marin facility in California.",
@@ -819,6 +869,57 @@
     "url": "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse",
     "image": "https://assetsio.gnwcdn.com/sam-houser-rockstar-absurd-ventures.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-02T17:32:20.000Z"
+  },
+  {
+    "id": "1907b5fe9c6faed3",
+    "title": "GTA 6 Nova Auto Junkyard Safe Code: How to Find and Open the Safe",
+    "summary": "Discover how to find and open the safe at the Nova Auto Junkyard in Grand Theft Auto 6, complete with the correct combination code. This guide also covers where to locate other valuable items like the Marabunta Grande KZ-59 assault rifle and Albany Teniente Manana lowrider.",
+    "content": [
+      "Players hunting for loot in Grand Theft Auto 6 can track down the Nova Auto Junkyard safe inside the garage office at the M7 compound in Hamlet. Located in Mariana County in the north-eastern part of Hamlet close to the Layin' Ink tattoo parlour, players can spot the compound by looking for the Robbery Opportunity marker on their map. Once discovered, players can approach the yard and begin the M7 robbery.",
+      "The correct combination to unlock the safe is 7777. Players do not need to find a separate note for the code to work, as it is a set combination where the number is written on the wall directly behind the safe and can also be found on the number plate of the Albany Teniente Manana parked nearby. Simply enter this code into the keypad to unlock the safe and collect the cash inside.",
+      "Opening the safe is only part of the robbery, as the junkyard contains other unique valuables worth collecting before leaving the compound. The first of these is a unique Marabunta Grande KZ-59 assault rifle, found underneath the large metal awning on the north side of the junkyard near a blue shipping container and a workbench, displayed inside an open weapon case.",
+      "The third major valuable at the location is an Albany Teniente Manana lowrider, which is parked right inside the garage next to the office safe. Collecting the cash from the safe, the KZ-59 assault rifle, and the lowrider makes this M7 compound a worthwhile stop for players looking to collect every valuable item in the area."
+    ],
+    "highlights": [
+      "The Nova Auto Junkyard safe code combination is 7777.",
+      "The safe is located inside the garage office at the M7 compound in Hamlet.",
+      "Players can also find a unique Marabunta Grande KZ-59 assault rifle under the north side metal awning.",
+      "An Albany Teniente Manana lowrider is parked inside the garage next to the safe."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players are eagerly sharing location guides and discussing the best ways to complete robberies and find hidden loot across the map. The community is heavily engaged in trading walkthrough tips, weapon locations, and secret details found within the game world.",
+      "viewpoints": [
+        {
+          "stance": "Guide Hunters Appreciate Quick Solutions",
+          "detail": "Many players love having straightforward answers for safe codes and weapon locations without having to search endlessly. This helps streamline the exploration experience for completionists."
+        },
+        {
+          "stance": "Excited for Hidden Details",
+          "detail": "Fans are enjoying discovering environmental storytelling elements like seeing the safe combination hidden on nearby license plates and walls. These small touches add a lot of depth to the open world."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-nova-auto-junkyard-safe-code",
+    "image": "https://kotaku.com/app/uploads/2026/12/gta-6-lucia-martini-1280x720.jpg",
+    "publishedAt": "2026-12-03T01:36:53.000Z"
   },
   {
     "id": "ffb001e021861f0c",
@@ -1017,7 +1118,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "Polygon",
     "url": "https://www.polygon.com/gta-6-standout-vehicles-vice-city-north-locations-list-grand-theft-auto",
@@ -1118,7 +1219,7 @@
     "releaseWindow": "March 2, 2027",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date",
@@ -1538,56 +1639,6 @@
     "publishedAt": "2026-12-01T16:48:14.000Z"
   },
   {
-    "id": "7a30f85d98d0c4b3",
-    "title": "GTA 6 Satanic Ritual Guide: How to Find the Capri Pentagram and Beat the Demon",
-    "summary": "Players exploring Grand Theft Auto 6 can stumble upon a hidden, creepy Satanic ritual event located inside an abandoned warehouse in Capri. This walkthrough explains how to trigger the secret event by bringing a human sacrifice to the blood-drawn pentagram and using fire to defeat the immune demons.",
-    "content": [
-      "One of GTA 6's creepiest secrets players can stumble across is an unmarked Satanic ritual hidden inside an abandoned warehouse in Capri, complete with a blood-drawn pentagram, a possessed protagonist hallucination, and a demon immune to standard gunfire. The ritual takes place inside an abandoned industrial warehouse in Capri, located on the northwest bank of Tortoise Lake. Once inside the warehouse, you will find a dark room featuring a blood pentagram with a chalk-style body outline in the centre, surrounded by candles and a small altar table.",
-      "Inspecting the journal on the table reveals a drawing of a burning figure alongside the warning that the only escape is to burn. Approaching the pentagram alone will not start the hidden event, as you must bring a human sacrifice to the centre of the circle. Thankfully, there is one outside by the wall next to a sledgehammer, whom you can knock out and carry back into the warehouse to drop onto the pentagram.",
-      "After dropping the sacrifice onto the pentagram, you will hear your other character calling for help from the upper floor. Climbing the metal stairs leads to a purple glowing office with 'FIRE CLEANSES' written across the windows, where your partner floats in mid-air before lunging at you. You must complete the on-screen button prompts immediately to break free from the grab before returning downstairs.",
-      "When you are back at the pentagram, the demons will start attacking you, and standard bullets will not cause any damage. It is only possible to kill them with fire, using either a molotov or the jerrycan sitting on the table next to the book. Once you light the demons on fire, they explode, your character gets sick, and the hidden mission ends without any apparent rewards tied to the event."
-    ],
-    "highlights": [
-      "Find the hidden Satanic ritual inside an abandoned warehouse in Capri near Tortoise Lake.",
-      "Trigger the secret event by sacrificing a vagrant found outside and placing them on the blood pentagram.",
-      "Survive the upper floor encounter by completing button prompts when your character is grabbed.",
-      "Use fire from a jerrycan or molotov to destroy the demons since standard bullets are ineffective."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players are actively discussing the strange and creepy hidden easter eggs found across the game map, sharing mixed thoughts on whether obscure secret events should offer better rewards. While some fans enjoy hunting down atmospheric and terrifying hidden encounters, others feel slightly disappointed by the lack of tangible loot or rewards after completing complex hidden steps.",
-      "viewpoints": [
-        {
-          "stance": "Atmospheric Appreciation",
-          "detail": "Many players love discovering creepy, unmarked secrets and paranormal easter eggs that add depth and eerie flavor to the game world. These fans enjoy the thrill of exploration and solving cryptic puzzles without needing a major gameplay reward."
-        },
-        {
-          "stance": "Reward Frustration",
-          "detail": "Some community members feel let down when complex hidden missions and multi-step encounters yield zero loot or tangible rewards. They argue that putting effort into defeating immune enemies should unlock unique gear or achievements."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-7-4.jpg?w=1200",
-    "publishedAt": "2026-12-02T09:57:39.000Z"
-  },
-  {
     "id": "ad6f8370e28ceb1d",
     "title": "Real-Life Rappers Behind GTA 6's Real Dimez Throw Themed Club Party in Miami",
     "summary": "The real-life Miami rappers voicing Grand Theft Auto 6's fictional music duo Real Dimez celebrated their in-game success by hosting a themed club party in Florida. Hood Brat and Krissy Celess streamed the festivities while featuring music they recorded specifically for Rockstar's blockbuster sequel.",
@@ -1740,6 +1791,56 @@
     "url": "https://www.gamespot.com/articles/gta-6-console-launch-took-a-chunk-out-of-steams-november-revenue-analyst-says",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-11.jpg?w=1200",
     "publishedAt": "2026-12-01T17:09:37.000Z"
+  },
+  {
+    "id": "7a30f85d98d0c4b3",
+    "title": "GTA 6 Satanic Ritual Guide: How to Find the Capri Pentagram and Beat the Demon",
+    "summary": "Players exploring Grand Theft Auto 6 can stumble upon a hidden, creepy Satanic ritual event located inside an abandoned warehouse in Capri. This walkthrough explains how to trigger the secret event by bringing a human sacrifice to the blood-drawn pentagram and using fire to defeat the immune demons.",
+    "content": [
+      "One of GTA 6's creepiest secrets players can stumble across is an unmarked Satanic ritual hidden inside an abandoned warehouse in Capri, complete with a blood-drawn pentagram, a possessed protagonist hallucination, and a demon immune to standard gunfire. The ritual takes place inside an abandoned industrial warehouse in Capri, located on the northwest bank of Tortoise Lake. Once inside the warehouse, you will find a dark room featuring a blood pentagram with a chalk-style body outline in the centre, surrounded by candles and a small altar table.",
+      "Inspecting the journal on the table reveals a drawing of a burning figure alongside the warning that the only escape is to burn. Approaching the pentagram alone will not start the hidden event, as you must bring a human sacrifice to the centre of the circle. Thankfully, there is one outside by the wall next to a sledgehammer, whom you can knock out and carry back into the warehouse to drop onto the pentagram.",
+      "After dropping the sacrifice onto the pentagram, you will hear your other character calling for help from the upper floor. Climbing the metal stairs leads to a purple glowing office with 'FIRE CLEANSES' written across the windows, where your partner floats in mid-air before lunging at you. You must complete the on-screen button prompts immediately to break free from the grab before returning downstairs.",
+      "When you are back at the pentagram, the demons will start attacking you, and standard bullets will not cause any damage. It is only possible to kill them with fire, using either a molotov or the jerrycan sitting on the table next to the book. Once you light the demons on fire, they explode, your character gets sick, and the hidden mission ends without any apparent rewards tied to the event."
+    ],
+    "highlights": [
+      "Find the hidden Satanic ritual inside an abandoned warehouse in Capri near Tortoise Lake.",
+      "Trigger the secret event by sacrificing a vagrant found outside and placing them on the blood pentagram.",
+      "Survive the upper floor encounter by completing button prompts when your character is grabbed.",
+      "Use fire from a jerrycan or molotov to destroy the demons since standard bullets are ineffective."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players are actively discussing the strange and creepy hidden easter eggs found across the game map, sharing mixed thoughts on whether obscure secret events should offer better rewards. While some fans enjoy hunting down atmospheric and terrifying hidden encounters, others feel slightly disappointed by the lack of tangible loot or rewards after completing complex hidden steps.",
+      "viewpoints": [
+        {
+          "stance": "Atmospheric Appreciation",
+          "detail": "Many players love discovering creepy, unmarked secrets and paranormal easter eggs that add depth and eerie flavor to the game world. These fans enjoy the thrill of exploration and solving cryptic puzzles without needing a major gameplay reward."
+        },
+        {
+          "stance": "Reward Frustration",
+          "detail": "Some community members feel let down when complex hidden missions and multi-step encounters yield zero loot or tangible rewards. They argue that putting effort into defeating immune enemies should unlock unique gear or achievements."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-7-4.jpg?w=1200",
+    "publishedAt": "2026-12-02T09:57:39.000Z"
   },
   {
     "id": "fb5458968046ec9f",
@@ -2047,56 +2148,6 @@
     "publishedAt": "2026-12-01T15:28:30.000Z"
   },
   {
-    "id": "c0d1a1fcd5c98369",
-    "title": "Deadly Premonition Creator Swery Might Quit GTA 6 Over Brutal NPC Road Rage",
-    "summary": "Cult game creator Hidetaka Suehiro, known as Swery, has shared his humorous struggles with Grand Theft Auto 6, admitting that aggressive NPC motorists are wearing him down. Despite praising the game's visuals and depth upon its November 19 launch, Swery revealed that the relentless swearing, honking, and road rage are making him consider stopping his playthrough.",
-    "content": [
-      "Since GTA 6 burst onto consoles on November 19, game developers have been sharing their impressions of Rockstar’s long-awaited tour-de-force. This includes Japanese game creator and writer Hidetaka Suehiro, AKA Swery65, known for eccentric cult titles like the Deadly Premonition series. Swery initially praised the game in Japanese and English, highlighting its excellent character modelling, appealing depth, and realistic feel.",
-      "However, after spending long hours exploring Leonida, the novelty began to wear off. By November 26, after dealing with a series of exhausting real-life errands, Swery tweeted that he was completely wiped out from driving and skipped playing for the night. By November 29, the game's aggressive traffic started taking a heavier toll on his patience.",
-      "Swery confessed that he was in Chapter 3 of GTA 6 when the motorists truly began getting to him. He noted that driving around resulted in NPCs swearing, honking, and even chasing him in their cars, which wore him down so much that he questioned whether he could keep playing. While turning off subtitles helped slightly, the audio abuse remained a hurdle.",
-      "Other players and commentators noted that the intense road rage serves as an exaggerated yet realistic simulation of driving through major American cities like Miami. Swery's complaints add a humorous twist given his own history of creating eccentric, janky games populated by odd characters. Meanwhile, other industry figures like Naughty Dog’s Michael Barcley have also praised GTA 6, comparing its technological leap to a Bugatti Veyron and lauding its dynamic environmental lighting."
-    ],
-    "highlights": [
-      "Deadly Premonition creator Swery65 admitted that aggressive NPC road rage in GTA 6 is wearing him down.",
-      "Swery reached Chapter 3 before expressing doubt about whether he can continue playing due to NPC swearing and car chases.",
-      "Other industry developers, such as Naughty Dog's Michael Barcley, have praised the game's dynamic lighting and technical fidelity.",
-      "Commentators pointed out that the aggressive driving accurately mirrors the chaotic reality of traversing locations like Miami."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Players are heavily debating the realism and frustration of GTA 6's NPC behavior and traffic AI. While some find the aggressive road rage and chaotic drivers an immersive reflection of modern city driving, others sympathize with Swery regarding how exhausting the constant hostility can be during gameplay.",
-      "viewpoints": [
-        {
-          "stance": "Immersive Realism",
-          "detail": "Many players believe the aggressive NPC driving AI successfully captures the chaotic and unhinged energy of real-life Florida traffic. They praise Rockstar for making the world feel unpredictable and aggressively alive."
-        },
-        {
-          "stance": "Exhausting Hostility",
-          "detail": "Other players agree with Swery that constant honking, swearing, and unprovoked car chases can become genuinely wearing over long play sessions. They argue that sometimes the AI's hostility crosses the line from fun challenge to tedious annoyance."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/swery-says-he-might-have-to-stop-playing-gta-6-because-of-npc-road-rage",
-    "image": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-15-1796129075003.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "publishedAt": "2026-12-01T12:46:07.000Z"
-  },
-  {
     "id": "60993635ad8fe931",
     "title": "Warhammer 40,000: Dawn of War 4 Breaks Series Records During Advance Access",
     "summary": "Warhammer 40,000: Dawn of War 4 has shattered franchise records on Steam during its advance access period, hitting a peak concurrent player count of 42,992. Developed by King Art Games, the real-time strategy title holds a Very Positive rating ahead of its December 3rd general release.",
@@ -2148,6 +2199,56 @@
     "url": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest",
     "image": "https://assetsio.gnwcdn.com/dawn-of-war-4-lion.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-01T11:56:50.000Z"
+  },
+  {
+    "id": "c0d1a1fcd5c98369",
+    "title": "Deadly Premonition Creator Swery Might Quit GTA 6 Over Brutal NPC Road Rage",
+    "summary": "Cult game creator Hidetaka Suehiro, known as Swery, has shared his humorous struggles with Grand Theft Auto 6, admitting that aggressive NPC motorists are wearing him down. Despite praising the game's visuals and depth upon its November 19 launch, Swery revealed that the relentless swearing, honking, and road rage are making him consider stopping his playthrough.",
+    "content": [
+      "Since GTA 6 burst onto consoles on November 19, game developers have been sharing their impressions of Rockstar’s long-awaited tour-de-force. This includes Japanese game creator and writer Hidetaka Suehiro, AKA Swery65, known for eccentric cult titles like the Deadly Premonition series. Swery initially praised the game in Japanese and English, highlighting its excellent character modelling, appealing depth, and realistic feel.",
+      "However, after spending long hours exploring Leonida, the novelty began to wear off. By November 26, after dealing with a series of exhausting real-life errands, Swery tweeted that he was completely wiped out from driving and skipped playing for the night. By November 29, the game's aggressive traffic started taking a heavier toll on his patience.",
+      "Swery confessed that he was in Chapter 3 of GTA 6 when the motorists truly began getting to him. He noted that driving around resulted in NPCs swearing, honking, and even chasing him in their cars, which wore him down so much that he questioned whether he could keep playing. While turning off subtitles helped slightly, the audio abuse remained a hurdle.",
+      "Other players and commentators noted that the intense road rage serves as an exaggerated yet realistic simulation of driving through major American cities like Miami. Swery's complaints add a humorous twist given his own history of creating eccentric, janky games populated by odd characters. Meanwhile, other industry figures like Naughty Dog’s Michael Barcley have also praised GTA 6, comparing its technological leap to a Bugatti Veyron and lauding its dynamic environmental lighting."
+    ],
+    "highlights": [
+      "Deadly Premonition creator Swery65 admitted that aggressive NPC road rage in GTA 6 is wearing him down.",
+      "Swery reached Chapter 3 before expressing doubt about whether he can continue playing due to NPC swearing and car chases.",
+      "Other industry developers, such as Naughty Dog's Michael Barcley, have praised the game's dynamic lighting and technical fidelity.",
+      "Commentators pointed out that the aggressive driving accurately mirrors the chaotic reality of traversing locations like Miami."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Players are heavily debating the realism and frustration of GTA 6's NPC behavior and traffic AI. While some find the aggressive road rage and chaotic drivers an immersive reflection of modern city driving, others sympathize with Swery regarding how exhausting the constant hostility can be during gameplay.",
+      "viewpoints": [
+        {
+          "stance": "Immersive Realism",
+          "detail": "Many players believe the aggressive NPC driving AI successfully captures the chaotic and unhinged energy of real-life Florida traffic. They praise Rockstar for making the world feel unpredictable and aggressively alive."
+        },
+        {
+          "stance": "Exhausting Hostility",
+          "detail": "Other players agree with Swery that constant honking, swearing, and unprovoked car chases can become genuinely wearing over long play sessions. They argue that sometimes the AI's hostility crosses the line from fun challenge to tedious annoyance."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "IGN",
+    "url": "https://www.ign.com/articles/swery-says-he-might-have-to-stop-playing-gta-6-because-of-npc-road-rage",
+    "image": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-15-1796129075003.jpg?width=1280&format=jpg&auto=webp&quality=80",
+    "publishedAt": "2026-12-01T12:46:07.000Z"
   },
   {
     "id": "b1baa45e38fe1c1e",
@@ -2406,56 +2507,6 @@
     "publishedAt": "2026-12-01T15:14:31.000Z"
   },
   {
-    "id": "7d1f8518e9f32cbe",
-    "title": "Should You Trust Halifax in GTA 6? Here Are the Rewards and Outcomes",
-    "summary": "Players exploring Grand Theft Auto 6 will encounter a dubious con artist named Halifax, leading to a series of choices regarding whether to trust him with a valuable statue. Making the right calls throughout this multi-stage side mission yields substantial cash rewards, a free watch, and extra valuables.",
-    "content": [
-      "Halifax emerges as a particularly shady character during your playthrough, raising immediate questions about whether players should place their trust in him. Fortunately, choosing whether to trust Halifax has zero impact on the actual final story arc, functioning more like a side mission with different tangible rewards depending on your choices.",
-      "The dilemma begins when Halifax asks to take the statue from you to find a buyer, offering his watch in return. If you decide to trust him and hand over the statue, you receive a free watch immediately and save time, whereas refusing simply results in a phone call the next day that hands the statue over anyway.",
-      "Further along in Chapter 3, players track down a missing Halifax to a motel where he asks for more trust and time. Trusting him here sets you up for better financial payoffs down the line, eventually leading you to his shop, a high-octane chase, and finally his hidden storage unit.",
-      "When you finally catch Halifax, both Jason and Lucia are furious, presenting you with the option to shoot him. Sparing Halifax allows you to loot his entire storage unit—including cash, jewelry, and a car—netting you around $27,000 for saving his life, whereas shooting him turns out to be an unnecessary hassle."
-    ],
-    "highlights": [
-      "Trusting Halifax with the initial statue rewards you with a free watch and saves time.",
-      "The Halifax questline has zero impact on the game's final main story outcome.",
-      "Sparing Halifax at his storage unit allows you to loot around $27,000 in cash, jewelry, and a car.",
-      "Choosing to shoot Halifax instead provides an unnecessary hassle compared to sparing him."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Community discussions are currently split between evaluating mission outcomes in single-player guides and debating unrelated technical marvels like whether the game runs glitchless on Linux. While some users focus on maximizing in-game rewards from characters like Halifax, others poke fun at sweeping hyperbole surrounding platform performance claims.",
-      "viewpoints": [
-        {
-          "stance": "Guide Focused",
-          "detail": "Players appreciate clear breakdowns of moral choices and financial incentives, noting that sparing Halifax for the extra $27,000 payout is well worth the trouble. Others debate whether handing over the statue early provides any narrative downside."
-        },
-        {
-          "stance": "Technical Skepticism",
-          "detail": "Community members on forums humorously picked apart claims of the game running completely glitchless on Linux. Commenters noted that such hyperbole usually just means successfully navigating the main menu before hitting a crash."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/should-you-trust-halifax-in-gta-6",
-    "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-23.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-01T22:17:05.000Z"
-  },
-  {
     "id": "56ab888eff26b291",
     "title": "GTA 6 Fans Create Lucia Dress-Up Game and Outfit Catalog Amid Massive In-Game Fashion Frenzy",
     "summary": "Grand Theft Auto 6 fans are so captivated by the game's extensive fashion options that they have built dedicated websites for cataloging outfits and a custom dress-up mini-game for Lucia. The viral trend highlights how character customization has become a massive part of the community experience, especially since police actively track outfits during crimes.",
@@ -2505,6 +2556,56 @@
     "url": "https://www.ign.com/articles/gta-6s-fashion-is-so-good-that-players-made-a-dress-up-game-using-lucias-clothing",
     "image": "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg?width=1280&format=jpg&auto=webp&quality=80",
     "publishedAt": "2026-12-01T00:31:28.000Z"
+  },
+  {
+    "id": "7d1f8518e9f32cbe",
+    "title": "Should You Trust Halifax in GTA 6? Here Are the Rewards and Outcomes",
+    "summary": "Players exploring Grand Theft Auto 6 will encounter a dubious con artist named Halifax, leading to a series of choices regarding whether to trust him with a valuable statue. Making the right calls throughout this multi-stage side mission yields substantial cash rewards, a free watch, and extra valuables.",
+    "content": [
+      "Halifax emerges as a particularly shady character during your playthrough, raising immediate questions about whether players should place their trust in him. Fortunately, choosing whether to trust Halifax has zero impact on the actual final story arc, functioning more like a side mission with different tangible rewards depending on your choices.",
+      "The dilemma begins when Halifax asks to take the statue from you to find a buyer, offering his watch in return. If you decide to trust him and hand over the statue, you receive a free watch immediately and save time, whereas refusing simply results in a phone call the next day that hands the statue over anyway.",
+      "Further along in Chapter 3, players track down a missing Halifax to a motel where he asks for more trust and time. Trusting him here sets you up for better financial payoffs down the line, eventually leading you to his shop, a high-octane chase, and finally his hidden storage unit.",
+      "When you finally catch Halifax, both Jason and Lucia are furious, presenting you with the option to shoot him. Sparing Halifax allows you to loot his entire storage unit—including cash, jewelry, and a car—netting you around $27,000 for saving his life, whereas shooting him turns out to be an unnecessary hassle."
+    ],
+    "highlights": [
+      "Trusting Halifax with the initial statue rewards you with a free watch and saves time.",
+      "The Halifax questline has zero impact on the game's final main story outcome.",
+      "Sparing Halifax at his storage unit allows you to loot around $27,000 in cash, jewelry, and a car.",
+      "Choosing to shoot Halifax instead provides an unnecessary hassle compared to sparing him."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Community discussions are currently split between evaluating mission outcomes in single-player guides and debating unrelated technical marvels like whether the game runs glitchless on Linux. While some users focus on maximizing in-game rewards from characters like Halifax, others poke fun at sweeping hyperbole surrounding platform performance claims.",
+      "viewpoints": [
+        {
+          "stance": "Guide Focused",
+          "detail": "Players appreciate clear breakdowns of moral choices and financial incentives, noting that sparing Halifax for the extra $27,000 payout is well worth the trouble. Others debate whether handing over the statue early provides any narrative downside."
+        },
+        {
+          "stance": "Technical Skepticism",
+          "detail": "Community members on forums humorously picked apart claims of the game running completely glitchless on Linux. Commenters noted that such hyperbole usually just means successfully navigating the main menu before hitting a crash."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/should-you-trust-halifax-in-gta-6",
+    "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-23.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-01T22:17:05.000Z"
   },
   {
     "id": "e0914d1b301b46b9",
@@ -2711,57 +2812,6 @@
     "publishedAt": "2026-11-30T16:25:01.000Z"
   },
   {
-    "id": "4bd06fffe112ee48",
-    "title": "Why GTA 6's Breakfast Run Mission Is Already Being Called the Gaming Moment of the Year",
-    "summary": "Grand Theft Auto 6 has captured the industry's attention with its standout Breakfast Run mission set to Dire Straits' Money for Nothing. The blockbuster title launched on November 19, breaking entertainment records with a massive $3.79 billion in its first 24 hours.",
-    "content": [
-      "Jason and Lucia have resolved to rob a waffle house, a non-descript diner in a podunk town miles from the glitz and glamour of Vice City. You could confuse Jason's stone-faced delivery as detached indifference, but he is compartmentalising his stress and doubt to focus efficiently on the job at hand. Lucia, meanwhile, replies with a grinning expression that she is buzzing with excitement after her time alone during Jason's lengthy recovery.",
-      "Outside the context of the story, Lucia's comment about it being a long time coming takes on a second meaning for fans waiting 13 years since GTA 5. The emotional weight is amplified by Dire Straits' iconic track Money for Nothing building in the background, swelling just as the pair kick their way into the waffle house as the legendary guitar riff kicks in.",
-      "Breakfast Run unfolds from that point forward as a playable montage, a brief mission set entirely to the rock classic. IGN critics have hailed the sequence as the gaming moment of the year and one of gaming's greatest-ever playable needle drops, sitting comfortably alongside iconic moments from Red Dead Redemption and Call of Duty: Black Ops.",
-      "GTA 6 officially landed on November 19, annihilating industry records on its way to becoming the biggest entertainment launch of all time with $3.79 billion in retail sales during its first 24 hours. In IGN's review, the title was praised as the single most impressive video game ever played, stunning developers with its radical advancements.",
-      "Players diving into the massive open world can utilize IGN's official Grand Theft Auto 6 guide, beginner's guide, Leonida interactive map, or explore a comprehensive breakdown detailing 99 incredible hidden details found throughout the game."
-    ],
-    "highlights": [
-      "The Breakfast Run mission features a playable montage set to Dire Straits' Money for Nothing.",
-      "GTA 6 broke entertainment records by generating $3.79 billion in its first 24 hours on November 19.",
-      "Critics and players alike are praising the sequence as one of the greatest needle drops in gaming history."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players across social media are overwhelmingly captivated by the incredible attention to detail and standout cinematic moments in GTA 6. Discussions frequently revolve around the emotional weight of long-awaited narrative beats like the Breakfast Run mission and how the game elevates open-world design. While some users humorously temper expectations regarding technical port discussions elsewhere online, the overall community sentiment remains deeply enthusiastic.",
-      "viewpoints": [
-        {
-          "stance": "Masterpiece Level Direction",
-          "detail": "Fans argue that Rockstar's integration of licensed music into playable gameplay sequences is unmatched by any other studio. The timing of the Money for Nothing drop has been praised as an absolute masterclass in pacing."
-        },
-        {
-          "stance": "Worth the 13-Year Wait",
-          "detail": "Many players emphasize that the sheer technical leap and narrative polish validate the massive gap between GTA 5 and GTA 6. The immersion offered by characters like Jason and Lucia has exceeded lofty fan expectations."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 10,
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/why-gta-6s-breakfast-run-is-the-gaming-moment-of-the-year",
-    "image": "https://assets-prd.ignimgs.com/2026/11/30/breakfastrun-blogroll-1796023262958.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "publishedAt": "2026-11-30T16:00:00.000Z"
-  },
-  {
     "id": "52c46b72ebfea250",
     "title": "Why Grand Theft Auto 6 Still Falls Short of Becoming a True RPG",
     "summary": "Despite its technological marvels and unprecedented level of realism in Leonida, Grand Theft Auto 6 ultimately forces players back onto a predetermined crime track. A critic explores why trying to live a quiet, law-abiding life as Jason fails to turn the blockbuster into a genuine role-playing game.",
@@ -2915,58 +2965,6 @@
     "publishedAt": "2026-12-01T00:21:38.000Z"
   },
   {
-    "id": "7868953dddb9b1e1",
-    "title": "Steam Hit Schedule I Officially Coming to Xbox Game Pass This Month",
-    "summary": "The breakout Steam Early Access hit Schedule I is officially making its way to Xbox Game Pass this month. Developed by TVGS, the Breaking Bad-meets-GTA crime sim has sold an estimated 9 million copies since launching in March 2025.",
-    "content": [
-      "One of Steam's highest rated games of all time, Schedule I, has been a massive breakout success since its launch in March 2025. While still in Steam Early Access, Schedule I has sold an estimated 9 million copies and has maintained an Overwhelmingly Positive user rating based on more than 200,000 English-language user reviews. Because players on Steam completely adore the title, console players have eagerly awaited a chance to jump in.",
-      "Microsoft announced the lineup of games coming to Xbox Game Pass in the first half of December, revealing that the cozy crafting crime sim is finally heading to the subscription service. This wave also includes the highly anticipated release of There Are No Ghosts at the Grand on December 9 and the seasonally appropriate availability of The Grinch 2: Saving Christmas.",
-      "Schedule I, developed by TVGS, is a drug empire-management sim that draws heavy inspiration from television shows like Breaking Bad and open-world crime adventures like Grand Theft Auto. The game has even drawn nostalgic comparisons to classic titles like Drug Wars for the TI-82 graphing calculator.",
-      "The game's official description details the core premise: players start as a small-time drug dealer rolling into the grungy west coast city of Hyland Point with no cash, product, or connections. From there, players must build their drug empires from the ground up while contending against law enforcement and deadly cartel competitors to reach the peak of the underworld."
-    ],
-    "highlights": [
-      "Steam Early Access hit Schedule I is coming to Xbox Game Pass this month.",
-      "The game has sold an estimated 9 million copies and boasts Overwhelmingly Positive user reviews on Steam.",
-      "Schedule I combines elements of Breaking Bad and Grand Theft Auto in an empire-management sim.",
-      "The December Xbox Game Pass lineup also features There Are No Ghosts at the Grand and The Grinch 2: Saving Christmas."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Steam",
-        "YouTube"
-      ],
-      "summary": "Console players are expressing immense excitement over Schedule I finally making its way to Xbox Game Pass. Meanwhile, Steam veterans are celebrating the game's massive success and welcoming the influx of new players from the console ecosystem.",
-      "viewpoints": [
-        {
-          "stance": "Console Excitement",
-          "detail": "Xbox players are thrilled to finally experience the breakout indie hit without needing to purchase it separately on PC. Many note that Game Pass is the ideal platform to test out the addictive management mechanics."
-        },
-        {
-          "stance": "Steam Community Pride",
-          "detail": "Longtime Steam players are proud to see an Early Access indie darling achieve mainstream multi-platform success. Fans are eager to see how the growing community reacts to the game's brutal underworld challenges."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Schedule I",
-    "gameScale": "Indie",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/xbox-game-pass-december-2026-schedule-1-new-leaving",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_c792894199193adc8b04cf16b2fec45c5701b0f2-1920x1080.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-01T21:36:58.000Z"
-  },
-  {
     "id": "23fc308912e9bb9e",
     "title": "How to Find and Steal the Buckingham Jubilee in GTA 6",
     "summary": "This walkthrough details where to find the elusive Buckingham Jubilee SUV for Randy's vehicle request list in GTA 6. Players can secure a guaranteed spawn on Starfish Island, though escaping the neighborhood security and advanced tracker will trigger a police chase.",
@@ -3019,53 +3017,55 @@
     "publishedAt": "2026-12-01T00:43:30.000Z"
   },
   {
-    "id": "6d68245e93028a37",
-    "title": "GTA 6 Drains PS5 Controllers Faster Than Most Games Due to Heavy Feature Usage",
-    "summary": "Recent research reveals that playing Grand Theft Auto 6 on PlayStation 5 drains standard DualSense controllers in about 4.5 hours and the DualSense Edge in just 3.5 hours. The rapid battery consumption is driven by the game's heavy, immersive use of advanced haptic feedback, adaptive triggers, and built-in speaker features.",
+    "id": "7868953dddb9b1e1",
+    "title": "Steam Hit Schedule I Officially Coming to Xbox Game Pass This Month",
+    "summary": "The breakout Steam Early Access hit Schedule I is officially making its way to Xbox Game Pass this month. Developed by TVGS, the Breaking Bad-meets-GTA crime sim has sold an estimated 9 million copies since launching in March 2025.",
     "content": [
-      "It comes as little surprise that players are finding themselves charging their PlayStation 5 controllers far more frequently while playing Grand Theft Auto 6. The blockbuster title thoroughly puts Sony's hardware through its paces by actively engaging every single feature of the DualSense pad when enabled by the player.",
-      "According to research conducted by Game Informer, a full charge on a standard DualSense controller yields roughly 4.5 hours of continuous gameplay in Grand Theft Auto 6. Meanwhile, the premium DualSense Edge performs even worse under the heavy load, managing only about 3.5 hours before needing a recharge due to its notoriously smaller battery capacity.",
-      "For comparison, less demanding titles like Phantom Blade Zero easily double these battery life spans because their gameplay loops do not place the same relentless strain on the controller's internal systems. Similar heavy battery drain studies have previously been observed with other feature-rich titles like Astro Bot, which also heavily lean into advanced controller mechanics.",
-      "Despite the frustration surrounding the short battery life of Sony's controllers, many players and critics agree that the immersive payoff justifies the drain. Grand Theft Auto 6 utilizes some of the most sophisticated haptic feedback ever engineered into a video game, allowing players to physically feel the distinct textures of different road surfaces beneath their virtual tires, ultimately adding a profound layer of realism to the open-world experience."
+      "One of Steam's highest rated games of all time, Schedule I, has been a massive breakout success since its launch in March 2025. While still in Steam Early Access, Schedule I has sold an estimated 9 million copies and has maintained an Overwhelmingly Positive user rating based on more than 200,000 English-language user reviews. Because players on Steam completely adore the title, console players have eagerly awaited a chance to jump in.",
+      "Microsoft announced the lineup of games coming to Xbox Game Pass in the first half of December, revealing that the cozy crafting crime sim is finally heading to the subscription service. This wave also includes the highly anticipated release of There Are No Ghosts at the Grand on December 9 and the seasonally appropriate availability of The Grinch 2: Saving Christmas.",
+      "Schedule I, developed by TVGS, is a drug empire-management sim that draws heavy inspiration from television shows like Breaking Bad and open-world crime adventures like Grand Theft Auto. The game has even drawn nostalgic comparisons to classic titles like Drug Wars for the TI-82 graphing calculator.",
+      "The game's official description details the core premise: players start as a small-time drug dealer rolling into the grungy west coast city of Hyland Point with no cash, product, or connections. From there, players must build their drug empires from the ground up while contending against law enforcement and deadly cartel competitors to reach the peak of the underworld."
     ],
     "highlights": [
-      "Standard DualSense controllers last approximately 4.5 hours during GTA 6 gameplay.",
-      "The premium DualSense Edge drains even faster, lasting only about 3.5 hours on a full charge.",
-      "Heavy battery drain is caused by intensive use of haptic feedback, adaptive triggers, and the controller speaker.",
-      "Compared titles like Phantom Blade Zero offer roughly double the battery runtime due to lighter feature usage."
+      "Steam Early Access hit Schedule I is coming to Xbox Game Pass this month.",
+      "The game has sold an estimated 9 million copies and boasts Overwhelmingly Positive user reviews on Steam.",
+      "Schedule I combines elements of Breaking Bad and Grand Theft Auto in an empire-management sim.",
+      "The December Xbox Game Pass lineup also features There Are No Ghosts at the Grand and The Grinch 2: Saving Christmas."
     ],
     "socialPulse": {
-      "sentiment": "Mixed",
+      "sentiment": "Hyped",
       "viralPlatforms": [
         "X / Twitter",
-        "Reddit"
+        "Reddit",
+        "Steam",
+        "YouTube"
       ],
-      "summary": "Gamers across social media are having a divided discussion regarding the DualSense battery drain caused by GTA 6. While many players complain about the notoriously short battery life of the standard and Edge controllers, others happily accept the tradeoff because the advanced haptic feedback and adaptive triggers significantly elevate the gameplay immersion.",
+      "summary": "Console players are expressing immense excitement over Schedule I finally making its way to Xbox Game Pass. Meanwhile, Steam veterans are celebrating the game's massive success and welcoming the influx of new players from the console ecosystem.",
       "viewpoints": [
         {
-          "stance": "Battery Life Frustration",
-          "detail": "Many users express annoyance that they are constantly tethered to charging cables or forced to swap controllers mid-session. They argue that a premium device like the DualSense Edge should not have worse battery performance than the base model."
+          "stance": "Console Excitement",
+          "detail": "Xbox players are thrilled to finally experience the breakout indie hit without needing to purchase it separately on PC. Many note that Game Pass is the ideal platform to test out the addictive management mechanics."
         },
         {
-          "stance": "Immersion Worth the Cost",
-          "detail": "Other players counter that the battery drain is a minor price to pay for industry-leading haptic feedback and environmental texture feel. They believe utilizing the PS5 hardware features to their absolute limit makes the open-world driving and combat experiences truly next-gen."
+          "stance": "Steam Community Pride",
+          "detail": "Longtime Steam players are proud to see an Early Access indie darling achieve mainstream multi-platform success. Fans are eager to see how the growing community reacts to the game's brutal underworld challenges."
         }
       ]
     },
     "category": "Console",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
+    "gameTitle": "Schedule I",
+    "gameScale": "Indie",
+    "fanbaseScore": 8,
     "isUpcoming": false,
     "isRumor": false,
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 6,
-    "source": "Push Square",
-    "url": "https://www.pushsquare.com/news/2026/12/gta-6-drains-ps5-controllers-battery-faster-than-other-games",
-    "image": "https://assets-prd.ignimgs.com/2026/12/01/gta-6-jason-m4-1796084582769.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "publishedAt": "2026-12-01T02:00:00.000Z"
+    "importance": 7,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/xbox-game-pass-december-2026-schedule-1-new-leaving",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_c792894199193adc8b04cf16b2fec45c5701b0f2-1920x1080.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-01T21:36:58.000Z"
   }
 ]
