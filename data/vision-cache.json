@@ -1,4 +1,10 @@
 {
+  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Jason from Grand Theft Auto 6 aiming a rifle from inside a car with bullet holes, directly connecting to the headline about Jason's car and vehicle-related gamep",
+    "checkedAt": "2026-12-04T16:03:01.685Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::world of warcraft": {
     "ok": true,
     "score": 8,
@@ -1240,6 +1246,12 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/04/gta-6-chap-3-blog-1796386525818.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "While the image is visually well-composed and sharp, it depicts characters from Grand Theft Auto Online or another unrelated franchise/content rather than GTA 6 or the specific sub",
+    "checkedAt": "2026-12-04T16:02:16.334Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-port-paul-walker-car.jpg::grand theft auto 6": {
     "ok": false,
