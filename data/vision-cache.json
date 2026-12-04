@@ -1,4 +1,16 @@
 {
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-steam-page-suspicious-listing-grand-theft-auto-vi-pc.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a high-quality in-game character model from Grand Theft Auto 6, making it topically relevant. While the article is specifically about motorcycles, this character",
+    "checkedAt": "2026-12-04T08:02:32.025Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-port-gellhorn-money-moses.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 showing a classic car outside an auto parts shop, fitting well as a thumbnail for a game guide or feature art",
+    "checkedAt": "2026-12-04T08:02:03.553Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/bYRfUDJE9tRGznkn69AG8G-1920-80.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1192,6 +1204,18 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-port-paul-walker-car.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows a modified sports car in a garage, which looks like a screenshot from a racing simulator like Forza Horizon or Gran Turismo, but has no clear connection to Grand Th",
+    "checkedAt": "2026-12-04T08:01:59.381Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/tenebrae14-2-1280x720.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "While the image depicts a dark secret ending scene potentially from the game, it is extremely dark, muddy, and visually unappealing as a widescreen thumbnail, featuring mostly pitc",
+    "checkedAt": "2026-12-04T08:01:55.723Z"
   },
   "https://assetsio.gnwcdn.com/GTA-frame-rate.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": false,
