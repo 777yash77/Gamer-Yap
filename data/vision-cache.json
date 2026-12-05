@@ -1,4 +1,10 @@
 {
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Dodos-Rising-Miami-10-e1796253130634.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image directly depicts the real-life PETA protest themed around Grand Theft Auto 6's Burger Shot and in-game activist groups, matching the headline perfectly with clear, high-q",
+    "checkedAt": "2026-12-05T10:02:29.828Z"
+  },
   "https://kotaku.com/app/uploads/2026/09/wolfie-1280x720.jpg::marvel's spider-man 2": {
     "ok": true,
     "score": 9,
@@ -911,12 +917,6 @@
     "reason": "The image features official and high-quality artwork of Hornet from Hollow Knight: Silksong, making it perfectly relevant and visually striking for the article thumbnail.",
     "checkedAt": "2026-11-29T05:29:08.110Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286320/ss_dcba3dc9938cd9a284aa0449a1e69c8d7f5dbf0a.1920x1080.jpg?t=1795568630::exoprimal": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly depicts an Exosuit character from Capcom's Exoprimal, making it topically relevant. It is also a high-quality, sharp, and visually appealing in-game render with g",
-    "checkedAt": "2026-11-29T05:28:50.685Z"
-  },
   "https://assetsio.gnwcdn.com/Showa-American-Story-header.jpg?width=1200&quality=85&format=jpg&auto=webp::showa american story": {
     "ok": true,
     "score": 9,
@@ -1732,6 +1732,12 @@
     "score": 3,
     "reason": "The image features gameplay from an entirely different game (Aeterna Noctis or related title) rather than Hollow Knight: Silksong, making it topically irrelevant and visually misma",
     "checkedAt": "2026-11-29T05:28:57.399Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286320/ss_dcba3dc9938cd9a284aa0449a1e69c8d7f5dbf0a.1920x1080.jpg?t=1795568630::exoprimal": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly depicts an Exosuit character from Capcom's Exoprimal, making it topically relevant. It is also a high-quality, sharp, and visually appealing in-game render with g",
+    "checkedAt": "2026-11-29T05:28:50.685Z"
   },
   "https://assetsio.gnwcdn.com/gta-lucia-psycho.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": false,
