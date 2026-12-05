@@ -1,4 +1,16 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-kiss.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality, authentic-looking key art or in-game cutscene footage from Grand Theft Auto 6, showing the main protagonists in a well-composed and visually striki",
+    "checkedAt": "2026-12-05T18:01:50.343Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/YNPRcJjrDG3mhoncdWFeMf-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features artwork directly relating to Dan Houser's American Caper, which is the primary subject of the article comparing it to GTA 6. The comic art style is striking, dyn",
+    "checkedAt": "2026-12-05T18:01:40.747Z"
+  },
   "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -941,36 +953,6 @@
     "reason": "The image is an official, highly vibrant, and visually stunning screenshot from Grand Theft Auto 6 featuring characters dancing on a car at night, perfectly fitting the game topic ",
     "checkedAt": "2026-11-29T05:28:26.468Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_and_Lucia_19_68f4ee.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality, official-looking in-game action artwork from Grand Theft Auto 6, directly matching the primary game and the context of the article headline. It is ",
-    "checkedAt": "2026-11-29T05:27:26.415Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/11/PS-Plus-December-2026.jpg?w=1200::topic:plays-plus-free-decem": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official PlayStation Plus branding directly relevant to the headline about PlayStation Plus free games, with clean typography and a vibrant design well-suited fo",
-    "checkedAt": "2026-11-29T05:27:22.476Z"
-  },
-  "https://assetsio.gnwcdn.com/nvidia-dlss-4-5-ray-reconstruction-announced-01.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:nvidi-drops-drive-621.4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an Nvidia graphics card with brand-appropriate styling, perfectly matching the headline about Nvidia drivers and hardware issues. It is visually striking, clean,",
-    "checkedAt": "2026-11-29T05:27:17.399Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/11/Exoprimal.jpg?w=1200::exoprimal": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art for Exoprimal, displaying an armored character holding a weapon with dinosaurs in the background, making it highly relevant and visually appeali",
-    "checkedAt": "2026-11-29T05:27:14.048Z"
-  },
-  "https://assetsio.gnwcdn.com/ea-fc-27-best-wonderkids-00.jpg?width=1200&quality=85&format=jpg&auto=webp::ea sports fc 27": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from EA Sports FC 27 featuring Jude Bellingham, which fits the franchise well. It is sharp, dynamic, and visually appealing, though it doesn't di",
-    "checkedAt": "2026-11-29T05:27:09.807Z"
-  },
   "https://www.gamespot.com/wp-content/uploads/2026/11/Diablo-4-Hells-Legacy-Season-Becoming-Permanent.jpg?w=1200::diablo 4": {
     "ok": true,
     "score": 10,
@@ -1798,6 +1780,36 @@
     "score": 9,
     "reason": "The image perfectly matches the headline regarding the 'Cherry Time' showcase for Hollow Knight: Silksong, featuring crisp official key art and clear branding that makes an excelle",
     "checkedAt": "2026-11-29T05:27:30.426Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_and_Lucia_19_68f4ee.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality, official-looking in-game action artwork from Grand Theft Auto 6, directly matching the primary game and the context of the article headline. It is ",
+    "checkedAt": "2026-11-29T05:27:26.415Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/11/PS-Plus-December-2026.jpg?w=1200::topic:plays-plus-free-decem": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official PlayStation Plus branding directly relevant to the headline about PlayStation Plus free games, with clean typography and a vibrant design well-suited fo",
+    "checkedAt": "2026-11-29T05:27:22.476Z"
+  },
+  "https://assetsio.gnwcdn.com/nvidia-dlss-4-5-ray-reconstruction-announced-01.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:nvidi-drops-drive-621.4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an Nvidia graphics card with brand-appropriate styling, perfectly matching the headline about Nvidia drivers and hardware issues. It is visually striking, clean,",
+    "checkedAt": "2026-11-29T05:27:17.399Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/11/Exoprimal.jpg?w=1200::exoprimal": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art for Exoprimal, displaying an armored character holding a weapon with dinosaurs in the background, making it highly relevant and visually appeali",
+    "checkedAt": "2026-11-29T05:27:14.048Z"
+  },
+  "https://assetsio.gnwcdn.com/ea-fc-27-best-wonderkids-00.jpg?width=1200&quality=85&format=jpg&auto=webp::ea sports fc 27": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from EA Sports FC 27 featuring Jude Bellingham, which fits the franchise well. It is sharp, dynamic, and visually appealing, though it doesn't di",
+    "checkedAt": "2026-11-29T05:27:09.807Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4174310/be934c5369a3cdb422b2762e69a6d6fa4ac1141c/ss_be934c5369a3cdb422b2762e69a6d6fa4ac1141c.1920x1080.jpg?t=1795675145::retail hell": {
     "ok": true,
