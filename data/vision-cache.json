@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/UmXn7GB6fZw97kbHjw9zNW-1920-80.jpg::thief": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art of Garrett from Thief, making it perfectly relevant and visually striking for an article about the Thief remaster.",
+    "checkedAt": "2026-12-05T14:01:58.268Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/grand-theft-auto-6-vcia-takedown.png?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game gameplay screenshot depicting an action mission set at an airport, complete with HUD elements matching Grand Theft Auto style gameplay, making it both topic",
+    "checkedAt": "2026-12-05T14:01:49.569Z"
+  },
   "https://assetsio.gnwcdn.com/Brian_Heder_01_y9CwJAd.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1318,6 +1330,18 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-gun.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 4,
+    "reason": "Although the image is visually sharp and well-composed with police lighting, it depicts a character holding a submachine gun who does not match the protagonists of Grand Theft Auto",
+    "checkedAt": "2026-12-05T14:01:45.461Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-gun.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 4,
+    "reason": "Although the image is visually sharp and well-lit with high production quality, it depicts a character holding a tactical weapon in front of a police car with red flashing lights, ",
+    "checkedAt": "2026-12-05T14:01:41.552Z"
   },
   "https://assets-prd.ignimgs.com/2026/12/04/carly-rae-jepsen-playing-gta-6-1796418380444.png?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": false,
