@@ -1,4 +1,22 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/man-with-mini-gold-club-grand-theft-auto-6.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an official-looking, high-quality in-game screenshot from Grand Theft Auto 6 depicting characters at a miniature golf course. While it does not explicitly feature the ",
+    "checkedAt": "2026-12-05T22:02:00.459Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/vLxWu72wz3kyBxV5poEgKd-1920-80.jpg::divinity": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image depicts a striking, high-detail in-game cinematic scene fitting for the dark fantasy aesthetic of Divinity, making it visually compelling and relevant as a thumbnail.",
+    "checkedAt": "2026-12-05T22:01:45.643Z"
+  },
+  "https://assetsio.gnwcdn.com/rockstar-union-gta-6.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a split-screen design showing a corporate meeting setting (fitting the article topic about Rockstar employees and unionization fears) alongside the iconic Rockst",
+    "checkedAt": "2026-12-05T22:01:36.811Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1920-80.jpg::power rangers: battle for the grid": {
     "ok": true,
     "score": 9,
@@ -1294,6 +1312,12 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/victoria-3-dlc-century-of-strife-release-date-paradox-grand-strategy-game.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts historical figures in traditional Qing dynasty attire interacting with machinery, which is completely unrelated to Grand Theft Auto 6 or its vehicle locations.",
+    "checkedAt": "2026-12-05T22:01:56.144Z"
   },
   "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": false,
