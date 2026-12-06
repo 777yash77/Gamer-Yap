@@ -1,4 +1,10 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/LYQ9euGgaqKzBnya6b3R4b-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features characters from Grand Theft Auto 6, which directly aligns with the primary game mentioned in the headline about Steam sales performance and GTA 6's market impact",
+    "checkedAt": "2026-12-06T20:01:42.130Z"
+  },
   "https://assetsio.gnwcdn.com/halo-campaign-evolved-apprent-halo-studios-layoffs-01.jpg?width=1200&quality=85&format=jpg&auto=webp::halo": {
     "ok": true,
     "score": 9,
@@ -1067,12 +1073,6 @@
     "reason": "This is official, highly vibrant, and iconic key art for Grand Theft Auto 6, featuring the protagonists, a classic car, and the iconic Miami-inspired palm tree backdrop which perfe",
     "checkedAt": "2026-11-29T05:30:06.741Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/MNhAbL4M9j8rpfxxMhxiKn.jpg::hollow knight: silksong": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image features official and high-quality artwork of Hornet from Hollow Knight: Silksong, making it perfectly relevant and visually striking for the article thumbnail.",
-    "checkedAt": "2026-11-29T05:29:08.110Z"
-  },
   "https://assetsio.gnwcdn.com/gta6-dancing-on-car.jpeg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1114,18 +1114,6 @@
     "score": 9,
     "reason": "The image features high-quality official key art from Path of Exile 2 showing a sorceress casting fire magic. It is visually striking, vibrant, and relevant to the game mentioned i",
     "checkedAt": "2026-11-29T05:24:20.838Z"
-  },
-  "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a sharp, high-quality in-game screenshot of Geralt of Rivia from The Witcher 3, which is directly relevant to the article about the game's patch update. The comp",
-    "checkedAt": "2026-11-29T05:24:16.680Z"
-  },
-  "https://kotaku.com/app/uploads/2026/11/food8-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from Grand Theft Auto VI showing a character outside a restaurant, which directly ties into the headline's humorous theme about in-game interacti",
-    "checkedAt": "2026-11-29T05:23:31.539Z"
   },
   "https://assetsio.gnwcdn.com/GTA-6-review-5.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1306,6 +1294,12 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Weekly-Japanese-Game-Releases_12-06-26.jpg::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows physical game box art (PlayStation and Nintendo Switch cases) rather than widescreen in-game key art or screenshots, and features multiple unrelated titles instead ",
+    "checkedAt": "2026-12-06T20:01:51.607Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-shark-hunt.webp?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
     "ok": false,
@@ -1841,6 +1835,12 @@
     "reason": "The image features characters from another franchise or non-GTA 6 content (specifically containing a logo/mask resembling Saints Row or similar games), making it completely irrelev",
     "checkedAt": "2026-11-29T05:29:15.697Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/MNhAbL4M9j8rpfxxMhxiKn.jpg::hollow knight: silksong": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image features official and high-quality artwork of Hornet from Hollow Knight: Silksong, making it perfectly relevant and visually striking for the article thumbnail.",
+    "checkedAt": "2026-11-29T05:29:08.110Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/SK9qm2fZ6UsQLxkoi24YSG.jpg::hollow knight: silksong": {
     "ok": false,
     "score": 3,
@@ -2033,6 +2033,12 @@
     "reason": "The image is an official, high-quality promotional screenshot for Warhammer 40,000: Space Marine 2, featuring Space Marines in combat against Tyranids. It directly relates to the g",
     "checkedAt": "2026-11-29T05:24:25.881Z"
   },
+  "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 3": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a sharp, high-quality in-game screenshot of Geralt of Rivia from The Witcher 3, which is directly relevant to the article about the game's patch update. The comp",
+    "checkedAt": "2026-11-29T05:24:16.680Z"
+  },
   "https://assets-prd.ignimgs.com/2026/06/22/the-last-of-us-part-2-multiplayer-1782160463542.png?width=1280&format=jpg&auto=webp&quality=80::the last of us part 2": {
     "ok": true,
     "score": 9,
@@ -2062,6 +2068,12 @@
     "score": 8,
     "reason": "The image features the official Ubisoft logo prominently displayed over a moody, atmospheric forest background, making it directly relevant to the industry news headline about Ubis",
     "checkedAt": "2026-11-29T05:23:36.038Z"
+  },
+  "https://kotaku.com/app/uploads/2026/11/food8-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from Grand Theft Auto VI showing a character outside a restaurant, which directly ties into the headline's humorous theme about in-game interacti",
+    "checkedAt": "2026-11-29T05:23:31.539Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-vice-city-characters-gold-ak-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
