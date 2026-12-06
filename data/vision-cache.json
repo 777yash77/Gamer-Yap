@@ -1,4 +1,16 @@
 {
+  "https://assetsio.gnwcdn.com/ciri-witcher-4-(1).jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Ciri from The Witcher franchise, perfectly fitting The Witcher 4 article context. It is sharp, visually striking, and well-composed as a widescreen thumbnail.",
+    "checkedAt": "2026-12-06T14:01:59.456Z"
+  },
+  "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a high-quality in-game screenshot fitting Grand Theft Auto 6, depicting a character overlooking a misty body of water from a balcony. It matches the atmospheric and st",
+    "checkedAt": "2026-12-06T14:01:40.681Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/victoria-3-dlc-century-of-strife-release-date-paradox-grand-strategy-game.jpg::victoria 3": {
     "ok": true,
     "score": 9,
@@ -1049,12 +1061,6 @@
     "reason": "The image is an official, highly vibrant, and visually stunning screenshot from Grand Theft Auto 6 featuring characters dancing on a car at night, perfectly fitting the game topic ",
     "checkedAt": "2026-11-29T05:28:26.468Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.1920x1080.jpg?t=1776125736::hollow knight: silksong": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a clean, vibrant, high-quality in-game screenshot of Hollow Knight: Silksong, perfectly matching the article's subject about the game's showcase.",
-    "checkedAt": "2026-11-29T05:26:31.000Z"
-  },
   "https://assetsio.gnwcdn.com/cat-gta-6.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1090,12 +1096,6 @@
     "score": 9,
     "reason": "The image features high-quality, sharp in-game or promotional key art from Grand Theft Auto 6, showing a character with a Leonida shirt interacting with firearms and money which fi",
     "checkedAt": "2026-11-29T05:24:59.367Z"
-  },
-  "https://assetsio.gnwcdn.com/GTA_6_Mission_List_4.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, authentic-looking in-game screenshot/cutscene from Grand Theft Auto 6 showing a tense character moment in a car with a firearm, perfectly matching the ",
-    "checkedAt": "2026-11-29T05:24:50.367Z"
   },
   "https://assetsio.gnwcdn.com/gta-powerwash-header-2.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1138,12 +1138,6 @@
     "score": 9,
     "reason": "The image directly relates to the article about Forza Horizon 6 custom car design bans and moderation backlash, showcasing an elaborate custom-designed livery on a modern sports ca",
     "checkedAt": "2026-11-29T05:23:41.284Z"
-  },
-  "https://assetsio.gnwcdn.com/Screenshot-2025-01-27-152746.png?width=1200&quality=85&format=jpg&auto=webp::topic:ubiso-repor-press-devs": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features the official Ubisoft logo prominently displayed over a moody, atmospheric forest background, making it directly relevant to the industry news headline about Ubis",
-    "checkedAt": "2026-11-29T05:23:36.038Z"
   },
   "https://kotaku.com/app/uploads/2026/11/food8-1280x720.jpg::grand theft auto 6": {
     "ok": true,
@@ -1913,6 +1907,12 @@
     "reason": "The image is a stunning, high-quality in-game screenshot from Grand Theft Auto 6 depicting a dramatic coastal thunderstorm over Vice City, directly matching the headline about rain",
     "checkedAt": "2026-11-29T05:26:34.523Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.1920x1080.jpg?t=1776125736::hollow knight: silksong": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a clean, vibrant, high-quality in-game screenshot of Hollow Knight: Silksong, perfectly matching the article's subject about the game's showcase.",
+    "checkedAt": "2026-11-29T05:26:31.000Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4174310/be934c5369a3cdb422b2762e69a6d6fa4ac1141c/ss_be934c5369a3cdb422b2762e69a6d6fa4ac1141c.1920x1080.jpg?t=1795675145::retail hell": {
     "ok": true,
     "score": 8,
@@ -1961,6 +1961,12 @@
     "reason": "The image is topically relevant to Grand Theft Auto 6 and relates to the headline about glitches, but it is visually unappealing, poorly lit, muddy, and mostly dark with distractin",
     "checkedAt": "2026-11-29T05:25:08.567Z"
   },
+  "https://assetsio.gnwcdn.com/GTA_6_Mission_List_4.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, authentic-looking in-game screenshot/cutscene from Grand Theft Auto 6 showing a tense character moment in a car with a firearm, perfectly matching the ",
+    "checkedAt": "2026-11-29T05:24:50.367Z"
+  },
   "https://assetsio.gnwcdn.com/gta-6-lucia-duffle-bag-low-angle-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1984,6 +1990,12 @@
     "score": 8,
     "reason": "The image is a high-quality in-game screenshot from an EA Sports FC title showing a player celebrating in front of a packed stadium, making it entirely relevant and visually appeal",
     "checkedAt": "2026-11-29T05:23:56.003Z"
+  },
+  "https://assetsio.gnwcdn.com/Screenshot-2025-01-27-152746.png?width=1200&quality=85&format=jpg&auto=webp::topic:ubiso-repor-press-devs": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features the official Ubisoft logo prominently displayed over a moody, atmospheric forest background, making it directly relevant to the industry news headline about Ubis",
+    "checkedAt": "2026-11-29T05:23:36.038Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/11/IMG_9439.jpeg::pokemon winds and waves": {
     "ok": true,
