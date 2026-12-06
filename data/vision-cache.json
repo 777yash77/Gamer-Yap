@@ -1,4 +1,22 @@
 {
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::the legend of zelda: ocarina of time": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features King Dodongo from The Legend of Zelda: Ocarina of Time, which directly ties into the article about video game remakes and nostalgia. The visual is clear, vibrant",
+    "checkedAt": "2026-12-06T16:02:25.532Z"
+  },
+  "https://assetsio.gnwcdn.com/Rayman-Legends-Retold-header.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Rayman and characters from another franchise, which is completely unrelated to the primary game, The Legend of Zelda: Ocarina of Time.",
+    "checkedAt": "2026-12-06T16:02:18.460Z"
+  },
+  "https://insider-gaming.com/wp-content/uploads/2026/12/532320c3-7048-42fe-9fcc-f35a750118aa-1024x576.png::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Lucia working out in a gym setting directly relating to the article's theme about gym missions and steroids, with sharp in-game graphics and great composition.",
+    "checkedAt": "2026-12-06T16:01:47.637Z"
+  },
   "https://assetsio.gnwcdn.com/ciri-witcher-4-(1).jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
     "ok": true,
     "score": 9,
@@ -719,12 +737,6 @@
     "reason": "The image perfectly matches the headline about anime delivery simulators, featuring a charming anime-style animal character delivering mail on a bicycle. It has clean lines, vibran",
     "checkedAt": "2026-12-01T12:02:13.556Z"
   },
-  "https://www.gematsu.com/wp-content/uploads/2026/11/Hark-Ghoul_11-26-26.jpg::hark the ghoul": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art with the exact title 'Hark the Ghoul' clearly displayed, making it highly relevant to the release date announcement. It is visually striking, vi",
-    "checkedAt": "2026-12-01T12:01:51.777Z"
-  },
   "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -736,12 +748,6 @@
     "score": 9,
     "reason": "The image shows a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character aiming a scoped rifle outdoors, which is a perfect fit for a hunting guide article.",
     "checkedAt": "2026-12-01T10:01:45.186Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/11/Retail-Hell_11-26-26.jpg::retail hell": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is the official key art/title screen for 'Retail Hell', directly matching the headline and game title. It features striking, high-quality horror-themed illustration work ",
-    "checkedAt": "2026-12-01T10:01:32.171Z"
   },
   "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
@@ -923,12 +929,6 @@
     "reason": "The image features Star Wars iconography (desert landscape, crashed Star Cruiser, speeders) fitting the Star Wars franchise well, and the composition is bright, dynamic, and visual",
     "checkedAt": "2026-11-30T02:02:15.194Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006530/e6adbc6674a2cd6ae9dd59917a1ce3bf8c219e48/ss_e6adbc6674a2cd6ae9dd59917a1ce3bf8c219e48.1920x1080.jpg?t=1793185970::the witcher 3: wild hunt": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an in-game screenshot of Geralt from The Witcher 3 using the Igni sign or a protective shield against a monster, making it directly relevant to the article and v",
-    "checkedAt": "2026-11-30T02:01:38.610Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/Lniqu8a87y9qE9LHy43r3F-1920-80.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1061,12 +1061,6 @@
     "reason": "The image is an official, highly vibrant, and visually stunning screenshot from Grand Theft Auto 6 featuring characters dancing on a car at night, perfectly fitting the game topic ",
     "checkedAt": "2026-11-29T05:28:26.468Z"
   },
-  "https://assetsio.gnwcdn.com/cat-gta-6.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official-style GTA 6 key art combined with a humorous cat element that directly matches the article headline about cat puns and survey highlights, making it both",
-    "checkedAt": "2026-11-29T05:26:25.885Z"
-  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4/ss_b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4.1920x1080.jpg?t=1793261976::phantom blade zero": {
     "ok": true,
     "score": 9,
@@ -1133,12 +1127,6 @@
     "reason": "The image features a sharp, clear, and high-quality in-game cutscene screenshot of Lucia from Grand Theft Auto 6, perfectly matching the article's focus on the game's story secrets",
     "checkedAt": "2026-11-29T05:23:47.151Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/forza-horizon-6-ugc-regulations-itasha-and-custom-car-design-rules-playground-games.jpg::forza horizon 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly relates to the article about Forza Horizon 6 custom car design bans and moderation backlash, showcasing an elaborate custom-designed livery on a modern sports ca",
-    "checkedAt": "2026-11-29T05:23:41.284Z"
-  },
   "https://kotaku.com/app/uploads/2026/11/food8-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1150,12 +1138,6 @@
     "score": 9,
     "reason": "The image is a stunning, high-quality in-game screenshot or promotional art piece from Grand Theft Auto 6, depicting Vice City's skyline during a dramatic thunderstorm. It is highl",
     "checkedAt": "2026-11-29T05:23:27.085Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-vice-city-characters-gold-ak-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality character key art from Grand Theft Auto 6, showing great detail, vibrant lighting, and strong composition suitable for the headline.",
-    "checkedAt": "2026-11-29T05:23:21.881Z"
   },
   "https://cdn.mos.cms.futurecdn.net/7S4FeArt6VyoGLPMzxWzD9-1920-80.jpg::dawn of war 4": {
     "ok": true,
@@ -1336,6 +1318,24 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://assetsio.gnwcdn.com/rayman-legends-retold_0000_heroes-on-a-walk.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is visually vibrant and well-composed, it depicts characters from the Rayman franchise instead of The Legend of Zelda: Ocarina of Time, making it completely irre",
+    "checkedAt": "2026-12-06T16:02:14.173Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-review.jpg::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Rayman, which is unrelated to the primary game, The Legend of Zelda: Ocarina of Time, making it topically irrelevant for this article.",
+    "checkedAt": "2026-12-06T16:02:11.065Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Rayman and unrelated characters, which does not match the article's primary game, The Legend of Zelda: Ocarina of Time, making it topically irrelevant despite be",
+    "checkedAt": "2026-12-06T16:02:04.072Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/fbcc354766866314c13b429b3d14aabfda4ec3ef/ss_fbcc354766866314c13b429b3d14aabfda4ec3ef.1920x1080.jpg?t=1796208543::professor layton and the new world of steam": {
     "ok": false,
@@ -1523,6 +1523,18 @@
     "reason": "The image is a stunning, high-resolution in-game screenshot from Grand Theft Auto 6 depicting a harbor and cityscape that fits the context of an illegal operation guide well, featu",
     "checkedAt": "2026-12-01T12:02:05.208Z"
   },
+  "https://www.gematsu.com/wp-content/uploads/2026/11/Hark-Ghoul_11-26-26.jpg::hark the ghoul": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art with the exact title 'Hark the Ghoul' clearly displayed, making it highly relevant to the release date announcement. It is visually striking, vi",
+    "checkedAt": "2026-12-01T12:01:51.777Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/11/Retail-Hell_11-26-26.jpg::retail hell": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is the official key art/title screen for 'Retail Hell', directly matching the headline and game title. It features striking, high-quality horror-themed illustration work ",
+    "checkedAt": "2026-12-01T10:01:32.171Z"
+  },
   "https://insider-gaming.com/wp-content/uploads/2026/11/1a22eaa18ff72-screenshotUrl-1024x576.jpeg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1708,6 +1720,12 @@
     "score": 3,
     "reason": "The image features a live-action shot of Han Solo from the Star Wars films, which violates the rule against using live-action movie/TV show photos for a gaming news article about a",
     "checkedAt": "2026-11-30T02:01:52.378Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006530/e6adbc6674a2cd6ae9dd59917a1ce3bf8c219e48/ss_e6adbc6674a2cd6ae9dd59917a1ce3bf8c219e48.1920x1080.jpg?t=1793185970::the witcher 3: wild hunt": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an in-game screenshot of Geralt from The Witcher 3 using the Igni sign or a protective shield against a monster, making it directly relevant to the article and v",
+    "checkedAt": "2026-11-30T02:01:38.610Z"
   },
   "https://cdn.mos.cms.futurecdn.net/y5xF7f7D3uyVohVFgjxb7U.png::kingdom come: deliverance 2": {
     "ok": false,
@@ -1913,6 +1931,12 @@
     "reason": "The image is a clean, vibrant, high-quality in-game screenshot of Hollow Knight: Silksong, perfectly matching the article's subject about the game's showcase.",
     "checkedAt": "2026-11-29T05:26:31.000Z"
   },
+  "https://assetsio.gnwcdn.com/cat-gta-6.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official-style GTA 6 key art combined with a humorous cat element that directly matches the article headline about cat puns and survey highlights, making it both",
+    "checkedAt": "2026-11-29T05:26:25.885Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4174310/be934c5369a3cdb422b2762e69a6d6fa4ac1141c/ss_be934c5369a3cdb422b2762e69a6d6fa4ac1141c.1920x1080.jpg?t=1795675145::retail hell": {
     "ok": true,
     "score": 8,
@@ -1991,11 +2015,23 @@
     "reason": "The image is a high-quality in-game screenshot from an EA Sports FC title showing a player celebrating in front of a packed stadium, making it entirely relevant and visually appeal",
     "checkedAt": "2026-11-29T05:23:56.003Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/forza-horizon-6-ugc-regulations-itasha-and-custom-car-design-rules-playground-games.jpg::forza horizon 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image directly relates to the article about Forza Horizon 6 custom car design bans and moderation backlash, showcasing an elaborate custom-designed livery on a modern sports ca",
+    "checkedAt": "2026-11-29T05:23:41.284Z"
+  },
   "https://assetsio.gnwcdn.com/Screenshot-2025-01-27-152746.png?width=1200&quality=85&format=jpg&auto=webp::topic:ubiso-repor-press-devs": {
     "ok": true,
     "score": 8,
     "reason": "The image features the official Ubisoft logo prominently displayed over a moody, atmospheric forest background, making it directly relevant to the industry news headline about Ubis",
     "checkedAt": "2026-11-29T05:23:36.038Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-vice-city-characters-gold-ak-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality character key art from Grand Theft Auto 6, showing great detail, vibrant lighting, and strong composition suitable for the headline.",
+    "checkedAt": "2026-11-29T05:23:21.881Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/11/IMG_9439.jpeg::pokemon winds and waves": {
     "ok": true,
