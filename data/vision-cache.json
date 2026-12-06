@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/eN26P3DRLi8uyqm9zcUu5B-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows a clear, high-quality in-game screenshot of a luxury sports car parked in front of a villa, matching the subject of the guide for GTA 6.",
+    "checkedAt": "2026-12-06T06:02:02.103Z"
+  },
+  "https://assetsio.gnwcdn.com/Divinity-header.jpg?width=1200&quality=85&format=jpg&auto=webp::divinity": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality cinematic artwork fitting the fantasy theme of the Divinity series, showcasing a character in a lively tavern setting which matches the playful and ",
+    "checkedAt": "2026-12-06T06:01:52.748Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzwtqpakaapxw_.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::fortnite": {
     "ok": true,
     "score": 10,
@@ -1330,6 +1342,24 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://assetsio.gnwcdn.com/Trailer-Screenshots_04---edited.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::divinity": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features an orcish character holding a mug from an unrelated franchise or live-action media rather than a screenshot or official key art from the Divinity series, making ",
+    "checkedAt": "2026-12-06T06:01:48.430Z"
+  },
+  "https://assetsio.gnwcdn.com/Trailer-Screenshots_04---edited.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::divinity": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is visually appealing and features a fantasy character holding a mug, it does not depict the Divinity franchise and appears to be from an unrelated property, mak",
+    "checkedAt": "2026-12-06T06:01:43.937Z"
+  },
+  "https://assetsio.gnwcdn.com/Trailer-Screenshots_04---edited.jpg?width=1200&quality=85&format=jpg&auto=webp::divinity": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image depicts a scene from a live-action or different media franchise (specifically Baldur's Gate 3 live-action cinematic or similar fantasy media), but it does not represent D",
+    "checkedAt": "2026-12-06T06:01:38.563Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/victoria-3-dlc-century-of-strife-release-date-paradox-grand-strategy-game.jpg::grand theft auto 6": {
     "ok": false,
