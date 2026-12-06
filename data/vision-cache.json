@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/ZF2EqvDR8JEm2GFnstf6Yd-1920-80.jpg::resident evil requiem": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality in-game cutscene graphics showing a character from Resident Evil, fitting the game and article topic well with great visual appeal.",
+    "checkedAt": "2026-12-06T10:02:45.467Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/514ab001dcd93773ce4bf6b6abced22563391478/ss_514ab001dcd93773ce4bf6b6abced22563391478.1920x1080.jpg?t=1796208543::professor layton and the new world of steam": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an authentic in-game screenshot from Professor Layton and the New World of Steam, featuring a classic puzzle interface that is sharp, vibrant, and perfectly fits the a",
+    "checkedAt": "2026-12-06T10:02:38.619Z"
+  },
   "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg?width=1280&format=jpg&auto=webp&quality=80::marvel's iron man": {
     "ok": true,
     "score": 9,
@@ -1085,12 +1097,6 @@
     "reason": "The image is a high-quality, authentic-looking in-game screenshot/cutscene from Grand Theft Auto 6 showing a tense character moment in a car with a firearm, perfectly matching the ",
     "checkedAt": "2026-11-29T05:24:50.367Z"
   },
-  "https://assetsio.gnwcdn.com/gta-6-lucia-duffle-bag-low-angle-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, official-looking screenshot from Grand Theft Auto 6 showing the protagonist Lucia holding a weapon outside a store, making it perfectly relevant and vi",
-    "checkedAt": "2026-11-29T05:24:43.686Z"
-  },
   "https://assetsio.gnwcdn.com/gta-powerwash-header-2.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1354,6 +1360,12 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/fbcc354766866314c13b429b3d14aabfda4ec3ef/ss_fbcc354766866314c13b429b3d14aabfda4ec3ef.1920x1080.jpg?t=1796208543::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features in-game gameplay from Professor Layton and the New World of Steam, making it topically relevant. However, it is an in-game puzzle screenshot heavily cluttered wi",
+    "checkedAt": "2026-12-06T10:02:26.726Z"
   },
   "https://assetsio.gnwcdn.com/Trailer-Screenshots_04---edited.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::divinity": {
     "ok": false,
@@ -1960,6 +1972,12 @@
     "score": 3,
     "reason": "The image is topically relevant to Grand Theft Auto 6 and relates to the headline about glitches, but it is visually unappealing, poorly lit, muddy, and mostly dark with distractin",
     "checkedAt": "2026-11-29T05:25:08.567Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-lucia-duffle-bag-low-angle-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, official-looking screenshot from Grand Theft Auto 6 showing the protagonist Lucia holding a weapon outside a store, making it perfectly relevant and vi",
+    "checkedAt": "2026-11-29T05:24:43.686Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/11/IMG_9439.jpeg::pokemon winds and waves": {
     "ok": true,
