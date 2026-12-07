@@ -1067,12 +1067,6 @@
     "reason": "The image perfectly depicts the headline's narrative of Ginuwine breaking into a vault to steal his masters, featuring high-quality AI-generated key art that is visually striking a",
     "checkedAt": "2026-11-29T12:02:20.720Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/JG6brzcCtL4wRDdMBaAvf6.jpg::the witcher 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Geralt of Rivia from The Witcher 3 in the iconic bathtub scene, which is highly relevant to the article. It is sharp, well-lit, visually engaging, and makes for ",
-    "checkedAt": "2026-11-29T12:01:47.042Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/deadlock-update-hotfix-november-28-baba-apollo-buffs-valve-moba.jpg::deadlock": {
     "ok": true,
     "score": 9,
@@ -1828,6 +1822,12 @@
     "score": 1,
     "reason": "The image features dark, monstrous creatures from an entirely different franchise, whereas the article is specifically a poll about Kirby: Canvas Curse box art. It is completely ir",
     "checkedAt": "2026-11-29T12:02:11.285Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/JG6brzcCtL4wRDdMBaAvf6.jpg::the witcher 3": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Geralt of Rivia from The Witcher 3 in the iconic bathtub scene, which is highly relevant to the article. It is sharp, well-lit, visually engaging, and makes for ",
+    "checkedAt": "2026-11-29T12:01:47.042Z"
   },
   "https://www.gematsu.com/wp-content/uploads/2026/11/Rayman-Legends-Retold-Story-PV_11-25-26.jpg::the legend of zelda: ocarina of time": {
     "ok": false,
