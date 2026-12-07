@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/bfKvMQgk5kkiG7Y9AHw7VY-1920-80.jpg::stardew valley": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly shows the interior of Pierre's General Store (or a shop setting) in Stardew Valley, perfectly fitting the article topic discussing the JojaMart route and in-game ",
+    "checkedAt": "2026-12-07T08:02:11.494Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/65bx2jmZHJ6ibaxNKfwxFX-1920-80.png::dispatch": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality animated art directly related to the game Dispatch, depicting a scene from the title, making it both topically relevant and visually appealing for a",
+    "checkedAt": "2026-12-07T08:01:50.114Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/55-sylveon.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::pokemon trading card game": {
     "ok": true,
     "score": 9,
@@ -713,12 +725,6 @@
     "reason": "The image features official Grand Theft Auto artwork set against a map background, making it highly relevant and visually striking for a GTA 6 article.",
     "checkedAt": "2026-12-02T02:02:17.107Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/ee1c702df9e455152172d1db35947628c4f41dcf/ss_ee1c702df9e455152172d1db35947628c4f41dcf.1920x1080.jpg?t=1796112012::marvel rivals": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an official in-game screenshot/promotional graphic from Marvel Rivals depicting a special event ('Rivals' Day 2026'), which strongly aligns with the game update headli",
-    "checkedAt": "2026-12-02T02:02:07.683Z"
-  },
   "https://assets-prd.ignimgs.com/2026/12/01/gta-6-escape-cops-header-1796156536904.webp?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1096,6 +1102,12 @@
     "score": 9,
     "reason": "The image features a vibrant, high-energy stylized racing scene that matches the aesthetic of an indie arcade driving game combining rogue elements and intense action, making it a ",
     "checkedAt": "2026-11-29T06:02:08.271Z"
+  },
+  "https://insider-gaming.com/wp-content/uploads/2026/11/Marvel-Rivals-Announces-ATEEZ-K-Pop-Collab-for-Season-11.png::marvel rivals": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly features the members of ATEEZ mentioned in the headline regarding the Marvel Rivals collaboration, making it topically relevant. The photo is clear, well-lit, an",
+    "checkedAt": "2026-11-29T05:50:22.860Z"
   },
   "https://assetsio.gnwcdn.com/GTA-6-review-14.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1529,6 +1541,12 @@
     "reason": "The image is a collage of completely unrelated characters, indie games, and memes, and has nothing to do with Grand Theft Auto 6.",
     "checkedAt": "2026-12-02T02:02:12.919Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/ee1c702df9e455152172d1db35947628c4f41dcf/ss_ee1c702df9e455152172d1db35947628c4f41dcf.1920x1080.jpg?t=1796112012::marvel rivals": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an official in-game screenshot/promotional graphic from Marvel Rivals depicting a special event ('Rivals' Day 2026'), which strongly aligns with the game update headli",
+    "checkedAt": "2026-12-02T02:02:07.683Z"
+  },
   "https://assetsio.gnwcdn.com/GTA6_5nov-(21).jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": false,
     "score": 3,
@@ -1864,12 +1882,6 @@
     "score": 8,
     "reason": "The image is a clear in-game screenshot from World of Warcraft showing a Night Elf character, which directly fits the topic of a patch update article.",
     "checkedAt": "2026-11-29T08:02:28.992Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/11/Marvel-Rivals-Announces-ATEEZ-K-Pop-Collab-for-Season-11.png::marvel rivals": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image directly features the members of ATEEZ mentioned in the headline regarding the Marvel Rivals collaboration, making it topically relevant. The photo is clear, well-lit, an",
-    "checkedAt": "2026-11-29T05:50:22.860Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/11/The-Witcher-4.jpg?w=1200::the witcher 4": {
     "ok": true,
