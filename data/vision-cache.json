@@ -1,4 +1,28 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21904001/TGA2020_RedRoom_SUNMOON_Statue_Center_01.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:award-2026-confi-annou": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features The Game Awards statuette silhouette against a striking colored backdrop, making it perfectly relevant and visually striking for an article covering The Game Awa",
+    "checkedAt": "2026-12-07T18:06:35.028Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/kalaga_af266d.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a high-quality, scenic landscape shot featuring a highway winding through canyons and forests, matching the visual style of Grand Theft Auto 6. It is visually appealin",
+    "checkedAt": "2026-12-07T18:05:20.209Z"
+  },
+  "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Outifit-Change-scaled.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official-looking, high-quality promotional shot from Grand Theft Auto 6, featuring characters outside a vehicle, fitting the game and aesthetic well.",
+    "checkedAt": "2026-12-07T18:03:24.860Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80::fortnite": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art of Fortnite characters against a vibrant sky backdrop, making it visually appealing and directly relevant to an article about Fortnite.",
+    "checkedAt": "2026-12-07T18:02:28.875Z"
+  },
   "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::star wars galactic racer": {
     "ok": true,
     "score": 8,
@@ -340,12 +364,6 @@
     "score": 8,
     "reason": "The image clearly connects to the headline by featuring an in-game character alongside a side-by-side or composite layout that works well for a voice actor article, and the visual ",
     "checkedAt": "2026-12-05T02:01:54.151Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-30.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an authentic, high-quality, and visually striking cinematic screenshot from Grand Theft Auto 6 depicting the protagonist Lucia, making it perfectly relevant and ",
-    "checkedAt": "2026-12-05T00:01:58.466Z"
   },
   "https://kotaku.com/app/uploads/2026/11/GTa-6-clothing-1280x720.jpg::grand theft auto 6": {
     "ok": true,
@@ -1007,12 +1025,6 @@
     "reason": "The image features high-quality key art from Assassin's Creed Black Flag showing dynamic sword combat in the rain, perfectly fitting the pirate and Assassin's Creed theme of the ar",
     "checkedAt": "2026-11-30T08:02:09.405Z"
   },
-  "https://assetsio.gnwcdn.com/dow4-unit-painter-dreadnought.jpg?width=1200&quality=85&format=jpg&auto=webp::warhammer 40,000: dawn of war 4": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image directly shows the model painter demo interface and customizer for Warhammer 40,000: Dawn of War 4 as described in the headline, making it highly relevant and visually cl",
-    "checkedAt": "2026-11-30T08:01:46.372Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/XUibMxV6viKMp8vQzgpUSc-1920-80.jpg::quake": {
     "ok": true,
     "score": 8,
@@ -1457,6 +1469,12 @@
     "reason": "Although the image is visually sharp and well-lit with high production quality, it depicts a character holding a tactical weapon in front of a police car with red flashing lights, ",
     "checkedAt": "2026-12-05T14:01:41.552Z"
   },
+  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-30.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an authentic, high-quality, and visually striking cinematic screenshot from Grand Theft Auto 6 depicting the protagonist Lucia, making it perfectly relevant and ",
+    "checkedAt": "2026-12-05T00:01:58.466Z"
+  },
   "https://assets-prd.ignimgs.com/2026/12/04/carly-rae-jepsen-playing-gta-6-1796418380444.png?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": false,
     "score": 2,
@@ -1726,6 +1744,12 @@
     "score": 3,
     "reason": "The image features Final Fantasy XV, making it relevant, but it is a promotional banner cluttered with heavy text, product descriptions, and copyright disclaimers, which makes it u",
     "checkedAt": "2026-11-30T10:01:50.968Z"
+  },
+  "https://assetsio.gnwcdn.com/dow4-unit-painter-dreadnought.jpg?width=1200&quality=85&format=jpg&auto=webp::warhammer 40,000: dawn of war 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly shows the model painter demo interface and customizer for Warhammer 40,000: Dawn of War 4 as described in the headline, making it highly relevant and visually cl",
+    "checkedAt": "2026-11-30T08:01:46.372Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg?t=1762888662::sekiro: shadows die twice": {
     "ok": false,
