@@ -1,4 +1,34 @@
 {
+  "https://assetsio.gnwcdn.com/Overwatch-Hudson.png?width=1200&quality=85&format=jpg&auto=webp::overwatch": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an in-game Overwatch hero in a detective-style outfit fitting the theme of the article, presented in a dynamic monochrome noir style.",
+    "checkedAt": "2026-12-07T22:03:21.288Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-clothing-stores.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly shows Grand Theft Auto 6 characters in an in-game setting, featuring distinct clothing choices which makes it very relevant to a clothing store and options guide.",
+    "checkedAt": "2026-12-07T22:02:49.066Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/09/12/blizzcon2026-blogroll-1789240267075.jpg?width=1280&format=jpg&auto=webp&quality=80::topic:blizz-skipp-2027-retur": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features iconic characters representing major Blizzard franchises (World of Warcraft, Diablo, StarCraft, Hearthstone/Overwatch), making it extremely relevant for an artic",
+    "checkedAt": "2026-12-07T22:02:39.419Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Lucia-bullet-resistant-car.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a character in front of a custom car, fitting the Grand Theft Auto 6 aesthetic perfectly and serving as an attractive visual for a walkthrough guide.",
+    "checkedAt": "2026-12-07T22:02:18.188Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_09.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image is official, high-quality key art from Grand Theft Auto 6 depicting the main protagonists Lucia and Jason on a motorcycle escaping police, making it perfectly relevant an",
+    "checkedAt": "2026-12-07T22:02:04.931Z"
+  },
   "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Parlor-Apartments-scaled.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -761,12 +791,6 @@
     "reason": "The image features an authentic, high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6 showing a character on a custom car, perfectly matching the game and stor",
     "checkedAt": "2026-12-02T02:02:56.599Z"
   },
-  "https://assetsio.gnwcdn.com/grand-theft-auto-6-nightclub-scene.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly shows an in-game scene from Grand Theft Auto 6 featuring Lucia in a nightclub setting. It is visually striking, high quality, and perfectly fits the article about",
-    "checkedAt": "2026-12-02T02:02:41.444Z"
-  },
   "https://assetsio.gnwcdn.com/jason-lucia-gta-6.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1181,12 +1205,6 @@
     "reason": "The image is an official, highly vibrant, and visually stunning screenshot from Grand Theft Auto 6 featuring characters dancing on a car at night, perfectly fitting the game topic ",
     "checkedAt": "2026-11-29T05:28:26.468Z"
   },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/bunker_gta6.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows a clear in-game screenshot of a bunker location alongside a detailed in-game map, perfectly matching the guide and walkthrough style of the article about the Presid",
-    "checkedAt": "2026-11-29T05:25:37.064Z"
-  },
   "https://assetsio.gnwcdn.com/Lucia-drive.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1234,12 +1252,6 @@
     "score": 8,
     "reason": "The image is an in-game screenshot from Grand Theft Auto 6, showing a character model in a suburban environment at dusk, matching the topic and providing a clean visual for a guide",
     "checkedAt": "2026-11-29T05:22:24.441Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/27/6b0d6376bff30cb4e649a1581056b45e655a6609-1795815459268.jpg?width=1280&format=jpg&auto=webp&quality=80::yooka-laylee and the impossible lair": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, vibrant in-game screenshot or cutscene from Yooka-Laylee and the Impossible Lair, featuring Capital B in front of a stained glass window, making it highly",
-    "checkedAt": "2026-11-29T05:22:20.336Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/tinkerlands-update-seas-of-fortune-free-weekend-playtest.jpg::tinkerlands": {
     "ok": true,
@@ -1336,6 +1348,18 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/07/inde-navarrette-gta-6-1796673359047.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image shows the actor Inde Navarrette at an event, but the rules explicitly state to reject live-action TV show/actor photos in favor of game-related imagery.",
+    "checkedAt": "2026-12-07T22:01:59.744Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Inde-Large.jpeg?w=1200::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows the actress from the television show, not Grand Theft Auto 6 gameplay or key art. Per the rules, live-action TV show/actor photos must be rejected for game-related ",
+    "checkedAt": "2026-12-07T22:01:43.584Z"
   },
   "https://kotaku.com/app/uploads/2026/07/steve-rogers-1280x720.jpg::topic:marve-there-ai-used": {
     "ok": false,
@@ -1564,6 +1588,12 @@
     "score": 3,
     "reason": "The image depicts characters holding guns in an indoor or warehouse setting, which looks like a completely different franchise (such as a generic shooter or open-world game, but de",
     "checkedAt": "2026-12-02T02:02:47.223Z"
+  },
+  "https://assetsio.gnwcdn.com/grand-theft-auto-6-nightclub-scene.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly shows an in-game scene from Grand Theft Auto 6 featuring Lucia in a nightclub setting. It is visually striking, high quality, and perfectly fits the article about",
+    "checkedAt": "2026-12-02T02:02:41.444Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-hackers.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": false,
@@ -2105,6 +2135,12 @@
     "reason": "The image features official-style Grand Theft Auto 6 promotional artwork depicting a character in the game's characteristic vibrant, sunny style, making it a highly relevant and vi",
     "checkedAt": "2026-11-29T05:25:46.375Z"
   },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/bunker_gta6.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows a clear in-game screenshot of a bunker location alongside a detailed in-game map, perfectly matching the guide and walkthrough style of the article about the Presid",
+    "checkedAt": "2026-11-29T05:25:37.064Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta6_guide_killthepresident_josesapt_map.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
     "ok": false,
     "score": 3,
@@ -2242,6 +2278,12 @@
     "score": 8,
     "reason": "The image depicts an in-game scene matching the storyline involving characters from Grand Theft Auto 6, showing good composition and visual quality suitable for an article thumbnai",
     "checkedAt": "2026-11-29T05:22:29.424Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/11/27/6b0d6376bff30cb4e649a1581056b45e655a6609-1795815459268.jpg?width=1280&format=jpg&auto=webp&quality=80::yooka-laylee and the impossible lair": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official, vibrant in-game screenshot or cutscene from Yooka-Laylee and the Impossible Lair, featuring Capital B in front of a stained glass window, making it highly",
+    "checkedAt": "2026-11-29T05:22:20.336Z"
   },
   "https://assets-prd.ignimgs.com/2026/03/13/simpsons-hit-and-run-remake-1677768262562-1773425381087.png?width=1280&format=jpg&auto=webp&quality=80::the simpsons: hit & run": {
     "ok": true,
