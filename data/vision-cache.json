@@ -1,4 +1,10 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/miles-morales-flees-from-many-other-version-of-spider-man-in-beyond-the-spider-verse.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:spide-man-faces-his": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image is highly relevant to the headline about Beyond the Spider-Verse, featuring Spider-Man in a dynamic, highly vibrant, and visually striking scene that matches the movie's ",
+    "checkedAt": "2026-12-07T12:02:23.532Z"
+  },
   "https://assetsio.gnwcdn.com/dispatch-invisigal-will-remember-that.jpg?width=1200&quality=85&format=jpg&auto=webp::dispatch": {
     "ok": true,
     "score": 9,
@@ -1019,12 +1025,6 @@
     "reason": "The image features a character in front of a detailed airplane, perfectly matching the headline about GTA 6's vehicle simulation and flying planes. The screenshot is sharp, vibrant",
     "checkedAt": "2026-11-30T00:01:53.140Z"
   },
-  "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an authentic, high-quality in-game screenshot from Grand Theft Auto 6 depicting characters holding weapons inside a car, which directly fits the primary game of ",
-    "checkedAt": "2026-11-30T00:01:45.297Z"
-  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/ss_935ddb59f90bc2c21c706132cb9b446fe7851c19.1920x1080.jpg?t=1777975568::kingdom come: deliverance 2": {
     "ok": true,
     "score": 9,
@@ -1090,12 +1090,6 @@
     "score": 9,
     "reason": "The image directly features the Deadlock character known as the old lady (McGinnis or similar character concept/hero), perfectly matching the article headline about an emergency pa",
     "checkedAt": "2026-11-29T10:03:26.932Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4541297-hela.jpg?w=1200::topic:xbox-pass-kicks-off": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a charming, high-quality in-game screenshot of a cute mouse character in a natural setting, fitting the 'cozy adventures' theme mentioned in the Xbox Game Pass D",
-    "checkedAt": "2026-11-29T10:03:05.501Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/phantom-blade-zero-update-wuxia-action-game-improvements-patch-notes.jpg::phantom blade zero": {
     "ok": true,
@@ -1354,6 +1348,18 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cliff-booth.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:furth-mis-adven-cliff": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a live-action actor (Brad Pitt as Cliff Booth from Once Upon a Time in Hollywood), which violates the rule against using live-action TV show or actor photos for ",
+    "checkedAt": "2026-12-07T12:05:27.548Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cliff-booth.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:furth-mis-adven-cliff": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a live-action actor (Brad Pitt) from a film context, which violates the rule against using live-action TV show or actor photos for gaming industry news articles.",
+    "checkedAt": "2026-12-07T12:05:21.305Z"
   },
   "https://kotaku.com/app/uploads/2026/12/gtacocacola.jpg::grand theft auto 6": {
     "ok": false,
@@ -1817,6 +1823,12 @@
     "reason": "The image features an in-game screenshot of Geralt from The Witcher 3 using the Igni sign or a protective shield against a monster, making it directly relevant to the article and v",
     "checkedAt": "2026-11-30T02:01:38.610Z"
   },
+  "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an authentic, high-quality in-game screenshot from Grand Theft Auto 6 depicting characters holding weapons inside a car, which directly fits the primary game of ",
+    "checkedAt": "2026-11-30T00:01:45.297Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/y5xF7f7D3uyVohVFgjxb7U.png::kingdom come: deliverance 2": {
     "ok": false,
     "score": 3,
@@ -1858,6 +1870,12 @@
     "score": 9,
     "reason": "The image features Geralt of Rivia from The Witcher 3 in the iconic bathtub scene, which is highly relevant to the article. It is sharp, well-lit, visually engaging, and makes for ",
     "checkedAt": "2026-11-29T12:01:47.042Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4541297-hela.jpg?w=1200::topic:xbox-pass-kicks-off": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a charming, high-quality in-game screenshot of a cute mouse character in a natural setting, fitting the 'cozy adventures' theme mentioned in the Xbox Game Pass D",
+    "checkedAt": "2026-11-29T10:03:05.501Z"
   },
   "https://www.gematsu.com/wp-content/uploads/2026/11/Rayman-Legends-Retold-Story-PV_11-25-26.jpg::the legend of zelda: ocarina of time": {
     "ok": false,
