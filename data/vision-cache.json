@@ -1,4 +1,22 @@
 {
+  "https://assets-prd.ignimgs.com/2026/12/04/fortnite-extended-treasure-hours-1796413748466.png?width=1280&format=jpg&auto=webp&quality=80::fortnite": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly features Fortnite characters and styling, directly matching the game and article context. It is sharp, vibrant, and visually compelling with great composition.",
+    "checkedAt": "2026-12-07T00:02:36.126Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/06/bethesda-helps-terminally-ill-fan-1796595102179.png?width=1280&format=jpg&auto=webp&quality=80::the elder scrolls 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image directly relates to the touching news story about Bethesda inviting a sick fan to play The Elder Scrolls 6 early, showing the fan alongside Todd Howard at the studio. It ",
+    "checkedAt": "2026-12-07T00:02:27.302Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/39210/ss_a70cbc9141d47a6e97f03da381a05bda44ceb847.1920x1080.jpg?t=1796009269::final fantasy xiv": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an official in-game cinematic screenshot from Final Fantasy XIV showing characters clearly, fitting the article about character transformations and updates. The ",
+    "checkedAt": "2026-12-07T00:02:17.759Z"
+  },
   "https://assets-prd.ignimgs.com/2026/12/05/fortnite-infinite-key-art-1796501025926.png?width=1280&format=jpg&auto=webp&quality=80::fortnite": {
     "ok": true,
     "score": 9,
@@ -1121,29 +1139,17 @@
     "reason": "The image is an official, highly dynamic in-game screenshot from Warhammer: Vermintide 2 showing character action in sharp detail, perfectly fitting the article's subject.",
     "checkedAt": "2026-11-29T05:24:29.648Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/HMRK6xpxefVxP2MDgUaKmG-1920-80.jpg::path of exile 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality official key art from Path of Exile 2 showing a sorceress casting fire magic. It is visually striking, vibrant, and relevant to the game mentioned i",
-    "checkedAt": "2026-11-29T05:24:20.838Z"
-  },
   "https://assetsio.gnwcdn.com/GTA-6-review-5.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
     "reason": "The image is a stunning, high-quality in-game screenshot or promotional art piece from Grand Theft Auto 6, depicting Vice City's skyline during a dramatic thunderstorm. It is highl",
     "checkedAt": "2026-11-29T05:23:27.085Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/7S4FeArt6VyoGLPMzxWzD9-1920-80.jpg::dawn of war 4": {
+  "https://assetsio.gnwcdn.com/gta-6-vice-city-characters-gold-ak-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
-    "reason": "The image is official key art featuring iconic Warhammer 40k factions and characters suitable for a Dawn of War 4 article. It is highly detailed, vibrant, well-composed, and visual",
-    "checkedAt": "2026-11-29T05:23:17.754Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/fcoJMA24BgZGj8SXahRBLF-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features high-quality key art from Grand Theft Auto 6, showing a character close-up that fits the game's aesthetic and topic well, although it is a tight head crop.",
-    "checkedAt": "2026-11-29T05:22:58.798Z"
+    "reason": "The image features high-quality character key art from Grand Theft Auto 6, showing great detail, vibrant lighting, and strong composition suitable for the headline.",
+    "checkedAt": "2026-11-29T05:23:21.881Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960150/2523c1983b021ab1c10fa8fc03ea9166a8cba4bc/ss_2523c1983b021ab1c10fa8fc03ea9166a8cba4bc.1920x1080.jpg?t=1795792131::radio rain": {
     "ok": true,
@@ -1306,6 +1312,24 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/gtacocacola.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image is a low-quality, bizarre 3D meme render rather than an actual official screenshot or artwork from Grand Theft Auto 6. It depicts characters holding real-world Coca-Cola ",
+    "checkedAt": "2026-12-07T00:02:44.803Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/ff14-evercold-live-letter-94-summary-character-customization-details-mmorpg-final-fantasy-xiv-776x436.jpg::final fantasy xiv": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image is relevant to Final Fantasy XIV and character customization, but it suffers from an awkward, unflattering extreme close-up head crop that cuts off the top of the head an",
+    "checkedAt": "2026-12-07T00:02:12.923Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/ff14-evercold-live-letter-94-summary-character-customization-details-mmorpg-final-fantasy-xiv.jpg::final fantasy xiv": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image clearly shows a character from Final Fantasy XIV, making it topically relevant to the article. However, it suffers from a very tight, awkward head crop, low fidelity, and",
+    "checkedAt": "2026-12-07T00:02:08.386Z"
   },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Weekly-Japanese-Game-Releases_12-06-26.jpg::professor layton and the new world of steam": {
     "ok": false,
@@ -2045,6 +2069,12 @@
     "reason": "The image is an official, high-quality promotional screenshot for Warhammer 40,000: Space Marine 2, featuring Space Marines in combat against Tyranids. It directly relates to the g",
     "checkedAt": "2026-11-29T05:24:25.881Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/HMRK6xpxefVxP2MDgUaKmG-1920-80.jpg::path of exile 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality official key art from Path of Exile 2 showing a sorceress casting fire magic. It is visually striking, vibrant, and relevant to the game mentioned i",
+    "checkedAt": "2026-11-29T05:24:20.838Z"
+  },
   "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 3": {
     "ok": true,
     "score": 9,
@@ -2087,17 +2117,23 @@
     "reason": "The image is an in-game screenshot from Grand Theft Auto VI showing a character outside a restaurant, which directly ties into the headline's humorous theme about in-game interacti",
     "checkedAt": "2026-11-29T05:23:31.539Z"
   },
-  "https://assetsio.gnwcdn.com/gta-6-vice-city-characters-gold-ak-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+  "https://cdn.mos.cms.futurecdn.net/7S4FeArt6VyoGLPMzxWzD9-1920-80.jpg::dawn of war 4": {
     "ok": true,
     "score": 9,
-    "reason": "The image features high-quality character key art from Grand Theft Auto 6, showing great detail, vibrant lighting, and strong composition suitable for the headline.",
-    "checkedAt": "2026-11-29T05:23:21.881Z"
+    "reason": "The image is official key art featuring iconic Warhammer 40k factions and characters suitable for a Dawn of War 4 article. It is highly detailed, vibrant, well-composed, and visual",
+    "checkedAt": "2026-11-29T05:23:17.754Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-art.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
     "reason": "The image features official-looking key art for Grand Theft Auto 6, which matches the primary game of the article. It is sharp, vibrant, and visually compelling, making it a great ",
     "checkedAt": "2026-11-29T05:23:11.969Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/fcoJMA24BgZGj8SXahRBLF-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features high-quality key art from Grand Theft Auto 6, showing a character close-up that fits the game's aesthetic and topic well, although it is a tight head crop.",
+    "checkedAt": "2026-11-29T05:22:58.798Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/11/IMG_9439.jpeg::pokemon winds and waves": {
     "ok": true,
