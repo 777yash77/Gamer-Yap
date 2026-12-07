@@ -617,12 +617,6 @@
     "reason": "The image features an in-game screenshot likely from Grand Theft Auto 6 depicting a character at night, fitting the game and general tone well, though the lighting is somewhat dark",
     "checkedAt": "2026-12-02T22:01:59.409Z"
   },
-  "https://assetsio.gnwcdn.com/Lucia-drive.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows an in-game cinematic scene from Grand Theft Auto 6 featuring a character driving, which perfectly aligns with the article's headline about auto drive and cinematic ",
-    "checkedAt": "2026-12-02T22:01:36.319Z"
-  },
   "https://kotaku.com/app/uploads/2026/11/Grand-Theft-Auto-VI_20261026150619-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1217,18 +1211,6 @@
     "reason": "The image features official-looking key art for Grand Theft Auto 6, which matches the primary game of the article. It is sharp, vibrant, and visually compelling, making it a great ",
     "checkedAt": "2026-11-29T05:23:11.969Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960150/2523c1983b021ab1c10fa8fc03ea9166a8cba4bc/ss_2523c1983b021ab1c10fa8fc03ea9166a8cba4bc.1920x1080.jpg?t=1795792131::radio rain": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a gorgeous pixel art in-game screenshot matching the moody platform adventure theme of Radio Rain, featuring atmospheric lighting, rain effects, and clear character an",
-    "checkedAt": "2026-11-29T05:22:47.962Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/hollow-knight-silksong-dlc-sea-of-sorrow-release-date-cherry-time-live-stream.jpg::hollow knight: silksong": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a clean, vibrant in-game screenshot from Hollow Knight: Silksong featuring Hornet confronting an NPC, making it extremely relevant and visually appealing for the DLC a",
-    "checkedAt": "2026-11-29T05:22:43.442Z"
-  },
   "https://assetsio.gnwcdn.com/GTA-6-review-21.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1246,18 +1228,6 @@
     "score": 9,
     "reason": "The image is an official, vibrant in-game screenshot or cutscene from Yooka-Laylee and the Impossible Lair, featuring Capital B in front of a stained glass window, making it highly",
     "checkedAt": "2026-11-29T05:22:20.336Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/26/gta-6-lucia-stealth-1795690930066.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows an in-game screenshot fitting the GTA 6 stealth and sniper sandbox hands-on article. It is visually clear, well-composed, and depicts gameplay action.",
-    "checkedAt": "2026-11-29T05:22:05.509Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/27/one-bullet-blog-1795788586117.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image is a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the headline about police encounters and firearms. It is visually strik",
-    "checkedAt": "2026-11-29T05:22:02.842Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/tinkerlands-update-seas-of-fortune-free-weekend-playtest.jpg::tinkerlands": {
     "ok": true,
@@ -1360,6 +1330,12 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://kotaku.com/app/uploads/2026/07/steve-rogers-1280x720.jpg::topic:marve-there-ai-used": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a live-action actor from a movie/television context, which violates the rule against using live-action TV show or actor photos for general gaming industry news a",
+    "checkedAt": "2026-12-07T16:06:47.353Z"
   },
   "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::star wars galactic racer": {
     "ok": false,
@@ -1546,6 +1522,12 @@
     "score": 3,
     "reason": "While visually striking and well-rendered, this image depicts a generic cinematic scene that does not match the characters or specific setting of Grand Theft Auto 6, making it irre",
     "checkedAt": "2026-12-03T02:02:21.375Z"
+  },
+  "https://assetsio.gnwcdn.com/Lucia-drive.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows an in-game cinematic scene from Grand Theft Auto 6 featuring a character driving, which perfectly aligns with the article's headline about auto drive and cinematic ",
+    "checkedAt": "2026-12-02T22:01:36.319Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_and_Lucia_02_66b42e.jpg?w=1200::grand theft auto 6": {
     "ok": false,
@@ -2207,6 +2189,18 @@
     "reason": "The image features high-quality key art from Grand Theft Auto 6, showing a character close-up that fits the game's aesthetic and topic well, although it is a tight head crop.",
     "checkedAt": "2026-11-29T05:22:58.798Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960150/2523c1983b021ab1c10fa8fc03ea9166a8cba4bc/ss_2523c1983b021ab1c10fa8fc03ea9166a8cba4bc.1920x1080.jpg?t=1795792131::radio rain": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a gorgeous pixel art in-game screenshot matching the moody platform adventure theme of Radio Rain, featuring atmospheric lighting, rain effects, and clear character an",
+    "checkedAt": "2026-11-29T05:22:47.962Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/hollow-knight-silksong-dlc-sea-of-sorrow-release-date-cherry-time-live-stream.jpg::hollow knight: silksong": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a clean, vibrant in-game screenshot from Hollow Knight: Silksong featuring Hornet confronting an NPC, making it extremely relevant and visually appealing for the DLC a",
+    "checkedAt": "2026-11-29T05:22:43.442Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/warhammer-40k-dawn-of-war-painter-demo-out-now-model-builder-detailed-customization.jpg::dawn of war 4": {
     "ok": true,
     "score": 9,
@@ -2230,6 +2224,18 @@
     "score": 9,
     "reason": "The image directly depicts the officially revealed plushies from Pokémon Winds and Waves mentioned in the headline. It is colorful, high quality, well-composed, and serves as an id",
     "checkedAt": "2026-11-29T05:22:11.473Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/11/26/gta-6-lucia-stealth-1795690930066.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows an in-game screenshot fitting the GTA 6 stealth and sniper sandbox hands-on article. It is visually clear, well-composed, and depicts gameplay action.",
+    "checkedAt": "2026-11-29T05:22:05.509Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/11/27/one-bullet-blog-1795788586117.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image is a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the headline about police encounters and firearms. It is visually strik",
+    "checkedAt": "2026-11-29T05:22:02.842Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta6_guide_killthepresident_lead1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": false,
