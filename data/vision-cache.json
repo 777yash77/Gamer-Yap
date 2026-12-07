@@ -1,4 +1,28 @@
 {
+  "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::star wars galactic racer": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly shows a character from Star Wars podracing in front of a podracer, directly corresponding to the update featuring characters from Episode One. While the lighting ",
+    "checkedAt": "2026-12-07T14:02:47.965Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/M468cwcQutVSyhiQd5AcBA-1920-80.png::world of warcraft": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an in-game screenshot from World of Warcraft showing a glitchy or malformed model, which fits the humorous tone of the article discussing removed and bugged tale",
+    "checkedAt": "2026-12-07T14:02:20.266Z"
+  },
+  "https://insider-gaming.com/wp-content/uploads/2026/11/Marvel-Rivals-Nightcrawler-.jpg::marvel rivals": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features vibrant, high-quality key art of a character fitting for Marvel Rivals, directly supporting the article about a new hero update.",
+    "checkedAt": "2026-12-07T14:02:07.046Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::rayman legends retold": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features vibrant and official-looking key art/gameplay artwork depicting Rayman and other characters from Rayman Legends, making it highly relevant and visually appealing",
+    "checkedAt": "2026-12-07T14:01:47.065Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/miles-morales-flees-from-many-other-version-of-spider-man-in-beyond-the-spider-verse.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:spide-man-faces-his": {
     "ok": true,
     "score": 10,
@@ -112,6 +136,12 @@
     "score": 3,
     "reason": "The image features Rayman and characters from another franchise, which is completely unrelated to the primary game, The Legend of Zelda: Ocarina of Time.",
     "checkedAt": "2026-12-06T16:02:18.460Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Rayman and unrelated characters, which does not match the article's primary game, The Legend of Zelda: Ocarina of Time, making it topically irrelevant despite be",
+    "checkedAt": "2026-12-06T16:02:04.072Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/12/532320c3-7048-42fe-9fcc-f35a750118aa-1024x576.png::grand theft auto 6": {
     "ok": true,
@@ -1025,6 +1055,12 @@
     "reason": "The image features a character in front of a detailed airplane, perfectly matching the headline about GTA 6's vehicle simulation and flying planes. The screenshot is sharp, vibrant",
     "checkedAt": "2026-11-30T00:01:53.140Z"
   },
+  "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an authentic, high-quality in-game screenshot from Grand Theft Auto 6 depicting characters holding weapons inside a car, which directly fits the primary game of ",
+    "checkedAt": "2026-11-30T00:01:45.297Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/ss_935ddb59f90bc2c21c706132cb9b446fe7851c19.1920x1080.jpg?t=1777975568::kingdom come: deliverance 2": {
     "ok": true,
     "score": 9,
@@ -1157,12 +1193,6 @@
     "reason": "The image features high-quality, sharp in-game or promotional key art from Grand Theft Auto 6, showing a character with a Leonida shirt interacting with firearms and money which fi",
     "checkedAt": "2026-11-29T05:24:59.367Z"
   },
-  "https://assetsio.gnwcdn.com/vermintide-2.png?width=1200&quality=85&format=jpg&auto=webp::warhammer: vermintide 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, highly dynamic in-game screenshot from Warhammer: Vermintide 2 showing character action in sharp detail, perfectly fitting the article's subject.",
-    "checkedAt": "2026-11-29T05:24:29.648Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1199,23 +1229,11 @@
     "reason": "The image is a clean, vibrant in-game screenshot from Hollow Knight: Silksong featuring Hornet confronting an NPC, making it extremely relevant and visually appealing for the DLC a",
     "checkedAt": "2026-11-29T05:22:43.442Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/warhammer-40k-dawn-of-war-painter-demo-out-now-model-builder-detailed-customization.jpg::dawn of war 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly depicts a customizable Space Marine from the Warhammer franchise, directly aligning with the article about the Dawn of War 4 painter demo. It is sharp, highly det",
-    "checkedAt": "2026-11-29T05:22:39.470Z"
-  },
   "https://assetsio.gnwcdn.com/GTA-6-review-21.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
     "reason": "The image features high-quality key art from Grand Theft Auto 6 depicting the main characters walking away from a burning vehicle in a rural setting, making it highly relevant to a",
     "checkedAt": "2026-11-29T05:22:34.391Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/27/mandymain-1795783965057.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image depicts an in-game scene matching the storyline involving characters from Grand Theft Auto 6, showing good composition and visual quality suitable for an article thumbnai",
-    "checkedAt": "2026-11-29T05:22:29.424Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-pipework-meeting-mandy.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1228,12 +1246,6 @@
     "score": 9,
     "reason": "The image is an official, vibrant in-game screenshot or cutscene from Yooka-Laylee and the Impossible Lair, featuring Capital B in front of a stained glass window, making it highly",
     "checkedAt": "2026-11-29T05:22:20.336Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/03/13/simpsons-hit-and-run-remake-1677768262562-1773425381087.png?width=1280&format=jpg&auto=webp&quality=80::the simpsons: hit & run": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly features characters, locations, and driving elements directly inspired by The Simpsons: Hit & Run, making it topically relevant to the game's rumored remake. Visu",
-    "checkedAt": "2026-11-29T05:22:16.603Z"
   },
   "https://assets-prd.ignimgs.com/2026/11/26/gta-6-lucia-stealth-1795690930066.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
@@ -1349,6 +1361,18 @@
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
   },
+  "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::star wars galactic racer": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image clearly shows the newly added character Sebulba and his podracer from Star Wars Galactic Racer, making it topically relevant. However, the lighting is extremely muddy, da",
+    "checkedAt": "2026-12-07T14:02:43.824Z"
+  },
+  "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image clearly shows a character resembling Sebulba alongside a podracer from Star Wars Galactic Racer, making it topically relevant. However, the lighting is extremely dark, mu",
+    "checkedAt": "2026-12-07T14:02:38.797Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cliff-booth.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:furth-mis-adven-cliff": {
     "ok": false,
     "score": 2,
@@ -1414,12 +1438,6 @@
     "score": 3,
     "reason": "The image features Rayman, which is unrelated to the primary game, The Legend of Zelda: Ocarina of Time, making it topically irrelevant for this article.",
     "checkedAt": "2026-12-06T16:02:11.065Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::the legend of zelda: ocarina of time": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features Rayman and unrelated characters, which does not match the article's primary game, The Legend of Zelda: Ocarina of Time, making it topically irrelevant despite be",
-    "checkedAt": "2026-12-06T16:02:04.072Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/fbcc354766866314c13b429b3d14aabfda4ec3ef/ss_fbcc354766866314c13b429b3d14aabfda4ec3ef.1920x1080.jpg?t=1796208543::professor layton and the new world of steam": {
     "ok": false,
@@ -1823,12 +1841,6 @@
     "reason": "The image features an in-game screenshot of Geralt from The Witcher 3 using the Igni sign or a protective shield against a monster, making it directly relevant to the article and v",
     "checkedAt": "2026-11-30T02:01:38.610Z"
   },
-  "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an authentic, high-quality in-game screenshot from Grand Theft Auto 6 depicting characters holding weapons inside a car, which directly fits the primary game of ",
-    "checkedAt": "2026-11-30T00:01:45.297Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/y5xF7f7D3uyVohVFgjxb7U.png::kingdom come: deliverance 2": {
     "ok": false,
     "score": 3,
@@ -2129,6 +2141,12 @@
     "reason": "The image features a high-quality character render from Team Ninja (Wo Long: Fallen Dynasty or similar title), making it very relevant for an industry story discussing Team Ninja's",
     "checkedAt": "2026-11-29T05:24:34.845Z"
   },
+  "https://assetsio.gnwcdn.com/vermintide-2.png?width=1200&quality=85&format=jpg&auto=webp::warhammer: vermintide 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official, highly dynamic in-game screenshot from Warhammer: Vermintide 2 showing character action in sharp detail, perfectly fitting the article's subject.",
+    "checkedAt": "2026-11-29T05:24:29.648Z"
+  },
   "https://assetsio.gnwcdn.com/warhammer-40k-space-marine-2-decimation.jpg?width=1200&quality=85&format=jpg&auto=webp::warhammer 40,000: space marine 2": {
     "ok": true,
     "score": 9,
@@ -2188,6 +2206,24 @@
     "score": 8,
     "reason": "The image features high-quality key art from Grand Theft Auto 6, showing a character close-up that fits the game's aesthetic and topic well, although it is a tight head crop.",
     "checkedAt": "2026-11-29T05:22:58.798Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/warhammer-40k-dawn-of-war-painter-demo-out-now-model-builder-detailed-customization.jpg::dawn of war 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly depicts a customizable Space Marine from the Warhammer franchise, directly aligning with the article about the Dawn of War 4 painter demo. It is sharp, highly det",
+    "checkedAt": "2026-11-29T05:22:39.470Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/11/27/mandymain-1795783965057.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image depicts an in-game scene matching the storyline involving characters from Grand Theft Auto 6, showing good composition and visual quality suitable for an article thumbnai",
+    "checkedAt": "2026-11-29T05:22:29.424Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/03/13/simpsons-hit-and-run-remake-1677768262562-1773425381087.png?width=1280&format=jpg&auto=webp&quality=80::the simpsons: hit & run": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly features characters, locations, and driving elements directly inspired by The Simpsons: Hit & Run, making it topically relevant to the game's rumored remake. Visu",
+    "checkedAt": "2026-11-29T05:22:16.603Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/11/IMG_9439.jpeg::pokemon winds and waves": {
     "ok": true,

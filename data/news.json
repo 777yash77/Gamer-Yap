@@ -1,5 +1,109 @@
 [
   {
+    "id": "0b698dd253697ba1",
+    "title": "Rayman Legends Retold Title Update 1 Brings Major Switch 2 Performance Fixes and Over 250 Bug Patches",
+    "summary": "Ubisoft has released the first major title update for Rayman Legends Retold across platforms, addressing over 250 bugs and specifically improving four-player performance on the Nintendo Switch 2. The patch follows the game's critically acclaimed launch on the system last week.",
+    "content": [
+      "Rayman Legends Retold made its triumphant debut on the Nintendo Switch 2 last week, delivering what critics have hailed as a delightful experience for platforming fans. Earning a stellar 9/10 review for proving it does more than enough to justify its existence, the game quickly established itself as one of the best 2D platformers available on the new hardware.",
+      "However, like many modern releases, the launch wasn't entirely free of technical issues. To combat these hiccups, publisher Ubisoft has rolled out the game's very first title update, aiming to smooth out rough edges and address community concerns.",
+      "Officially titled 'Title Update 1', the patch has officially gone live on Steam and is rolling out to other platforms, including the Switch 2. The update implements a massive sweep of over 250 bug fixes designed to stabilize gameplay across the board.",
+      "Alongside general stability improvements, the patch includes specific enhancements for Nintendo's new hardware. Most notably, players jumping into local cooperative play can now expect improved frame rates and smoother performance during intense four-player sessions.",
+      "While Ubisoft opted against publishing all 250+ individual line items, the developer has aggregated the most critical fixes into comprehensive patch notes shared on Steam. Fans can now download the update to enjoy a more polished platforming adventure."
+    ],
+    "highlights": [
+      "Title Update 1 is now available on Steam and rolling out to other platforms.",
+      "Over 250 bugs have been addressed in the latest patch.",
+      "Switch 2 players will see noticeably improved performance in four-player sessions.",
+      "The game previously earned a 9/10 review praising its return."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Nintendo Life",
+        "Steam",
+        "Reddit"
+      ],
+      "summary": "Fans are overwhelmingly positive about the swift response from Ubisoft in pushing out a major performance patch so soon after launch. Many players are praising the Switch 2 version of the game while expressing relief that the cooperative multiplayer hiccups are being ironed out quickly.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Quick Support",
+          "detail": "Community members are thrilled that Ubisoft addressed over 250 bugs within a week of release. This rapid deployment shows a strong commitment to supporting the game on new hardware."
+        },
+        {
+          "stance": "Co-op Performance Relief",
+          "detail": "Players diving into local multiplayer with friends are especially pleased with the targeted four-player performance upgrades. Smooth frame rates are vital for a fast-paced 2D platformer like Rayman."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Rayman Legends Retold",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Nintendo Life",
+    "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-update-improves-switch-2-performance-here-are-the-full-patch-notes",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg",
+    "publishedAt": "2026-12-07T13:15:00.000Z"
+  },
+  {
+    "id": "17b9f5c44c40e197",
+    "title": "World of Warcraft bug lets players unlock deleted talents hidden 10,000 pixels off-screen",
+    "summary": "YouTuber Dave the Dev discovered that World of Warcraft still contains removed talent trees that can be accessed using API chat commands. By leveraging these macros, players can spend points on abilities like Improved Serpent Sting, which are merely hidden 10,000 pixels off-screen rather than properly deleted.",
+    "content": [
+      "World of Warcraft presently has a bug involving several talents that were supposedly removed from the game but can still be accessed through API commands, which typically power addons and specific macros. According to discoveries shared by YouTuber Dave the Dev and reported by WoWHead, abilities like Improved Serpent Sting and Lightning Reflexes remain hooked into the game.",
+      "This workaround is possible because the user interface elements for these deleted talents were never fully excised from the game files. Instead, they were simply shifted 10,000 pixels off-screen, out of the normal bounds of the UI window. Players can still allocate talent points to these hidden slots, and the game server will confirm the purchase and apply the bonuses in-game.",
+      "During a demonstration, Dave the Dev used an API macro to purchase five ranks in Improved Serpent Sting. The talent points were successfully spent, registered on the server, and verified when the tooltip for Serpent Sting reflected a functional 10% damage increase, proving that removed talents are still fully interactive on the backend.",
+      "While the exact cause remains unconfirmed, industry observers suggest this is likely a temporary band-aid fix that slipped through the cracks, or potentially a casualty of complex spaghetti code where fully deleting a core talent might trigger unintended architectural instability across the affected class.",
+      "The discovery has largely been met with amusement by the community, serving as a humorous peek into developer shortcuts. Dave the Dev highlighted the quirk primarily to bring visibility to the issue, though it remains to be seen how quickly Blizzard will issue a patch to truly excise these off-screen abilities."
+    ],
+    "highlights": [
+      "Removed World of Warcraft talents can be accessed using custom API chat commands.",
+      "Abilities like Improved Serpent Sting were hidden 10,000 pixels off-screen rather than deleted.",
+      "The game server successfully registers the points spent on these hidden talents, granting real in-game bonuses.",
+      "YouTuber Dave the Dev brought the issue to light to give the hidden bug more visibility."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "YouTube",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players on social media are finding the off-screen talent discovery both hilarious and a prime example of messy MMO code. While many are amused by the quirky workaround and are testing it out of curiosity, others view it as another amusing instance of developer shortcuts left to ferment in live service games.",
+      "viewpoints": [
+        {
+          "stance": "Amused by Spaghetti Code",
+          "detail": "Many community members find the literal 10,000-pixel off-screen placement to be a peak example of funny developer band-aids. Players are enjoying testing the limits of what forgotten code is still active on the server side."
+        },
+        {
+          "stance": "Concerned About Backend Hygiene",
+          "detail": "Some technical-minded players argue that leaving deprecated code active and accessible via simple API commands highlights sloppy maintenance. They wonder what other hidden exploits might be lingering in the game's UI architecture."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "World of Warcraft",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen",
+    "image": "https://cdn.mos.cms.futurecdn.net/M468cwcQutVSyhiQd5AcBA-1920-80.png",
+    "publishedAt": "2026-12-07T12:00:06.000Z"
+  },
+  {
     "id": "970d0298cb86bb6c",
     "title": "Spider-Man Faces His Evil Twin in Beyond the Spider-Verse’s Official Trailer",
     "summary": "Sony Pictures has released the first official trailer for Spider-Man: Beyond the Spider-Verse, offering a first look at Miles Morales facing off against his evil Earth-42 counterpart. The film is scheduled to arrive in theaters in June 2027.",
@@ -52,6 +156,107 @@
     "publishedAt": "2026-12-07T10:30:15.000Z"
   },
   {
+    "id": "612debd6738bb375",
+    "title": "Marvel Rivals Season 11.5 Release Date, Start Times and New Vanguard Hero Dracula",
+    "summary": "Marvel Rivals Season 11.5 is officially launching on December 11, bringing a brand-new playable Vanguard hero, Dracula, to the hero shooter roster. Fans can also expect holiday-themed events, fresh balance changes, and plenty of cosmetics to round out the mid-season split.",
+    "content": [
+      "It is almost time for another mid-season split in Marvel Rivals as Season 11.5 approaches. The beginning of the eleventh season saw Nightcrawler join the roster as a Strategist, but another hero is on the way in just a few days following the reveal from the Season 11 Roadmap.",
+      "Season 11.5 of Marvel Rivals is set to begin on Friday, December 11, 2026, at 3 AM PT. The upcoming update is expected to last four to five weeks, bridging the gap toward Season 12 which is slated to kick off in early 2027.",
+      "Dracula will be the new hero joining the Marvel Rivals roster alongside the launch of Season 11.5. Having first appeared as a boss in the Season 1 Blood Hunt game mode, Dracula is transitioning from being a season's bad guy to becoming a playable Vanguard character.",
+      "While his complete kit has not yet been detailed, players can expect his abilities to incorporate elements seen in his boss fight, such as life regeneration, area-of-effect attacks, and sword usage. Alongside the new hero, the update brings fresh balance changes, new events, and holiday cosmetics as MCU hype peaks with Avengers: Doomsday."
+    ],
+    "highlights": [
+      "Marvel Rivals Season 11.5 launches on December 11, 2026, at 3 AM PT.",
+      "Dracula joins the roster as a playable Vanguard hero.",
+      "The mid-season update will run for four to five weeks with new events and balance changes."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Discord",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players are expressing excitement on community channels for the upcoming arrival of Dracula as a playable Vanguard character. The community is actively discussing what his kit might look like based on his previous appearance as a boss, while also looking ahead to potential reveals for Season 12 at The Game Awards.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Dracula",
+          "detail": "Fans are thrilled to see Dracula transition from a seasonal boss into a playable Vanguard character on the active roster. Many are eager to see how his life regeneration and sword-based attacks translate into competitive matches."
+        },
+        {
+          "stance": "Looking Ahead to TGA",
+          "detail": "Community discussions are heavily focused on potential major announcements for Season 12, with many hoping for a Doctor Doom reveal. Speculation is running high regarding what other characters might be unveiled as the game approaches 2027."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Marvel Rivals",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "December 11, 2026",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 8,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/marvel-rivals-season-11-5-release-date-start-times-new-hero",
+    "image": "https://insider-gaming.com/wp-content/uploads/2026/11/Marvel-Rivals-Nightcrawler-.jpg",
+    "publishedAt": "2026-12-07T10:42:17.000Z"
+  },
+  {
+    "id": "92d37e5934e47bad",
+    "title": "Star Wars Galactic Racer's Speed Legends Update Adds Sebulba's Victims and Private Lobbies",
+    "summary": "The first major update for Star Wars Galactic Racer, titled Speed Legends, introduces two new iconic podracers, eight fresh scenarios, and much-requested private multiplayer lobbies. Available for free, the update also brings in optional paid vehicle DLC inspired by Solo and The Mandalorian.",
+    "content": [
+      "Star Wars Galactic Racer has launched its first major post-release content update, titled Speed Legends, bringing a variety of free additions and paid vehicle packs to the arcade racer. Out today, December 7th, the update expands the roster with two recognizable characters from the Boonta Eve Classic in The Phantom Menace: Clegg Holdfast and Mawhonic. Both racers were infamously eliminated by Sebulba during the films, but players can now pilot them with unique styles and skill sets that bring the total playable podracing grid up to eight competitors.",
+      "Clegg Holdfast is a Nosaurian journalist for Podracing Quarterly whose engine was famously cooked by Sebulba's illegal flame-jets in the movie. Mawhonic, the three-eyed Gran competitor regarded as a top challenger to Sebulba before being smashed off the first lap, also joins the game. The update features eight new podracing scenarios designed specifically to help players master the distinct strengths of these new pilots alongside the returning cast in single-player mode.",
+      "In addition to the character additions, the free update addresses a heavily requested community feature by introducing private multiplayer lobbies. Players can now create or join custom online rooms supporting up to six racers, making it significantly easier to host private sessions and racing leagues with friends. The patch also introduces several quality-of-life improvements, including full input rebinding and general bug fixes.",
+      "Alongside the free content, Aspyr or the developers have rolled out optional paid vehicle DLC for fans looking to expand their garage. The M-68 landspeeder from Solo: A Star Wars Story is available for £6.99 / €9.99 / $9.99, while a trio of speeders inspired by The Mandalorian can be purchased individually or as a bundle for £9.99 / €11.99 / $11.99. A complete vehicle pack encompassing all four paid rides is priced at £14.99 / €17.99 / $17.99."
+    ],
+    "highlights": [
+      "Speed Legends update launches on December 7th with two new free playable podracers: Clegg Holdfast and Mawhonic.",
+      "Eight new single-player scenarios are included to help players learn the strengths of the new characters.",
+      "Private multiplayer lobbies for up to six players have been added for easier custom matches.",
+      "Paid DLC options include vehicles from Solo: A Star Wars Story and The Mandalorian."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans of the arcade racer are thrilled to see deep-cut characters like Clegg Holdfast and Mawhonic added to the game, heavily leaning into the nostalgia of Episode I. The addition of private lobbies is also being widely celebrated by multiplayer enthusiasts who wanted to race against friends without random matchmaking. Meanwhile, reactions to the paid DLC vehicles are generally positive, though some players prefer sticking entirely to the free pod additions.",
+      "viewpoints": [
+        {
+          "stance": "Nostalgia Win",
+          "detail": "Fans love that the developers dug deep into the Star Wars lore to pull out obscure background racers like Mawhonic and Clegg Holdfast. Being able to successfully finish the Boonta Eve Classic as these classic characters without getting wiped out by Sebulba is a dream come true for prequel fans."
+        },
+        {
+          "stance": "Multiplayer Relief",
+          "detail": "Competitive and casual groups are praising the introduction of private lobbies as a game-changer for the community. Setting up private rooms with up to six players makes organizing custom leagues and racing sessions immensely satisfying."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Star Wars Galactic Racer",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
+    "image": "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp",
+    "publishedAt": "2026-12-07T10:08:30.000Z"
+  },
+  {
     "id": "9e94da3e28988438",
     "title": "Pokémon TCG Rumored to Launch First Official Valentine's Day Set in Early 2027",
     "summary": "According to new reports, The Pokémon Company is planning its first-ever Valentine's Day-themed trading card game set for early 2027. The limited-time drop is expected to follow a similar format to the popular Trick or Trade Halloween bundles.",
@@ -102,6 +307,57 @@
     "url": "https://www.polygon.com/pokemon-tcg-valentines-day-set-2027-cards",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/55-sylveon.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-07T02:15:17.000Z"
+  },
+  {
+    "id": "18b241ef19cee5af",
+    "title": "GTA 6 Fully Catered Walkthrough: How to Steal the Airport Catering Truck",
+    "summary": "Master the Fully Catered mission in GTA 6 Chapter 4 with this step-by-step walkthrough detailing how to infiltrate the Vice City International Airport. Learn how to bypass airport security, steal the Plane and Simple catering truck, and prepare counterfeit cash for the upcoming airport heist.",
+    "content": [
+      "Fully Catered is one of the final missions in GTA 6 Chapter 4, acting as vital preparation for the VC Airport heist. The mission becomes available after completing Power Play, right around the same time as Close Surveillance and Delivery Method. Raul will eventually contact protagonists Jason and Lucia about stealing a catering truck directly from the Vice City International Airport.",
+      "When you head to the marked location at the airport, you will find the catering trucks parked inside a restricted area where airport workers will immediately report you for trespassing. Instead of walking directly through the main entrance, navigate around the right-hand side of the building to find a low section you can climb to reach the roof. Once you are on the roof, walk toward the parked catering trucks and drop down on the left-hand side of the middle truck where fewer workers are patrolling.",
+      "Approach the Plane and Simple vehicle and use your Slim Jim to break into it quickly before anyone spots you. Once inside, drive away immediately and follow the GPS marker out of the airport to reach the designated drop-off location. After arriving, leave the vehicle and head back into the planning room to meet Raul, who will explain how the fake money you secured will be utilized during the heist.",
+      "The final phase of the mission requires you to approach the pile of counterfeit cash and pick up the highlighted bundles. Carry the money over to the duffel bags and place it inside, repeating the process several times until the bags are fully packed and the objective is marked complete. This fake cash will later be swapped for the bodybuilders' real money during the VCIA Takedown robbery, concluding Chapter 4 preparations."
+    ],
+    "highlights": [
+      "Mission becomes available in Chapter 4 after completing Power Play.",
+      "Infiltrate the restricted Vice City International Airport by climbing onto the roof from the right side.",
+      "Use a Slim Jim to break into the Plane and Simple catering truck without alerting workers.",
+      "Pack counterfeit cash into duffel bags at the planning room to prepare for the airport heist."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "YouTube",
+        "X / Twitter"
+      ],
+      "summary": "Players are actively discussing Chapter 4 progression, mission strategies, and eagerly sharing guides as they navigate the sprawling content of Grand Theft Auto 6. The community finds the logistical heist prep missions engaging, frequently comparing the scale and detail of these planning phases to previous franchise entries.",
+      "viewpoints": [
+        {
+          "stance": "Guide Enthusiast",
+          "detail": "Many players appreciate early walkthroughs for tricky stealth areas like the airport infiltration to avoid unnecessary alarms. Having clear rooftop routes saves a lot of trial and error during high-stakes preparation missions."
+        },
+        {
+          "stance": "Immersive Gameplay Fan",
+          "detail": "Others praise the intricate heist preparation steps, noting that tasks like stealing catering trucks and handling counterfeit money build incredible tension. These grounded narrative setups make the ultimate payoff of the main heist much more rewarding."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-fully-catered-walkthrough",
+    "image": "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-07T03:25:57.000Z"
   },
   {
     "id": "b4404193047c8083",
@@ -655,7 +911,7 @@
     "releaseWindow": "Fall 2025",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
@@ -758,7 +1014,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 6,
     "source": "Nintendo Life",
     "url": "https://www.nintendolife.com/features/the-proustian-pleasures-of-video-game-remakes",
@@ -1383,6 +1639,57 @@
     "publishedAt": "2026-12-05T15:53:48.000Z"
   },
   {
+    "id": "07dd6d89ac08e939",
+    "title": "The Walking Dead Star Emily Kinney Confirms Secret Role in GTA 6",
+    "summary": "The Walking Dead actress Emily Kinney recently took to TikTok to confirm that she has a role in Grand Theft Auto 6 after completing two days of intensive motion and voice recording. While her IMDb page lists her as playing part of the game's massive 'Local Population', her character features complex traits like whole monologues and a trailer park background.",
+    "content": [
+      "Grand Theft Auto is well known for hosting secret celebrity cameos and appearances, and Grand Theft Auto 6 is no exception. Even weeks after its release, players are still discovering dozens of celebrities voicing various known and unknown characters scattered throughout the open world.",
+      "One notable star to join the roster is Emily Kinney, best known for her role as Beth Greene in AMC's hit series The Walking Dead. Kinney recently confirmed via a TikTok video that she recorded material for GTA 6, revealing she spent two full days recording scenes that featured extensive monologues and specific character details.",
+      "According to Kinney, her character was designed with a rich backstory involving a trailer park, a mother, and a penchant for bratty shoplifting. However, due to the intense secrecy surrounding the project during her recording sessions, she admitted she is unsure how much of her specific dialogue ultimately made it into the final release or if she functions more as a background presence.",
+      "Looking closer at the official game credits and IMDb listings, Kinney is credited as part of 'The Local Population' in GTA 6. With Rockstar employing over 1,100 actors to bring the game's 33,000 unique NPCs to life, her voice and lines are distributed across a wide range of citizens that players can encounter anywhere in the game world."
+    ],
+    "highlights": [
+      "The Walking Dead actress Emily Kinney confirmed her appearance in GTA 6 via TikTok.",
+      "Kinney completed two full days of recording sessions involving extensive monologues.",
+      "Her character was scripted as a bratty shoplifter living in a trailer park.",
+      "She is credited among more than 1,100 actors voicing the game's 33,000 unique NPCs."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "TikTok",
+        "Reddit"
+      ],
+      "summary": "Fans are buzzing with excitement as unexpected celebrity cameos like Emily Kinney's continue to be discovered in GTA 6. Gamers are actively scouring the massive open world and credits lists to find other hidden star appearances among the thousands of unique NPCs.",
+      "viewpoints": [
+        {
+          "stance": "Surprised Delight",
+          "detail": "Fans of The Walking Dead are thrilled to see Emily Kinney pop up in unexpected gaming roles. Many are praising Rockstar's ability to keep these massive celebrity cameo contracts completely under wraps."
+        },
+        {
+          "stance": "NPC Hunting",
+          "detail": "Players are combing through the massive credits list of over 1,100 vocal performers to find other hidden gems. The realization that thousands of unique NPCs feature notable talent has sparked widespread community fascination."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/gta-6-walking-dead-actor-role-reveal",
+    "image": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-05T15:16:13.000Z"
+  },
+  {
     "id": "edce2bd0d2ea114a",
     "title": "Stardew Valley 1.7 Update Teasers Spark Theories About Expanding The JojaMart Corporate Route",
     "summary": "Stardew Valley creator Eric 'ConcernedApe' Barone has shared mysterious teasers that have fans theorizing the upcoming 1.7 update will expand the game's alternate JojaMart route. With past regrets about the moral binary between Pierre's shop and JojaCo, Barone's recent hints point toward fleshing out under-explored paths.",
@@ -1433,57 +1740,6 @@
     "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route",
     "image": "https://cdn.mos.cms.futurecdn.net/bfKvMQgk5kkiG7Y9AHw7VY-1920-80.jpg",
     "publishedAt": "2026-12-06T02:39:00.000Z"
-  },
-  {
-    "id": "07dd6d89ac08e939",
-    "title": "The Walking Dead Star Emily Kinney Confirms Secret Role in GTA 6",
-    "summary": "The Walking Dead actress Emily Kinney recently took to TikTok to confirm that she has a role in Grand Theft Auto 6 after completing two days of intensive motion and voice recording. While her IMDb page lists her as playing part of the game's massive 'Local Population', her character features complex traits like whole monologues and a trailer park background.",
-    "content": [
-      "Grand Theft Auto is well known for hosting secret celebrity cameos and appearances, and Grand Theft Auto 6 is no exception. Even weeks after its release, players are still discovering dozens of celebrities voicing various known and unknown characters scattered throughout the open world.",
-      "One notable star to join the roster is Emily Kinney, best known for her role as Beth Greene in AMC's hit series The Walking Dead. Kinney recently confirmed via a TikTok video that she recorded material for GTA 6, revealing she spent two full days recording scenes that featured extensive monologues and specific character details.",
-      "According to Kinney, her character was designed with a rich backstory involving a trailer park, a mother, and a penchant for bratty shoplifting. However, due to the intense secrecy surrounding the project during her recording sessions, she admitted she is unsure how much of her specific dialogue ultimately made it into the final release or if she functions more as a background presence.",
-      "Looking closer at the official game credits and IMDb listings, Kinney is credited as part of 'The Local Population' in GTA 6. With Rockstar employing over 1,100 actors to bring the game's 33,000 unique NPCs to life, her voice and lines are distributed across a wide range of citizens that players can encounter anywhere in the game world."
-    ],
-    "highlights": [
-      "The Walking Dead actress Emily Kinney confirmed her appearance in GTA 6 via TikTok.",
-      "Kinney completed two full days of recording sessions involving extensive monologues.",
-      "Her character was scripted as a bratty shoplifter living in a trailer park.",
-      "She is credited among more than 1,100 actors voicing the game's 33,000 unique NPCs."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "TikTok",
-        "Reddit"
-      ],
-      "summary": "Fans are buzzing with excitement as unexpected celebrity cameos like Emily Kinney's continue to be discovered in GTA 6. Gamers are actively scouring the massive open world and credits lists to find other hidden star appearances among the thousands of unique NPCs.",
-      "viewpoints": [
-        {
-          "stance": "Surprised Delight",
-          "detail": "Fans of The Walking Dead are thrilled to see Emily Kinney pop up in unexpected gaming roles. Many are praising Rockstar's ability to keep these massive celebrity cameo contracts completely under wraps."
-        },
-        {
-          "stance": "NPC Hunting",
-          "detail": "Players are combing through the massive credits list of over 1,100 vocal performers to find other hidden gems. The realization that thousands of unique NPCs feature notable talent has sparked widespread community fascination."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-walking-dead-actor-role-reveal",
-    "image": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-05T15:16:13.000Z"
   },
   {
     "id": "6e1181a72c0b6634",
@@ -1740,57 +1996,6 @@
     "publishedAt": "2026-12-05T00:06:34.000Z"
   },
   {
-    "id": "c1c86c3100f4523e",
-    "title": "Activision Acquires Fresh Studio Methodical Games to Lead the Next Major Halo Entry",
-    "summary": "Activision has acquired the North Carolina-based studio Methodical Games for an undisclosed sum to develop the next entry in the Halo franchise. This follows massive corporate cuts at Xbox that relegated original developers Halo Studios to a support role.",
-    "content": [
-      "Activision has brought a new studio aboard to develop new Halo entries, after being handed the shooter series by corporate overlords Xbox amid mass cuts which saw Halo Studios reduced to a support studio for existing Halo games. The new custodians of the series about Master Chief and co are Methodical Games, relatively fresh kids on the block, but with some veteran devs who've worked on the likes of Titanfall, Fortnite, and Halo.",
-      "Activision have acquired Methodical for an undisclosed sum as part of putting them to work on Halo, meaning this isn't a contracting out of the shooter series to folks outside of the Microsoft ecosystem or the handing of Halo to a team of established Activision staff. Methodical were founded in 2022 and are based in North Carolina. They've yet to release a game of their own.",
-      "Studio head Frank Gigliotti, formerly of Respawn Entertainment and Epic Games, wrote on Methodical's website about the move, emphasizing the profound impact the original games had on them as developers and gamers. Gigliotti noted a commitment to building on what players love while staying true to what makes Halo unique and worthy of its legacy.",
-      "Activision president Rob Kostich stated in the publisher's announcement that Methodical brings together industry veterans known for gameplay and player experiences that have defined generations. Methodical will face the challenge of bringing back the popularity Halo had in its 2000s glory days, following a tough past decade that saw 2021's Halo Infinite struggle to dominate the modern online shooter landscape."
-    ],
-    "highlights": [
-      "Activision acquired Methodical Games for an undisclosed sum to lead the next Halo title.",
-      "Methodical was founded in 2022 in North Carolina and features industry veterans from Respawn and Epic Games.",
-      "The acquisition comes amid massive Xbox layoffs and structural cuts that shifted Halo Studios to a support role.",
-      "Methodical aims to recapture the 2000s glory days of the franchise following Halo Infinite."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans are deeply divided over the news, expressing a combination of shock, skepticism, and cautious optimism. While some players are intrigued by the industry veterans leading Methodical Games, others worry about Activision taking over the iconic Xbox franchise and the implications of ongoing Microsoft layoffs.",
-      "viewpoints": [
-        {
-          "stance": "Cautious Optimism",
-          "detail": "Some fans believe that bringing in industry veterans who worked on titles like Titanfall could inject fresh creative energy into the struggling franchise. They hope a dedicated, purpose-built team can finally restore Halo to its former glory."
-        },
-        {
-          "stance": "Deep Skepticism",
-          "detail": "Other community members are alarmed by Activision taking over a quintessential Xbox flagship series amidst heavy corporate layoffs. Critics question whether a studio with no released games yet can handle the immense pressure of reviving Master Chief."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Halo",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": true,
-    "controversyAngle": "Studio Acquisition",
-    "isTrending": false,
-    "importance": 9,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/after-being-handed-halo-amid-xboxs-mass-cuts-activision-acquire-a-relatively-new-studio-to-work-on-the-shooter-series-next-entry",
-    "image": "https://assetsio.gnwcdn.com/halo-campaign-evolved-apprent-halo-studios-layoffs-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-04T12:42:20.000Z"
-  },
-  {
     "id": "a22a4587c644f493",
     "title": "Fortnite Confirms Extended Treasure Hours After Fan Campaign for Pirate Token",
     "summary": "Epic Games has confirmed Extended Treasure Hours for Fortnite after fans successfully trended #ExtendTheTreasureHour to secure higher drop rates for the elusive Pirate Token. The final window brings boosted rates for the token and Gold Outfits just before Chapter 7 concludes and Fortnite Infinite launches.",
@@ -1943,6 +2148,56 @@
     "publishedAt": "2026-12-04T19:12:30.000Z"
   },
   {
+    "id": "d2c444f74503213a",
+    "title": "GTA 6 Soundtrack Live Performance Confirmed for The Game Awards 2026",
+    "summary": "The official Game Awards account announced that a special live performance featuring the music of Grand Theft Auto 6 will take place for one night only. This follows the massive commercial success of GTA 6: The Album, which became the first video game soundtrack to hit No. 1 on the Billboard 200 albums chart.",
+    "content": [
+      "A live performance dedicated to the soundtrack of Grand Theft Auto 6 is officially heading to The Game Awards 2026. While details remain unconfirmed regarding whether French electronic dance duo Justice, who composed the original score, or other contributing artists will perform, the announcement was made via a tweet from the official TGA account declaring a special one-night-only musical showcase.",
+      "GTA 6: The Album has broken records by becoming the first video game soundtrack in history to land at No. 1 on the Billboard 200 albums chart, previously cracking the top 20 entirely. Tracks like Flower In A Hurricane by Justice, featuring Grammy winners Tame Impala, SZA, and King Gizzard & The Lizard Wizard, successfully broke into the majority of major charts' top 10 lists.",
+      "Rockstar reportedly invested between $11 million and over $16 million licensing music for GTA 6, assembling a massive track list spanning major genres and featuring new contributions from artists such as Travis Scott, Morgan Wallen, and Dua Lipa. Meanwhile, artists like Doja Cat publicly expressed disappointment on social media over not being included on the stacked game roster.",
+      "Fans can tune in to watch the live musical performance during The Game Awards broadcast scheduled for 4:30 pm PT / 7:30 pm ET on December 10, or 12:30 am UK time on December 11."
+    ],
+    "highlights": [
+      "The Game Awards 2026 will feature a special live musical performance dedicated to the music of Grand Theft Auto 6.",
+      "GTA 6: The Album made history as the first video game soundtrack to hit No. 1 on the Billboard 200 charts.",
+      "Rockstar spent an estimated $11 million to over $16 million licensing music for the blockbuster title.",
+      "The live performance will air during The Game Awards on December 10, 2026."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans on social media are expressing immense excitement over the confirmation of a GTA 6 musical set at The Game Awards. Discussions are heavily focused on speculating which specific artists and tracks from the record-breaking album will make the live stage.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Justice",
+          "detail": "Many community members are hoping the performance centers heavily around Justice and their standout tracks from the official album. Fans believe the unique electronic style will translate brilliantly to a live awards show stage."
+        },
+        {
+          "stance": "Curated Tracklist Debate",
+          "detail": "Other users are discussing the massive $16 million licensing budget and debating which mainstream pop and hip-hop artists might make surprise appearances. Players find it amusing that even mega-stars like Doja Cat felt left out of the massive roster."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 9,
+    "source": "IGN",
+    "url": "https://www.ign.com/articles/the-game-awards-live-music-gta-6",
+    "image": "https://assets-prd.ignimgs.com/2026/12/04/gtavi-48-1796400313551.jpg?width=1280&format=jpg&auto=webp&quality=80",
+    "publishedAt": "2026-12-04T16:06:52.000Z"
+  },
+  {
     "id": "ee8d541495b501fb",
     "title": "Level-5 Eases Professor Layton Spoiler Rules After Backlash",
     "summary": "Level-5 faced heavy criticism for imposing strict spoiler guidelines on Professor Layton and The New World of Steam, which banned puzzle solutions and gameplay videos past Chapter 1. Following community outrage, CEO Akihiro Hino clarified that these restrictive streaming policies will only apply around launch and will be relaxed over time.",
@@ -1992,56 +2247,6 @@
     "url": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/514ab001dcd93773ce4bf6b6abced22563391478/ss_514ab001dcd93773ce4bf6b6abced22563391478.1920x1080.jpg?t=1796208543",
     "publishedAt": "2026-12-05T00:15:44.000Z"
-  },
-  {
-    "id": "d2c444f74503213a",
-    "title": "GTA 6 Soundtrack Live Performance Confirmed for The Game Awards 2026",
-    "summary": "The official Game Awards account announced that a special live performance featuring the music of Grand Theft Auto 6 will take place for one night only. This follows the massive commercial success of GTA 6: The Album, which became the first video game soundtrack to hit No. 1 on the Billboard 200 albums chart.",
-    "content": [
-      "A live performance dedicated to the soundtrack of Grand Theft Auto 6 is officially heading to The Game Awards 2026. While details remain unconfirmed regarding whether French electronic dance duo Justice, who composed the original score, or other contributing artists will perform, the announcement was made via a tweet from the official TGA account declaring a special one-night-only musical showcase.",
-      "GTA 6: The Album has broken records by becoming the first video game soundtrack in history to land at No. 1 on the Billboard 200 albums chart, previously cracking the top 20 entirely. Tracks like Flower In A Hurricane by Justice, featuring Grammy winners Tame Impala, SZA, and King Gizzard & The Lizard Wizard, successfully broke into the majority of major charts' top 10 lists.",
-      "Rockstar reportedly invested between $11 million and over $16 million licensing music for GTA 6, assembling a massive track list spanning major genres and featuring new contributions from artists such as Travis Scott, Morgan Wallen, and Dua Lipa. Meanwhile, artists like Doja Cat publicly expressed disappointment on social media over not being included on the stacked game roster.",
-      "Fans can tune in to watch the live musical performance during The Game Awards broadcast scheduled for 4:30 pm PT / 7:30 pm ET on December 10, or 12:30 am UK time on December 11."
-    ],
-    "highlights": [
-      "The Game Awards 2026 will feature a special live musical performance dedicated to the music of Grand Theft Auto 6.",
-      "GTA 6: The Album made history as the first video game soundtrack to hit No. 1 on the Billboard 200 charts.",
-      "Rockstar spent an estimated $11 million to over $16 million licensing music for the blockbuster title.",
-      "The live performance will air during The Game Awards on December 10, 2026."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans on social media are expressing immense excitement over the confirmation of a GTA 6 musical set at The Game Awards. Discussions are heavily focused on speculating which specific artists and tracks from the record-breaking album will make the live stage.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Justice",
-          "detail": "Many community members are hoping the performance centers heavily around Justice and their standout tracks from the official album. Fans believe the unique electronic style will translate brilliantly to a live awards show stage."
-        },
-        {
-          "stance": "Curated Tracklist Debate",
-          "detail": "Other users are discussing the massive $16 million licensing budget and debating which mainstream pop and hip-hop artists might make surprise appearances. Players find it amusing that even mega-stars like Doja Cat felt left out of the massive roster."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/the-game-awards-live-music-gta-6",
-    "image": "https://assets-prd.ignimgs.com/2026/12/04/gtavi-48-1796400313551.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "publishedAt": "2026-12-04T16:06:52.000Z"
   },
   {
     "id": "971ed1c9f679629a",
@@ -2197,110 +2402,6 @@
     "url": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-duval-palm-tree.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-04T17:13:24.000Z"
-  },
-  {
-    "id": "775919d3e6cdc82e",
-    "title": "Developers React to GTA 6: Why Industry Insiders Call Rockstar's Blockbuster a Masterclass in World Design",
-    "summary": "Following the launch of Grand Theft Auto 6, prominent game developers from studios like Naughty Dog and Black Pony Immersive have shared their thoughts on why Rockstar's latest title sets a new industry standard. Industry professionals praised the game's staggering level of detail, advanced physics simulations, and unprecedented player agency that keeps the experience moving even when missions go sideways.",
-    "content": [
-      "Grand Theft Auto 6 represents much more than a massive financial investment from Rockstar Games. Industry veterans note that the title is the direct beneficiary of decades of research, development, and team continuity across previous projects like GTA 4, GTA 5, and Red Dead Redemption 2. Mechanics first tested in niche releases like Rockstar Games Presents Table Tennis laid the technological foundation for the advanced physics and interactive systems that define the new open-world experience.",
-      "Harvey Smith, co-director of Dishonored 2, praised the game's immersive, in media res pacing and its clever expansion into lighter RPG and life-simulation mechanics. Smith highlighted the sharp writing, the seamless blending of crime fiction with southern gothic eccentricities, and the emergent storytelling capabilities driven by Rockstar's reactive sandbox systems.",
-      "Naughty Dog world design director Arnaldo Licea described GTA 6 as a maximalist triumph where world-building and simulation sit firmly at the core of the experience. Licea emphasized that the staggering amount of detail is entirely necessary to maintain total immersion, setting a daunting new bar for production quality across the industry.",
-      "Michael Barclay, world design director on Intergalactic: The Heretic Prophet, commended the game's open-world mission design and its commitment to player agency. Barclay noted that instead of triggering traditional 'mission failed' screens, the game expertly adapts to unexpected player choices with dynamic cutscenes and branching outcomes.",
-      "Stéfanie Grandchamp-Dubé, lead UX designer on Lego Fortnite at Epic Games, focused on how Rockstar's lengthy development cycle allowed for elegant UX solutions. Grandchamp-Dubé pointed out how the game discourages random civilian violence through organic gameplay friction and intelligent NPC memory systems rather than relying on heavy-handed heads-up display warnings."
-    ],
-    "highlights": [
-      "Industry developers from Naughty Dog, Epic Games, and Black Pony Immersive praise GTA 6 as a new benchmark for open-world design.",
-      "The game's advanced physics and simulation roots trace back through Red Dead Redemption 2 and even Rockstar Games Presents Table Tennis.",
-      "Developers highlighted the innovative mission design that keeps the game rolling dynamically instead of forcing traditional mission failures.",
-      "Organic UX feedback discourages random violence through clever consequences rather than intrusive HUD warnings."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players across social media are overwhelmingly amazed by the staggering depth of the game's simulation, physics interactions, and emergent moments. Fans frequently share clips of dynamic NPC behaviors and unexpected open-world events, though some online discussion also touches on the intense technical demands and the massive hype surrounding future platform ports.",
-      "viewpoints": [
-        {
-          "stance": "Masterpiece of Immersion",
-          "detail": "Many players argue that the sheer density of the game world and the responsiveness of NPCs make it the most believable open world ever created. Fans point to countless small gameplay interactions as proof that Rockstar's lengthy development timeline truly paid off."
-        },
-        {
-          "stance": "Desire for Deeper Connection",
-          "detail": "Some industry professionals and community members note that despite the incredible visual fidelity and emergent chaos, the game can sometimes leave players yearning for deeper social connections with characters outside of conflict."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/this-is-the-new-benchmark-video-game-developers-blown-away-by-gta-6",
-    "image": "https://assets-prd.ignimgs.com/2026/12/04/gtavi-16-1796387738542.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "publishedAt": "2026-12-04T12:36:15.000Z"
-  },
-  {
-    "id": "2c8004d41170c59a",
-    "title": "Upcoming PC Games Release Schedule: What to Expect in 2027 and Beyond",
-    "summary": "Following a massive year for gaming in 2026, attention has shifted entirely toward the biggest upcoming PC releases slated for 2027 and beyond. Major titles like The Elder Scrolls 6: Sentinel, The Witcher 4, and a reimagined open-world FPS StarCraft are currently in development.",
-    "content": [
-      "Following an eventful 2026 featuring major hits like GTA 6, 007 First Light, Forza Horizon 6, and Resident Evil Requiem, the gaming community is now turning its eyes toward the future. The lineup for 2027 and beyond promises major heavyweights including Fable, State of Decay, and a host of surprise announcements.",
-      "Bethesda revealed that The Elder Scrolls 6 will officially be titled Sentinel, with Todd Howard assuring fans that development is progressing steadily despite the lack of a confirmed release date. Meanwhile, CD Projekt Red's The Witcher 4 will star Ciri stepping into the lead role as a monster hunter, though the title is still years away from release.",
-      "Digital Extremes continues to shape Soulframe, its fantasy MMO spin-off currently available in its Preludes alpha state with newly added Pacts and classes. Arkane Lyon is working on a third-person single-player Blade game starring Eric Brooks, though its future has faced uncertainty due to recent cuts to Xbox's developer roster.",
-      "BlizzCon 2026 delivered massive franchise shifts with the announcement of Diablo 5 targeting a 2028 release and a brand-new StarCraft game. Ditching its classic RTS roots, the new StarCraft entry will feature an open-world FPS environment set 70 years after the events of StarCraft 2.",
-      "Alongside these major PC-bound projects, other titles on the horizon include console exclusives like Sony Santa Monica's God of War Laufey and Naughty Dog's Intergalactic: The Heretic Prophet, ensuring that the years following 2026 will remain massive for enthusiasts across all platforms."
-    ],
-    "highlights": [
-      "The Elder Scrolls 6 has officially received the subtitle Sentinel, with development moving steadily according to Bethesda.",
-      "The Witcher 4 puts players in the shoes of Ciri, following up on one of the most acclaimed RPG franchises of all time.",
-      "A new StarCraft game is officially in development, ditching its traditional RTS style for an open-world FPS environment.",
-      "Arkane Lyon's third-person Blade game is in development, though it has navigated recent shifts in Xbox's developer roster."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Gamers across social media are expressing immense excitement over the massive slate of upcoming titles scheduled for 2027 and beyond. Discussions are heavily focused on major reveals like the subtitle for The Elder Scrolls 6 and the radical genre shift for the new StarCraft game, though some fans remain cautious about development timelines and studio changes.",
-      "viewpoints": [
-        {
-          "stance": "Overjoyed by Franchise Evolution",
-          "detail": "Many long-time fans are thrilled to see iconic series like StarCraft and The Elder Scrolls taking bold new directions and finally getting concrete updates. The prospect of an open-world FPS StarCraft and Ciri taking the lead in The Witcher 4 has generated massive online enthusiasm."
-        },
-        {
-          "stance": "Cautious Regarding Release Windows",
-          "detail": "Other community members are tempering their excitement, noting that many of these major blockbusters are still years away without firm release dates. Past studio restructuring at publishers like Xbox also leaves some players worried about the long-term production status of games like Blade."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2027 and beyond",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "PCGamesN",
-    "url": "https://www.pcgamesn.com/upcoming-pc-games",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2025/11/upcoming-pc-games-2027.jpg",
-    "publishedAt": "2026-12-04T12:17:35.000Z"
   },
   {
     "id": "eb2eef6f6114a3ac",
@@ -2711,57 +2812,6 @@
     "publishedAt": "2026-12-04T19:25:17.000Z"
   },
   {
-    "id": "4d971b8a15b48dd9",
-    "title": "GTA 6 Chapter 3 Heist Endings Explained: How to Get the Clean Escape or Messy Shootout",
-    "summary": "Grand Theft Auto 6 players have been scratching their heads over how to unlock the various branching endings for the Chapter 3 final bank mission. IGN has broken down the exact requirements needed to pull off a perfect heist or trigger the explosive, messy alternative outcome.",
-    "content": [
-      "There are tonnes of little ways in which some of GTA 6’s missions can change depending on your actions, from the opening prologue leading up to Lucia’s arrest to saving a best man from a shark attack as Jason. But none quite branch like chapter three’s big bank job finale during the second half of The Cartel Heist, which has left some players expressing confusion over what factors into its different outcomes.",
-      "Perform the perfect heist, and you’ll drive away from the Sinfrontera National Bank with maximum cash, minimal police heat, and your safecracking expert Nicole still alive. Achieving this clean escape requires maximum efficiency, with time being the single most important factor. Players must have prepped properly by completing all smaller pre-heist missions with Raul’s crew, such as planting all three explosive charges on the downtown Vice City towers.",
-      "Inside the mission, players must deal with security swiftly and practice the vault cracking minigame so Lucia can navigate the mechanism without triggering the failsafe alarm. Nicole will remark on a perfect safe crack if done fast enough, and players must grab all marked bills before the alarm goes off, with an absolute maximum window of 55 seconds to stash the cash.",
-      "Most players will likely experience the messier version on their first playthrough, but messing up leads to a much more explosive, Heat-like shootout and car chase sequence. IGN provides a complete strategy guide for Grand Theft Auto 6, covering walkthroughs up to Chapter 5, optional missions, illegal operations in Leonida, beginner tips, and an interactive map."
-    ],
-    "highlights": [
-      "Chapter 3's Cartel Heist final mission features branching outcomes that have left many players confused.",
-      "Achieving the perfect heist requires proper pre-heist prep, speed, and flawless vault cracking under a tight time limit.",
-      "Failing the stealthy approach triggers a massive, highly cinematic shootout and car chase sequence.",
-      "IGN offers full official walkthroughs, beginner guides, and an interactive Leonida map for GTA 6."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players are actively debating the difficulty and hidden requirements of Chapter 3's bank heist finale, with some praising the depth of the branching paths while others express frustration over the strict timing constraints. Content creators and fans are sharing their experiences with both the pristine stealth escape and the chaotic, action-packed shootout alternative.",
-      "viewpoints": [
-        {
-          "stance": "Master Criminal Pursuit",
-          "detail": "Some dedicated players pride themselves on figuring out the precise timing and prep work required to pull off the flawless, low-heat bank escape with Nicole surviving. They enjoy dissecting every hidden mechanic to master the game's intricate systems."
-        },
-        {
-          "stance": "Embracing the Chaos",
-          "detail": "Other players argue that messing up the heist is actually the superior experience because it triggers Rockstar's greatest blockbuster shootout sequence. They find the messy, explosive car chase far more entertaining than a squeaky-clean stealth run."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/some-gta-6-players-are-confused-about-how-to-get-the-various-chapter-3-final-mission-endings-heres-how-it-actually-works",
-    "image": "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "publishedAt": "2026-12-04T12:21:21.000Z"
-  },
-  {
     "id": "bb25b57e06319682",
     "title": "Power Rangers: Battle for the Grid Pulled from Steam and Digital Storefronts as Online Servers Shut Down",
     "summary": "Developer nWay Inc has announced that Power Rangers: Battle for the Grid is being removed from digital storefronts alongside the closure of its online servers later this month. Operating for over seven years, the fighting game earned a dedicated following for its deep mechanics before facing this sudden sunset.",
@@ -2861,56 +2911,5 @@
     "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide",
     "image": "https://kotaku.com/app/uploads/2026/11/GTa-6-clothing-1280x720.jpg",
     "publishedAt": "2026-12-04T16:00:04.000Z"
-  },
-  {
-    "id": "f7f7cf21bbc125f4",
-    "title": "How to Find and Complete Chatfield Storage & Logistics Illegal Operation in GTA 6",
-    "summary": "This guide explains how to locate the Chatfield Storage & Logistics illegal operation in GTA 6 on Waxman Island. Players can follow these steps to secure key valuables, including a big safe, a Quarter Mile ES9 pistol, and the Progen Purple Drank Emerus supercar.",
-    "content": [
-      "Chatfield Storage & Logistics is the primary illegal operation players should target if they want to acquire a high-end supercar in GTA 6. This location offers two supercars: one required for Randy's questline and an even faster personal vehicle.",
-      "The illegal operation compound is located on Waxman Island in Vice Dale County. To find it, players must take the first exit when driving into Waxman Island from Vice City and head toward the first pay-and-spray store, where the compound sits right next door.",
-      "Inside the compound, players will find a big safe alongside other key valuables such as the Quarter Mile ES9 pistol and the Progen Purple Drank Emerus supercar. The safe code is located on a laptop inside an isolated container away from the main office building, though sticky bombs can also be used to crack it.",
-      "Because enemies are heavily protective of these vehicles, players should prepare with plenty of Zombix, Armor, and Adrenaline. Additional recommended gear includes a long arm, a suppressed weapon, sticky bombs, and food or drink items for stat buffs."
-    ],
-    "highlights": [
-      "Located on Waxman Island in Vice Dale County next to the first pay-and-spray store.",
-      "Contains major valuables including a big safe, the Quarter Mile ES9 pistol, and the Progen Purple Drank Emerus supercar.",
-      "Safe code can be found on a laptop in a separate container or bypassed using sticky bombs.",
-      "Requires proper combat preparation with armor, healing items, and heavy firepower due to heavy guard presence."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "YouTube",
-        "Discord"
-      ],
-      "summary": "Community discussions cover various technical topics and platform performance alongside gameplay guides. Some users joke about hyperbole surrounding early technical milestones, while others debate broader tech trends.",
-      "viewpoints": [
-        {
-          "stance": "Skeptical Performance Claims",
-          "detail": "Some users point out that claims of games running perfectly on alternative operating systems often exaggerate early menu stability."
-        },
-        {
-          "stance": "Guide Focus",
-          "detail": "Many players actively look for clear step-by-step instructions to navigate high-reward activities and secure rare vehicles efficiently."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Coming Soon",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-chatfield-storage-logistics-all-key-valuables",
-    "image": "https://assets-prd.ignimgs.com/2026/12/04/gtavi-16-1796387738542.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "publishedAt": "2026-12-04T13:21:41.000Z"
   }
 ]
