@@ -1,5 +1,55 @@
 [
   {
+    "id": "7af1d44edb1ec9be",
+    "title": "How to Find and Complete the Parlor Apartments Illegal Operation in GTA 6",
+    "summary": "This comprehensive walkthrough guide shows players how to locate and clear the Parlor Apartments illegal operation in Grand Theft Auto 6. Learn how to secure key valuables, including the San4San Gorse 425 Shotgun, a small safe filled with cash, and hidden stash items.",
+    "content": [
+      "Players diving into Grand Theft Auto 6 can discover various illegal operations by interacting with random strangers across the map. While exploring around your Chapter 3 apartment, you might run into a stranger who asks to borrow a cigarette. Giving him a cigarette and interacting with him will prompt him to reveal the location of the Parlor Apartments illegal operation, though players can also visit the spot directly if they already know where it is.",
+      "The Parlor Apartments operation is situated in the southern area of the Rockridge district within Vice Dale County. Because it is housed inside an apartment rather than a large compound, tracking it down can be slightly tricky. The building sits a couple of blocks away from the Vice City Gun & Pawn Ammu-Nation store in the south end of Rockridge.",
+      "Unlike major heists, this location does not feature a massive vault. Instead, players will find a small safe that can be cracked open using standard tools to secure a decent amount of cash. In addition to the cash, the apartment serves as a hangout and stash house for San4San, containing the San4San Gorse 425 Shotgun, a dropped stash bag, and quantities of cocaine and purple drank spread across the rooms.",
+      "While the operation does not require excessive effort, preparation ensures a smooth run. Players are advised to stock up on Zombix, Adrenaline, armor, food, drinks for stat buffs, and a suppressed weapon for stealth. Bringing both Jason and Lucia provides helpful backup, though careful players might navigate the entire walkthrough without firing a single shot."
+    ],
+    "highlights": [
+      "Discover the Parlor Apartments location in the southern area of Rockridge by talking to a stranger or heading straight there.",
+      "Crack open the small safe with standard tools to collect a solid amount of cash.",
+      "Grab key valuables including the San4San Gorse 425 Shotgun, stash bags, cocaine, and purple drank.",
+      "Prepare with Zombix, armor, and stat-buffing food or bring Jason and Lucia for added muscle."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Discussions online center around community guides and tips for tracking down hidden GTA 6 content, alongside side conversations regarding recent developer news and community threads.",
+      "viewpoints": [
+        {
+          "stance": "Helpful Guides",
+          "detail": "Many players appreciate detailed walkthroughs for finding hidden locations and collectibles early in the game. These guides save time when hunting down specific weapons and cash stashes."
+        },
+        {
+          "stance": "Exploration Freedom",
+          "detail": "Other community members prefer stumbling upon illegal operations organically without using external walkthroughs. They enjoy the trial-and-error aspect of discovering hidden spots in Vice City."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/gta-6-parlor-apartments-all-key-valuables",
+    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Parlor-Apartments-scaled.jpg",
+    "publishedAt": "2026-12-07T19:45:50.000Z"
+  },
+  {
     "id": "af5f44f722a6d468",
     "title": "Epic Games Boss Tim Sweeney Confirms Company Is All In On AI Amid Fortnite Backlash",
     "summary": "Epic Games CEO Tim Sweeney has doubled down on the company's commitment to artificial intelligence following intense player backlash over suspected AI-generated assets in Fortnite Infinite. Despite the multiplayer title recently hitting record-breaking concurrent user numbers, the new update has sparked widespread debate across the community.",
@@ -305,58 +355,6 @@
     "publishedAt": "2026-12-07T13:15:00.000Z"
   },
   {
-    "id": "17b9f5c44c40e197",
-    "title": "World of Warcraft bug lets players unlock deleted talents hidden 10,000 pixels off-screen",
-    "summary": "YouTuber Dave the Dev discovered that World of Warcraft still contains removed talent trees that can be accessed using API chat commands. By leveraging these macros, players can spend points on abilities like Improved Serpent Sting, which are merely hidden 10,000 pixels off-screen rather than properly deleted.",
-    "content": [
-      "World of Warcraft presently has a bug involving several talents that were supposedly removed from the game but can still be accessed through API commands, which typically power addons and specific macros. According to discoveries shared by YouTuber Dave the Dev and reported by WoWHead, abilities like Improved Serpent Sting and Lightning Reflexes remain hooked into the game.",
-      "This workaround is possible because the user interface elements for these deleted talents were never fully excised from the game files. Instead, they were simply shifted 10,000 pixels off-screen, out of the normal bounds of the UI window. Players can still allocate talent points to these hidden slots, and the game server will confirm the purchase and apply the bonuses in-game.",
-      "During a demonstration, Dave the Dev used an API macro to purchase five ranks in Improved Serpent Sting. The talent points were successfully spent, registered on the server, and verified when the tooltip for Serpent Sting reflected a functional 10% damage increase, proving that removed talents are still fully interactive on the backend.",
-      "While the exact cause remains unconfirmed, industry observers suggest this is likely a temporary band-aid fix that slipped through the cracks, or potentially a casualty of complex spaghetti code where fully deleting a core talent might trigger unintended architectural instability across the affected class.",
-      "The discovery has largely been met with amusement by the community, serving as a humorous peek into developer shortcuts. Dave the Dev highlighted the quirk primarily to bring visibility to the issue, though it remains to be seen how quickly Blizzard will issue a patch to truly excise these off-screen abilities."
-    ],
-    "highlights": [
-      "Removed World of Warcraft talents can be accessed using custom API chat commands.",
-      "Abilities like Improved Serpent Sting were hidden 10,000 pixels off-screen rather than deleted.",
-      "The game server successfully registers the points spent on these hidden talents, granting real in-game bonuses.",
-      "YouTuber Dave the Dev brought the issue to light to give the hidden bug more visibility."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "YouTube",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players on social media are finding the off-screen talent discovery both hilarious and a prime example of messy MMO code. While many are amused by the quirky workaround and are testing it out of curiosity, others view it as another amusing instance of developer shortcuts left to ferment in live service games.",
-      "viewpoints": [
-        {
-          "stance": "Amused by Spaghetti Code",
-          "detail": "Many community members find the literal 10,000-pixel off-screen placement to be a peak example of funny developer band-aids. Players are enjoying testing the limits of what forgotten code is still active on the server side."
-        },
-        {
-          "stance": "Concerned About Backend Hygiene",
-          "detail": "Some technical-minded players argue that leaving deprecated code active and accessible via simple API commands highlights sloppy maintenance. They wonder what other hidden exploits might be lingering in the game's UI architecture."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "World of Warcraft",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen",
-    "image": "https://cdn.mos.cms.futurecdn.net/M468cwcQutVSyhiQd5AcBA-1920-80.png",
-    "publishedAt": "2026-12-07T12:00:06.000Z"
-  },
-  {
     "id": "970d0298cb86bb6c",
     "title": "Spider-Man Faces His Evil Twin in Beyond the Spider-Verse’s Official Trailer",
     "summary": "Sony Pictures has released the first official trailer for Spider-Man: Beyond the Spider-Verse, offering a first look at Miles Morales facing off against his evil Earth-42 counterpart. The film is scheduled to arrive in theaters in June 2027.",
@@ -407,6 +405,58 @@
     "url": "https://www.polygon.com/spider-man-beyond-the-spider-verse-trailer-release-date",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/miles-morales-flees-from-many-other-version-of-spider-man-in-beyond-the-spider-verse.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-07T10:30:15.000Z"
+  },
+  {
+    "id": "17b9f5c44c40e197",
+    "title": "World of Warcraft bug lets players unlock deleted talents hidden 10,000 pixels off-screen",
+    "summary": "YouTuber Dave the Dev discovered that World of Warcraft still contains removed talent trees that can be accessed using API chat commands. By leveraging these macros, players can spend points on abilities like Improved Serpent Sting, which are merely hidden 10,000 pixels off-screen rather than properly deleted.",
+    "content": [
+      "World of Warcraft presently has a bug involving several talents that were supposedly removed from the game but can still be accessed through API commands, which typically power addons and specific macros. According to discoveries shared by YouTuber Dave the Dev and reported by WoWHead, abilities like Improved Serpent Sting and Lightning Reflexes remain hooked into the game.",
+      "This workaround is possible because the user interface elements for these deleted talents were never fully excised from the game files. Instead, they were simply shifted 10,000 pixels off-screen, out of the normal bounds of the UI window. Players can still allocate talent points to these hidden slots, and the game server will confirm the purchase and apply the bonuses in-game.",
+      "During a demonstration, Dave the Dev used an API macro to purchase five ranks in Improved Serpent Sting. The talent points were successfully spent, registered on the server, and verified when the tooltip for Serpent Sting reflected a functional 10% damage increase, proving that removed talents are still fully interactive on the backend.",
+      "While the exact cause remains unconfirmed, industry observers suggest this is likely a temporary band-aid fix that slipped through the cracks, or potentially a casualty of complex spaghetti code where fully deleting a core talent might trigger unintended architectural instability across the affected class.",
+      "The discovery has largely been met with amusement by the community, serving as a humorous peek into developer shortcuts. Dave the Dev highlighted the quirk primarily to bring visibility to the issue, though it remains to be seen how quickly Blizzard will issue a patch to truly excise these off-screen abilities."
+    ],
+    "highlights": [
+      "Removed World of Warcraft talents can be accessed using custom API chat commands.",
+      "Abilities like Improved Serpent Sting were hidden 10,000 pixels off-screen rather than deleted.",
+      "The game server successfully registers the points spent on these hidden talents, granting real in-game bonuses.",
+      "YouTuber Dave the Dev brought the issue to light to give the hidden bug more visibility."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "YouTube",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players on social media are finding the off-screen talent discovery both hilarious and a prime example of messy MMO code. While many are amused by the quirky workaround and are testing it out of curiosity, others view it as another amusing instance of developer shortcuts left to ferment in live service games.",
+      "viewpoints": [
+        {
+          "stance": "Amused by Spaghetti Code",
+          "detail": "Many community members find the literal 10,000-pixel off-screen placement to be a peak example of funny developer band-aids. Players are enjoying testing the limits of what forgotten code is still active on the server side."
+        },
+        {
+          "stance": "Concerned About Backend Hygiene",
+          "detail": "Some technical-minded players argue that leaving deprecated code active and accessible via simple API commands highlights sloppy maintenance. They wonder what other hidden exploits might be lingering in the game's UI architecture."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "World of Warcraft",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen",
+    "image": "https://cdn.mos.cms.futurecdn.net/M468cwcQutVSyhiQd5AcBA-1920-80.png",
+    "publishedAt": "2026-12-07T12:00:06.000Z"
   },
   {
     "id": "612debd6738bb375",
@@ -810,7 +860,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-still-gta-higher-stakes",
@@ -860,12 +910,64 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 8,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026",
     "image": "https://cdn.mos.cms.futurecdn.net/LYQ9euGgaqKzBnya6b3R4b-1920-80.jpg",
     "publishedAt": "2026-12-06T19:39:10.000Z"
+  },
+  {
+    "id": "274c928675c8add8",
+    "title": "Modder Breaks Into GTA 6 Zombie Minigame As Jason And Lucia To Uncover Detailed City",
+    "summary": "Experienced PlayStation modder Speclizer has successfully loaded into the map of GTA 6's in-universe arcade game Street Trash 3 with full control of Jason and Lucia. The resulting videos offer a closer look at the stunning urban detail of Freedom City, a satirical parody of Liberty City.",
+    "content": [
+      "Experienced PlayStation-focused modder Speclizer has managed to load into the map from GTA 6's game-within-a-game, Street Trash 3, with full control of protagonists Jason and Lucia. This remarkable technical feat has allowed Speclizer to analyze the in-universe Liberty City pastiche, Freedom City, in much greater detail than is usually possible using Street Trash 3's locked isometric camera perspective.",
+      "Speclizer has uploaded two separate videos showcasing the map from GTA 6's standard third-person camera perspective. One video demonstrates survival gameplay against hordes of zombies at night, effectively converting the minigame's arcade mechanics into full third-person shooting action. The other video captures Jason exploring the map during daytime without any zombies, allowing for a relaxed inspection of the environment's intricate design.",
+      "The resulting footage highlights an extraordinary level of urban environmental detail that showcases Rockstar's commitment to world-building. The setting brilliantly sells the gag of Freedom City as a video game parody of Liberty City, capturing the essence of New York with exceptional fidelity at current-generation graphical standards.",
+      "While some players have speculated that this detailed map layout points toward potential future Liberty City DLC—echoing the cancelled plans for GTA 5—analysts suggest it is more likely an exercise for Rockstar's artists. Crafting Freedom City served as a fantastic proving ground to build a dense, complex urban environment, though reading concrete expansion plans into the minigame may be a stretch.",
+      "In-game minigames have evolved tremendously over the decades, moving far beyond the simple flip-phone style distractions seen in classics like System Shock 2. GTA 6's ambitious offerings, including both Street Trash 3 and the artsy indie parody Tenebrae Lux, represent the absolute pinnacle of this tradition in modern game design."
+    ],
+    "highlights": [
+      "Modder Speclizer unlocked full control of Jason and Lucia inside GTA 6's Street Trash 3 minigame.",
+      "Footage reveals a stunning, highly detailed look at Freedom City from a third-person perspective.",
+      "Videos demonstrate both daytime urban exploration and nighttime zombie survival gameplay.",
+      "The impressive environmental detail highlights Rockstar's current-gen graphical capabilities."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans are thrilled by the incredible level of urban detail uncovered in the modded minigame footage, sparking widespread discussion across social media. Many users are amazed by the New York aesthetic and are eagerly debating whether this hints at future story DLC or map expansions.",
+      "viewpoints": [
+        {
+          "stance": "Hint of Future DLC",
+          "detail": "Some community members believe that building a map of this scale suggests Rockstar has plans to bring Liberty City back into the fold. They point to past canceled single-player expansions as a precedent for utilizing side content to test new regions."
+        },
+        {
+          "stance": "Brilliant Art Practice",
+          "detail": "Other players argue that Freedom City is simply an elaborate showcase of Rockstar's world-building prowess and a fun minigame gag. They believe reading too much into future expansions misses how much effort the studio pours into standalone jokes."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city",
+    "image": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
+    "publishedAt": "2026-12-06T18:27:58.000Z"
   },
   {
     "id": "ed1a2ad5e5228e8b",
@@ -1061,63 +1163,12 @@
     "releaseWindow": "This week",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 6,
     "source": "Gematsu",
     "url": "https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-attack-on-titan-3-professor-layton-and-the-new-world-of-steam-more",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/514ab001dcd93773ce4bf6b6abced22563391478/ss_514ab001dcd93773ce4bf6b6abced22563391478.1920x1080.jpg?t=1796208543",
     "publishedAt": "2026-12-06T18:23:32.000Z"
-  },
-  {
-    "id": "17b6e5cdcd88a11a",
-    "title": "Branding Podcasters Lament That GTA 6 Doesn’t Feature Real Brands",
-    "summary": "Branding podcasters Camille Moore and Phillip Millar argue that Rockstar Games is missing out on major opportunities by not including real-world corporate brands in Grand Theft Auto 6. They claim the upcoming game fails to follow the advertising innovation seen in popular titles like Fortnite.",
-    "content": [
-      "On a recent episode of Art Of The Brand, hosts Camille Moore and Phillip Millar turned their attention to the upcoming blockbuster Grand Theft Auto 6. The duo expressed disappointment that Rockstar Games has opted to stick with its traditional fictional parodies rather than integrating real-world corporate brands.",
-      "Moore and Millar argued that Rockstar is missing out on a significant wave of modern gaming innovation. They specifically pointed to Fortnite as a prime example of how developers can successfully monetize and blend real-world brand partnerships directly into gameplay experiences.",
-      "For decades, the Grand Theft Auto franchise has built its satirical identity on fake brand names, fictional websites, and exaggerated commercial parodies. This approach has allowed the developers to mock modern consumerism without being tied to actual corporate entities or real-world product placements.",
-      "Despite the podcasters' criticisms, there has been no indication from Rockstar Games or Take-Two Interactive that they plan to alter their long-standing approach to in-game advertising for GTA 6. Fans of the franchise have historically praised the clever satire and fictional universe building that Rockstar is famous for."
-    ],
-    "highlights": [
-      "Art Of The Brand hosts criticize GTA 6 for lacking real-world brand partnerships",
-      "Podcasters compare the game unfavorably to Fortnite's brand integration model",
-      "Rockstar traditionally relies on fictional parodies to satirize modern consumerism",
-      "No official plans have been announced to change the franchise's approach to in-game ads"
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Social media users are heavily divided over the idea of introducing real-world brands into Grand Theft Auto 6. While some marketing professionals agree with the podcasters, the vast majority of long-time fans strongly oppose the concept, arguing it would ruin the franchise's signature satire and immersion.",
-      "viewpoints": [
-        {
-          "stance": "Pro-Real Brands",
-          "detail": "Some marketing enthusiasts believe modern gaming platforms offer untapped potential for dynamic advertising and immersive real-world crossovers. They argue that brands could enhance the realism of the sprawling open-world environment."
-        },
-        {
-          "stance": "Anti-Real Brands",
-          "detail": "Long-time fans and purists strongly reject the suggestion, pointing out that Rockstar's satirical fictional brands are a core pillar of the series' identity. They feel real-world ads would cheapen the experience and turn the game into a giant billboard."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258",
-    "image": "https://assetsio.gnwcdn.com/gta-6-vice-city-characters-gold-ak-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-06T16:30:16.000Z"
   },
   {
     "id": "67608b97f0e22293",
@@ -1170,6 +1221,57 @@
     "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
     "image": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-06T12:14:50.000Z"
+  },
+  {
+    "id": "17b6e5cdcd88a11a",
+    "title": "Branding Podcasters Lament That GTA 6 Doesn’t Feature Real Brands",
+    "summary": "Branding podcasters Camille Moore and Phillip Millar argue that Rockstar Games is missing out on major opportunities by not including real-world corporate brands in Grand Theft Auto 6. They claim the upcoming game fails to follow the advertising innovation seen in popular titles like Fortnite.",
+    "content": [
+      "On a recent episode of Art Of The Brand, hosts Camille Moore and Phillip Millar turned their attention to the upcoming blockbuster Grand Theft Auto 6. The duo expressed disappointment that Rockstar Games has opted to stick with its traditional fictional parodies rather than integrating real-world corporate brands.",
+      "Moore and Millar argued that Rockstar is missing out on a significant wave of modern gaming innovation. They specifically pointed to Fortnite as a prime example of how developers can successfully monetize and blend real-world brand partnerships directly into gameplay experiences.",
+      "For decades, the Grand Theft Auto franchise has built its satirical identity on fake brand names, fictional websites, and exaggerated commercial parodies. This approach has allowed the developers to mock modern consumerism without being tied to actual corporate entities or real-world product placements.",
+      "Despite the podcasters' criticisms, there has been no indication from Rockstar Games or Take-Two Interactive that they plan to alter their long-standing approach to in-game advertising for GTA 6. Fans of the franchise have historically praised the clever satire and fictional universe building that Rockstar is famous for."
+    ],
+    "highlights": [
+      "Art Of The Brand hosts criticize GTA 6 for lacking real-world brand partnerships",
+      "Podcasters compare the game unfavorably to Fortnite's brand integration model",
+      "Rockstar traditionally relies on fictional parodies to satirize modern consumerism",
+      "No official plans have been announced to change the franchise's approach to in-game ads"
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Social media users are heavily divided over the idea of introducing real-world brands into Grand Theft Auto 6. While some marketing professionals agree with the podcasters, the vast majority of long-time fans strongly oppose the concept, arguing it would ruin the franchise's signature satire and immersion.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Real Brands",
+          "detail": "Some marketing enthusiasts believe modern gaming platforms offer untapped potential for dynamic advertising and immersive real-world crossovers. They argue that brands could enhance the realism of the sprawling open-world environment."
+        },
+        {
+          "stance": "Anti-Real Brands",
+          "detail": "Long-time fans and purists strongly reject the suggestion, pointing out that Rockstar's satirical fictional brands are a core pillar of the series' identity. They feel real-world ads would cheapen the experience and turn the game into a giant billboard."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258",
+    "image": "https://assetsio.gnwcdn.com/gta-6-vice-city-characters-gold-ak-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-06T16:30:16.000Z"
   },
   {
     "id": "82eef7f80da35cec",
@@ -1378,6 +1480,57 @@
     "publishedAt": "2026-12-05T20:10:13.000Z"
   },
   {
+    "id": "acc3c16c88fa1908",
+    "title": "Fortnite Infinite Season 1 Battle Pass Skins Revealed: Thor, Shakira, and Grizzled Peely",
+    "summary": "Fortnite Infinite Season 1 has officially launched, ditching traditional chapters for a brand-new era of content. The latest battle pass includes major crossover appearances like Thor and Shakira, alongside gritty new takes on classic characters like Peely.",
+    "content": [
+      "Fortnite has rolled out one of its most significant updates to date with the launch of Fortnite Infinite Season 1, effectively moving away from traditional chapter formats into a world of infinite possibilities. This massive update introduces a completely fresh battle pass lineup packed with iconic crossovers and distinct original designs.",
+      "Players purchasing the battle pass will immediately unlock the Rosie outfit, a heavily customizable skin featuring numerous options unlocked by mastering sprites throughout the season. Gifting the battle pass this season also grants players the exclusive War Warden Peely edit style and matching accessories.",
+      "As players progress through the levels, they will encounter several split outfit paths. At level 10, players can choose between Aria and Asher, while reaching level 35 unlocks the Brite Warden and Warden Peely styles. Further progression to level 60 offers choices between Shakira and Vexx.",
+      "The ultimate reward for dedicated players is the Doomsday Thor outfit, which serves as the final battle pass skin and becomes available starting at level 85. Notably, many of the outfits featured in this season's pass adopt a distinctly more realistic aesthetic compared to previous iterations."
+    ],
+    "highlights": [
+      "Fortnite Infinite Season 1 replaces traditional chapters with a continuous new format.",
+      "The battle pass features high-profile crossovers including Thor and Shakira.",
+      "Players can unlock a grizzled Warden Peely and a customizable Rosie skin.",
+      "Doomsday Thor serves as the final tier-85 outfit for the season."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers are actively discussing the surprising shift away from standard chapter structures and sharing excitement over the new lineup of skins. The inclusion of unexpected icons like Shakira alongside a realistic Doomsday Thor has sparked widespread conversation and anticipation across social channels.",
+      "viewpoints": [
+        {
+          "stance": "Crossover Enthusiasts",
+          "detail": "Fans are thrilled to see unique musical and comic book icons like Shakira and Thor integrated into the game's fresh aesthetic style. Many praise the developers for keeping the character selections diverse and surprising."
+        },
+        {
+          "stance": "Design Skeptics",
+          "detail": "Some community members are debating the shift toward a more realistic visual look for several battle pass outfits. While some appreciate the graphical evolution, others miss the classic, highly stylized cartoon look."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Fortnite",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/fortnite-infinite-season-1-battle-pass-skins-list-outfits",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzwtqpakaapxw_.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-06T01:42:37.000Z"
+  },
+  {
     "id": "bce88c8f927e6255",
     "title": "Power Rangers: Battle for the Grid Suddenly Delisted Across All Platforms",
     "summary": "Developer nWay has announced that its 2019 fighting game, Power Rangers: Battle for the Grid, will be delisted across all platforms alongside an upcoming shutdown of its online support. While no official reason was given for the sudden removal, existing owners will still retain access to offline modes.",
@@ -1428,57 +1581,6 @@
     "url": "https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
     "image": "https://assets-prd.ignimgs.com/2026/12/06/power-rangers-battle-for-the-grid-1796576566182.png?width=1280&format=jpg&auto=webp&quality=80",
     "publishedAt": "2026-12-06T17:03:42.000Z"
-  },
-  {
-    "id": "acc3c16c88fa1908",
-    "title": "Fortnite Infinite Season 1 Battle Pass Skins Revealed: Thor, Shakira, and Grizzled Peely",
-    "summary": "Fortnite Infinite Season 1 has officially launched, ditching traditional chapters for a brand-new era of content. The latest battle pass includes major crossover appearances like Thor and Shakira, alongside gritty new takes on classic characters like Peely.",
-    "content": [
-      "Fortnite has rolled out one of its most significant updates to date with the launch of Fortnite Infinite Season 1, effectively moving away from traditional chapter formats into a world of infinite possibilities. This massive update introduces a completely fresh battle pass lineup packed with iconic crossovers and distinct original designs.",
-      "Players purchasing the battle pass will immediately unlock the Rosie outfit, a heavily customizable skin featuring numerous options unlocked by mastering sprites throughout the season. Gifting the battle pass this season also grants players the exclusive War Warden Peely edit style and matching accessories.",
-      "As players progress through the levels, they will encounter several split outfit paths. At level 10, players can choose between Aria and Asher, while reaching level 35 unlocks the Brite Warden and Warden Peely styles. Further progression to level 60 offers choices between Shakira and Vexx.",
-      "The ultimate reward for dedicated players is the Doomsday Thor outfit, which serves as the final battle pass skin and becomes available starting at level 85. Notably, many of the outfits featured in this season's pass adopt a distinctly more realistic aesthetic compared to previous iterations."
-    ],
-    "highlights": [
-      "Fortnite Infinite Season 1 replaces traditional chapters with a continuous new format.",
-      "The battle pass features high-profile crossovers including Thor and Shakira.",
-      "Players can unlock a grizzled Warden Peely and a customizable Rosie skin.",
-      "Doomsday Thor serves as the final tier-85 outfit for the season."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers are actively discussing the surprising shift away from standard chapter structures and sharing excitement over the new lineup of skins. The inclusion of unexpected icons like Shakira alongside a realistic Doomsday Thor has sparked widespread conversation and anticipation across social channels.",
-      "viewpoints": [
-        {
-          "stance": "Crossover Enthusiasts",
-          "detail": "Fans are thrilled to see unique musical and comic book icons like Shakira and Thor integrated into the game's fresh aesthetic style. Many praise the developers for keeping the character selections diverse and surprising."
-        },
-        {
-          "stance": "Design Skeptics",
-          "detail": "Some community members are debating the shift toward a more realistic visual look for several battle pass outfits. While some appreciate the graphical evolution, others miss the classic, highly stylized cartoon look."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Fortnite",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/fortnite-infinite-season-1-battle-pass-skins-list-outfits",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzwtqpakaapxw_.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-06T01:42:37.000Z"
   },
   {
     "id": "bafda96255b5ee90",
@@ -1943,58 +2045,6 @@
     "publishedAt": "2026-12-05T15:16:13.000Z"
   },
   {
-    "id": "edce2bd0d2ea114a",
-    "title": "Stardew Valley 1.7 Update Teasers Spark Theories About Expanding The JojaMart Corporate Route",
-    "summary": "Stardew Valley creator Eric 'ConcernedApe' Barone has shared mysterious teasers that have fans theorizing the upcoming 1.7 update will expand the game's alternate JojaMart route. With past regrets about the moral binary between Pierre's shop and JojaCo, Barone's recent hints point toward fleshing out under-explored paths.",
-    "content": [
-      "Stardew Valley creator Eric 'ConcernedApe' Barone recently posted a screenshot showing Pierre's General Store in disarray with garbage on the floor and a customer turning green with disgust. While some took it as a comment on Black Friday, many players are convinced it serves as a teaser for the upcoming 1.7 update, specifically regarding the game's alternative corporate route siding with JojaMart.",
-      "Traditionally, the vast majority of players choose to restore the run-down Community Center by completing tasks for the forest-dwelling Junimos. Steam statistics show that 22.8% of players have the Community Center achievement compared to just 6.9% for completing the Joja Co. capitalism route. Barone previously expressed regret that the choice was too black-and-white, admitting he wished he had given Joja more nuance.",
-      "Barone has since dropped hints on Discord about the 1.7 update slated for next year, noting that 'two paths will be extended', 'three will become four', and 'the mermaid's fruit will go free'. Fans theorize this means both the Community Center and JojaMart paths will be expanded. Other confirmed additions for version 1.7 include a new farm type, children growing up and moving out of home, and Sandy and Clint becoming potential romance candidates.",
-      "The ongoing community speculation highlights the incredible longevity and active fanbase surrounding Stardew Valley. As players dissect every pixel of developer teasers, the anticipation for update 1.7 continues to mount across platforms like Steam, Reddit, and Discord."
-    ],
-    "highlights": [
-      "ConcernedApe shared a teaser image of a trashed Pierre's General Store, sparking community theories.",
-      "Only 6.9% of Steam players have completed the Joja Co. route compared to 22.8% for the Community Center.",
-      "Barone previously admitted he wished he had added more nuance to the Joja corporate storyline.",
-      "Update 1.7 will feature a new farm type, older children, and new romance options like Sandy and Clint."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord",
-        "Steam"
-      ],
-      "summary": "Fans are enthusiastically decoding developer screenshots and cryptic Discord messages to predict what major changes are coming in Stardew Valley 1.7. Many are excited about the prospect of a more fleshed-out corporate path, while others are simply thrilled to see new romance options and aging children added to the life sim.",
-      "viewpoints": [
-        {
-          "stance": "Pro-Joja Expansion",
-          "detail": "Many players are thrilled at the prospect of the corporate route getting more depth and narrative payoff. They feel a fleshed-out Joja path would make repeat playthroughs far more interesting."
-        },
-        {
-          "stance": "Purely Skeptical",
-          "detail": "Some fans believe the screenshot was just a funny standalone joke about retail culture rather than a calculated hint at game mechanics. They prefer focusing on confirmed features like the new farm type and romance candidates."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Stardew Valley",
-    "gameScale": "Indie",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": true,
-    "releaseWindow": "Next year",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route",
-    "image": "https://cdn.mos.cms.futurecdn.net/bfKvMQgk5kkiG7Y9AHw7VY-1920-80.jpg",
-    "publishedAt": "2026-12-06T02:39:00.000Z"
-  },
-  {
     "id": "6e1181a72c0b6634",
     "title": "Paradox Unveils Victoria 3 DLC Century of Strife Focusing on China's Modernization",
     "summary": "Paradox Interactive has announced Centuryof Strife, the final immersion pack for Victoria 3's Volume 3 season of content. The expansion tasks players with steering China through severe internal strife, foreign pressures, and dramatic political revolutions starting March 11.",
@@ -2047,54 +2097,56 @@
     "publishedAt": "2026-12-05T18:18:23.000Z"
   },
   {
-    "id": "ecbe69baae76793a",
-    "title": "How Former Rockstar Boss Dan Houser's American Caper Refhlects Modern Satire",
-    "summary": "Dan Houser, the former lead writer for Rockstar Games, has shifted his satirical focus to a new comic series called American Caper published by Absurd Ventures. Set in Verona, Wyoming, the story explores mid-life desperation, corporate greed, and societal decay through characters like a corrupt lawyer and a guilt-ridden Mormon murderer. While Rockstar continues developing Grand Theft Auto 6, American Caper offers a glimpse into Houser's distinct brand of cynical storytelling away from his former studio.",
+    "id": "edce2bd0d2ea114a",
+    "title": "Stardew Valley 1.7 Update Teasers Spark Theories About Expanding The JojaMart Corporate Route",
+    "summary": "Stardew Valley creator Eric 'ConcernedApe' Barone has shared mysterious teasers that have fans theorizing the upcoming 1.7 update will expand the game's alternate JojaMart route. With past regrets about the moral binary between Pierre's shop and JojaCo, Barone's recent hints point toward fleshing out under-explored paths.",
     "content": [
-      "If anyone could have been called Grand Theft Auto's showrunner, that person was Dan Houser. As lead writer throughout the vast majority of Rockstar's history, his craft evolved from the crude humor of early entries to the dark majesty of GTA 4 and the narrative consensus of Red Dead Redemption 2. When he departed Rockstar during the earliest epoch of GTA 6's development, he founded Absurd Ventures to pursue new open-world games and side projects.",
-      "Among these new endeavors is American Caper, a comic series illustrated by David Lapham and Chris Anderson that leans heavily into the comedy satire Houser is known for. Set in the nondescript rural backdrop of Verona, Wyoming, the comic portrays tax-avoiding transplants and undocumented workers to reflect modern society in an exaggerated, Dickensian fashion. It serves as a stark contrast to Grand Theft Auto 6's setting in a fictionalized Florida.",
-      "The comic follows William Hamilton, a lawyer whose dreams of uncovering police corruption were swallowed up by a severe gambling addiction. Now, Hamilton hides money for rich clients and sues the Environmental Protection Agency for golf course developments while managing a deeply dysfunctional family life. His situation draws comparisons to Michael De Santa from Grand Theft Auto 5, though filtered through a more pathetic and self-aware lens of middle-aged entrapment.",
-      "Alongside Hamilton's corporate and personal miseries, American Caper features darker and gorier storylines, including a Mormon murderer driven to violent vigilante crimes by religious guilt after an infidelity. The narrative is peppered with biting commentary on modern culture, internet radicalization, and the absurdity of contemporary American life. Ultimately, the project provides fans with a fascinating look at how Houser continues to channel his signature anxieties outside of the blockbuster video game industry."
+      "Stardew Valley creator Eric 'ConcernedApe' Barone recently posted a screenshot showing Pierre's General Store in disarray with garbage on the floor and a customer turning green with disgust. While some took it as a comment on Black Friday, many players are convinced it serves as a teaser for the upcoming 1.7 update, specifically regarding the game's alternative corporate route siding with JojaMart.",
+      "Traditionally, the vast majority of players choose to restore the run-down Community Center by completing tasks for the forest-dwelling Junimos. Steam statistics show that 22.8% of players have the Community Center achievement compared to just 6.9% for completing the Joja Co. capitalism route. Barone previously expressed regret that the choice was too black-and-white, admitting he wished he had given Joja more nuance.",
+      "Barone has since dropped hints on Discord about the 1.7 update slated for next year, noting that 'two paths will be extended', 'three will become four', and 'the mermaid's fruit will go free'. Fans theorize this means both the Community Center and JojaMart paths will be expanded. Other confirmed additions for version 1.7 include a new farm type, children growing up and moving out of home, and Sandy and Clint becoming potential romance candidates.",
+      "The ongoing community speculation highlights the incredible longevity and active fanbase surrounding Stardew Valley. As players dissect every pixel of developer teasers, the anticipation for update 1.7 continues to mount across platforms like Steam, Reddit, and Discord."
     ],
     "highlights": [
-      "Dan Houser left Rockstar Games during the early development phases of Grand Theft Auto 6 to start Absurd Ventures.",
-      "His new comic series, American Caper, is illustrated by David Lapham and Chris Anderson.",
-      "The story is set in Verona, Wyoming, focusing on a corrupt lawyer named William Hamilton and a violent Mormon murderer.",
-      "American Caper explores themes of mid-life crisis, corporate greed, and modern societal decay."
+      "ConcernedApe shared a teaser image of a trashed Pierre's General Store, sparking community theories.",
+      "Only 6.9% of Steam players have completed the Joja Co. route compared to 22.8% for the Community Center.",
+      "Barone previously admitted he wished he had added more nuance to the Joja corporate storyline.",
+      "Update 1.7 will feature a new farm type, older children, and new romance options like Sandy and Clint."
     ],
     "socialPulse": {
-      "sentiment": "Mixed",
+      "sentiment": "Hyped",
       "viralPlatforms": [
+        "X / Twitter",
         "Reddit",
-        "X / Twitter"
+        "Discord",
+        "Steam"
       ],
-      "summary": "Fans are actively discussing Dan Houser's post-Rockstar career, comparing the satirical tone of American Caper directly to the writing style found in Red Dead Redemption and Grand Theft Auto. While some readers praise his signature cynicism and sharp eye for societal absurdity, others are surprised by the extreme violence and graphic nature of the comic. The community remains divided on whether his distinct style translates effectively to the comic medium compared to blockbuster open-world video games.",
+      "summary": "Fans are enthusiastically decoding developer screenshots and cryptic Discord messages to predict what major changes are coming in Stardew Valley 1.7. Many are excited about the prospect of a more fleshed-out corporate path, while others are simply thrilled to see new romance options and aging children added to the life sim.",
       "viewpoints": [
         {
-          "stance": "Classic Houser Satire",
-          "detail": "Supporters argue that American Caper captures the exact same dark, cynical humor that made Grand Theft Auto and Red Dead Redemption narrative masterpieces. They appreciate seeing his unfiltered anxieties about modern culture translated into a new creative medium."
+          "stance": "Pro-Joja Expansion",
+          "detail": "Many players are thrilled at the prospect of the corporate route getting more depth and narrative payoff. They feel a fleshed-out Joja path would make repeat playthroughs far more interesting."
         },
         {
-          "stance": "Too Over-the-Top",
-          "detail": "Critics feel that the grotesque imagery and heavy-handed cynicism cross the line into bizarre territory without the interactive immersion of a video game. Some readers find the relentless misery of the characters exhausting rather than entertaining."
+          "stance": "Purely Skeptical",
+          "detail": "Some fans believe the screenshot was just a funny standalone joke about retail culture rather than a calculated hint at game mechanics. They prefer focusing on confirmed features like the new farm type and romance candidates."
         }
       ]
     },
     "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
+    "gameTitle": "Stardew Valley",
+    "gameScale": "Indie",
     "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
+    "isUpcoming": true,
+    "isRumor": true,
+    "releaseWindow": "Next year",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 6,
+    "importance": 7,
     "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer",
-    "image": "https://cdn.mos.cms.futurecdn.net/YNPRcJjrDG3mhoncdWFeMf-1920-80.jpg",
-    "publishedAt": "2026-12-05T17:00:00.000Z"
+    "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route",
+    "image": "https://cdn.mos.cms.futurecdn.net/bfKvMQgk5kkiG7Y9AHw7VY-1920-80.jpg",
+    "publishedAt": "2026-12-06T02:39:00.000Z"
   },
   {
     "id": "ef6bb570fbfed86a",
@@ -2147,6 +2199,56 @@
     "url": "https://www.polygon.com/gta-6-best-missions-ranked",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/grand-theft-auto-6-vcia-takedown.png?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp",
     "publishedAt": "2026-12-05T13:00:19.000Z"
+  },
+  {
+    "id": "ecbe69baae76793a",
+    "title": "How Former Rockstar Boss Dan Houser's American Caper Refhlects Modern Satire",
+    "summary": "Dan Houser, the former lead writer for Rockstar Games, has shifted his satirical focus to a new comic series called American Caper published by Absurd Ventures. Set in Verona, Wyoming, the story explores mid-life desperation, corporate greed, and societal decay through characters like a corrupt lawyer and a guilt-ridden Mormon murderer. While Rockstar continues developing Grand Theft Auto 6, American Caper offers a glimpse into Houser's distinct brand of cynical storytelling away from his former studio.",
+    "content": [
+      "If anyone could have been called Grand Theft Auto's showrunner, that person was Dan Houser. As lead writer throughout the vast majority of Rockstar's history, his craft evolved from the crude humor of early entries to the dark majesty of GTA 4 and the narrative consensus of Red Dead Redemption 2. When he departed Rockstar during the earliest epoch of GTA 6's development, he founded Absurd Ventures to pursue new open-world games and side projects.",
+      "Among these new endeavors is American Caper, a comic series illustrated by David Lapham and Chris Anderson that leans heavily into the comedy satire Houser is known for. Set in the nondescript rural backdrop of Verona, Wyoming, the comic portrays tax-avoiding transplants and undocumented workers to reflect modern society in an exaggerated, Dickensian fashion. It serves as a stark contrast to Grand Theft Auto 6's setting in a fictionalized Florida.",
+      "The comic follows William Hamilton, a lawyer whose dreams of uncovering police corruption were swallowed up by a severe gambling addiction. Now, Hamilton hides money for rich clients and sues the Environmental Protection Agency for golf course developments while managing a deeply dysfunctional family life. His situation draws comparisons to Michael De Santa from Grand Theft Auto 5, though filtered through a more pathetic and self-aware lens of middle-aged entrapment.",
+      "Alongside Hamilton's corporate and personal miseries, American Caper features darker and gorier storylines, including a Mormon murderer driven to violent vigilante crimes by religious guilt after an infidelity. The narrative is peppered with biting commentary on modern culture, internet radicalization, and the absurdity of contemporary American life. Ultimately, the project provides fans with a fascinating look at how Houser continues to channel his signature anxieties outside of the blockbuster video game industry."
+    ],
+    "highlights": [
+      "Dan Houser left Rockstar Games during the early development phases of Grand Theft Auto 6 to start Absurd Ventures.",
+      "His new comic series, American Caper, is illustrated by David Lapham and Chris Anderson.",
+      "The story is set in Verona, Wyoming, focusing on a corrupt lawyer named William Hamilton and a violent Mormon murderer.",
+      "American Caper explores themes of mid-life crisis, corporate greed, and modern societal decay."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Fans are actively discussing Dan Houser's post-Rockstar career, comparing the satirical tone of American Caper directly to the writing style found in Red Dead Redemption and Grand Theft Auto. While some readers praise his signature cynicism and sharp eye for societal absurdity, others are surprised by the extreme violence and graphic nature of the comic. The community remains divided on whether his distinct style translates effectively to the comic medium compared to blockbuster open-world video games.",
+      "viewpoints": [
+        {
+          "stance": "Classic Houser Satire",
+          "detail": "Supporters argue that American Caper captures the exact same dark, cynical humor that made Grand Theft Auto and Red Dead Redemption narrative masterpieces. They appreciate seeing his unfiltered anxieties about modern culture translated into a new creative medium."
+        },
+        {
+          "stance": "Too Over-the-Top",
+          "detail": "Critics feel that the grotesque imagery and heavy-handed cynicism cross the line into bizarre territory without the interactive immersion of a video game. Some readers find the relentless misery of the characters exhausting rather than entertaining."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer",
+    "image": "https://cdn.mos.cms.futurecdn.net/YNPRcJjrDG3mhoncdWFeMf-1920-80.jpg",
+    "publishedAt": "2026-12-05T17:00:00.000Z"
   },
   {
     "id": "db8785dc954cda34",
@@ -2348,57 +2450,6 @@
     "url": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
     "image": "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg?width=1280&format=jpg&auto=webp&quality=80",
     "publishedAt": "2026-12-04T21:34:32.000Z"
-  },
-  {
-    "id": "aff5abe26ecac97f",
-    "title": "GTA 6 Players Boundary Break Into Zombie Minigame, Sparking Liberty City Theories",
-    "summary": "Grand Theft Auto 6 players have successfully broken the boundaries of an in-game zombie minigame to explore its map in third-person. The discovery of highly detailed, New York-coded assets has immediately sparked widespread fan theories regarding potential DLC or a future Liberty City appearance.",
-    "content": [
-      "Grand Theft Auto 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting side activity. YouTuber Speclizer posted footage showing protagonist Jason exploring the Street Trash III minigame map in third-person rather than its usual top-down perspective.",
-      "Speclizer's walkabout free-cam exploration omitted the usual deadly brain-eaters and oppressive nighttime shadows, allowing fans to get a proper look at the urban environment. Fans quickly noted that the setting—referred to as Freedom City—features heavily New York-coded subway entrances and other suspect architectural details, prompting speculation that it references Liberty City.",
-      "The depth of the environment has naturally led hopeful players to theorize about possible future content. One player questioned on social media whether Rockstar would model so many uniquely styled NYC assets just for a short minigame, while another suggested it could hint at a future DLC for GTA 6 or even a remaster of GTA 4.",
-      "At the same time, industry context suggests that building massive, bespoke environments just for brief side content is entirely within Rockstar's wheelhouse. GTA 6 is already known to be packed with an absurd level of detail across minor interactions and includes other fully playable in-universe video games, such as the indie parody Tenebrae Lux."
-    ],
-    "highlights": [
-      "Players used boundary-breaking techniques to explore the GTA 6 Street Trash III zombie minigame map in third-person.",
-      "The fictional Freedom City map features distinct New York-styled assets and subway entrances resembling Liberty City.",
-      "Fans are actively speculating on social media that the map could hint at future DLC or a GTA 4 remaster.",
-      "Rockstar is well-known for building massive, highly detailed environments even for short, incidental minigames."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans are intensely excited and theorizing online after the boundary break, with many convinced that the massive detail in Freedom City points to something bigger. While optimistic players argue that Rockstar wouldn't waste unique NYC assets on a minor minigame without future plans, others point out that Rockstar's historical attention to detail makes massive standalone minigames entirely normal for the studio.",
-      "viewpoints": [
-        {
-          "stance": "DLC or Remaster Clues",
-          "detail": "Many players believe the high level of detail and NYC-coded assets in Freedom City are clear evidence of upcoming Liberty City content. Supporters argue it is too much work for a simple minigame and must point to a future expansion or a remastered GTA 4."
-        },
-        {
-          "stance": "Classic Rockstar Overkill",
-          "detail": "Other community members argue that building expansive environments just for brief side activities is standard practice for Rockstar Games. They suggest the detailed minigame map is merely another example of the studio's legendary dedication to world-building rather than a hidden teaser."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-04T19:12:30.000Z"
   },
   {
     "id": "ee8d541495b501fb",
@@ -2655,57 +2706,6 @@
     "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us",
     "image": "https://cdn.mos.cms.futurecdn.net/UmXn7GB6fZw97kbHjw9zNW-1920-80.jpg",
     "publishedAt": "2026-12-05T13:53:04.000Z"
-  },
-  {
-    "id": "1dad770dcbb4cf7c",
-    "title": "Should You Kill or Spare Felipe in GTA 6? Bad Driver Side Mission Guide",
-    "summary": "Players reaching Chapter Four of Grand Theft Auto 6 face a major narrative choice regarding Felipe, the getaway driver who botched The Cartel Heist. This guide details the consequences of killing or sparing him, including the exclusive reward for letting him live.",
-    "content": [
-      "In Chapter Four of Grand Theft Auto 6, players may find themselves on the trail of Felipe, the getaway driver who attempted to escape during the chaotic conclusion of Chapter Three's The Cartel Heist. Depending on how that mission wrapped up, Felipe panics and flees into the wilderness, forcing Jason and Lucia to track him down to rectify his mistakes.",
-      "When players finally locate Felipe at his temporary hideaway in a remote bar, they are presented with a critical choice: eliminate him or spare his life. Killing Felipe immediately appeases Raul's gang and satisfies your criminal compadres, though players can also choose to slot him on sight.",
-      "However, choosing to spare Felipe results in a surprisingly lucrative outcome. If you let him go, he runs off vowing never to return and later messages you to express his gratitude, gifting you his personal vehicle—a one-of-a-kind black-on-black Impaler equipped with a pre-installed nitrous boost.",
-      "If you decide to spare the cowardly driver, you simply message Andrea to tell her nobody has seen him, earning a casual thumbs-up emoji with no further repercussions. Gamers looking for more tips and tricks can check out the full Insider Gaming guides hub for additional walkthroughs and early cash locations."
-    ],
-    "highlights": [
-      "Felipe is the getaway driver who panics and flees after a bad outcome in The Cartel Heist.",
-      "Killing Felipe satisfies Raul's gang and delivers immediate criminal retribution.",
-      "Sparing Felipe prompts him to send a thank-you message and reward you with a unique Impaler car featuring pre-installed nitrous.",
-      "Telling Andrea that Felipe was not found results in a harmless thumbs-up emoji response."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "Discord",
-        "X / Twitter"
-      ],
-      "summary": "Players are actively discussing the moral dilemmas and hidden rewards found throughout Grand Theft Auto 6's side missions. While some fans prefer roleplaying a ruthless criminal by executing traitors on sight, others heavily advocate for sparing characters who offer tangible, game-changing vehicle rewards.",
-      "viewpoints": [
-        {
-          "stance": "Strict Justice",
-          "detail": "Some players argue that letting a treacherous getaway driver live goes against the core criminal code of the game and deserves immediate execution. Sparing someone who abandoned the team feels out of character for ruthless protagonists."
-        },
-        {
-          "stance": "Loot First",
-          "detail": "Other members of the community point out that the unique black-on-black Impaler with a nitrous boost is far too valuable to pass up. Pragmatic players gladly accept the car upgrade over petty revenge."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained",
-    "image": "https://kotaku.com/app/uploads/2026/11/gtacrj-1280x720.jpg",
-    "publishedAt": "2026-12-04T19:25:17.000Z"
   },
   {
     "id": "bb25b57e06319682",
