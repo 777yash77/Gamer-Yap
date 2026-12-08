@@ -1,4 +1,16 @@
 {
+  "https://insider-gaming.com/wp-content/uploads/2026/09/Jason_and_Lucia_09-scaled.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image features crisp, high-quality key art from Grand Theft Auto 6, showing the main characters in an action-packed scene which directly fits the article headline about the gam",
+    "checkedAt": "2026-12-08T18:02:32.716Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/gta-patch-3-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clear, high-quality in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the article's topic about missions and patches. It is visually engaging a",
+    "checkedAt": "2026-12-08T18:02:18.687Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/ef25b2bdf9760eb145c5fd5160b0d2c9b478d3d8/ss_ef25b2bdf9760eb145c5fd5160b0d2c9b478d3d8.1920x1080.jpg?t=1796654875::hela": {
     "ok": true,
     "score": 9,
@@ -1355,12 +1367,6 @@
     "reason": "The image is a clean, high-quality in-game screenshot from Well Dweller featuring a boss fight against The Groundskeeper, complete with HUD elements typical of a Metroidvania title",
     "checkedAt": "2026-11-29T05:21:11.373Z"
   },
-  "https://assetsio.gnwcdn.com/the-botanist-and-the-translator.jpg?width=1200&quality=85&format=jpg&auto=webp::the botanist and the translator": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features beautiful hand-drawn art style that directly corresponds to the article about the hand-drawn plant puzzle game published by Team Cherry ('The Botanist and the Tr",
-    "checkedAt": "2026-11-29T05:21:08.185Z"
-  },
   "https://assetsio.gnwcdn.com/of-the-world.jpg?width=1200&quality=85&format=jpg&auto=webp::of the world": {
     "ok": true,
     "score": 9,
@@ -1378,18 +1384,6 @@
     "score": 8,
     "reason": "The image features a high-quality Grand Theft Auto 6 in-game vehicle screenshot that is visually striking and well-composed, fitting the article about GTA 6 easter eggs and mission",
     "checkedAt": "2026-11-29T05:20:35.931Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/world-of-warcraft-forever-raid-logs-netease-wow-china-group-leaders.jpg::world of warcraft": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an authentic in-game character from World of Warcraft, making it highly relevant to the article. It is sharp, vibrant, and visually compelling.",
-    "checkedAt": "2026-11-29T05:20:28.125Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cal_hampton_03.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, highly vibrant, and well-composed in-game screenshot/artwork from Grand Theft Auto 6 depicting a character floating in a pool, perfectly fitting the headl",
-    "checkedAt": "2026-11-29T05:20:17.568Z"
   },
   "https://assetsio.gnwcdn.com/subnautica-2-tar-trek.jpg?width=1200&quality=85&format=jpg&auto=webp::subnautica 2": {
     "ok": true,
@@ -2495,6 +2489,12 @@
     "reason": "The image depicts a cutscene or in-game screenshot from Grand Theft Auto 6 featuring the protagonist on a phone call in a moody night setting, making it highly relevant to the arti",
     "checkedAt": "2026-11-29T05:21:15.199Z"
   },
+  "https://assetsio.gnwcdn.com/the-botanist-and-the-translator.jpg?width=1200&quality=85&format=jpg&auto=webp::the botanist and the translator": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features beautiful hand-drawn art style that directly corresponds to the article about the hand-drawn plant puzzle game published by Team Cherry ('The Botanist and the Tr",
+    "checkedAt": "2026-11-29T05:21:08.185Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/impossible-lair.png?w=1200&h=675&fit=crop&fm=webp&q=85::yooka-laylee and the impossible lair": {
     "ok": true,
     "score": 9,
@@ -2519,11 +2519,23 @@
     "reason": "Although the image is of decent visual quality, the characters depicted do not match Jason and Lucia from Grand Theft Auto 6, making it irrelevant to the article.",
     "checkedAt": "2026-11-29T05:20:31.410Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/world-of-warcraft-forever-raid-logs-netease-wow-china-group-leaders.jpg::world of warcraft": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an authentic in-game character from World of Warcraft, making it highly relevant to the article. It is sharp, vibrant, and visually compelling.",
+    "checkedAt": "2026-11-29T05:20:28.125Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/boobie_ike_01.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 9,
     "reason": "The image is a high-quality in-game cutscene screenshot from Grand Theft Auto 6, showing a character holding cash in a stylized room. It is visually striking, sharp, and highly rel",
     "checkedAt": "2026-11-29T05:20:22.017Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cal_hampton_03.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official, highly vibrant, and well-composed in-game screenshot/artwork from Grand Theft Auto 6 depicting a character floating in a pool, perfectly fitting the headl",
+    "checkedAt": "2026-11-29T05:20:17.568Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/11/gta-6-mythic.jpg::grand theft auto 6": {
     "ok": true,
