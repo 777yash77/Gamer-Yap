@@ -1,5 +1,107 @@
 [
   {
+    "id": "bb25b57e06319682",
+    "title": "Power Rangers: Battle for the Grid Pulled from Steam and Digital Storefronts as Online Servers Shut Down",
+    "summary": "Developer nWay Inc has announced that Power Rangers: Battle for the Grid is being removed from digital storefronts alongside the closure of its online servers later this month. Operating for over seven years, the fighting game earned a dedicated following for its deep mechanics before facing this sudden sunset.",
+    "content": [
+      "Power Rangers: Battle for the Grid, nWay Inc's fighting game based on Saban's superhero television series, is being pulled from Steam and other digital storefronts, with online services scheduled to end later this month. NWay shared the announcement directly on the game's official website, acknowledging that after more than seven years of battles, the team had difficult news to share regarding the title's availability and multiplayer infrastructure. While no explicit reason was given for the shutdown, licensing issues are widely considered by observers to be the most likely cause.",
+      "According to the official announcement, the game was slated to be removed from Steam, the Microsoft Store, Nintendo eShop, and PlayStation Store, while online multiplayer services will officially cease on New Year's Eve. At the time of writing, the game remained momentarily available on select storefronts due to platform-dependent timing variations, but all associated downloadable content is also scheduled for complete removal alongside the base game.",
+      "Released on PC in 2019, Battle for the Grid allowed players to compete in 3v3 tag battles using iconic heroes and villains spanning the franchise's 25-year history. The title managed to carve out a respected reputation within the fighting game community, carrying a 'Very Positive' user rating on Steam backed by praise for its surprising tactical depth and challenging story mode.",
+      "The sudden removal follows a turbulent period for developer nWay, which was acquired by Hong Kong-based company Animoca Brands in 2020 and subsequently pivoted toward Web3 and NFT initiatives before those projects were wound down. Despite the upcoming server closure, nWay confirmed that existing owners will retain their offline progress, ensuring that the single-player experience remains playable for those who purchased the title prior to its delisting."
+    ],
+    "highlights": [
+      "Power Rangers: Battle for the Grid is being removed from Steam and all major digital storefronts.",
+      "Online multiplayer services are officially shutting down on New Year's Eve.",
+      "All associated DLC will be pulled from digital stores alongside the base game.",
+      "Players who already own the game will retain their offline progress after servers close."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Steam"
+      ],
+      "summary": "Players on social media and Steam are expressing sadness and frustration over the sudden loss of a surprisingly good fighting game that built a loyal niche community. Many fans are speculating about the underlying licensing expiration or the developer's past corporate pivots, while others are simply organizing final online matches before the servers officially go dark.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Hidden Depth",
+          "detail": "Many community members praised Battle for the Grid for punching above its weight class with surprisingly robust fighting mechanics and tag-team gameplay. Fans are disappointed to see an underrated gem disappear from digital marketplaces."
+        },
+        {
+          "stance": "Frustration Over Sudden Removal",
+          "detail": "Players expressed annoyance at the abrupt delisting and lack of transparency regarding the exact reasons behind the shutdown. The loss of online functionality has sparked fresh discussions about digital preservation in modern gaming."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Power Rangers: Battle for the Grid",
+    "gameScale": "AA",
+    "fanbaseScore": 6,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month",
+    "image": "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1920-80.jpg",
+    "publishedAt": "2026-12-05T15:36:54.000Z"
+  },
+  {
+    "id": "0ebb3d2e463c8a61",
+    "title": "Why Nightdive Had to Drop Thief's Best Mod From the Remaster",
+    "summary": "Nightdive Studios originally wanted to bundle the ambitious fan-made mod The Black Parade into the new Thief: The Dark Project Remastered. However, the plan was scrapped due to copyright entanglements involving reused sound effects from Silent Hill, leading instead to the creation of a brand new expansion called The Tarnished Mirror.",
+    "content": [
+      "Thief: The Dark Project Remastered recently launched on Steam as an overhaul of the classic stealth game, featuring a brand new expansion called The Tarnished Mirror. Developed by the creators of Thief's ambitious fan mod The Black Parade, the expansion adds four massive new missions designed by veteran community mapmakers.",
+      "Famed for its elaborate levels, The Black Parade is widely regarded by fans as the closest experience we have to a proper sequel to Thief since the 2014 reboot. Nightdive Studios was well aware of this reputation and originally planned to natively include the fan campaign within the official remaster itself before hitting a major legal roadblock.",
+      "Speaking about the decision, Nightdive producer Daniel Grayshon explained that while playing through the mod, his keen ear picked up reused audio assets pulled directly from Konami's Silent Hill 2 and 3. Because including third-party copyrighted assets in an official commercial release is legally impossible, integrating the mod whole was instantly ruled out.",
+      "Rather than completely abandoning the collaboration, Nightdive pivoted and approached the modding team about creating an entirely new campaign from scratch, resulting in The Tarnished Mirror. For players still eager to experience the original fan campaign alongside the remaster, the creators have since patched The Black Parade and uploaded it to the Steam Workshop for easy manual installation."
+    ],
+    "highlights": [
+      "Nightdive Studios initially planned to bundle The Black Parade mod into Thief Remastered.",
+      "The plan was cancelled due to copyrighted sound effects from Silent Hill 2 and 3 being used in the mod.",
+      "The setback led directly to the creation of a brand new official expansion called The Tarnished Mirror.",
+      "The Black Parade has since been patched and made available via the Steam Workshop for manual installation."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Gamers on social media are expressing a mix of disappointment that The Black Parade couldn't be natively bundled while praising Nightdive for finding a creative workaround. Many are relieved that the original modders still got to contribute an official expansion through The Tarnished Mirror and that the mod is easily playable via Steam Workshop.",
+      "viewpoints": [
+        {
+          "stance": "Appreciative of the Workaround",
+          "detail": "Many fans feel that getting a brand new expansion like The Tarnished Mirror is an even better outcome than a simple port of an existing mod. They praise Nightdive for finding a way to collaborate with the talented community creators despite the legal hurdle."
+        },
+        {
+          "stance": "Understandable Copyright Caution",
+          "detail": "Other community members acknowledge that avoiding copyright infringement regarding Silent Hill assets was a necessary business decision to prevent potential legal trouble. They are glad the modders patched their work so it can still be enjoyed alongside the remaster."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Thief",
+    "gameScale": "AA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us",
+    "image": "https://cdn.mos.cms.futurecdn.net/UmXn7GB6fZw97kbHjw9zNW-1920-80.jpg",
+    "publishedAt": "2026-12-05T13:53:04.000Z"
+  },
+  {
     "id": "ee8d541495b501fb",
     "title": "Level-5 Eases Professor Layton Spoiler Rules After Backlash",
     "summary": "Level-5 faced heavy criticism for imposing strict spoiler guidelines on Professor Layton and The New World of Steam, which banned puzzle solutions and gameplay videos past Chapter 1. Following community outrage, CEO Akihiro Hino clarified that these restrictive streaming policies will only apply around launch and will be relaxed over time.",

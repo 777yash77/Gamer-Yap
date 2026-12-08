@@ -1,4 +1,16 @@
 {
+  "https://www.gematsu.com/wp-content/uploads/2026/12/ANANTA-PS5-Pre-Order_12-07-26.jpg::ananta": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art for ANANTA showing the main characters and the game's logo, making it perfectly relevant and visually attractive as a widescreen thumbnail.",
+    "checkedAt": "2026-12-08T08:02:45.425Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-swamp-love-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official, high-quality in-game screenshot from Grand Theft Auto 6 featuring the protagonists Lucia and Jason in a cinematic sunset scene. It is visually striking, v",
+    "checkedAt": "2026-12-08T08:02:17.136Z"
+  },
   "https://insider-gaming.com/wp-content/uploads/2026/12/Marvels-Iron-Man-Stark.jpg::marvel's iron man": {
     "ok": true,
     "score": 9,
@@ -1372,6 +1384,12 @@
     "score": 9,
     "reason": "The image features a high-quality, terrifying close-up of the Xenomorph from Alien Isolation 2, perfectly matching the headline about the creature's invulnerability. The compositio",
     "checkedAt": "2026-11-29T05:19:53.134Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/CarlyRaeJepsen.jpg?w=1200::grand theft auto 6": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image shows a live-action photo of a real person (Carly Rae Jepsen) rather than any gameplay, screenshot, or official art from Grand Auto VI, failing the relevance and appropri",
+    "checkedAt": "2026-12-08T08:02:12.598Z"
   },
   "https://assets-prd.ignimgs.com/2026/12/07/inde-navarrette-gta-6-1796673359047.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": false,
