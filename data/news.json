@@ -103,6 +103,55 @@
     "publishedAt": "2026-12-09T01:41:50.000Z"
   },
   {
+    "id": "f879617330a055d6",
+    "title": "Sony Marches Forward With Killing PlayStation Discs, Giving Companies Less Than A Year To Order",
+    "summary": "Sony is reportedly pushing forward with its plans to phase out physical PlayStation discs, giving publishers a tight deadline of December 2027 to place their final orders. The move has ignited heated discussions across the gaming community regarding digital rights, preservation, and the future of physical media on consoles.",
+    "content": [
+      "Sony is continuing its march toward an all-digital console future despite ongoing complaints and pushback from preservationists and physical media collectors. According to recent reports, the company has set a firm boundary for publishers, giving them until December 2027 to put in new orders for PlayStation discs.",
+      "This aggressive timeline signals a rapid shift away from physical media support for PlayStation hardware moving forward. While digital storefronts have grown increasingly dominant over the past decade, the complete phasing out of manufactured discs marks a historic turning point for console gaming.",
+      "The announcement has triggered a wave of community debate across platforms like Reddit and social media. Gamers are intensely divided over whether this shift represents natural technological progress or an alarming step backward for consumer ownership and long-term game preservation.",
+      "Critics argue that eliminating physical media gives corporations total control over game libraries through restrictive digital rights management. Meanwhile, others point out that consoles like the PlayStation remain popular precisely because they offer an idiot-proof, plug-and-play alternative to PC gaming complexity."
+    ],
+    "highlights": [
+      "Sony sets a December 2027 deadline for publishers to order new PlayStation discs.",
+      "The move accelerates the transition toward a purely digital console ecosystem.",
+      "Community reactions highlight deep divisions over digital rights management and game preservation."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Gamers are fiercely debating Sony's disc phase-out timeline, with many expressing anger over the death of physical media and consumer ownership. Critics argue that DRM and digital-only ecosystems strip players of true ownership, while others view it as an inevitable transition that simplifies the modern gaming experience.",
+      "viewpoints": [
+        {
+          "stance": "Anti-DRM Preservationist",
+          "detail": "Players argue that moving away from discs is a thinly veiled excuse to enforce stricter digital rights management. They believe losing physical media directly threatens game preservation and true consumer ownership."
+        },
+        {
+          "stance": "Convenience Realist",
+          "detail": "Some community members acknowledge that physical media is naturally phasing out and defend consoles for remaining an easy, idiot-proof box for casual players. They argue that fighting the digital transition ignores broader technological trends."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Physical Media Phase-Out",
+    "isTrending": true,
+    "importance": 8,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/sony-marches-forward-with-killing-playstation-discs-giving-companies-less-than-a-year-to-put-new-orders-in-2001006234",
+    "image": "https://kotaku.com/app/uploads/2026/12/discs-1280x699.jpg",
+    "publishedAt": "2026-12-08T18:14:09.000Z"
+  },
+  {
     "id": "9de11bab18b9a765",
     "title": "Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards",
     "summary": "A SteamDB listing for a closed beta test has seemingly leaked the existence of Back 4 Blood 2 just days before The Game Awards 2026. The discovery points to an imminent reveal by Turtle Rock Studios, reigniting discussions about the cooperative zombie shooter franchise.",
@@ -617,6 +666,57 @@
     "publishedAt": "2026-12-08T13:04:40.000Z"
   },
   {
+    "id": "c8bf1a40ea16ca58",
+    "title": "Valve Disables Portal 2 Online Co-op Amid Fears of Dangerous New Source Engine Malware Exploits",
+    "summary": "Valve has quietly disabled the online co-op matchmaking feature in Portal 2 following mounting community alarms over a severe remote code execution exploit. Players are warning that the vulnerability, allegedly stemming from recent source code leaks, could allow malicious actors to instantly download and execute malware onto unsuspecting PCs.",
+    "content": [
+      "Valve has officially disabled 'Find a Partner Online', the online co-op matchmaking feature for Portal 2, as part of a small patch released on Monday. While the studio's patch notes did not explicitly state the reasoning behind the removal, the update arrives amid rising fears over the Source Engine's susceptibility to dangerous remote code execution (RCE) exploits. These security flaws can allow hackers to remotely inject malware and malicious code into a victim's PC without their knowledge, presenting a significant threat through random matchmaking pools.",
+      "Like many classic titles from the developer, Portal 2 is built on the Source Engine. In recent days, Valve communities on platforms like Discord and Reddit have been sounding the alarm regarding a sharp rise in RCE attacks targeting older versions of the engine. A prominent Discord moderator warned community members that clicking matchmaking buttons carried a high risk of instantly downloading and executing malware, urging players to completely avoid online co-op features until a proper fix is deployed.",
+      "Wider discussions within the player base pin the blame on recent Valve source code leaks, which exposed older iterations of the engine alongside early builds of Portal 2, giving malicious actors an opening to discover vulnerable security gaps. Although Valve has not officially confirmed whether the disabling of co-op play directly results from this discovery or the general 'security fixes and improvements' mentioned in the patch, it remains unclear if console versions on platforms like the Nintendo Switch, PS3, and Xbox 360 are impacted, though isolated matchmaking pools make it unlikely.",
+      "Over the course of the year, Valve has continued to patch Portal 2 on a semi-regular basis, frequently addressing security vulnerabilities reported by the HackerOne ethical hacking community. Despite being over a decade old, the classic puzzle game continues to maintain a dedicated active player base on Steam, boasting a daily peak concurrent average of around 1,500 players, underscoring the urgent need for robust security protections to safeguard the community."
+    ],
+    "highlights": [
+      "Valve disables Portal 2 online co-op matchmaking in a surprise Monday update.",
+      "Community members sound alarms over severe Source Engine remote code execution malware exploits.",
+      "Warnings suggest random matchmaking could instantly download malicious code onto victim PCs.",
+      "Portal 2 retains an active daily player base on Steam, heightening the urgency for fixes."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "Reddit",
+        "Discord",
+        "Steam"
+      ],
+      "summary": "Gamers across Reddit and Discord are heavily debating the sudden removal of online co-op and the underlying security risks tied to older Source Engine builds. While many players praise Valve for taking swift action to protect users from malicious attacks, others are frustrated by the lack of direct communication and transparency regarding when features will return.",
+      "viewpoints": [
+        {
+          "stance": "Praising Valve's Caution",
+          "detail": "Many community members believe disabling the feature was a necessary and responsible move to prevent widespread malware infections from spreading through random matchmaking."
+        },
+        {
+          "stance": "Demanding Transparency",
+          "detail": "Other players feel frustrated by the lack of clear, detailed communication from Valve regarding the exact nature of the security flaws and a timeline for a permanent fix."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Portal 2",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Malware Exploit Panic",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
+    "image": "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-08T09:20:40.000Z"
+  },
+  {
     "id": "a8c8271406abc225",
     "title": "How to Find the Black Eagle Warehouse Safe Code and Unique Weapons in GTA 6",
     "summary": "This walkthrough guide details how to track down the Black Eagle warehouse safe code and padlocked room in Grand Theft Auto 6. Follow these steps to secure the unique Black Eagle Import Kalinga .50 pistol, cash, and the hidden M306 TMR rifle.",
@@ -716,57 +816,6 @@
     "url": "https://www.polygon.com/daft-punk-rayman-legends-retold-gta-6-one-more-time",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/rlr_conceptart_macarena5.png?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp",
     "publishedAt": "2026-12-08T15:09:53.000Z"
-  },
-  {
-    "id": "c8bf1a40ea16ca58",
-    "title": "Valve Disables Portal 2 Online Co-op Amid Fears of Dangerous New Source Engine Malware Exploits",
-    "summary": "Valve has quietly disabled the online co-op matchmaking feature in Portal 2 following mounting community alarms over a severe remote code execution exploit. Players are warning that the vulnerability, allegedly stemming from recent source code leaks, could allow malicious actors to instantly download and execute malware onto unsuspecting PCs.",
-    "content": [
-      "Valve has officially disabled 'Find a Partner Online', the online co-op matchmaking feature for Portal 2, as part of a small patch released on Monday. While the studio's patch notes did not explicitly state the reasoning behind the removal, the update arrives amid rising fears over the Source Engine's susceptibility to dangerous remote code execution (RCE) exploits. These security flaws can allow hackers to remotely inject malware and malicious code into a victim's PC without their knowledge, presenting a significant threat through random matchmaking pools.",
-      "Like many classic titles from the developer, Portal 2 is built on the Source Engine. In recent days, Valve communities on platforms like Discord and Reddit have been sounding the alarm regarding a sharp rise in RCE attacks targeting older versions of the engine. A prominent Discord moderator warned community members that clicking matchmaking buttons carried a high risk of instantly downloading and executing malware, urging players to completely avoid online co-op features until a proper fix is deployed.",
-      "Wider discussions within the player base pin the blame on recent Valve source code leaks, which exposed older iterations of the engine alongside early builds of Portal 2, giving malicious actors an opening to discover vulnerable security gaps. Although Valve has not officially confirmed whether the disabling of co-op play directly results from this discovery or the general 'security fixes and improvements' mentioned in the patch, it remains unclear if console versions on platforms like the Nintendo Switch, PS3, and Xbox 360 are impacted, though isolated matchmaking pools make it unlikely.",
-      "Over the course of the year, Valve has continued to patch Portal 2 on a semi-regular basis, frequently addressing security vulnerabilities reported by the HackerOne ethical hacking community. Despite being over a decade old, the classic puzzle game continues to maintain a dedicated active player base on Steam, boasting a daily peak concurrent average of around 1,500 players, underscoring the urgent need for robust security protections to safeguard the community."
-    ],
-    "highlights": [
-      "Valve disables Portal 2 online co-op matchmaking in a surprise Monday update.",
-      "Community members sound alarms over severe Source Engine remote code execution malware exploits.",
-      "Warnings suggest random matchmaking could instantly download malicious code onto victim PCs.",
-      "Portal 2 retains an active daily player base on Steam, heightening the urgency for fixes."
-    ],
-    "socialPulse": {
-      "sentiment": "Heated",
-      "viralPlatforms": [
-        "Reddit",
-        "Discord",
-        "Steam"
-      ],
-      "summary": "Gamers across Reddit and Discord are heavily debating the sudden removal of online co-op and the underlying security risks tied to older Source Engine builds. While many players praise Valve for taking swift action to protect users from malicious attacks, others are frustrated by the lack of direct communication and transparency regarding when features will return.",
-      "viewpoints": [
-        {
-          "stance": "Praising Valve's Caution",
-          "detail": "Many community members believe disabling the feature was a necessary and responsible move to prevent widespread malware infections from spreading through random matchmaking."
-        },
-        {
-          "stance": "Demanding Transparency",
-          "detail": "Other players feel frustrated by the lack of clear, detailed communication from Valve regarding the exact nature of the security flaws and a timeline for a permanent fix."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Portal 2",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Malware Exploit Panic",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
-    "image": "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-08T09:20:40.000Z"
   },
   {
     "id": "674e289498a0dbbd",
@@ -972,6 +1021,106 @@
     "publishedAt": "2026-12-08T11:11:20.000Z"
   },
   {
+    "id": "43ff20e9ad90b98b",
+    "title": "GTA 6 Developer Behind Unofficial PC Port Allegedly Arrested Over Claude AI Exploit",
+    "summary": "Reports indicate that a developer behind an unofficial GTA 6 PC port has been arrested over a staggering $600,000 Claude AI exploit. Meanwhile, players continue to optimize their in-game earnings by taking on side gigs with Yasmani and Tyrone.",
+    "content": [
+      "A live community thread has sparked intense discussions surrounding the alleged arrest of a developer linked to an unofficial GTA 6 PC port. The individual reportedly exploited Claude AI to rack up over $600,000 in unauthorized usage costs, catching the attention of both tech enthusiasts and gamers alike.",
+      "The community thread quickly garnered 61 comments and a score of 239, with users debating the legal and ethical boundaries of AI exploits. While some commenters joked about billing the company executives directly, others questioned the specific laws broken if the AI system permitted the interactions.",
+      "Amidst the tech industry drama, players discussing the broader Grand Theft Auto ecosystem are focusing on how to maximize their profits. Specifically, community guides point out that players are missing out on significant funds during heists if they fail to complete Yasmani and Tyrone's jobs.",
+      "The intersection of unofficial ports, heavy AI utilization, and core gameplay optimization highlights the diverse challenges and activities surrounding Rockstar's upcoming blockbuster. As fans wait for official news, the community remains deeply engaged in both legal controversies and in-game economy strategies."
+    ],
+    "highlights": [
+      "Developer of an unofficial GTA 6 PC port allegedly arrested over a $600,000 Claude AI exploit.",
+      "Community thread sparked intense debates regarding AI token usage and legality.",
+      "Players are advised to complete Yasmani and Tyrone's jobs to maximize in-game earnings.",
+      "Discussions highlight the ongoing intersection between fan projects, AI tech, and game optimization."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Social media users are heavily debating the ethics and legality of the alleged AI exploit, with many making lighthearted jokes about AI token costs while others argue about corporate responsibility. At the same time, GTA fans are focused on maximizing their in-game bank accounts through side content.",
+      "viewpoints": [
+        {
+          "stance": "AI Exploit Skeptic",
+          "detail": "Some users argue that if the AI platform allowed the usage without immediate blocks, arresting a developer sets a questionable precedent comparable to exploiting a retail price mistake. Others counter that racking up six-figure utility bills crosses clear legal boundaries."
+        },
+        {
+          "stance": "Gameplay Optimizer",
+          "detail": "Away from the AI drama, players are sharing optimization tips for earning extra cash during major heists. Completing specific character jobs like those from Yasmani and Tyrone is highlighted as a crucial step for boosting profit margins."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": true,
+    "releaseWindow": "Fall 2025",
+    "isControversy": true,
+    "controversyAngle": "AI Exploit Arrest",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/youre-losing-money-in-gta-6-if-you-dont-do-yasmani-and-tyrones-jobs-2001005637",
+    "image": "https://kotaku.com/app/uploads/2026/11/GTa-666-1280x720.jpg",
+    "publishedAt": "2026-12-08T00:00:29.000Z"
+  },
+  {
+    "id": "42b10bcea54ce660",
+    "title": "Rayman Legends Retold Is A Solid Start, But Is It Truly Necessary?",
+    "summary": "Ubisoft's latest remake of the classic platformer offers a great entry point for newcomers, yet raises questions about why the project was made in the first place. Fans and critics are evaluating whether this release brings enough innovation to justify its existence.",
+    "content": [
+      "Ubisoft has once again dipped into its back catalog to bring players a fresh take on a beloved classic with Rayman Legends Retold. For anyone who has managed to miss out on the series over the years, this title serves as a remarkably smooth and welcoming starting point into the whimsical platforming universe.",
+      "Despite the undeniable quality of the underlying gameplay, a lingering sense of redundancy surrounds the project. Many long-time enthusiasts and industry observers are questioning the precise motivation behind Ubisoft's decision to remake this particular entry instead of pushing the franchise forward.",
+      "The core mechanics remain as tight and engaging as ever, showcasing the artistic and design strengths that made the original release a critical darling. However, the lack of substantial new content or groundbreaking alterations leaves veteran players feeling a bit perplexed by the release strategy.",
+      "As discussions continue to ripple across gaming forums and social platforms, the reception remains thoughtfully restrained. While no one is denying the inherent fun of Rayman's platforming adventures, the debate over whether every classic title requires a modern retread is louder than ever."
+    ],
+    "highlights": [
+      "Serves as an ideal entry point for players completely new to the Rayman franchise.",
+      "Retains the tight and engaging platforming mechanics of the beloved original game.",
+      "Sparks debate over the necessity of remaking classic titles without major new content."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Community members are currently divided over the value proposition of Rayman Legends Retold. While newcomers appreciate the accessible entry point, veteran fans express mild disappointment over the lack of fresh content and question the publisher's focus.",
+      "viewpoints": [
+        {
+          "stance": "Newcomer Appreciation",
+          "detail": "New players are thrilled to experience polished platforming mechanics that they may have missed out on during earlier console generations. They find the gameplay loop refreshing and accessible for modern audiences."
+        },
+        {
+          "stance": "Veteran Skepticism",
+          "detail": "Longtime fans are questioning why Ubisoft chose to revisit this specific title instead of developing a brand-new sequel. They feel the lack of major additions makes the release feel somewhat redundant for returning players."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Rayman Legends",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/rayman-legends-retold-is-good-but-also-really-unnecessary-2001006179",
+    "image": "https://kotaku.com/app/uploads/2026/09/rayman-legends-1280x720.jpg",
+    "publishedAt": "2026-12-08T16:46:14.000Z"
+  },
+  {
     "id": "6a44df28d8d02220",
     "title": "How to Destroy the Cell Towers in GTA 6 'Hidden Charges' Mission",
     "summary": "This walkthrough guide explains how to complete the 'Hidden Charges' mission in Grand Theft Auto 6 by successfully placing explosives on the east, west, and south cell towers across Vice City. It also details how your previous choices affect the heist and provides tips for managing security and escape routes.",
@@ -1073,56 +1222,6 @@
     "url": "https://www.videogameschronicle.com/guide/gta-6-pfister-growler-vehicle-location",
     "image": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-08T14:34:22.000Z"
-  },
-  {
-    "id": "43ff20e9ad90b98b",
-    "title": "GTA 6 Developer Behind Unofficial PC Port Allegedly Arrested Over Claude AI Exploit",
-    "summary": "Reports indicate that a developer behind an unofficial GTA 6 PC port has been arrested over a staggering $600,000 Claude AI exploit. Meanwhile, players continue to optimize their in-game earnings by taking on side gigs with Yasmani and Tyrone.",
-    "content": [
-      "A live community thread has sparked intense discussions surrounding the alleged arrest of a developer linked to an unofficial GTA 6 PC port. The individual reportedly exploited Claude AI to rack up over $600,000 in unauthorized usage costs, catching the attention of both tech enthusiasts and gamers alike.",
-      "The community thread quickly garnered 61 comments and a score of 239, with users debating the legal and ethical boundaries of AI exploits. While some commenters joked about billing the company executives directly, others questioned the specific laws broken if the AI system permitted the interactions.",
-      "Amidst the tech industry drama, players discussing the broader Grand Theft Auto ecosystem are focusing on how to maximize their profits. Specifically, community guides point out that players are missing out on significant funds during heists if they fail to complete Yasmani and Tyrone's jobs.",
-      "The intersection of unofficial ports, heavy AI utilization, and core gameplay optimization highlights the diverse challenges and activities surrounding Rockstar's upcoming blockbuster. As fans wait for official news, the community remains deeply engaged in both legal controversies and in-game economy strategies."
-    ],
-    "highlights": [
-      "Developer of an unofficial GTA 6 PC port allegedly arrested over a $600,000 Claude AI exploit.",
-      "Community thread sparked intense debates regarding AI token usage and legality.",
-      "Players are advised to complete Yasmani and Tyrone's jobs to maximize in-game earnings.",
-      "Discussions highlight the ongoing intersection between fan projects, AI tech, and game optimization."
-    ],
-    "socialPulse": {
-      "sentiment": "Heated",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Social media users are heavily debating the ethics and legality of the alleged AI exploit, with many making lighthearted jokes about AI token costs while others argue about corporate responsibility. At the same time, GTA fans are focused on maximizing their in-game bank accounts through side content.",
-      "viewpoints": [
-        {
-          "stance": "AI Exploit Skeptic",
-          "detail": "Some users argue that if the AI platform allowed the usage without immediate blocks, arresting a developer sets a questionable precedent comparable to exploiting a retail price mistake. Others counter that racking up six-figure utility bills crosses clear legal boundaries."
-        },
-        {
-          "stance": "Gameplay Optimizer",
-          "detail": "Away from the AI drama, players are sharing optimization tips for earning extra cash during major heists. Completing specific character jobs like those from Yasmani and Tyrone is highlighted as a crucial step for boosting profit margins."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": true,
-    "releaseWindow": "Fall 2025",
-    "isControversy": true,
-    "controversyAngle": "AI Exploit Arrest",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/youre-losing-money-in-gta-6-if-you-dont-do-yasmani-and-tyrones-jobs-2001005637",
-    "image": "https://kotaku.com/app/uploads/2026/11/GTa-666-1280x720.jpg",
-    "publishedAt": "2026-12-08T00:00:29.000Z"
   },
   {
     "id": "bf6958e2b6974f3e",
@@ -1379,57 +1478,6 @@
     "publishedAt": "2026-12-07T21:58:00.000Z"
   },
   {
-    "id": "cdc1317132b80db8",
-    "title": "ANANTA 8-Minute Overview Trailer Drops Alongside PlayStation 5 Pre-Orders",
-    "summary": "NetEase Games and Naked Rain have released an extensive eight-minute overview trailer for the free-to-play urban open-world RPG ANANTA. Alongside the footage, PlayStation 5 pre-orders have officially opened on the PlayStation Store ahead of the game's January 15, 2027 release date.",
-    "content": [
-      "Publisher NetEase Games and developer Naked Rain have released an eight-minute overview trailer for the upcoming free-to-play urban open-world RPG ANANTA, accompanied by the launch of PlayStation 5 pre-orders via the PlayStation Store. Players who opt to pre-order on the console will receive a bonus Pre-order Supply Pack. Despite the pre-order option, the developers have reiterated that ANANTA will be entirely free-to-play when it officially launches on January 15, 2027, requiring no purchase to play.",
-      "ANANTA is designed as an urban open-world RPG featuring a rule-breaking setting where players step into the shoes of a diverse cast of characters. Players can forge connections, build custom teams, join forces against shadowy threats, or simply take in the nightlife under the neon glow. The game draws deep inspiration from real-world cities and cultures globally, blending various architectural styles, local identities, and unexpected surprises across its revealed urban locations.",
-      "Exploration forms a core pillar of the experience, allowing players to traverse bustling streets or take to the skies to experience city life in multiple ways. The latest overview trailer also offers the first official reveal of the game's female protagonist, while showcasing how different playable characters bring unique professions, abilities, and backgrounds to the table. Players will be able to seamlessly switch between character perspectives and combine their abilities to overcome challenges, with four characters currently highlighted out of a much larger roster.",
-      "Combat in ANANTA bridges versatile weaponry with diverse martial arts styles to deliver character-driven action encounters. The title is scheduled for launch on January 15, 2027, and will be available across PlayStation 5, PC via client download and Steam, iOS, and Android devices."
-    ],
-    "highlights": [
-      "NetEase Games and Naked Rain released an eight-minute gameplay overview trailer for ANANTA.",
-      "PlayStation 5 pre-orders are now live on the PlayStation Store, including a bonus Pre-order Supply Pack.",
-      "The game will be entirely free-to-play upon release, meaning no purchase is required.",
-      "ANANTA launches on January 15, 2027, for PlayStation 5, PC, iOS, and Android."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "YouTube",
-        "Reddit"
-      ],
-      "summary": "Fans on social media are expressing strong excitement following the drop of the eight-minute overview trailer, praising the game's high production value, vibrant neon aesthetics, and fluid character-switching combat mechanics. Discussions across platforms are heavily focused on the diverse character roster, the open-world traversal options, and how the free-to-play model will be implemented at launch. While a few users remain naturally skeptical of live-service monetization structures, the overarching community tone is eager to see more of the game's global city designs.",
-      "viewpoints": [
-        {
-          "stance": "Aesthetic & Combat Praise",
-          "detail": "Many players are highlighting the gorgeous urban atmosphere and fluid martial arts combat showcased in the trailer. Fans note that the character-switching mechanics add a refreshing layer of strategy to the open-world formula."
-        },
-        {
-          "stance": "Free-to-Play Cautiousness",
-          "detail": "Some community members are expressing mild caution regarding how the game's free-to-play monetization and gacha elements will affect character acquisition. However, the confirmation that no purchase is required to dive in has eased immediate concerns."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "ANANTA",
-    "gameScale": "AAA",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "January 15, 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Gematsu",
-    "url": "https://www.gematsu.com/2026/12/ananta-game-overview-trailer-ps5-pre-orders-now-available",
-    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/ANANTA-PS5-Pre-Order_12-07-26.jpg",
-    "publishedAt": "2026-12-08T01:35:50.000Z"
-  },
-  {
     "id": "1538cfc3459a5da9",
     "title": "GTA 6 Clothing Store Locations and Wardrobe Guide",
     "summary": "Discover all the clothing stores, thrift shops, and apparel options available for Jason and Lucia in Grand Theft Auto 6. From early-game thrift stores in Key Lento to luxury boutiques and souvenir shops in Vice City, here is where to find every outfit.",
@@ -1479,6 +1527,57 @@
     "url": "https://www.polygon.com/gta-6-clothing-store-locations-stock",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-clothing-stores.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-07T21:13:26.000Z"
+  },
+  {
+    "id": "cdc1317132b80db8",
+    "title": "ANANTA 8-Minute Overview Trailer Drops Alongside PlayStation 5 Pre-Orders",
+    "summary": "NetEase Games and Naked Rain have released an extensive eight-minute overview trailer for the free-to-play urban open-world RPG ANANTA. Alongside the footage, PlayStation 5 pre-orders have officially opened on the PlayStation Store ahead of the game's January 15, 2027 release date.",
+    "content": [
+      "Publisher NetEase Games and developer Naked Rain have released an eight-minute overview trailer for the upcoming free-to-play urban open-world RPG ANANTA, accompanied by the launch of PlayStation 5 pre-orders via the PlayStation Store. Players who opt to pre-order on the console will receive a bonus Pre-order Supply Pack. Despite the pre-order option, the developers have reiterated that ANANTA will be entirely free-to-play when it officially launches on January 15, 2027, requiring no purchase to play.",
+      "ANANTA is designed as an urban open-world RPG featuring a rule-breaking setting where players step into the shoes of a diverse cast of characters. Players can forge connections, build custom teams, join forces against shadowy threats, or simply take in the nightlife under the neon glow. The game draws deep inspiration from real-world cities and cultures globally, blending various architectural styles, local identities, and unexpected surprises across its revealed urban locations.",
+      "Exploration forms a core pillar of the experience, allowing players to traverse bustling streets or take to the skies to experience city life in multiple ways. The latest overview trailer also offers the first official reveal of the game's female protagonist, while showcasing how different playable characters bring unique professions, abilities, and backgrounds to the table. Players will be able to seamlessly switch between character perspectives and combine their abilities to overcome challenges, with four characters currently highlighted out of a much larger roster.",
+      "Combat in ANANTA bridges versatile weaponry with diverse martial arts styles to deliver character-driven action encounters. The title is scheduled for launch on January 15, 2027, and will be available across PlayStation 5, PC via client download and Steam, iOS, and Android devices."
+    ],
+    "highlights": [
+      "NetEase Games and Naked Rain released an eight-minute gameplay overview trailer for ANANTA.",
+      "PlayStation 5 pre-orders are now live on the PlayStation Store, including a bonus Pre-order Supply Pack.",
+      "The game will be entirely free-to-play upon release, meaning no purchase is required.",
+      "ANANTA launches on January 15, 2027, for PlayStation 5, PC, iOS, and Android."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "YouTube",
+        "Reddit"
+      ],
+      "summary": "Fans on social media are expressing strong excitement following the drop of the eight-minute overview trailer, praising the game's high production value, vibrant neon aesthetics, and fluid character-switching combat mechanics. Discussions across platforms are heavily focused on the diverse character roster, the open-world traversal options, and how the free-to-play model will be implemented at launch. While a few users remain naturally skeptical of live-service monetization structures, the overarching community tone is eager to see more of the game's global city designs.",
+      "viewpoints": [
+        {
+          "stance": "Aesthetic & Combat Praise",
+          "detail": "Many players are highlighting the gorgeous urban atmosphere and fluid martial arts combat showcased in the trailer. Fans note that the character-switching mechanics add a refreshing layer of strategy to the open-world formula."
+        },
+        {
+          "stance": "Free-to-Play Cautiousness",
+          "detail": "Some community members are expressing mild caution regarding how the game's free-to-play monetization and gacha elements will affect character acquisition. However, the confirmation that no purchase is required to dive in has eased immediate concerns."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "ANANTA",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "January 15, 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Gematsu",
+    "url": "https://www.gematsu.com/2026/12/ananta-game-overview-trailer-ps5-pre-orders-now-available",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/ANANTA-PS5-Pre-Order_12-07-26.jpg",
+    "publishedAt": "2026-12-08T01:35:50.000Z"
   },
   {
     "id": "f3e578bf39f80086",
@@ -2092,57 +2191,6 @@
     "publishedAt": "2026-12-07T16:42:22.000Z"
   },
   {
-    "id": "3d1863dc7bc3da09",
-    "title": "Carly Rae Jepsen Plays GTA 6 to Her Own Song and Hilariously Crashes",
-    "summary": "Canadian pop star Carly Rae Jepsen shared a hilarious Instagram reel of herself playing Grand Theft Auto 6 while her 2015 hit 'Run Away with Me' plays in the background. Fans are delighted to watch her laugh, crash cars, and embrace gaming as the song gains a massive new wave of appreciation.",
-    "content": [
-      "There are these beautiful moments in Grand Theft Auto 6 when you are doing something cool—like landing a sick jump or making a speedy getaway—and the right song plays at the right time. That is exactly what happened with Canadian pop singer Carly Rae Jepsen, who posted a video of herself driving jet skis and racing sports cars in Rockstar Games' open-world crime simulator while her own song blasts in the background.",
-      "Jepsen posted a reel to her official Instagram page on December 5 showcasing the moment when her 2015 dance-pop single 'Run Away with Me' soundtracked the game. During the mission 'Day Release,' protagonists Jason and Lucia partake in luxury activities like yacht life, jet skis, and street racing. Early in this mission, as Jason and Lucia attempt tricks off water ramps on jet skis, Jepsen's song plays, becoming a defining moment for the dual protagonists.",
-      "Jepsen can be seen in her reel having an absolute blast gaming to her own music. She is bopping along, missing ramps, laughing, and making classic gamer faces as she crashes, flips her car over, and restarts missions while cackling. It is a wholesome look at a mainstream artist thoroughly enjoying a blockbuster title.",
-      "'Am I getting good?' she asks as her sports car spins out, humorously admitting that she might be turning into a late-in-life gamer. Following the game's release and the song's prominent placement, pop music enthusiasts are finding a new appreciation for the track, which originally dropped in 2015 on her third studio album, Emotion."
-    ],
-    "highlights": [
-      "Pop singer Carly Rae Jepsen posted an Instagram reel playing Grand Theft Auto 6 to her song 'Run Away with Me'.",
-      "The song is featured during the Chapter 1 mission 'Day Release' while Jason and Lucia ride jet skis and race cars.",
-      "Jepsen joked that the experience might turn her into a full-fledged late-in-life gamer.",
-      "Fans and music enthusiasts are celebrating the song's renewed popularity and inclusion in the blockbuster title."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Instagram",
-        "Reddit"
-      ],
-      "summary": "Fans on social media are thoroughly charmed by Carly Rae Jepsen's wholesome and clumsy gameplay footage. Many are praising Rockstar Games for the clever soundtrack placement and expressing excitement over a major pop star publicly engaging with the franchise. Others are simply enjoying the nostalgic revival of her 2015 dance-pop anthem.",
-      "viewpoints": [
-        {
-          "stance": "Wholesome Crossover",
-          "detail": "Fans love seeing a mainstream musical artist openly enjoying video games and laughing at her own virtual crashes. It provides a fun, lighthearted break from typical gaming discourse and industry drama."
-        },
-        {
-          "stance": "Soundtrack Praise",
-          "detail": "Music enthusiasts are highlighting how well the track fits the game's atmosphere and praising Rockstar's continued excellence in video game music curation."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/carly-rae-jepsen-drives-hilariously-badly-in-gta-6-to-her-own-song-and-i-love-it",
-    "image": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-swamp-love-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-07T16:18:36.000Z"
-  },
-  {
     "id": "970d0298cb86bb6c",
     "title": "Spider-Man Faces His Evil Twin in Beyond the Spider-Verse’s Official Trailer",
     "summary": "Sony Pictures has released the first official trailer for Spider-Man: Beyond the Spider-Verse, offering a first look at Miles Morales facing off against his evil Earth-42 counterpart. The film is scheduled to arrive in theaters in June 2027.",
@@ -2193,6 +2241,57 @@
     "url": "https://www.polygon.com/spider-man-beyond-the-spider-verse-trailer-release-date",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/miles-morales-flees-from-many-other-version-of-spider-man-in-beyond-the-spider-verse.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-07T10:30:15.000Z"
+  },
+  {
+    "id": "3d1863dc7bc3da09",
+    "title": "Carly Rae Jepsen Plays GTA 6 to Her Own Song and Hilariously Crashes",
+    "summary": "Canadian pop star Carly Rae Jepsen shared a hilarious Instagram reel of herself playing Grand Theft Auto 6 while her 2015 hit 'Run Away with Me' plays in the background. Fans are delighted to watch her laugh, crash cars, and embrace gaming as the song gains a massive new wave of appreciation.",
+    "content": [
+      "There are these beautiful moments in Grand Theft Auto 6 when you are doing something cool—like landing a sick jump or making a speedy getaway—and the right song plays at the right time. That is exactly what happened with Canadian pop singer Carly Rae Jepsen, who posted a video of herself driving jet skis and racing sports cars in Rockstar Games' open-world crime simulator while her own song blasts in the background.",
+      "Jepsen posted a reel to her official Instagram page on December 5 showcasing the moment when her 2015 dance-pop single 'Run Away with Me' soundtracked the game. During the mission 'Day Release,' protagonists Jason and Lucia partake in luxury activities like yacht life, jet skis, and street racing. Early in this mission, as Jason and Lucia attempt tricks off water ramps on jet skis, Jepsen's song plays, becoming a defining moment for the dual protagonists.",
+      "Jepsen can be seen in her reel having an absolute blast gaming to her own music. She is bopping along, missing ramps, laughing, and making classic gamer faces as she crashes, flips her car over, and restarts missions while cackling. It is a wholesome look at a mainstream artist thoroughly enjoying a blockbuster title.",
+      "'Am I getting good?' she asks as her sports car spins out, humorously admitting that she might be turning into a late-in-life gamer. Following the game's release and the song's prominent placement, pop music enthusiasts are finding a new appreciation for the track, which originally dropped in 2015 on her third studio album, Emotion."
+    ],
+    "highlights": [
+      "Pop singer Carly Rae Jepsen posted an Instagram reel playing Grand Theft Auto 6 to her song 'Run Away with Me'.",
+      "The song is featured during the Chapter 1 mission 'Day Release' while Jason and Lucia ride jet skis and race cars.",
+      "Jepsen joked that the experience might turn her into a full-fledged late-in-life gamer.",
+      "Fans and music enthusiasts are celebrating the song's renewed popularity and inclusion in the blockbuster title."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Instagram",
+        "Reddit"
+      ],
+      "summary": "Fans on social media are thoroughly charmed by Carly Rae Jepsen's wholesome and clumsy gameplay footage. Many are praising Rockstar Games for the clever soundtrack placement and expressing excitement over a major pop star publicly engaging with the franchise. Others are simply enjoying the nostalgic revival of her 2015 dance-pop anthem.",
+      "viewpoints": [
+        {
+          "stance": "Wholesome Crossover",
+          "detail": "Fans love seeing a mainstream musical artist openly enjoying video games and laughing at her own virtual crashes. It provides a fun, lighthearted break from typical gaming discourse and industry drama."
+        },
+        {
+          "stance": "Soundtrack Praise",
+          "detail": "Music enthusiasts are highlighting how well the track fits the game's atmosphere and praising Rockstar's continued excellence in video game music curation."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/carly-rae-jepsen-drives-hilariously-badly-in-gta-6-to-her-own-song-and-i-love-it",
+    "image": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-swamp-love-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-07T16:18:36.000Z"
   },
   {
     "id": "612debd6738bb375",
@@ -2502,57 +2601,6 @@
     "publishedAt": "2026-12-07T02:15:17.000Z"
   },
   {
-    "id": "18b241ef19cee5af",
-    "title": "GTA 6 Fully Catered Walkthrough: How to Steal the Airport Catering Truck",
-    "summary": "Master the Fully Catered mission in GTA 6 Chapter 4 with this step-by-step walkthrough detailing how to infiltrate the Vice City International Airport. Learn how to bypass airport security, steal the Plane and Simple catering truck, and prepare counterfeit cash for the upcoming airport heist.",
-    "content": [
-      "Fully Catered is one of the final missions in GTA 6 Chapter 4, acting as vital preparation for the VC Airport heist. The mission becomes available after completing Power Play, right around the same time as Close Surveillance and Delivery Method. Raul will eventually contact protagonists Jason and Lucia about stealing a catering truck directly from the Vice City International Airport.",
-      "When you head to the marked location at the airport, you will find the catering trucks parked inside a restricted area where airport workers will immediately report you for trespassing. Instead of walking directly through the main entrance, navigate around the right-hand side of the building to find a low section you can climb to reach the roof. Once you are on the roof, walk toward the parked catering trucks and drop down on the left-hand side of the middle truck where fewer workers are patrolling.",
-      "Approach the Plane and Simple vehicle and use your Slim Jim to break into it quickly before anyone spots you. Once inside, drive away immediately and follow the GPS marker out of the airport to reach the designated drop-off location. After arriving, leave the vehicle and head back into the planning room to meet Raul, who will explain how the fake money you secured will be utilized during the heist.",
-      "The final phase of the mission requires you to approach the pile of counterfeit cash and pick up the highlighted bundles. Carry the money over to the duffel bags and place it inside, repeating the process several times until the bags are fully packed and the objective is marked complete. This fake cash will later be swapped for the bodybuilders' real money during the VCIA Takedown robbery, concluding Chapter 4 preparations."
-    ],
-    "highlights": [
-      "Mission becomes available in Chapter 4 after completing Power Play.",
-      "Infiltrate the restricted Vice City International Airport by climbing onto the roof from the right side.",
-      "Use a Slim Jim to break into the Plane and Simple catering truck without alerting workers.",
-      "Pack counterfeit cash into duffel bags at the planning room to prepare for the airport heist."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "YouTube",
-        "X / Twitter"
-      ],
-      "summary": "Players are actively discussing Chapter 4 progression, mission strategies, and eagerly sharing guides as they navigate the sprawling content of Grand Theft Auto 6. The community finds the logistical heist prep missions engaging, frequently comparing the scale and detail of these planning phases to previous franchise entries.",
-      "viewpoints": [
-        {
-          "stance": "Guide Enthusiast",
-          "detail": "Many players appreciate early walkthroughs for tricky stealth areas like the airport infiltration to avoid unnecessary alarms. Having clear rooftop routes saves a lot of trial and error during high-stakes preparation missions."
-        },
-        {
-          "stance": "Immersive Gameplay Fan",
-          "detail": "Others praise the intricate heist preparation steps, noting that tasks like stealing catering trucks and handling counterfeit money build incredible tension. These grounded narrative setups make the ultimate payoff of the main heist much more rewarding."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/gta-6-fully-catered-walkthrough",
-    "image": "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-07T03:25:57.000Z"
-  },
-  {
     "id": "ddfe86359aab2051",
     "title": "Bethesda Invites Terminally Ill Fan to Play The Elder Scrolls 6 Early",
     "summary": "A terminally ill fan who feared they would not survive long enough to play The Elder Scrolls 6: Sentinel was flown out by Bethesda to tour the studio and go hands-on with an early build. The player spent nearly two hours experiencing the upcoming RPG and meeting studio boss Todd Howard.",
@@ -2604,36 +2652,37 @@
     "publishedAt": "2026-12-06T22:14:21.000Z"
   },
   {
-    "id": "0c1a6a17805893d7",
-    "title": "How to Change Your Outfit Without Vehicles in GTA 6—Lose Outfit Heat Fast, Explained",
-    "summary": "Players can change their outfit without a vehicle in GTA 6 to lose police outfit heat fast using specific gameplay mechanics. The game features an updated Wanted system where the police remember your appearance, making outfit changes critical after heists.",
+    "id": "18b241ef19cee5af",
+    "title": "GTA 6 Fully Catered Walkthrough: How to Steal the Airport Catering Truck",
+    "summary": "Master the Fully Catered mission in GTA 6 Chapter 4 with this step-by-step walkthrough detailing how to infiltrate the Vice City International Airport. Learn how to bypass airport security, steal the Plane and Simple catering truck, and prepare counterfeit cash for the upcoming airport heist.",
     "content": [
-      "With the arrival of Grand Theft Auto 6, the Wanted system has changed significantly. Now, the police remember your appearance and outfit, meaning you can alter your appearance by equipping different hats and glasses or by changing your clothes entirely. While most players typically change their outfits by accessing clothing stored in a vehicle's trunk, there are alternative methods to achieve this without a car.",
-      "There are three main ways to change your outfit without vehicles in Grand Theft Auto 6: Throwaway Outfits, Gym Gear, and the Armor/Long Armor Jacket Hack. These methods are essential when you find yourself after a heist or robbery without your primary vehicle because it was destroyed, left behind, or you had to make a run for it on foot.",
-      "The first method involves grabbing a throwaway outfit by robbing a clothes store in the game. Once equipped, you can carry out your robbery and then find an isolated spot when cops are behind you. By opening your weapon wheel, switching to the Items tab, and selecting the bottom-right option, you can take off the throwaway outfit to clear your Outfit Heat.",
-      "The next two methods, using Gym Clothes and the Jacket Armor Hack, require your car for initial setup to store the outfits. The jacket armor hack specifically allows you to equip armor from your inventory wheel, which causes the jacket over your gym clothes to disappear and records an outfit change, letting you clear your heat without relying on a vehicle trunk."
+      "Fully Catered is one of the final missions in GTA 6 Chapter 4, acting as vital preparation for the VC Airport heist. The mission becomes available after completing Power Play, right around the same time as Close Surveillance and Delivery Method. Raul will eventually contact protagonists Jason and Lucia about stealing a catering truck directly from the Vice City International Airport.",
+      "When you head to the marked location at the airport, you will find the catering trucks parked inside a restricted area where airport workers will immediately report you for trespassing. Instead of walking directly through the main entrance, navigate around the right-hand side of the building to find a low section you can climb to reach the roof. Once you are on the roof, walk toward the parked catering trucks and drop down on the left-hand side of the middle truck where fewer workers are patrolling.",
+      "Approach the Plane and Simple vehicle and use your Slim Jim to break into it quickly before anyone spots you. Once inside, drive away immediately and follow the GPS marker out of the airport to reach the designated drop-off location. After arriving, leave the vehicle and head back into the planning room to meet Raul, who will explain how the fake money you secured will be utilized during the heist.",
+      "The final phase of the mission requires you to approach the pile of counterfeit cash and pick up the highlighted bundles. Carry the money over to the duffel bags and place it inside, repeating the process several times until the bags are fully packed and the objective is marked complete. This fake cash will later be swapped for the bodybuilders' real money during the VCIA Takedown robbery, concluding Chapter 4 preparations."
     ],
     "highlights": [
-      "The GTA 6 Wanted system now tracks player appearance and specific outfits.",
-      "Three distinct methods let players change clothes and lose outfit heat without a vehicle.",
-      "Methods include throwaway outfits from clothes stores, gym gear setups, and the jacket armor hack."
+      "Mission becomes available in Chapter 4 after completing Power Play.",
+      "Infiltrate the restricted Vice City International Airport by climbing onto the roof from the right side.",
+      "Use a Slim Jim to break into the Plane and Simple catering truck without alerting workers.",
+      "Pack counterfeit cash into duffel bags at the planning room to prepare for the airport heist."
     ],
     "socialPulse": {
-      "sentiment": "Mixed",
+      "sentiment": "Hyped",
       "viralPlatforms": [
         "Reddit",
-        "Discord",
+        "YouTube",
         "X / Twitter"
       ],
-      "summary": "Players are discussing various mechanics and guides for Grand Theft Auto 6, while community discussions also branch into broader industry topics such as AI tool exploits.",
+      "summary": "Players are actively discussing Chapter 4 progression, mission strategies, and eagerly sharing guides as they navigate the sprawling content of Grand Theft Auto 6. The community finds the logistical heist prep missions engaging, frequently comparing the scale and detail of these planning phases to previous franchise entries.",
       "viewpoints": [
         {
-          "stance": "Helpful Guides",
-          "detail": "Many players appreciate detailed walkthroughs for navigating the new Wanted system and losing police heat without a car. These tips provide practical advantages during high-pressure heists."
+          "stance": "Guide Enthusiast",
+          "detail": "Many players appreciate early walkthroughs for tricky stealth areas like the airport infiltration to avoid unnecessary alarms. Having clear rooftop routes saves a lot of trial and error during high-stakes preparation missions."
         },
         {
-          "stance": "Community Curiosity",
-          "detail": "Other community members focus on related discussion threads surrounding game development rumors and technical exploits shared across social media platforms."
+          "stance": "Immersive Gameplay Fan",
+          "detail": "Others praise the intricate heist preparation steps, noting that tasks like stealing catering trucks and handling counterfeit money build incredible tension. These grounded narrative setups make the ultimate payoff of the main heist much more rewarding."
         }
       ]
     },
@@ -2647,11 +2696,11 @@
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-outfit-change-without-vehicles",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Outifit-Change-scaled.jpg",
-    "publishedAt": "2026-12-07T17:01:36.000Z"
+    "importance": 6,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-fully-catered-walkthrough",
+    "image": "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-07T03:25:57.000Z"
   },
   {
     "id": "bb10e3362ac986e7",
@@ -2703,6 +2752,56 @@
     "url": "https://insider-gaming.com/gta-6-still-gta-higher-stakes",
     "image": "https://insider-gaming.com/wp-content/uploads/2026/12/does-lucia-die-in-gta-6-1024x576.png",
     "publishedAt": "2026-12-06T20:00:41.000Z"
+  },
+  {
+    "id": "1df4d5b64b4b27f2",
+    "title": "Top 10 Open-World Action Games to Play After Finishing Grand Theft Auto 6",
+    "summary": "Now that Grand Theft Auto 6 has been out for over two weeks, players exploring Leonida are looking for their next massive open-world fix. Polygon has rounded up ten of the best crime and open-world action games worth revisiting, ranging from Cyberpunk 2077 to Sleeping Dogs.",
+    "content": [
+      "Now that Grand Theft Auto 6 has been out for more than two weeks, players have had time to explore the far reaches of Leonida. Some will keep at it for months, but others are already looking for their next conquest. Fortunately, GTA 6 is far from the only ambitious open-world game of its kind, and there are plenty of terrific titles worth revisiting.",
+      "The Witcher 3: Wild Hunt offers an absorbing open-world experience with a grim fantasy setting based on Andrzej Sapkowski's works. While its focus on epic action and sorcery differs from the grounded approach of GTA 6, it shares a massive scale and is enhanced by CD Projekt Red's remastered version, which includes free updates and expansions. Meanwhile, games like Yakuza 0 swap sunny Leonida for inner-city Japan, offering a vivid world seen through society's struggling outcasts with plenty of humor and fisticuffs.",
+      "Cyberpunk 2077 builds on Mike Pondsmith's tabletop RPG to imagine a distant crime-ridden future that feels pleasantly familiar to players fresh off a Leonida crime spree. Similarly, classic titles like The Godfather and Scarface: The World Is Yours successfully adapted cinematic crime lore into violent sandbox adventures where players could build criminal empires.",
+      "Sleeping Dogs delivers a brutal look at Hong Kong's criminal underworld featuring martial arts and dark color palettes as a sharp contrast to sunny GTA settings. Other foundational experiences like Red Dead Redemption 2, Mafia 3, and Watch Dogs 2 continue to deliver the signature Rockstar DNA, fast cars, violent struggles, and immersive open-world player agency that fans crave after finishing GTA 6."
+    ],
+    "highlights": [
+      "Polygon shares a curated list of ten open-world action games to play after completing Grand Theft Auto 6.",
+      "Featured titles include heavy hitters like The Witcher 3, Cyberpunk 2077, Red Dead Redemption 2, and Sleeping Dogs.",
+      "The selection highlights games that share thematic elements like crime syndicates, vast exploration, and narrative-driven open worlds."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Fans are actively discussing their post-game plans after finishing Grand Theft Auto 6 and debating which open-world titles truly capture the same level of immersion and detail. Many players are reminiscing about classics like Sleeping Dogs and Red Dead Redemption 2 while recommending hidden gems to fellow gamers.",
+      "viewpoints": [
+        {
+          "stance": "Masterpiece Comparison",
+          "detail": "Many players argue that nothing quite matches the sheer environmental density of Rockstar's recent titles, making the transition to older open worlds difficult. Others point out that games like Sleeping Dogs and Cyberpunk 2077 offer unique mechanics and settings that actually surpass GTA in certain areas."
+        },
+        {
+          "stance": "Replay Value Enthusiasts",
+          "detail": "Community members love diving back into titles like The Witcher 3 and Red Dead Redemption 2, citing their timeless design and rich storytelling. They feel these games provide the perfect palate cleanser for anyone burnt out on modern urban crime simulators."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-open-world-action-games-like-gta-6",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-07T02:00:18.000Z"
   },
   {
     "id": "b4404193047c8083",
@@ -2758,36 +2857,36 @@
     "publishedAt": "2026-12-07T03:26:03.000Z"
   },
   {
-    "id": "1df4d5b64b4b27f2",
-    "title": "Top 10 Open-World Action Games to Play After Finishing Grand Theft Auto 6",
-    "summary": "Now that Grand Theft Auto 6 has been out for over two weeks, players exploring Leonida are looking for their next massive open-world fix. Polygon has rounded up ten of the best crime and open-world action games worth revisiting, ranging from Cyberpunk 2077 to Sleeping Dogs.",
+    "id": "0c1a6a17805893d7",
+    "title": "How to Change Your Outfit Without Vehicles in GTA 6—Lose Outfit Heat Fast, Explained",
+    "summary": "Players can change their outfit without a vehicle in GTA 6 to lose police outfit heat fast using specific gameplay mechanics. The game features an updated Wanted system where the police remember your appearance, making outfit changes critical after heists.",
     "content": [
-      "Now that Grand Theft Auto 6 has been out for more than two weeks, players have had time to explore the far reaches of Leonida. Some will keep at it for months, but others are already looking for their next conquest. Fortunately, GTA 6 is far from the only ambitious open-world game of its kind, and there are plenty of terrific titles worth revisiting.",
-      "The Witcher 3: Wild Hunt offers an absorbing open-world experience with a grim fantasy setting based on Andrzej Sapkowski's works. While its focus on epic action and sorcery differs from the grounded approach of GTA 6, it shares a massive scale and is enhanced by CD Projekt Red's remastered version, which includes free updates and expansions. Meanwhile, games like Yakuza 0 swap sunny Leonida for inner-city Japan, offering a vivid world seen through society's struggling outcasts with plenty of humor and fisticuffs.",
-      "Cyberpunk 2077 builds on Mike Pondsmith's tabletop RPG to imagine a distant crime-ridden future that feels pleasantly familiar to players fresh off a Leonida crime spree. Similarly, classic titles like The Godfather and Scarface: The World Is Yours successfully adapted cinematic crime lore into violent sandbox adventures where players could build criminal empires.",
-      "Sleeping Dogs delivers a brutal look at Hong Kong's criminal underworld featuring martial arts and dark color palettes as a sharp contrast to sunny GTA settings. Other foundational experiences like Red Dead Redemption 2, Mafia 3, and Watch Dogs 2 continue to deliver the signature Rockstar DNA, fast cars, violent struggles, and immersive open-world player agency that fans crave after finishing GTA 6."
+      "With the arrival of Grand Theft Auto 6, the Wanted system has changed significantly. Now, the police remember your appearance and outfit, meaning you can alter your appearance by equipping different hats and glasses or by changing your clothes entirely. While most players typically change their outfits by accessing clothing stored in a vehicle's trunk, there are alternative methods to achieve this without a car.",
+      "There are three main ways to change your outfit without vehicles in Grand Theft Auto 6: Throwaway Outfits, Gym Gear, and the Armor/Long Armor Jacket Hack. These methods are essential when you find yourself after a heist or robbery without your primary vehicle because it was destroyed, left behind, or you had to make a run for it on foot.",
+      "The first method involves grabbing a throwaway outfit by robbing a clothes store in the game. Once equipped, you can carry out your robbery and then find an isolated spot when cops are behind you. By opening your weapon wheel, switching to the Items tab, and selecting the bottom-right option, you can take off the throwaway outfit to clear your Outfit Heat.",
+      "The next two methods, using Gym Clothes and the Jacket Armor Hack, require your car for initial setup to store the outfits. The jacket armor hack specifically allows you to equip armor from your inventory wheel, which causes the jacket over your gym clothes to disappear and records an outfit change, letting you clear your heat without relying on a vehicle trunk."
     ],
     "highlights": [
-      "Polygon shares a curated list of ten open-world action games to play after completing Grand Theft Auto 6.",
-      "Featured titles include heavy hitters like The Witcher 3, Cyberpunk 2077, Red Dead Redemption 2, and Sleeping Dogs.",
-      "The selection highlights games that share thematic elements like crime syndicates, vast exploration, and narrative-driven open worlds."
+      "The GTA 6 Wanted system now tracks player appearance and specific outfits.",
+      "Three distinct methods let players change clothes and lose outfit heat without a vehicle.",
+      "Methods include throwaway outfits from clothes stores, gym gear setups, and the jacket armor hack."
     ],
     "socialPulse": {
-      "sentiment": "Hyped",
+      "sentiment": "Mixed",
       "viralPlatforms": [
         "Reddit",
-        "X / Twitter",
-        "YouTube"
+        "Discord",
+        "X / Twitter"
       ],
-      "summary": "Fans are actively discussing their post-game plans after finishing Grand Theft Auto 6 and debating which open-world titles truly capture the same level of immersion and detail. Many players are reminiscing about classics like Sleeping Dogs and Red Dead Redemption 2 while recommending hidden gems to fellow gamers.",
+      "summary": "Players are discussing various mechanics and guides for Grand Theft Auto 6, while community discussions also branch into broader industry topics such as AI tool exploits.",
       "viewpoints": [
         {
-          "stance": "Masterpiece Comparison",
-          "detail": "Many players argue that nothing quite matches the sheer environmental density of Rockstar's recent titles, making the transition to older open worlds difficult. Others point out that games like Sleeping Dogs and Cyberpunk 2077 offer unique mechanics and settings that actually surpass GTA in certain areas."
+          "stance": "Helpful Guides",
+          "detail": "Many players appreciate detailed walkthroughs for navigating the new Wanted system and losing police heat without a car. These tips provide practical advantages during high-pressure heists."
         },
         {
-          "stance": "Replay Value Enthusiasts",
-          "detail": "Community members love diving back into titles like The Witcher 3 and Red Dead Redemption 2, citing their timeless design and rich storytelling. They feel these games provide the perfect palate cleanser for anyone burnt out on modern urban crime simulators."
+          "stance": "Community Curiosity",
+          "detail": "Other community members focus on related discussion threads surrounding game development rumors and technical exploits shared across social media platforms."
         }
       ]
     },
@@ -2801,62 +2900,11 @@
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 6,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/best-open-world-action-games-like-gta-6",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-07T02:00:18.000Z"
-  },
-  {
-    "id": "e84dfd425c4ab0e0",
-    "title": "Hela: Of Mice & Magic Review - An Admirable Open World That Feels Fiddly & Tedious",
-    "summary": "Hela offers an ambitious open-world adventure from a mouse's perspective set in an idealised Sweden, but it suffers from imprecise controls, tedious fetch quests, and frustrating physics. Despite its cosy atmosphere and charming concept, the game struggles to deliver an enjoyable experience for children or adults.",
-    "content": [
-      "Scale is a fascinating concept in video games when exploring the perspective of a very big or very small protagonist. Pikmin famously captured this magic by shrinking players down into a natural world, and developer Windup Games attempts something similar in Hela. Set in an idealised version of Sweden, players control a mouse acting as the familiar for a witch whose waning powers have broken a protective spell.",
-      "Rather than engaging in thrilling adventures, your daily routine involves running fetch quests for the witch, gathering ingredients, and performing laborious manual potion-making rituals. While the game features a surprisingly large open world complete with woodland areas, friendly wildlife like moose, and soaring radio towers, the core mechanics unfortunately fall flat. Players frequently report skating over the ground, awkward aerial turning, and frustratingly janky object physics.",
-      "Navigation and platforming are further hindered by a syrupy frame rate and skittish controls on the Nintendo Switch 2, alongside sparse checkpoints that punish even minor mistakes by wasting several minutes of progress. The title attempts to blend cozy exploration with light Metroidvania elements and co-op ritual trials, but these features end up feeling overly tedious. Solo players must even manage annoying ghostly shades to complete cooperative mechanics, compounding the frustration.",
-      "Ultimately, Hela struggles to find its target audience. It is far too fiddly and punishing for younger children while lacking the mechanical polish or depth that older gamers expect from the genre. Although the developer clearly put a lot of heart into the project and managed to design some realistic-looking hedgehogs, the game bites off far more than it can chew by prioritizing an expansive open world over solid, foundational gameplay."
-    ],
-    "highlights": [
-      "Charming premise of exploring modern-day Sweden from a tiny mouse's perspective.",
-      "Expansive open world undermined by finicky controls, janky physics, and sparse checkpoints.",
-      "Tedious ritual tasks and repetitive ingredient gathering artificially lengthen mission times.",
-      "Co-op features and solo shadow-clone mechanics feel imprecise and frustrating."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Nintendo Life",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players and community members are discussing Hela with a mixture of sympathy for the indie developer and frustration over the game's rough execution. While many praise the charming visual style, adorable animal details like the hedgehogs, and the unique mouse-scale perspective, others heavily criticize the sluggish controls, punishing checkpoint system, and tedious quest loops.",
-      "viewpoints": [
-        {
-          "stance": "Appreciative of the Charm",
-          "detail": "Some fans find the cozy atmosphere, Swedish setting, and unique perspective of playing as a mouse to be genuinely delightful. They feel the game's ambition and visual style make up for some of its rougher edges."
-        },
-        {
-          "stance": "Frustrated by Mechanics",
-          "detail": "Many players express deep exhaustion with the finicky controls, repetitive potion-making rituals, and punishing checkpoints that turn simple exploration into a chore. They argue that the title fails to make its large-scale world actually fun to traverse."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Hela",
-    "gameScale": "Indie",
-    "fanbaseScore": 3,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
     "importance": 5,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/ef25b2bdf9760eb145c5fd5160b0d2c9b478d3d8/ss_ef25b2bdf9760eb145c5fd5160b0d2c9b478d3d8.1920x1080.jpg?t=1796654875",
-    "publishedAt": "2026-12-08T15:00:00.000Z"
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/gta-6-outfit-change-without-vehicles",
+    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Outifit-Change-scaled.jpg",
+    "publishedAt": "2026-12-07T17:01:36.000Z"
   },
   {
     "id": "f87f5e3efb13e1c9",
@@ -3011,57 +3059,5 @@
     "url": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-lori.webp?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp",
     "publishedAt": "2026-12-06T17:00:17.000Z"
-  },
-  {
-    "id": "67608b97f0e22293",
-    "title": "Rockstar's Legacy and GTA 6: How the Developer Redefines the American Dream",
-    "summary": "Rockstar Games has spent decades dissecting and satirizing American culture through its sprawling open-world titles, evolving from a rebellious outsider into an industry titan. By examining the studio's history, critics can trace a direct line from Red Dead Redemption 2 to the impending release of Grand Theft Auto 6 and its modern take on the American experience.",
-    "content": [
-      "For the last 10 years, industry analysis has focused heavily on what Rockstar has been saying about America. As a studio known for researching historical contexts and carefully curating its brand, Rockstar sits somewhere between a hipster-commentator and an outsider anarchist. Its origins stem from a creative vision driven by its leadership, feeding into a deeply significant auteurist discourse that persists around major mainstream games.",
-      "The studio's success has been built on a reputation for technical innovation and a commitment to proving the cultural significance of video games. By weaving American genre cinema into its titles, Rockstar speaks a language familiar to audiences worldwide. However, this image is also enmeshed in longstanding accusations of toxic corporate and crunch culture, recent labor disputes, and the departure of key creative talents like Dan Houser and Leslie Benzies since 2016.",
-      "Despite these internal shifts, Rockstar remains at the center of the commercial games industry. Able to leverage major deals with platforms like Netflix to debut extended looks at its upcoming titles, the company sends a clear message that it is no longer just defining itself against old popular culture. Instead, Grand Theft Auto 6 acts as a benchmark that other forms of media are desperately trying to match.",
-      "This history is key to understanding what Grand Theft Auto 6 reflects about modern America, making it a natural thematic sequel to 2018's Red Dead Redemption 2. From the Bonnie-and-Clyde-esque duo of Jason and Lucia, players have drawn direct parallels to earlier Rockstar tragedies. Both games explore cycles of violence, loss, and the grinding futility of trying to achieve the American Dream when the system is rigged against the protagonists.",
-      "The American Dream has long been central to Rockstar's catalogue, famously explored through Michael de Santa's disillusioned therapy sessions in Grand Theft Auto 5. A parallel dynamic emerges in Grand Theft Auto 6 with Lucia's prison counselling sessions, highlighting stark contrasts in how different characters face the consequences of their actions. Ultimately, Rockstar's stories question whether hope or true fulfillment remains possible for ordinary people navigating modern society."
-    ],
-    "highlights": [
-      "Rockstar has evolved from a counter-cultural outsider into the defining commercial titan of the modern video game industry.",
-      "Critics and fans view Grand Theft Auto 6 as a thematic successor to Red Dead Redemption 2, carrying forward its cynical look at the American Dream.",
-      "The studio's games consistently use cinematic storytelling to critique societal structures, economic desperation, and cycles of violence.",
-      "Recent industry discussions also highlight Rockstar's internal history, including labor controversies and leadership departures over the past decade."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players across social media are actively debating the sociopolitical commentary embedded in Rockstar's upcoming blockbuster, alongside ongoing discussions about recent industry controversies. While some fans praise the studio's sharp satire and narrative depth connecting GTA 6 to Red Dead Redemption 2, others express skepticism regarding corporate culture and the feasibility of the American Dream narrative in modern gaming.",
-      "viewpoints": [
-        {
-          "stance": "Masterclass in Satire",
-          "detail": "Supporters argue that Rockstar's deep dive into American culture and economic desperation remains unmatched in the gaming industry. Fans appreciate how the studio builds thematic continuity between the struggles of characters like Arthur Morgan, Michael de Santa, and now Jason and Lucia."
-        },
-        {
-          "stance": "Corporate Critique",
-          "detail": "Skeptics point out the hypocrisy of a massive billion-dollar publisher critiquing capitalist systems while facing its own historical scrutiny regarding crunch culture and labor disputes. Many players remain focused on whether the gameplay will live up to the lofty cultural expectations set by the marketing."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
-    "image": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-06T12:14:50.000Z"
   }
 ]
