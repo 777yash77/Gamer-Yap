@@ -1,4 +1,16 @@
 {
+  "https://kotaku.com/app/uploads/2026/12/WoWScrnShot_120726_171404-1280x720.jpg::world of warcraft": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from World of Warcraft, featuring the iconic landscape of The Barrens with warm sunset lighting, making it both topically relevant and visually a",
+    "checkedAt": "2026-12-09T16:10:41.332Z"
+  },
+  "https://assetsio.gnwcdn.com/ardenfall.jpg?width=1200&quality=85&format=jpg&auto=webp::ardenfall": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from Ardenfall, featuring a distinctive fantasy landscape, unique atmosphere, and stylized visuals that make it visually appealing and directly r",
+    "checkedAt": "2026-12-09T16:09:31.646Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/ss_a3fd7362c9cb740c06a9bb29b9c486a5e051be32.1920x1080.jpg?w=1200::rayman legends retold": {
     "ok": true,
     "score": 9,
@@ -1253,12 +1265,6 @@
     "reason": "The image is a stunning, high-quality in-game screenshot from Final Fantasy XV showing the main cast facing a massive, fiery multi-headed beast. It is visually dramatic, relevant t",
     "checkedAt": "2026-11-30T10:02:13.535Z"
   },
-  "https://assetsio.gnwcdn.com/black-flag-resynced-screen-crop-sowrd-1.jpg?width=1200&quality=85&format=jpg&auto=webp::assassin's creed black flag resynced": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art from Assassin's Creed Black Flag showing dynamic sword combat in the rain, perfectly fitting the pirate and Assassin's Creed theme of the ar",
-    "checkedAt": "2026-11-30T08:02:09.405Z"
-  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg?t=1762888662::sekiro: shadows die twice": {
     "ok": true,
     "score": 9,
@@ -1312,18 +1318,6 @@
     "score": 9,
     "reason": "The image directly features Jason from Grand Theft Auto 6 inside a convenience store holding a sandwich, perfectly matching the headline about characters holding items and showcasi",
     "checkedAt": "2026-11-29T18:01:43.071Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucia_caminos_09.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 depicting the protagonist Lucia wearing headphones in a gym setting, which fits the music and game-related th",
-    "checkedAt": "2026-11-29T16:01:53.335Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_stock_305_04.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a sharp, vibrant, in-game screenshot from Grand Theft Auto 6, perfectly matching the article's headline and topic with high visual appeal.",
-    "checkedAt": "2026-11-29T16:01:45.066Z"
   },
   "https://assetsio.gnwcdn.com/gta6-dancing-on-car.jpeg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1907,6 +1901,12 @@
     "reason": "The image features Final Fantasy XV, making it relevant, but it is a promotional banner cluttered with heavy text, product descriptions, and copyright disclaimers, which makes it u",
     "checkedAt": "2026-11-30T10:01:50.968Z"
   },
+  "https://assetsio.gnwcdn.com/black-flag-resynced-screen-crop-sowrd-1.jpg?width=1200&quality=85&format=jpg&auto=webp::assassin's creed black flag resynced": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art from Assassin's Creed Black Flag showing dynamic sword combat in the rain, perfectly fitting the pirate and Assassin's Creed theme of the ar",
+    "checkedAt": "2026-11-30T08:02:09.405Z"
+  },
   "https://assetsio.gnwcdn.com/dow4-unit-painter-dreadnought.jpg?width=1200&quality=85&format=jpg&auto=webp::warhammer 40,000: dawn of war 4": {
     "ok": true,
     "score": 8,
@@ -2044,6 +2044,18 @@
     "score": 8,
     "reason": "The image features a high-quality in-game character model from Grand Theft Auto 6, perfectly matching the article's subject matter. It is visually striking, sharp, and well-compose",
     "checkedAt": "2026-11-29T18:01:34.127Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucia_caminos_09.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 depicting the protagonist Lucia wearing headphones in a gym setting, which fits the music and game-related th",
+    "checkedAt": "2026-11-29T16:01:53.335Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_stock_305_04.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a sharp, vibrant, in-game screenshot from Grand Theft Auto 6, perfectly matching the article's headline and topic with high visual appeal.",
+    "checkedAt": "2026-11-29T16:01:45.066Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4528640/896568df94966712d3aa020abeff8d1593b931d5/ss_896568df94966712d3aa020abeff8d1593b931d5.1920x1080.jpg?t=1779681690::mouse work": {
     "ok": true,
