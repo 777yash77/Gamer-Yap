@@ -1,4 +1,10 @@
 {
+  "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game cutscene screenshot from Grand Theft Auto 6, perfectly matching the article headline about the game. It is visually engaging, sharp, well-compos",
+    "checkedAt": "2026-12-09T20:02:00.389Z"
+  },
   "https://assetsio.gnwcdn.com/hazel-south-of-midnight.jpg?width=1200&quality=85&format=jpg&auto=webp::south of midnight": {
     "ok": true,
     "score": 9,
@@ -1301,23 +1307,17 @@
     "reason": "The image features an authentic, high-quality in-game screenshot from Grand Theft Auto 6 depicting characters holding weapons inside a car, which directly fits the primary game of ",
     "checkedAt": "2026-11-30T00:01:45.297Z"
   },
-  "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art from Red Dead Redemption 2, which is the main subject of the headline discussing its new Steam player peak and connection to Rockstar Games. The",
-    "checkedAt": "2026-11-29T22:01:36.216Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/03/celebrating-40-years-of-bethesda-game-studios-7-46-screenshot-1793718533009.png?width=1280&format=jpg&auto=webp&quality=80::the elder scrolls 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, recognizable promotional still or teaser frame directly associated with The Elder Scrolls 6, featuring thematic desert and artifact imagery. It is visu",
-    "checkedAt": "2026-11-29T20:01:40.472Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
     "reason": "The image directly features Jason from Grand Theft Auto 6 inside a convenience store holding a sandwich, perfectly matching the headline about characters holding items and showcasi",
     "checkedAt": "2026-11-29T18:01:43.071Z"
+  },
+  "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a high-quality in-game character model from Grand Theft Auto 6, perfectly matching the article's subject matter. It is visually striking, sharp, and well-compose",
+    "checkedAt": "2026-11-29T18:01:34.127Z"
   },
   "https://assetsio.gnwcdn.com/gta6-dancing-on-car.jpeg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -2057,11 +2057,17 @@
     "reason": "The image features a person in front of unrelated concept art and a large green 'Disk Cleanup' graphic with a software logo, which has nothing to do with Kingdom Come: Deliverance ",
     "checkedAt": "2026-11-29T22:01:46.144Z"
   },
-  "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+  "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
-    "score": 8,
-    "reason": "The image features a high-quality in-game character model from Grand Theft Auto 6, perfectly matching the article's subject matter. It is visually striking, sharp, and well-compose",
-    "checkedAt": "2026-11-29T18:01:34.127Z"
+    "score": 9,
+    "reason": "The image features official key art from Red Dead Redemption 2, which is the main subject of the headline discussing its new Steam player peak and connection to Rockstar Games. The",
+    "checkedAt": "2026-11-29T22:01:36.216Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/11/03/celebrating-40-years-of-bethesda-game-studios-7-46-screenshot-1793718533009.png?width=1280&format=jpg&auto=webp&quality=80::the elder scrolls 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, recognizable promotional still or teaser frame directly associated with The Elder Scrolls 6, featuring thematic desert and artifact imagery. It is visu",
+    "checkedAt": "2026-11-29T20:01:40.472Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucia_caminos_09.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
