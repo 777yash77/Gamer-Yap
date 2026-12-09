@@ -1,4 +1,22 @@
 {
+  "https://assetsio.gnwcdn.com/hazel-south-of-midnight.jpg?width=1200&quality=85&format=jpg&auto=webp::south of midnight": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a sharp, detailed in-game or cinematic screenshot of the protagonist from South of Midnight, making it highly relevant and visually compelling for the article.",
+    "checkedAt": "2026-12-09T18:05:15.542Z"
+  },
+  "https://insider-gaming.com/wp-content/uploads/2026/11/PlayStation-Plus-Adds-New-Perks-For-Subscribers-news.jpg::mass effect legendary edition": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features the official PlayStation Plus logo on a clean blue background, which perfectly matches the headline regarding PlayStation Plus games for December. While it is a ",
+    "checkedAt": "2026-12-09T18:02:00.741Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/fbcc354766866314c13b429b3d14aabfda4ec3ef/ss_fbcc354766866314c13b429b3d14aabfda4ec3ef.1920x1080.jpg?t=1796829310::professor layton and the new world of steam": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from Professor Layton and the New World of Steam showing a puzzle interface, making it highly relevant to the article about spoiler rules. The vi",
+    "checkedAt": "2026-12-09T18:01:39.492Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/WoWScrnShot_120726_171404-1280x720.jpg::world of warcraft": {
     "ok": true,
     "score": 8,
@@ -1259,12 +1277,6 @@
     "reason": "The image features high-quality in-game promotional or screenshot art from Grand Theft Auto 6 showing characters on motorcycles indoors, which fits the update headline perfectly an",
     "checkedAt": "2026-11-30T12:02:01.208Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637650/ss_5892506e2db87eb44cb0c4a2d6844c2bd2f57fbb.1920x1080.jpg?t=1775105127::final fantasy xv": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a stunning, high-quality in-game screenshot from Final Fantasy XV showing the main cast facing a massive, fiery multi-headed beast. It is visually dramatic, relevant t",
-    "checkedAt": "2026-11-30T10:02:13.535Z"
-  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg?t=1762888662::sekiro: shadows die twice": {
     "ok": true,
     "score": 9,
@@ -1277,12 +1289,6 @@
     "reason": "The image features official high-quality key art from the Fallout franchise showing Dogmeat being petted outside the Red Rocket truck stop, making it perfectly relevant to the head",
     "checkedAt": "2026-11-30T04:01:36.460Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1795526138::star wars": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features Star Wars iconography (desert landscape, crashed Star Cruiser, speeders) fitting the Star Wars franchise well, and the composition is bright, dynamic, and visual",
-    "checkedAt": "2026-11-30T02:02:15.194Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/Lniqu8a87y9qE9LHy43r3F-1920-80.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1294,12 +1300,6 @@
     "score": 9,
     "reason": "The image features an authentic, high-quality in-game screenshot from Grand Theft Auto 6 depicting characters holding weapons inside a car, which directly fits the primary game of ",
     "checkedAt": "2026-11-30T00:01:45.297Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/ss_935ddb59f90bc2c21c706132cb9b446fe7851c19.1920x1080.jpg?t=1777975568::kingdom come: deliverance 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, authentic in-game screenshot from Kingdom Come: Deliverance 2, showcasing the first-person medieval combat and detailed armor relevant to the article's",
-    "checkedAt": "2026-11-29T22:02:11.299Z"
   },
   "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
@@ -1889,6 +1889,12 @@
     "reason": "The image features high-quality key art from Path of Exile 2, displaying a character with clear detail and vibrant colors against a stained glass background, making it very suitabl",
     "checkedAt": "2026-11-30T10:02:42.474Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637650/ss_5892506e2db87eb44cb0c4a2d6844c2bd2f57fbb.1920x1080.jpg?t=1775105127::final fantasy xv": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a stunning, high-quality in-game screenshot from Final Fantasy XV showing the main cast facing a massive, fiery multi-headed beast. It is visually dramatic, relevant t",
+    "checkedAt": "2026-11-30T10:02:13.535Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637650/ss_031800eb49e2c1da5d8a31f8fe0bbb64544c2d0a.1920x1080.jpg?t=1775105127::final fantasy xv": {
     "ok": false,
     "score": 3,
@@ -1985,6 +1991,12 @@
     "reason": "The image features a character from Final Fantasy 14 (specifically the Cinematic Trailer for the Dawntrail expansion featuring the Viper job), whereas the article is about Final Fa",
     "checkedAt": "2026-11-30T04:01:46.021Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1795526138::star wars": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Star Wars iconography (desert landscape, crashed Star Cruiser, speeders) fitting the Star Wars franchise well, and the composition is bright, dynamic, and visual",
+    "checkedAt": "2026-11-30T02:02:15.194Z"
+  },
   "https://kotaku.com/app/uploads/2025/03/245526aac0e918cb958d1cb426944441.jpg::star wars": {
     "ok": false,
     "score": 3,
@@ -2020,6 +2032,12 @@
     "score": 9,
     "reason": "The image features an in-game screenshot of Geralt from The Witcher 3 using the Igni sign or a protective shield against a monster, making it directly relevant to the article and v",
     "checkedAt": "2026-11-30T02:01:38.610Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/ss_935ddb59f90bc2c21c706132cb9b446fe7851c19.1920x1080.jpg?t=1777975568::kingdom come: deliverance 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, authentic in-game screenshot from Kingdom Come: Deliverance 2, showcasing the first-person medieval combat and detailed armor relevant to the article's",
+    "checkedAt": "2026-11-29T22:02:11.299Z"
   },
   "https://cdn.mos.cms.futurecdn.net/y5xF7f7D3uyVohVFgjxb7U.png::kingdom come: deliverance 2": {
     "ok": false,
