@@ -1247,12 +1247,6 @@
     "reason": "The image features high-quality in-game promotional or screenshot art from Grand Theft Auto 6 showing characters on motorcycles indoors, which fits the update headline perfectly an",
     "checkedAt": "2026-11-30T12:02:01.208Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/path-of-exile-2-jonathan-rogers-1-0-interview-future-plans-ggg-arpg.jpg::path of exile 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art from Path of Exile 2, displaying a character with clear detail and vibrant colors against a stained glass background, making it very suitabl",
-    "checkedAt": "2026-11-30T10:02:42.474Z"
-  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637650/ss_5892506e2db87eb44cb0c4a2d6844c2bd2f57fbb.1920x1080.jpg?t=1775105127::final fantasy xv": {
     "ok": true,
     "score": 9,
@@ -1264,12 +1258,6 @@
     "score": 9,
     "reason": "The image features high-quality key art from Assassin's Creed Black Flag showing dynamic sword combat in the rain, perfectly fitting the pirate and Assassin's Creed theme of the ar",
     "checkedAt": "2026-11-30T08:02:09.405Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/XUibMxV6viKMp8vQzgpUSc-1920-80.jpg::quake": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features John Romero, who is the subject of the headline discussing Quake and Doom. It is a clear, professional portrait that fits the story well.",
-    "checkedAt": "2026-11-30T06:02:07.412Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg?t=1762888662::sekiro: shadows die twice": {
     "ok": true,
@@ -1325,12 +1313,6 @@
     "reason": "The image directly features Jason from Grand Theft Auto 6 inside a convenience store holding a sandwich, perfectly matching the headline about characters holding items and showcasi",
     "checkedAt": "2026-11-29T18:01:43.071Z"
   },
-  "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a high-quality in-game character model from Grand Theft Auto 6, perfectly matching the article's subject matter. It is visually striking, sharp, and well-compose",
-    "checkedAt": "2026-11-29T18:01:34.127Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucia_caminos_09.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1342,18 +1324,6 @@
     "score": 9,
     "reason": "The image features a sharp, vibrant, in-game screenshot from Grand Theft Auto 6, perfectly matching the article's headline and topic with high visual appeal.",
     "checkedAt": "2026-11-29T16:01:45.066Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4528640/896568df94966712d3aa020abeff8d1593b931d5/ss_896568df94966712d3aa020abeff8d1593b931d5.1920x1080.jpg?t=1779681690::mouse work": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features in-game artwork from Mouse Work, showcasing a cute aquatics and fishing theme with a clean aesthetic and vibrant background that fits the article well.",
-    "checkedAt": "2026-11-29T14:02:13.609Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/switch2_xc3-ns2e_scrn_shimmer_02.png?fit=crop&w=1200&h=675&fm=webp&q=85::topic:5-switc-2-relea": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a sharp, vibrant in-game screenshot fitting for a general gaming article about upcoming titles on the Switch 2, displaying clear character design and good visual",
-    "checkedAt": "2026-11-29T14:02:03.578Z"
   },
   "https://assetsio.gnwcdn.com/gta6-dancing-on-car.jpeg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1919,6 +1889,12 @@
     "reason": "Although the image is visually well-composed and clear, it depicts a scene from Grand Theft Auto Online / GTA V involving motorcycle riders indoors rather than Grand Theft Auto 6, ",
     "checkedAt": "2026-11-30T12:01:56.793Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/path-of-exile-2-jonathan-rogers-1-0-interview-future-plans-ggg-arpg.jpg::path of exile 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art from Path of Exile 2, displaying a character with clear detail and vibrant colors against a stained glass background, making it very suitabl",
+    "checkedAt": "2026-11-30T10:02:42.474Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637650/ss_031800eb49e2c1da5d8a31f8fe0bbb64544c2d0a.1920x1080.jpg?t=1775105127::final fantasy xv": {
     "ok": false,
     "score": 3,
@@ -1936,6 +1912,12 @@
     "score": 8,
     "reason": "The image directly shows the model painter demo interface and customizer for Warhammer 40,000: Dawn of War 4 as described in the headline, making it highly relevant and visually cl",
     "checkedAt": "2026-11-30T08:01:46.372Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/XUibMxV6viKMp8vQzgpUSc-1920-80.jpg::quake": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features John Romero, who is the subject of the headline discussing Quake and Doom. It is a clear, professional portrait that fits the story well.",
+    "checkedAt": "2026-11-30T06:02:07.412Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg?t=1762888662::sekiro: shadows die twice": {
     "ok": false,
@@ -2056,6 +2038,24 @@
     "score": 2,
     "reason": "The image features a person in front of unrelated concept art and a large green 'Disk Cleanup' graphic with a software logo, which has nothing to do with Kingdom Come: Deliverance ",
     "checkedAt": "2026-11-29T22:01:46.144Z"
+  },
+  "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a high-quality in-game character model from Grand Theft Auto 6, perfectly matching the article's subject matter. It is visually striking, sharp, and well-compose",
+    "checkedAt": "2026-11-29T18:01:34.127Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4528640/896568df94966712d3aa020abeff8d1593b931d5/ss_896568df94966712d3aa020abeff8d1593b931d5.1920x1080.jpg?t=1779681690::mouse work": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features in-game artwork from Mouse Work, showcasing a cute aquatics and fishing theme with a clean aesthetic and vibrant background that fits the article well.",
+    "checkedAt": "2026-11-29T14:02:13.609Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/switch2_xc3-ns2e_scrn_shimmer_02.png?fit=crop&w=1200&h=675&fm=webp&q=85::topic:5-switc-2-relea": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a sharp, vibrant in-game screenshot fitting for a general gaming article about upcoming titles on the Switch 2, displaying clear character design and good visual",
+    "checkedAt": "2026-11-29T14:02:03.578Z"
   },
   "https://static0.polygonimages.com/wordpress%2Fwp-content%2Fuploads%2F2024%2F08%2FOli-Welsh-Green-Purple-1.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:5-switc-2-relea": {
     "ok": false,
