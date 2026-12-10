@@ -1,4 +1,22 @@
 {
+  "https://assetsio.gnwcdn.com/twin-peaks-header-2.jpg?width=1200&quality=85&format=jpg&auto=webp::twin peaks: the game": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image depicts a retro-styled in-game screenshot featuring the iconic framed photo of Laura Palmer and save/item elements reminiscent of classic survival horror games like Resid",
+    "checkedAt": "2026-12-10T10:02:48.922Z"
+  },
+  "https://insider-gaming.com/wp-content/uploads/2026/12/kotor-remake.jpg::star wars: knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-quality, striking shot of Darth Revan from Star Wars: Knights of the Old Republic, perfectly matching the headline about the KOTOR Remake trailer leak. Th",
+    "checkedAt": "2026-12-10T10:02:39.227Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-02-at-2-30-19-pm.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:final-fanta-17-proba": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features classic Yoshitaka Amano artwork associated with the Final Fantasy franchise, making it relevant to an article about Final Fantasy 17. The illustration is vibrant",
+    "checkedAt": "2026-12-10T10:01:50.751Z"
+  },
   "https://insider-gaming.com/wp-content/uploads/2026/12/minecraft-for-switch-2.png::minecraft": {
     "ok": true,
     "score": 8,
@@ -947,12 +965,6 @@
     "reason": "The image is a clear, high-quality in-game screenshot/cutscene from Grand Theft Auto 6 showing a character interacting with an ATM in a detailed interior setting, making it highly ",
     "checkedAt": "2026-12-03T08:01:54.787Z"
   },
-  "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features the official, high-quality key art for Red Dead Redemption 2, which is directly relevant to the article discussing players flocking to the game from GTA 6. The v",
-    "checkedAt": "2026-12-03T08:01:41.941Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-flamingos-grasslands.webp?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1696,6 +1708,12 @@
     "score": 3,
     "reason": "The image features Grand Theft Auto Online content rather than Grand Theft Auto 6, combined with a stark split-screen Rockstar logo graphic that is unappealing for a modern article",
     "checkedAt": "2026-12-03T14:02:09.288Z"
+  },
+  "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features the official, high-quality key art for Red Dead Redemption 2, which is directly relevant to the article discussing players flocking to the game from GTA 6. The v",
+    "checkedAt": "2026-12-03T08:01:41.941Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/lucia-arms-gta-6.jpg::grand theft auto 6": {
     "ok": true,
