@@ -1,4 +1,16 @@
 {
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_06.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6 depicting characters in a bar setting, which is directly relevant to the article and visually appeal",
+    "checkedAt": "2026-12-10T06:02:15.834Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/9D5UDmWP2i7iKJrrnYMtbY-1920-80.jpg::injustice 3": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Superman in his distinct Injustice character design with glowing red eyes, which fits the Injustice franchise well. It is sharp, well-composed, and visually appe",
+    "checkedAt": "2026-12-10T06:01:48.253Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/Brian_Heder_01_0f276a.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1319,12 +1331,6 @@
     "reason": "The image features high-quality in-game promotional or screenshot art from Grand Theft Auto 6 showing characters on motorcycles indoors, which fits the update headline perfectly an",
     "checkedAt": "2026-11-30T12:02:01.208Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg?t=1762888662::sekiro: shadows die twice": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art from Sekiro: Shadows Die Twice, portraying a dynamic samurai-action combat scene that fits the theme of the article perfectly.",
-    "checkedAt": "2026-11-30T06:01:53.301Z"
-  },
   "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1966,6 +1972,12 @@
     "score": 8,
     "reason": "The image features John Romero, who is the subject of the headline discussing Quake and Doom. It is a clear, professional portrait that fits the story well.",
     "checkedAt": "2026-11-30T06:02:07.412Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg?t=1762888662::sekiro: shadows die twice": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art from Sekiro: Shadows Die Twice, portraying a dynamic samurai-action combat scene that fits the theme of the article perfectly.",
+    "checkedAt": "2026-11-30T06:01:53.301Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg?t=1762888662::sekiro: shadows die twice": {
     "ok": false,
