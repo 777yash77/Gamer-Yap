@@ -1,4 +1,16 @@
 {
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Brian_Heder_01_0f276a.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly shows an in-game cinematic screenshot from Grand Theft Auto 6 featuring the character voiced by Stephen Root, fitting the article headline perfectly. It is sharp,",
+    "checkedAt": "2026-12-10T02:02:36.713Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/GTA-6-landlords-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality official key art characters from Grand Theft Auto 6, making it visually striking, vibrant, and fully relevant to an in-game guide article.",
+    "checkedAt": "2026-12-10T02:02:05.642Z"
+  },
   "https://assetsio.gnwcdn.com/assetto-corsa-evo-free-roam-mode-debut-01.jpg?width=1200&quality=85&format=jpg&auto=webp::assetto corsa evo": {
     "ok": true,
     "score": 9,
@@ -1313,12 +1325,6 @@
     "reason": "The image features high-quality key art from Sekiro: Shadows Die Twice, portraying a dynamic samurai-action combat scene that fits the theme of the article perfectly.",
     "checkedAt": "2026-11-30T06:01:53.301Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/A5SeDT4A9p7LLg5uujEnm8-1920-80.jpg::fallout": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official high-quality key art from the Fallout franchise showing Dogmeat being petted outside the Red Rocket truck stop, making it perfectly relevant to the head",
-    "checkedAt": "2026-11-30T04:01:36.460Z"
-  },
   "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1396,6 +1402,24 @@
     "score": 8,
     "reason": "The image features a high-quality Grand Theft Auto 6 in-game vehicle screenshot that is visually striking and well-composed, fitting the article about GTA 6 easter eggs and mission",
     "checkedAt": "2026-11-29T05:20:35.931Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a character from Call of Duty (specifically Alex from Modern Warfare), which is unrelated to Grand Theft Auto 6, making it completely irrelevant to the article.",
+    "checkedAt": "2026-12-10T02:02:03.601Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd-2000-80.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a character from Call of Duty (likely Alex Graves or similar), which is completely unrelated to Grand Theft Auto 6, making it irrelevant despite being a crisp an",
+    "checkedAt": "2026-12-10T02:01:55.466Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd-1920-80.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a character that appears to be from a completely different franchise (likely Call of Duty or similar tactical shooter) rather than Grand Theft Auto 6, making it ",
+    "checkedAt": "2026-12-10T02:01:50.957Z"
   },
   "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::persona 4 revival": {
     "ok": false,
@@ -2008,6 +2032,12 @@
     "score": 3,
     "reason": "The image features a character from Final Fantasy 14 (specifically the Cinematic Trailer for the Dawntrail expansion featuring the Viper job), whereas the article is about Final Fa",
     "checkedAt": "2026-11-30T04:01:46.021Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/A5SeDT4A9p7LLg5uujEnm8-1920-80.jpg::fallout": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official high-quality key art from the Fallout franchise showing Dogmeat being petted outside the Red Rocket truck stop, making it perfectly relevant to the head",
+    "checkedAt": "2026-11-30T04:01:36.460Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1795526138::star wars": {
     "ok": true,
