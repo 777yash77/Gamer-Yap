@@ -1,4 +1,16 @@
 {
+  "https://insider-gaming.com/wp-content/uploads/2026/12/minecraft-for-switch-2.png::minecraft": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an in-game Minecraft screenshot showing Steve exploring a lush cave biome, directly fitting the primary game and topic, and is well-composed and visually appeali",
+    "checkedAt": "2026-12-10T08:02:26.644Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-02-at-2-30-19-pm.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:3-reaso-final-fanta": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features iconic Final Fantasy concept artwork by Yoshitaka Amano, which directly relates to the Final Fantasy franchise discussed in the headline. It is visually appealin",
+    "checkedAt": "2026-12-10T08:02:17.560Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_06.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1408,6 +1420,18 @@
     "score": 8,
     "reason": "The image features a high-quality Grand Theft Auto 6 in-game vehicle screenshot that is visually striking and well-composed, fitting the article about GTA 6 easter eggs and mission",
     "checkedAt": "2026-11-29T05:20:35.931Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/screenshot-2026-04-09-at-11-26-46-am-1.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:3-reaso-final-fanta": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Cloud Strife from Final Fantasy VII, which is a completely different game/franchise than the article topic about Final Fantasy 17, making it topically irrelevant",
+    "checkedAt": "2026-12-10T08:02:12.466Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/screenshot-2026-04-09-at-11-26-46-am-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:3-reaso-final-fanta": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Cloud Strife from Final Fantasy VII, which is irrelevant to an article specifically discussing Final Fantasy 17 not appearing at The Game Awards 2026. Even thoug",
+    "checkedAt": "2026-12-10T08:02:08.026Z"
   },
   "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd.jpg::grand theft auto 6": {
     "ok": false,
