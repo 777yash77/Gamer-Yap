@@ -1,4 +1,16 @@
 {
+  "https://www.gematsu.com/wp-content/uploads/2026/12/KOTOR-Remake-Ann_12-10-26.jpg::star wars: knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art for the Star Wars: Knights of the Old Republic Remake, making it perfectly relevant to the headline and visually appealing with crisp typography",
+    "checkedAt": "2026-12-11T16:03:59.307Z"
+  },
+  "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official-style key art of GTA 6 protagonists Lucia and Jason alongside The Game Awards trophy, perfectly matching the headline about GTA 6 winning big at TGA. Th",
+    "checkedAt": "2026-12-11T16:02:34.052Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/JHsxZEteNfanP9TcmK8mSf-1920-80.jpg::the fall of sil myrrha": {
     "ok": true,
     "score": 9,
@@ -1295,12 +1307,6 @@
     "reason": "The image features official GTA 6 key art combined with a meme format (Squidward looking out the window), making it both topically relevant to the article and visually engaging for",
     "checkedAt": "2026-12-02T10:01:58.117Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/W9ozoTDTAMCfESuFHc84bc-1920-80.jpg::the elder scrolls 4: oblivion": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game or cinematic screenshot featuring Goblins from The Elder Scrolls universe, which fits the Skyblivion (Oblivion mod) context. The visual composition is sharp",
-    "checkedAt": "2026-12-02T08:02:04.816Z"
-  },
   "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-key-art.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 10,
@@ -1336,12 +1342,6 @@
     "score": 8,
     "reason": "The image clearly shows Grand Theft Auto 6 in-game characters dressed as police officers outside a store, fitting the game and general context of an in-game activity guide. The com",
     "checkedAt": "2026-12-02T02:01:48.476Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/gta-6-experts-astounded-detail-1796161578668.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality in-game or promotional media depicting a helicopter scene fitting for a Grand Theft Auto heist article. It is sharp, visually striking, and relevant",
-    "checkedAt": "2026-12-02T02:01:43.473Z"
   },
   "https://assets-prd.ignimgs.com/2026/12/01/rappers-real-dimez-club-party-1796157272854.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
@@ -1390,12 +1390,6 @@
     "score": 10,
     "reason": "This is an official, highly detailed, vibrant screenshot from Grand Theft Auto 6 showing Vice City's skyline during a dramatic thunderstorm, making it a perfect and stunning widesc",
     "checkedAt": "2026-12-01T18:01:48.534Z"
-  },
-  "https://assetsio.gnwcdn.com/Game-Design-GCSE.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows students in a classroom or lab setting working on game development software and monitors, which directly connects to the article's topic about a new game design GCS",
-    "checkedAt": "2026-12-01T16:01:44.818Z"
   },
   "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
@@ -1456,6 +1450,36 @@
     "score": 8,
     "reason": "The image features a high-quality Grand Theft Auto 6 in-game vehicle screenshot that is visually striking and well-composed, fitting the article about GTA 6 easter eggs and mission",
     "checkedAt": "2026-11-29T05:20:35.931Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/steam-crop-portrait-4x5.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::star wars: knights of the old republic remake": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows the Steam logo with a neon pink glitch effect, which is completely unrelated to Star Wars: Knights of the Old Republic Remake.",
+    "checkedAt": "2026-12-11T16:03:55.014Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/12/star-wars-fate-of-the-old-republic-press-image-5.jpeg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::star wars: knights of the old republic remake": {
+    "ok": false,
+    "score": 4,
+    "reason": "Although the image has strong visual composition, it depicts Rey from the Disney Star Wars sequel trilogy (specifically from Star Wars Jedi: Survivor or a similar modern Star Wars ",
+    "checkedAt": "2026-12-11T16:03:52.515Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kotor-remake-bastila-shan.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::star wars: knights of the old republic remake": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image actually depicts Satele Shan from Star Wars: The Old Republic (SWTOR), an MMORPG, rather than the upcoming Knights of the Remake single-player RPG. While visually high qu",
+    "checkedAt": "2026-12-11T16:03:39.193Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kotor-remake-bastila-shan.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::star wars: knights of the old republic remake": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Sulla from Star Wars Jedi: Survivor / Star Wars Jedi: Fallen Order rather than Star Wars: Knights of the Old Republic Remake, making it topically irrelevant desp",
+    "checkedAt": "2026-12-11T16:03:25.127Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_17_ad0113.jpg?w=1200::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although this is a high-quality, visually appealing in-game screenshot, the character depicted does not match Grand Theft Auto 6 protagonists like Jason or Lucia, making it irrelev",
+    "checkedAt": "2026-12-11T16:02:28.774Z"
   },
   "https://assetsio.gnwcdn.com/big-jeff.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::topic:here-every-annou-award": {
     "ok": false,
@@ -1823,6 +1847,12 @@
     "reason": "The image features a high-quality, striking close-up of a Space Marine from Warhammer 40,000, perfectly fitting the article about Dawn of War 4 with strong visual appeal and themat",
     "checkedAt": "2026-12-02T10:02:06.965Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/W9ozoTDTAMCfESuFHc84bc-1920-80.jpg::the elder scrolls 4: oblivion": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game or cinematic screenshot featuring Goblins from The Elder Scrolls universe, which fits the Skyblivion (Oblivion mod) context. The visual composition is sharp",
+    "checkedAt": "2026-12-02T08:02:04.816Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_Duval_07.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1913,6 +1943,12 @@
     "reason": "The image features a character with a rifle and a military dog, which appears to be from Call of Duty or a similar military shooter, rather than Grand Theft Auto 6. Therefore, it i",
     "checkedAt": "2026-12-02T02:01:53.061Z"
   },
+  "https://assets-prd.ignimgs.com/2026/12/01/gta-6-experts-astounded-detail-1796161578668.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality in-game or promotional media depicting a helicopter scene fitting for a Grand Theft Auto heist article. It is sharp, visually striking, and relevant",
+    "checkedAt": "2026-12-02T02:01:43.473Z"
+  },
   "https://insider-gaming.com/wp-content/uploads/2026/12/1a233c0f9dc77-screenshotUrl-scaled.jpeg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1948,6 +1984,12 @@
     "score": 9,
     "reason": "The image is a high-quality in-game cutscene screenshot from Grand Theft Auto 6, showing characters near a large vault door which fits the theme of a heist mission guide.",
     "checkedAt": "2026-12-01T16:01:54.661Z"
+  },
+  "https://assetsio.gnwcdn.com/Game-Design-GCSE.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows students in a classroom or lab setting working on game development software and monitors, which directly connects to the article's topic about a new game design GCS",
+    "checkedAt": "2026-12-01T16:01:44.818Z"
   },
   "https://assets-prd.ignimgs.com/2026/12/01/gtavi-15-1796129075003.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
