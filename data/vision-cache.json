@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/wABM4JG3jkF9YeDdjw5vN3-1920-80.jpg::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-quality cinematic close-up shot of a character with white hair resembling Witcher franchise aesthetics, perfectly aligning with the article about a new tr",
+    "checkedAt": "2026-12-11T02:01:56.105Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-170437.png?w=1200::street fighter 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly depicts Tifa from Final Fantasy in a style fitting a crossover announcement with Street Fighter 6, matching the headline's release date context and featuring cris",
+    "checkedAt": "2026-12-11T02:01:45.571Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/BcwyFmKigZkQzv2yXvXxPS-1920-80.jpg::bioshock": {
     "ok": true,
     "score": 10,
@@ -1343,36 +1355,6 @@
     "reason": "The image features Lucia from Grand Theft Auto 6 sitting in a car, perfectly aligning with the article's focus on a GTA 6 walkthrough. Visually, it is sharp, well-composed, feature",
     "checkedAt": "2026-12-01T10:02:08.703Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/baybnPu24xjdbVRFtW4UPU-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image shows a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character aiming a scoped rifle outdoors, which is a perfect fit for a hunting guide article.",
-    "checkedAt": "2026-12-01T10:01:45.186Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6, perfectly fitting the article about a character walkthrough and mission context. It featur",
-    "checkedAt": "2026-12-01T08:01:50.838Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/GaQgjPPGzuzrnCHdL4xVym-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image shows a high-quality in-game screenshot of a luxury vehicle in Grand Theft Auto 6, perfectly matching the guide headline about getting the Buckingham Jubilee.",
-    "checkedAt": "2026-12-01T04:01:53.431Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/07/07/la-noire-cover-art-1783462785433.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features high-quality key art reminiscent of LA Noire, which directly relates to the article discussing LA Noire 2 theories found within GTA 6 credits. The visual composi",
-    "checkedAt": "2026-12-01T04:01:39.512Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/gta-6-jason-m4-1796084582769.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character aiming a rifle against a bright sunlit backdrop. It is visually engaging and directly r",
-    "checkedAt": "2026-12-01T02:01:47.282Z"
-  },
   "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1907,11 +1889,23 @@
     "reason": "The image features official key art with the exact title 'Hark the Ghoul' clearly displayed, making it highly relevant to the release date announcement. It is visually striking, vi",
     "checkedAt": "2026-12-01T12:01:51.777Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/baybnPu24xjdbVRFtW4UPU-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image shows a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character aiming a scoped rifle outdoors, which is a perfect fit for a hunting guide article.",
+    "checkedAt": "2026-12-01T10:01:45.186Z"
+  },
   "https://www.gematsu.com/wp-content/uploads/2026/11/Retail-Hell_11-26-26.jpg::retail hell": {
     "ok": true,
     "score": 9,
     "reason": "The image is the official key art/title screen for 'Retail Hell', directly matching the headline and game title. It features striking, high-quality horror-themed illustration work ",
     "checkedAt": "2026-12-01T10:01:32.171Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6, perfectly fitting the article about a character walkthrough and mission context. It featur",
+    "checkedAt": "2026-12-01T08:01:50.838Z"
   },
   "https://kotaku.com/app/uploads/2026/10/phantom-blade-0-header-1280x720.jpg::phantom blade zero": {
     "ok": true,
@@ -1930,6 +1924,24 @@
     "score": 3,
     "reason": "The image features in-game characters from Grand Theft Auto 6, making it topically relevant to the article about glitching into Mandy's house. However, it is marred by heavy visual",
     "checkedAt": "2026-12-01T06:01:52.758Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/GaQgjPPGzuzrnCHdL4xVym-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image shows a high-quality in-game screenshot of a luxury vehicle in Grand Theft Auto 6, perfectly matching the guide headline about getting the Buckingham Jubilee.",
+    "checkedAt": "2026-12-01T04:01:53.431Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/07/07/la-noire-cover-art-1783462785433.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features high-quality key art reminiscent of LA Noire, which directly relates to the article discussing LA Noire 2 theories found within GTA 6 credits. The visual composi",
+    "checkedAt": "2026-12-01T04:01:39.512Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/01/gta-6-jason-m4-1796084582769.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character aiming a rifle against a bright sunlit backdrop. It is visually engaging and directly r",
+    "checkedAt": "2026-12-01T02:01:47.282Z"
   },
   "https://kotaku.com/app/uploads/2025/05/feed8131c865d8e6c207e1b96f96096e-1280x720.jpg::grand theft auto 6": {
     "ok": true,
