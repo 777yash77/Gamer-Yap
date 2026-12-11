@@ -1,4 +1,16 @@
 {
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1796963379::final fantasy 7 revelation": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality in-game or cinematic artwork fitting for Final Fantasy 7 Revelation, displaying an airship flying over a scenic ocean with vibrant lighting and shar",
+    "checkedAt": "2026-12-11T22:02:38.314Z"
+  },
+  "https://assetsio.gnwcdn.com/jun-exodus.jpg?width=1200&quality=85&format=jpg&auto=webp::exodus": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an official in-game cutscene screenshot from the sci-fi RPG Exodus, displaying the protagonist in armor with high visual clarity, making it a great fit for the a",
+    "checkedAt": "2026-12-11T22:02:13.580Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/M4t3obqZ265kThQrcF47Ga-1920-80.jpg::armored core: prisoner's vigil": {
     "ok": true,
     "score": 9,
@@ -1355,23 +1367,11 @@
     "reason": "The image features high-quality key art from the Rayman series displaying main characters, making it highly relevant and visually vibrant for a review article.",
     "checkedAt": "2026-12-02T12:01:49.070Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-Squidward.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features official GTA 6 key art combined with a meme format (Squidward looking out the window), making it both topically relevant to the article and visually engaging for",
-    "checkedAt": "2026-12-02T10:01:58.117Z"
-  },
   "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-key-art.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 10,
     "reason": "The image features official key art for Grand Theft Auto 6, showing the main characters with a car and palm trees under a sunset sky. It is extremely high quality, vibrant, and per",
     "checkedAt": "2026-12-02T08:01:43.377Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_c792894199193adc8b04cf16b2fec45c5701b0f2-1920x1080.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::schedule i": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from the crime simulator game Schedule I, showing an illegal lab setup that clearly fits the Breaking Bad-meets-GTA theme. It is sharp, well-comp",
-    "checkedAt": "2026-12-02T06:02:02.836Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-28-2.jpg?w=1200::grand theft auto 6": {
     "ok": true,
@@ -1384,24 +1384,6 @@
     "score": 9,
     "reason": "The image shows a vibrant aerial screenshot of a coastal setting resembling Grand Theft Auto 6's Vice City environment, featuring a seaplane, islands, and a bridge. It is visually ",
     "checkedAt": "2026-12-02T02:03:10.155Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/gta-6-escape-cops-header-1796156536904.webp?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly shows Grand Theft Auto 6 in-game characters dressed as police officers outside a store, fitting the game and general context of an in-game activity guide. The com",
-    "checkedAt": "2026-12-02T02:01:48.476Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/rappers-real-dimez-club-party-1796157272854.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly depicts in-game character models resembling rappers recording in a studio, fitting the headline about GTA 6's Real Dimez characters. It is vibrant, sharp, and vis",
-    "checkedAt": "2026-12-02T00:01:51.679Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-jasopn-lucia-bank-robbery.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official-looking promotional screenshot from Grand Theft Auto 6 depicting a bank robbery scene, which matches the headline about gameplay achievements. However, the",
-    "checkedAt": "2026-12-01T22:02:02.024Z"
   },
   "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
@@ -1462,6 +1444,12 @@
     "score": 8,
     "reason": "The image features a high-quality Grand Theft Auto 6 in-game vehicle screenshot that is visually striking and well-composed, fitting the article about GTA 6 easter eggs and mission",
     "checkedAt": "2026-11-29T05:20:35.931Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/SSD-cloud-ff7-1280x720.jpg::final fantasy 7 revelation": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image is relevant because the article discusses the massive 250 GB SSD requirement for Final Fantasy 7 Revelation, combining Cloud with an M.2 SSD. However, it is not attractiv",
+    "checkedAt": "2026-12-11T22:02:32.237Z"
   },
   "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-cintra-wide-1796991006727.jpg?width=1280&format=jpg&auto=webp&quality=80::the witcher 4": {
     "ok": false,
@@ -1871,11 +1859,23 @@
     "reason": "The image features a high-quality, striking close-up of a Space Marine from Warhammer 40,000, perfectly fitting the article about Dawn of War 4 with strong visual appeal and themat",
     "checkedAt": "2026-12-02T10:02:06.965Z"
   },
+  "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-Squidward.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features official GTA 6 key art combined with a meme format (Squidward looking out the window), making it both topically relevant to the article and visually engaging for",
+    "checkedAt": "2026-12-02T10:01:58.117Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/W9ozoTDTAMCfESuFHc84bc-1920-80.jpg::the elder scrolls 4: oblivion": {
     "ok": true,
     "score": 8,
     "reason": "The image is an in-game or cinematic screenshot featuring Goblins from The Elder Scrolls universe, which fits the Skyblivion (Oblivion mod) context. The visual composition is sharp",
     "checkedAt": "2026-12-02T08:02:04.816Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_c792894199193adc8b04cf16b2fec45c5701b0f2-1920x1080.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::schedule i": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from the crime simulator game Schedule I, showing an illegal lab setup that clearly fits the Breaking Bad-meets-GTA theme. It is sharp, well-comp",
+    "checkedAt": "2026-12-02T06:02:02.836Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_Duval_07.jpg?w=1200::grand theft auto 6": {
     "ok": true,
@@ -1973,17 +1973,35 @@
     "reason": "The image features a character with a rifle and a military dog, which appears to be from Call of Duty or a similar military shooter, rather than Grand Theft Auto 6. Therefore, it i",
     "checkedAt": "2026-12-02T02:01:53.061Z"
   },
+  "https://assets-prd.ignimgs.com/2026/12/01/gta-6-escape-cops-header-1796156536904.webp?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly shows Grand Theft Auto 6 in-game characters dressed as police officers outside a store, fitting the game and general context of an in-game activity guide. The com",
+    "checkedAt": "2026-12-02T02:01:48.476Z"
+  },
   "https://assets-prd.ignimgs.com/2026/12/01/gta-6-experts-astounded-detail-1796161578668.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
     "score": 9,
     "reason": "The image features high-quality in-game or promotional media depicting a helicopter scene fitting for a Grand Theft Auto heist article. It is sharp, visually striking, and relevant",
     "checkedAt": "2026-12-02T02:01:43.473Z"
   },
+  "https://assets-prd.ignimgs.com/2026/12/01/rappers-real-dimez-club-party-1796157272854.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly depicts in-game character models resembling rappers recording in a studio, fitting the headline about GTA 6's Real Dimez characters. It is vibrant, sharp, and vis",
+    "checkedAt": "2026-12-02T00:01:51.679Z"
+  },
   "https://insider-gaming.com/wp-content/uploads/2026/12/1a233c0f9dc77-screenshotUrl-scaled.jpeg::grand theft auto 6": {
     "ok": true,
     "score": 8,
     "reason": "The image is a clear, high-quality in-game screenshot from Grand Theft Auto 6, depicting a character standing in front of holiday decorations. It is visually appealing, well-lit, a",
     "checkedAt": "2026-12-02T00:01:43.324Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-jasopn-lucia-bank-robbery.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official-looking promotional screenshot from Grand Theft Auto 6 depicting a bank robbery scene, which matches the headline about gameplay achievements. However, the",
+    "checkedAt": "2026-12-01T22:02:02.024Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/ultimate_edition_hawk_and_little_morgan_revolvers_01.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
     "ok": false,
