@@ -1,4 +1,28 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/M4t3obqZ265kThQrcF47Ga-1920-80.jpg::armored core: prisoner's vigil": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art of a mecha in a gritty, rainy setting, which perfectly fits the Armored Core franchise announcement and is visually striking for a news thum",
+    "checkedAt": "2026-12-11T20:03:18.867Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/11/ss-75ab42b83d6b8d47cfc703d89c5124ae79affb7f-1920x1080-1796997777007.jpg?width=1280&format=jpg&auto=webp&quality=80::star wars: knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-quality in-game or promotional screenshot of a droid in a desert environment, perfectly fitting the Star Wars: Knights of the Old Republic Remake aestheti",
+    "checkedAt": "2026-12-11T20:03:00.136Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jasonlucia2.JPG?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows the real-life actors portraying Jason and Lucia in Grand Theft Auto 6 sitting together at an awards show, perfectly aligning with the article's headline about datin",
+    "checkedAt": "2026-12-11T20:02:42.429Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-ciri-1796986236753.jpg?width=1280&format=jpg&auto=webp&quality=80::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Ciri from The Witcher series holding a sword in a dramatic, high-fidelity cinematic shot that perfectly aligns with an article discussing The Witcher 4's visual ",
+    "checkedAt": "2026-12-11T20:02:11.228Z"
+  },
   "https://insider-gaming.com/wp-content/uploads/2026/12/the-witcher-4-forest-scenery.png::the witcher 4": {
     "ok": true,
     "score": 9,
@@ -1379,12 +1403,6 @@
     "reason": "The image is an official-looking promotional screenshot from Grand Theft Auto 6 depicting a bank robbery scene, which matches the headline about gameplay achievements. However, the",
     "checkedAt": "2026-12-01T22:02:02.024Z"
   },
-  "https://kotaku.com/app/uploads/2026/12/shit-beast-1-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly showcases an in-game screenshot from Grand Theft Auto 6 featuring a billboard with a phone number and humorous details, perfectly matching the headline about hid",
-    "checkedAt": "2026-12-01T20:01:54.485Z"
-  },
   "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1444,6 +1462,18 @@
     "score": 8,
     "reason": "The image features a high-quality Grand Theft Auto 6 in-game vehicle screenshot that is visually striking and well-composed, fitting the article about GTA 6 easter eggs and mission",
     "checkedAt": "2026-11-29T05:20:35.931Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-cintra-wide-1796991006727.jpg?width=1280&format=jpg&auto=webp&quality=80::the witcher 4": {
+    "ok": false,
+    "score": 3,
+    "reason": "While the image is visually stunning and depicts a high-fidelity medieval fantasy nautical scene, it is actually a screenshot from a different game or cinematic (specifically resem",
+    "checkedAt": "2026-12-11T20:02:08.388Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/11/witcher-4-zayin-1796996273036.jpg?width=1280&format=jpg&auto=webp&quality=80::the witcher 4": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a character from God of War Ragnarok (Tyr), which is completely unrelated to The Witcher 4, making it irrelevant despite being a visually clear screenshot.",
+    "checkedAt": "2026-12-11T20:02:04.780Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/steam-crop-portrait-4x5.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::star wars: knights of the old republic remake": {
     "ok": false,
@@ -1978,6 +2008,12 @@
     "score": 3,
     "reason": "The image features generic characters holding assault rifles in front of a bank vault, which does not depict Grand Theft Auto 6 characters or its specific art style, making it irre",
     "checkedAt": "2026-12-01T22:01:43.628Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/shit-beast-1-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image directly showcases an in-game screenshot from Grand Theft Auto 6 featuring a billboard with a phone number and humorous details, perfectly matching the headline about hid",
+    "checkedAt": "2026-12-01T20:01:54.485Z"
   },
   "https://assets-prd.ignimgs.com/2026/11/30/gta6-steamdeck-blogroll2-1796077467685.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
