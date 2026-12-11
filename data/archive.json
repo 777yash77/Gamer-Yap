@@ -560,6 +560,55 @@
     "publishedAt": "2026-12-08T14:03:24.000Z"
   },
   {
+    "id": "674e289498a0dbbd",
+    "title": "GTA 6 Patch 1.003.001 Drops Today To Fix Broken Missions",
+    "summary": "Rockstar Games is rolling out Patch 1.003.001 today to address broken missions in Grand Theft Auto 6. The update aims to smooth out progression blockers that players have encountered.",
+    "content": [
+      "Rockstar Games has announced the immediate rollout of a fresh update for its blockbuster title. Patch 1.003.001 is deploying today across supported platforms.",
+      "The primary focus of this new patch is to resolve frustrating issues where players found themselves stuck during specific campaign missions. Community reports highlighted several progression roadblocks.",
+      "Players experiencing progression halts are encouraged to download the update as soon as it becomes available in their region. The studio hopes this will normalize the gameplay flow for active users.",
+      "Further patch notes detailing exact technical fixes and stability improvements are expected to accompany the rollout."
+    ],
+    "highlights": [
+      "Patch 1.003.001 is rolling out today.",
+      "Designed to fix broken missions and progression blockers.",
+      "Deployed by Rockstar Games for Grand Theft Auto 6."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Players are discussing the rollout of the latest patch, balancing relief over mission fixes with ongoing conversations about game stability and performance.",
+      "viewpoints": [
+        {
+          "stance": "Relieved by Fixes",
+          "detail": "Many players are glad to see prompt updates targeting progress-halting bugs in missions. It shows the developers are actively addressing immediate community pain points."
+        },
+        {
+          "stance": "Cautious Optimism",
+          "detail": "Some community members remain wary until they can test whether the patch truly resolves all underlying issues. They are monitoring player reports before diving back in."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155",
+    "image": "https://kotaku.com/app/uploads/2026/12/gta-patch-3-1280x720.jpg",
+    "publishedAt": "2026-12-08T12:01:19.000Z"
+  },
+  {
     "id": "6f24d683dcb6e558",
     "title": "Back 4 Blood 2 Steam Closed Beta Leak Points to an Imminent Reveal",
     "summary": "Evidence of a closed beta for Back 4 Blood 2 has surfaced on Steam, pointing toward a potential surprise reveal at The Game Awards. The leak includes official artwork featuring four new heroes and the return of the Tallboy infected.",
@@ -713,6 +762,57 @@
     "url": "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales",
     "image": "https://assetsio.gnwcdn.com/onimusha-sales.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-08T09:51:30.000Z"
+  },
+  {
+    "id": "c8bf1a40ea16ca58",
+    "title": "Valve Disables Portal 2 Online Co-op Amid Fears of Dangerous New Source Engine Malware Exploits",
+    "summary": "Valve has quietly disabled the online co-op matchmaking feature in Portal 2 following mounting community alarms over a severe remote code execution exploit. Players are warning that the vulnerability, allegedly stemming from recent source code leaks, could allow malicious actors to instantly download and execute malware onto unsuspecting PCs.",
+    "content": [
+      "Valve has officially disabled 'Find a Partner Online', the online co-op matchmaking feature for Portal 2, as part of a small patch released on Monday. While the studio's patch notes did not explicitly state the reasoning behind the removal, the update arrives amid rising fears over the Source Engine's susceptibility to dangerous remote code execution (RCE) exploits. These security flaws can allow hackers to remotely inject malware and malicious code into a victim's PC without their knowledge, presenting a significant threat through random matchmaking pools.",
+      "Like many classic titles from the developer, Portal 2 is built on the Source Engine. In recent days, Valve communities on platforms like Discord and Reddit have been sounding the alarm regarding a sharp rise in RCE attacks targeting older versions of the engine. A prominent Discord moderator warned community members that clicking matchmaking buttons carried a high risk of instantly downloading and executing malware, urging players to completely avoid online co-op features until a proper fix is deployed.",
+      "Wider discussions within the player base pin the blame on recent Valve source code leaks, which exposed older iterations of the engine alongside early builds of Portal 2, giving malicious actors an opening to discover vulnerable security gaps. Although Valve has not officially confirmed whether the disabling of co-op play directly results from this discovery or the general 'security fixes and improvements' mentioned in the patch, it remains unclear if console versions on platforms like the Nintendo Switch, PS3, and Xbox 360 are impacted, though isolated matchmaking pools make it unlikely.",
+      "Over the course of the year, Valve has continued to patch Portal 2 on a semi-regular basis, frequently addressing security vulnerabilities reported by the HackerOne ethical hacking community. Despite being over a decade old, the classic puzzle game continues to maintain a dedicated active player base on Steam, boasting a daily peak concurrent average of around 1,500 players, underscoring the urgent need for robust security protections to safeguard the community."
+    ],
+    "highlights": [
+      "Valve disables Portal 2 online co-op matchmaking in a surprise Monday update.",
+      "Community members sound alarms over severe Source Engine remote code execution malware exploits.",
+      "Warnings suggest random matchmaking could instantly download malicious code onto victim PCs.",
+      "Portal 2 retains an active daily player base on Steam, heightening the urgency for fixes."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "Reddit",
+        "Discord",
+        "Steam"
+      ],
+      "summary": "Gamers across Reddit and Discord are heavily debating the sudden removal of online co-op and the underlying security risks tied to older Source Engine builds. While many players praise Valve for taking swift action to protect users from malicious attacks, others are frustrated by the lack of direct communication and transparency regarding when features will return.",
+      "viewpoints": [
+        {
+          "stance": "Praising Valve's Caution",
+          "detail": "Many community members believe disabling the feature was a necessary and responsible move to prevent widespread malware infections from spreading through random matchmaking."
+        },
+        {
+          "stance": "Demanding Transparency",
+          "detail": "Other players feel frustrated by the lack of clear, detailed communication from Valve regarding the exact nature of the security flaws and a timeline for a permanent fix."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Portal 2",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Malware Exploit Panic",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
+    "image": "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-08T09:20:40.000Z"
   },
   {
     "id": "cdc1317132b80db8",

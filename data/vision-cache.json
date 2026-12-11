@@ -1,4 +1,10 @@
 {
+  "https://assetsio.gnwcdn.com/project-sanguis-header.jpg?width=1200&quality=85&format=jpg&auto=webp::project sanguis": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a relevant screenshot from Shinji Mikami's new studio project, showcasing a striking, cinematic horror aesthetic that fits the tone of the article well.",
+    "checkedAt": "2026-12-11T10:02:50.311Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/Q8g2yxfo6GrySoLQSt25b4-1920-80.jpg::secret level": {
     "ok": true,
     "score": 9,
@@ -1205,6 +1211,12 @@
     "reason": "The image is a high quality in-game screenshot from Grand Theft Auto 6 showing a character on a wooden dock at sunset, fitting the game and aesthetic well, though it does not expli",
     "checkedAt": "2026-12-02T20:01:54.013Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/rdr2-steam-gta-6.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly features Arthur Morgan from Red Dead Redemption 2 photoshopped against a GTA 6 Vice City background, perfectly matching the headline discussing the crossover in p",
+    "checkedAt": "2026-12-02T20:01:44.555Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-image.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1444,6 +1456,12 @@
     "score": 8,
     "reason": "The image features a high-quality Grand Theft Auto 6 in-game vehicle screenshot that is visually striking and well-composed, fitting the article about GTA 6 easter eggs and mission",
     "checkedAt": "2026-11-29T05:20:35.931Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/Crossfire-top-1280x720.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features characters from Crossfire, but the article is about Grand Theft Auto 6. Therefore, it is irrelevant despite being visually clear.",
+    "checkedAt": "2026-12-11T10:02:39.756Z"
   },
   "https://cdn.mos.cms.futurecdn.net/EZ63vChDWhPSQ55Dnu6HWM.jpg::skull and bones": {
     "ok": false,
@@ -1780,12 +1798,6 @@
     "score": 8,
     "reason": "The image shows an in-game cinematic scene from Grand Theft Auto 6 featuring a character driving, which perfectly aligns with the article's headline about auto drive and cinematic ",
     "checkedAt": "2026-12-02T22:01:36.319Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/rdr2-steam-gta-6.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly features Arthur Morgan from Red Dead Redemption 2 photoshopped against a GTA 6 Vice City background, perfectly matching the headline discussing the crossover in p",
-    "checkedAt": "2026-12-02T20:01:44.555Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_Duval_07.jpg?w=1200::grand theft auto 6": {
     "ok": true,
