@@ -1,4 +1,22 @@
 {
+  "https://insider-gaming.com/wp-content/uploads/2026/12/the-witcher-4-forest-scenery.png::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a direct in-engine/in-game screenshot from The Witcher 4 trailer as discussed in the headline. It features a cinematic, atmospheric composition of the protagonist by a",
+    "checkedAt": "2026-12-11T18:03:26.662Z"
+  },
+  "https://insider-gaming.com/wp-content/uploads/2026/12/Witcher-4-Geralt.jpg::the witcher 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Geralt of Rivia in high fidelity, directly tying into the narrative about The Witcher franchise and the upcoming Witcher 4. Although slightly dark, the compositi",
+    "checkedAt": "2026-12-11T18:02:53.391Z"
+  },
+  "https://assetsio.gnwcdn.com/kotor-revan.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Darth Malak, a central character from Star Wars: Knights of the Old Republic, depicted with high visual fidelity suitable for a remake announcement trailer. The ",
+    "checkedAt": "2026-12-11T18:02:39.066Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4082030/684eef84938d871e9f693b07a8d26f774440c27d/ss_684eef84938d871e9f693b07a8d26f774440c27d.1920x1080.jpg?t=1794516600::barbie rewind": {
     "ok": true,
     "score": 9,
@@ -1343,12 +1361,6 @@
     "reason": "The image shows a vibrant aerial screenshot of a coastal setting resembling Grand Theft Auto 6's Vice City environment, featuring a seaplane, islands, and a bridge. It is visually ",
     "checkedAt": "2026-12-02T02:03:10.155Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-23.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an authentic, high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6 showing a character on a custom car, perfectly matching the game and stor",
-    "checkedAt": "2026-12-02T02:02:56.599Z"
-  },
   "https://assets-prd.ignimgs.com/2026/12/01/gta-6-escape-cops-header-1796156536904.webp?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1372,36 +1384,6 @@
     "score": 9,
     "reason": "The image directly showcases an in-game screenshot from Grand Theft Auto 6 featuring a billboard with a phone number and humorous details, perfectly matching the headline about hid",
     "checkedAt": "2026-12-01T20:01:54.485Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/30/gta6-steamdeck-blogroll2-1796077467685.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image perfectly fits the headline about streaming GTA 6 on the Steam Deck, showing the game playing on the handheld device against a themed background. It is visually clean, sh",
-    "checkedAt": "2026-12-01T20:01:45.002Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/gtavi-18-1796133698825.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality promotional artwork for Grand Theft Auto 6, showing the main protagonists in a rural setting with an explosion in the background, making it visually",
-    "checkedAt": "2026-12-01T18:02:16.731Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/pgTwJvucXFLqqu5Xn4TNQV-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an in-game screenshot or cutscene from Grand Theft Auto 6 matching the primary game and article topic, showing high visual fidelity and good composition.",
-    "checkedAt": "2026-12-01T18:02:07.066Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-11.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality in-game cutscene artwork from Grand Theft Auto 6, depicting an intense armed confrontation that fits the game and visually complements the article.",
-    "checkedAt": "2026-12-01T18:01:57.536Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/gtavi-55-1796143641187.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 10,
-    "reason": "This is an official, highly detailed, vibrant screenshot from Grand Theft Auto 6 showing Vice City's skyline during a dramatic thunderstorm, making it a perfect and stunning widesc",
-    "checkedAt": "2026-12-01T18:01:48.534Z"
   },
   "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
@@ -1883,6 +1865,12 @@
     "reason": "While the image is visually striking and high quality, it depicts a generic action scene with a character on a motorcycle and a police car, which does not match the protagonist sty",
     "checkedAt": "2026-12-02T02:03:05.223Z"
   },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-23.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an authentic, high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6 showing a character on a custom car, perfectly matching the game and stor",
+    "checkedAt": "2026-12-02T02:02:56.599Z"
+  },
   "https://assetsio.gnwcdn.com/GTA-6-vignette.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1990,6 +1978,36 @@
     "score": 3,
     "reason": "The image features generic characters holding assault rifles in front of a bank vault, which does not depict Grand Theft Auto 6 characters or its specific art style, making it irre",
     "checkedAt": "2026-12-01T22:01:43.628Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/11/30/gta6-steamdeck-blogroll2-1796077467685.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image perfectly fits the headline about streaming GTA 6 on the Steam Deck, showing the game playing on the handheld device against a themed background. It is visually clean, sh",
+    "checkedAt": "2026-12-01T20:01:45.002Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/01/gtavi-18-1796133698825.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality promotional artwork for Grand Theft Auto 6, showing the main protagonists in a rural setting with an explosion in the background, making it visually",
+    "checkedAt": "2026-12-01T18:02:16.731Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/pgTwJvucXFLqqu5Xn4TNQV-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an in-game screenshot or cutscene from Grand Theft Auto 6 matching the primary game and article topic, showing high visual fidelity and good composition.",
+    "checkedAt": "2026-12-01T18:02:07.066Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-11.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality in-game cutscene artwork from Grand Theft Auto 6, depicting an intense armed confrontation that fits the game and visually complements the article.",
+    "checkedAt": "2026-12-01T18:01:57.536Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/01/gtavi-55-1796143641187.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 10,
+    "reason": "This is an official, highly detailed, vibrant screenshot from Grand Theft Auto 6 showing Vice City's skyline during a dramatic thunderstorm, making it a perfect and stunning widesc",
+    "checkedAt": "2026-12-01T18:01:48.534Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/12/b11c4b5e-752a-4779-bfba-a31818fc3637-1-1024x576.png::grand theft auto 6": {
     "ok": true,

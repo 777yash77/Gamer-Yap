@@ -1,5 +1,56 @@
 [
   {
+    "id": "37fa23254a1c3fca",
+    "title": "CD Projekt Red Confirms The Witcher 4 Trailer Was Built Entirely In-Game",
+    "summary": "Following its appearance at The Game Awards, CD Projekt Red confirmed that The Witcher 4 trailer was captured entirely in-engine with Unreal Engine animations. The upcoming blockbuster, slated for a 2028 release, features the return of Geralt and a surprise appearance by Lady Gaga as Aurelia.",
+    "content": [
+      "At The Game Awards on December 10, CD Projekt Red revealed a new trailer for The Witcher 4, which was named the Most Anticipated Game. Following the show, GameStar published an interview with CD Projekt Red discussing the in-engine graphics, gameplay, and what players can expect at launch.",
+      "When asked if the footage was a pre-rendered cinematic, Creative Director Kajetan Kapuściński clarified that the scenes were created directly within the game world to showcase their creative direction and ambition. Game Director Sebastian Kalemba further confirmed that the finished game should match the trailer's graphical quality outside of cutscenes, noting that the animations come directly from Unreal Engine animation sets.",
+      "The trailer generated substantial buzz among fans by revealing the return of Geralt alongside Lady Gaga making her debut as a character named Aurelia. The footage also provided a detailed look at the game's locations and monsters.",
+      "Additionally, the official social media account for The Witcher 4 advised new players that they should experience The Witcher 3 before diving into the upcoming title. The game is currently scheduled for release sometime in 2028, with no specific launch date announced yet."
+    ],
+    "highlights": [
+      "CD Projekt Red confirmed The Witcher 4 trailer was created entirely within the game world.",
+      "Game Director Sebastian Kalemba stated that final graphics will match the trailer using Unreal Engine animations.",
+      "Geralt returns in the footage alongside Lady Gaga debuting as Aurelia.",
+      "The title is slated for a 2028 release window, and developers recommend playing The Witcher 3 first."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "YouTube",
+        "Discord"
+      ],
+      "summary": "Fans are overwhelmingly excited about the visual fidelity of the new trailer, especially after learning it was captured in-game using Unreal Engine. Discussion is heavily focused on Geralt's return and the unexpected inclusion of Lady Gaga as Aurelia, while community members also debate the studio's recommendation to play the third installment first.",
+      "viewpoints": [
+        {
+          "stance": "Impressed by Visuals",
+          "detail": "Many players expressed excitement that the trailer's stunning graphics and animations are representative of actual in-engine capabilities rather than a pre-rendered cinematic. Fans believe this sets a high bar for the technical ambition of the upcoming Unreal Engine switch."
+        },
+        {
+          "stance": "Surprised by Casting",
+          "detail": "The community is actively discussing and reacting to Lady Gaga's debut appearance as Aurelia within the game world. While some are thrilled by the unexpected crossover, others are curious to see how heavily her character will feature in the narrative."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "The Witcher 4",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2028",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 9,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/developers-confirm-the-witcher-4-trailer-was-made-in-game",
+    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/the-witcher-4-forest-scenery.png",
+    "publishedAt": "2026-12-11T16:07:53.000Z"
+  },
+  {
     "id": "81d2f8b9b497b542",
     "title": "Star Wars: Knights of the Old Republic Remake Lead Confirms Where It Fits in Canon",
     "summary": "Following its reemergence at The Game Awards 2026 with a brand-new trailer from developer Saber Interactive, co-game director Uros Banjesevic has clarified that the Knights of the Old Republic remake will remain classified as a Legends story. While not part of the official Disney-era canon, the development team is working closely with Lucasfilm Games to ensure the narrative feels authentic and true to the galaxy.",
@@ -49,6 +100,57 @@
     "url": "https://www.polygon.com/star-wars-knights-of-the-old-republic-remake-not-canon-legends-story",
     "image": "https://www.gematsu.com/wp-content/uploads/2026/12/KOTOR-Remake-Ann_12-10-26.jpg",
     "publishedAt": "2026-12-11T15:25:10.000Z"
+  },
+  {
+    "id": "a8a6985fac3c6641",
+    "title": "GTA 6 Smashes The Game Awards Record With Eight Wins But Lands Major Asterisk",
+    "summary": "Rockstar's blockbuster sequel dominated The Game Awards by capturing eight trophies, including overall Game of the Year and multiple creative awards. However, an asterisk remains on its historic sweep because Clair Obscur: Expedition 33 still holds the record for most wins from a single show.",
+    "content": [
+      "Rockstar's GTA 6 achieved a monumental milestone by winning eight total awards at The Game Awards, culminating in the prestigious overall Game of the Year title. When combined with its previous wins for Most Anticipated Game in 2024 and 2025, the title is now officially the most celebrated game in the history of the show. This impressive haul surpasses Clair Obscur: Expedition 33, which previously won nine awards across its run.",
+      "Despite the historic overall count, a notable asterisk applies to the victory. The single-show record for the most awards from one event continues to belong to Expedition 33, meaning GTA 6's dominance spanned multiple years of anticipation categories. Furthermore, the one and only category that GTA 6 was nominated for and ultimately failed to secure was Best Art Direction, which instead went to Nintendo's The Legend of Zelda: Ocarina of Time for Switch 2.",
+      "This triumph marks a historic first for Rockstar Games, as it is the developer's very first title to win overall Game of the Year at The Game Awards. Their previous massive release, Red Dead Redemption II, narrowly lost the top honor to Sony's God of War back in 2018. While The Game Awards officially began in 2014—a year after GTA 5 originally launched—GTA 5 previously captured Game of the Year at the 2013 VGX show.",
+      "Beyond the top prize, GTA 6 secured victories in Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Performance for Manni L. Perez's portrayal of Lucia, Best Action/Adventure Game, and the fan-voted Players' Voice category. While Rockstar celebrated a massive night, Capcom emerged as the biggest loser of the event by picking up a staggering 13 nominations yet walking away with zero wins."
+    ],
+    "highlights": [
+      "GTA 6 won eight total awards at The Game Awards, including overall Game of the Year.",
+      "The title surpassed Expedition 33 to become the most celebrated game in the history of the show.",
+      "Nintendo's Zelda: Ocarina of Time for Switch 2 beat GTA 6 for Best Art Direction.",
+      "Capcom led all nominees with 13 nominations but won zero awards."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Community discussions are heavily divided over GTA 6 sweeping multiple categories versus the technical and single-show record distinctions. While fans celebrate Manni L. Perez's performance win for Lucia and the massive overall trophy count, others debate the nuances of its historic standing compared to Expedition 33 and Capcom's shutout.",
+      "viewpoints": [
+        {
+          "stance": "Historic Triumph",
+          "detail": "Supporters argue that winning eight awards including Game of the Year cements GTA 6 as an undeniable generational masterpiece. Fans are particularly thrilled to see Rockstar finally take home the top prize after past near-misses with Red Dead Redemption II."
+        },
+        {
+          "stance": "The Asterisk Debate",
+          "detail": "Skeptics point out that the single-show record still belongs to Expedition 33, meaning the framing of the record needs careful context. Others note the irony of Capcom securing 13 nominations only to be completely shut out of the winner's circle."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 9,
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk",
+    "image": "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-11T14:13:12.000Z"
   },
   {
     "id": "aa1587a55599299f",
@@ -103,55 +205,56 @@
     "publishedAt": "2026-12-11T16:00:00.000Z"
   },
   {
-    "id": "a8a6985fac3c6641",
-    "title": "GTA 6 Smashes The Game Awards Record With Eight Wins But Lands Major Asterisk",
-    "summary": "Rockstar's blockbuster sequel dominated The Game Awards by capturing eight trophies, including overall Game of the Year and multiple creative awards. However, an asterisk remains on its historic sweep because Clair Obscur: Expedition 33 still holds the record for most wins from a single show.",
+    "id": "bbc1e117b2e11e9f",
+    "title": "CD Projekt Red Warns Newcomers: You 'Have To Play' The Witcher 3 Before The Witcher 4",
+    "summary": "Following a major new trailer at The Game Awards, the official Witcher social media account told curious newcomers that they must play The Witcher 3 first. With Lady Gaga slated to appear and Ciri taking center stage, anticipation for the 2028 title is reaching a fever pitch.",
     "content": [
-      "Rockstar's GTA 6 achieved a monumental milestone by winning eight total awards at The Game Awards, culminating in the prestigious overall Game of the Year title. When combined with its previous wins for Most Anticipated Game in 2024 and 2025, the title is now officially the most celebrated game in the history of the show. This impressive haul surpasses Clair Obscur: Expedition 33, which previously won nine awards across its run.",
-      "Despite the historic overall count, a notable asterisk applies to the victory. The single-show record for the most awards from one event continues to belong to Expedition 33, meaning GTA 6's dominance spanned multiple years of anticipation categories. Furthermore, the one and only category that GTA 6 was nominated for and ultimately failed to secure was Best Art Direction, which instead went to Nintendo's The Legend of Zelda: Ocarina of Time for Switch 2.",
-      "This triumph marks a historic first for Rockstar Games, as it is the developer's very first title to win overall Game of the Year at The Game Awards. Their previous massive release, Red Dead Redemption II, narrowly lost the top honor to Sony's God of War back in 2018. While The Game Awards officially began in 2014—a year after GTA 5 originally launched—GTA 5 previously captured Game of the Year at the 2013 VGX show.",
-      "Beyond the top prize, GTA 6 secured victories in Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Performance for Manni L. Perez's portrayal of Lucia, Best Action/Adventure Game, and the fan-voted Players' Voice category. While Rockstar celebrated a massive night, Capcom emerged as the biggest loser of the event by picking up a staggering 13 nominations yet walking away with zero wins."
+      "We got another look at The Witcher 4 during last night's The Game Awards, with CD Projekt Red's latest trailer undoubtedly being one of the show's biggest highlights. Having also taken home the award for Most Anticipated Game, excitement surrounding the upcoming sequel is arguably higher than ever.",
+      "It's also catching the attention of newcomers, many of whom have taken to social media to ask whether they need to play The Witcher 3 before jumping into 2028's The Witcher 4. Well, the game's official social media account seems to think so, with one particularly enthusiastic response telling newcomers that they 'have to play' the previous entry first.",
+      "That might seem like an obvious question, given that The Witcher 4 is a direct sequel to 2015's The Witcher 3. However, it's becoming increasingly common for major sequels to accommodate newcomers, offering stories that can largely be enjoyed without experiencing everything that came before.",
+      "Well, if The Witcher 4's social media account is anything to go by, you'd be doing yourself a disservice by skipping the previous game. Responding to questions from curious newcomers, the account noted that players need to experience the third game to understand Ciri's character development and her importance in the story.",
+      "Of course, it's worth remembering that these responses are coming from the game's social media account, which is clearly having some fun engaging with the excitement surrounding the sequel. Besides, with Geralt also making an appearance in the latest trailer and a new Songs of the Pass expansion on the horizon, there are plenty of reasons to dive back into the franchise."
     ],
     "highlights": [
-      "GTA 6 won eight total awards at The Game Awards, including overall Game of the Year.",
-      "The title surpassed Expedition 33 to become the most celebrated game in the history of the show.",
-      "Nintendo's Zelda: Ocarina of Time for Switch 2 beat GTA 6 for Best Art Direction.",
-      "Capcom led all nominees with 13 nominations but won zero awards."
+      "The official Witcher account strongly advised newcomers to play The Witcher 3 before the sequel.",
+      "The Witcher 4 picked up the award for Most Anticipated Game at The Game Awards.",
+      "A shocking reveal confirmed that Lady Gaga will appear in the game.",
+      "The Witcher 4 is currently slated for a 2028 release window."
     ],
     "socialPulse": {
-      "sentiment": "Mixed",
+      "sentiment": "Hyped",
       "viralPlatforms": [
         "X / Twitter",
-        "Reddit",
-        "YouTube"
+        "Discord",
+        "Reddit"
       ],
-      "summary": "Community discussions are heavily divided over GTA 6 sweeping multiple categories versus the technical and single-show record distinctions. While fans celebrate Manni L. Perez's performance win for Lucia and the massive overall trophy count, others debate the nuances of its historic standing compared to Expedition 33 and Capcom's shutout.",
+      "summary": "Fans are intensely buzzing on social media following the latest trailer debut at The Game Awards. Much of the online debate focuses on the unexpected Lady Gaga casting reveal and whether newcomers will be entirely lost without playing the previous masterpiece.",
       "viewpoints": [
         {
-          "stance": "Historic Triumph",
-          "detail": "Supporters argue that winning eight awards including Game of the Year cements GTA 6 as an undeniable generational masterpiece. Fans are particularly thrilled to see Rockstar finally take home the top prize after past near-misses with Red Dead Redemption II."
+          "stance": "Essential Prerequisite",
+          "detail": "Many veteran fans and the social media team argue that playing the third game is vital to fully grasping Ciri's deep character arc. Skipping it would completely rob her new role in the upcoming sequel of its emotional weight."
         },
         {
-          "stance": "The Asterisk Debate",
-          "detail": "Skeptics point out that the single-show record still belongs to Expedition 33, meaning the framing of the record needs careful context. Others note the irony of Capcom securing 13 nominations only to be completely shut out of the winner's circle."
+          "stance": "Accessible Storytelling",
+          "detail": "Other community members wonder if modern AAA sequels will streamline the narrative so that fresh players can jump right in without homework. However, most agree that revisiting one of the greatest RPGs of all time is time well spent regardless."
         }
       ]
     },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
+    "category": "Social Opinions",
+    "gameTitle": "The Witcher 4",
     "gameScale": "AAA",
     "fanbaseScore": 10,
-    "isUpcoming": false,
+    "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "",
+    "releaseWindow": "2028",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": true,
     "importance": 9,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk",
-    "image": "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-11T14:13:12.000Z"
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/you-have-to-play-witcher-3-before-witcher-4-official-account-says",
+    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/Witcher-4-Geralt.jpg",
+    "publishedAt": "2026-12-11T12:18:02.000Z"
   },
   {
     "id": "a829c0756d1e8bb8",
@@ -560,57 +663,6 @@
     "publishedAt": "2026-12-11T02:32:12.000Z"
   },
   {
-    "id": "b522768dc7d36aa4",
-    "title": "Secret Level Season 2 Announced with Halo, Warcraft, and a Dark Take on Pong",
-    "summary": "Amazon Prime's animated anthology series Secret Level has officially announced its second season, featuring high-profile franchises like Halo and Warcraft alongside unexpected picks like Pong. Following a mixed reception to the first season, the upcoming episodes are scheduled to air in the summer of 2027.",
-    "content": [
-      "During an announcement at The Game Awards, Secret Level revealed the lineup for its highly anticipated second season. While the show's first season featured adaptations ranging from Pac-Man to Warhammer 40,000, Microsoft notably declined requests to include Master Chief at the time. However, the tech giant has given the green light for season two, securing Halo a prominent spot in the upcoming anthology.",
-      "Alongside Halo, the newly released docket of featured games includes Warcraft, Slay the Spire, Warhammer Age of Sigmar, Little Nightmares, Centipede, Metal Slug, Brawl Stars, Replaced, and Pong. The inclusion of arcade classics like Pong has already sparked curiosity among fans wondering how a narrative-driven television episode will handle the iconic minimalist game.",
-      "The first season of the show delivered a mixed bag of critical and fan reception, featuring standout episodes like the Warhammer 40K installment starring Titus from Space Marine alongside others that felt more like promotional trailers. With the Game Awards already serving as a hub for industry trailers, viewers are hoping season two leans harder into narrative depth.",
-      "Fans eager to see how these diverse gaming universes translate to the screen will have a bit of a wait ahead of them. The second season of Secret Level is officially scheduled to air on Amazon Prime in the summer of 2027."
-    ],
-    "highlights": [
-      "Secret Level Season 2 officially announced during The Game Awards.",
-      "Microsoft approves the use of Halo, featuring Master Chief in the new season.",
-      "Other featured titles include Warcraft, Slay the Spire, Little Nightmares, and Pong.",
-      "Season 2 is scheduled to premiere on Amazon Prime in summer 2027."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing major excitement over Microsoft finally allowing Halo to be featured in the anthology series. Much of the community discussion centers around how bizarre and intriguing a dark adaptation of Pong will look, while others are debating whether the second season can improve upon the hit-and-miss pacing of the first.",
-      "viewpoints": [
-        {
-          "stance": "Halo Inclusion Win",
-          "detail": "Many players are thrilled that Microsoft changed its mind, noting that Master Chief's inclusion was the biggest missing piece from the first season. Fans expect this episode to be a major highlight of the upcoming anthology."
-        },
-        {
-          "stance": "Curious About Pong",
-          "detail": "A large segment of the community is sharing memes and expressing fascination over how the studio plans to make a compelling narrative out of Pong. It has become one of the most talked-about creative choices on the season two docket."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Secret Level",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Summer 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo",
-    "image": "https://cdn.mos.cms.futurecdn.net/Q8g2yxfo6GrySoLQSt25b4-1920-80.jpg",
-    "publishedAt": "2026-12-11T04:07:42.000Z"
-  },
-  {
     "id": "3546eb7b17564ff6",
     "title": "The Witcher 4 Trailer Drops at The Game Awards with Ciri, Geralt, and Iorveth's Return",
     "summary": "The Witcher 4 made a massive splash at The Game Awards 2026 with a brand-new trailer showcasing Ciri as the lead, the return of fan-favorite Iorveth, and Geralt passing the torch. The footage also revealed a plague-stricken world and high-profile celebrity cast members.",
@@ -712,6 +764,57 @@
     "url": "https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis",
     "image": "https://assetsio.gnwcdn.com/project-sanguis-header.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-11T02:12:10.000Z"
+  },
+  {
+    "id": "b522768dc7d36aa4",
+    "title": "Secret Level Season 2 Announced with Halo, Warcraft, and a Dark Take on Pong",
+    "summary": "Amazon Prime's animated anthology series Secret Level has officially announced its second season, featuring high-profile franchises like Halo and Warcraft alongside unexpected picks like Pong. Following a mixed reception to the first season, the upcoming episodes are scheduled to air in the summer of 2027.",
+    "content": [
+      "During an announcement at The Game Awards, Secret Level revealed the lineup for its highly anticipated second season. While the show's first season featured adaptations ranging from Pac-Man to Warhammer 40,000, Microsoft notably declined requests to include Master Chief at the time. However, the tech giant has given the green light for season two, securing Halo a prominent spot in the upcoming anthology.",
+      "Alongside Halo, the newly released docket of featured games includes Warcraft, Slay the Spire, Warhammer Age of Sigmar, Little Nightmares, Centipede, Metal Slug, Brawl Stars, Replaced, and Pong. The inclusion of arcade classics like Pong has already sparked curiosity among fans wondering how a narrative-driven television episode will handle the iconic minimalist game.",
+      "The first season of the show delivered a mixed bag of critical and fan reception, featuring standout episodes like the Warhammer 40K installment starring Titus from Space Marine alongside others that felt more like promotional trailers. With the Game Awards already serving as a hub for industry trailers, viewers are hoping season two leans harder into narrative depth.",
+      "Fans eager to see how these diverse gaming universes translate to the screen will have a bit of a wait ahead of them. The second season of Secret Level is officially scheduled to air on Amazon Prime in the summer of 2027."
+    ],
+    "highlights": [
+      "Secret Level Season 2 officially announced during The Game Awards.",
+      "Microsoft approves the use of Halo, featuring Master Chief in the new season.",
+      "Other featured titles include Warcraft, Slay the Spire, Little Nightmares, and Pong.",
+      "Season 2 is scheduled to premiere on Amazon Prime in summer 2027."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing major excitement over Microsoft finally allowing Halo to be featured in the anthology series. Much of the community discussion centers around how bizarre and intriguing a dark adaptation of Pong will look, while others are debating whether the second season can improve upon the hit-and-miss pacing of the first.",
+      "viewpoints": [
+        {
+          "stance": "Halo Inclusion Win",
+          "detail": "Many players are thrilled that Microsoft changed its mind, noting that Master Chief's inclusion was the biggest missing piece from the first season. Fans expect this episode to be a major highlight of the upcoming anthology."
+        },
+        {
+          "stance": "Curious About Pong",
+          "detail": "A large segment of the community is sharing memes and expressing fascination over how the studio plans to make a compelling narrative out of Pong. It has become one of the most talked-about creative choices on the season two docket."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Secret Level",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Summer 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo",
+    "image": "https://cdn.mos.cms.futurecdn.net/Q8g2yxfo6GrySoLQSt25b4-1920-80.jpg",
+    "publishedAt": "2026-12-11T04:07:42.000Z"
   },
   {
     "id": "e356b629cd176e2b",
@@ -816,6 +919,57 @@
     "publishedAt": "2026-12-11T02:09:19.000Z"
   },
   {
+    "id": "2c7790aff0fead39",
+    "title": "When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions Guide",
+    "summary": "Players exploring Grand Theft Auto 6 can participate in the AudaCity cryptocurrency storyline featuring Papa Audacity. This walkthrough explains when and how to cash out your DaCity Coins before the mission concludes with a massive in-game rug pull.",
+    "content": [
+      "As players explore the state of Leonida in Grand Theft Auto 6, they will eventually stumble upon an initiative called AudaCity. Backed by an enigmatic and energetic frontman known as Papa Audacity, a masked individual famous for his massive PR stunts, this cryptocurrency effort draws players into a wider narrative. By heading toward Ocean Beach, specifically the grassy bottom toward the south of the island, players will spot a character in a stunt suit and helmet preparing to launch off a ramp to drive hype for the blockchain brand.",
+      "Following this initial encounter kicks off a multi-mission storyline spanning Vice City and beyond. As players complete these stunts, they accrue DaCity Coins directly inside the AudaCity app, a decentralized application promoted heavily by Papa Audacity and his team. However, accumulating these digital tokens quickly raises the central question for players: when is the right time to sell DaCity Coins in GTA 6?",
+      "Players only get one chance to sell their accumulated coins, and the opportunity is easily missable. During 'The Audacity', which serves as the final mission for the storyline, players are prompted to check their DaCity balance and decide whether to cash out or hold onto the tokens. The value of DaCity tokens fluctuates wildly during this specific mission, creating a crucial decision point for anyone looking to maximize their in-game payout.",
+      "When the selling option first appears during the elevator ride, the token value has not yet reached its peak. Players must climb the stairs following the elevator ride to watch the ticker hit $5.05, which represents the highest value the token will ever achieve. Failing to sell at this precise moment results in a zeroed-out account after the final stunt, revealing that the entire AudaCity initiative was an in-game rug pull that leaves players empty-handed and surrounded by enraged crypto bros."
+    ],
+    "highlights": [
+      "Locate Papa Audacity in the southern grassy bottom of Ocean Beach to trigger the crypto mission chain.",
+      "Monitor your DaCity Coin balance carefully during the final mission named The Audacity.",
+      "Ignore the initial prompt in the elevator and climb the stairs to sell at the peak price of $5.05.",
+      "Failing to sell your tokens results in a complete rug pull, leaving you with a zeroed-out account."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Community discussions are buzzing over the game's satirical take on cryptocurrency schemes and influencer culture. While many players find the AudaCity storyline hilarious and rewarding to trick out, others are heavily debating the precise window to maximize profits before the inevitable rug pull hits.",
+      "viewpoints": [
+        {
+          "stance": "Satire Appreciation",
+          "detail": "Many players love how Rockstar Games targets real-world crypto culture and influencer scams through Papa Audacity's ridiculous stunts. It adds an entertaining layer of commentary to the open-world experience of Leonida."
+        },
+        {
+          "stance": "Missable Mechanic Frustration",
+          "detail": "Some community members have voiced frustration over how easily the peak selling window can be missed if you do not check the ticker after the elevator ride. Missing the $5.05 peak completely ruins the payout for unsuspecting players."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/when-to-sell-dacity-coin-audacity-missions-gta-6",
+    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI-2026_12_03-22_54_36-1024x576.png",
+    "publishedAt": "2026-12-10T23:53:54.000Z"
+  },
+  {
     "id": "3a3497c5e7bdc570",
     "title": "Big Walk Developer Calls For Xbox Boycott And Free Palestine At The Game Awards",
     "summary": "During his acceptance speech at The Game Awards, House House co-founder Jake Strasser urged viewers to cancel Xbox Game Pass and boycott Xbox games while speaking out against the ongoing genocide in Gaza. The speech received the biggest applause of the night and highlighted Microsoft's inclusion as a prime target of the BDS movement.",
@@ -867,57 +1021,6 @@
     "url": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games",
     "image": "https://cdn.mos.cms.futurecdn.net/phCfLGu7pwPELiwbWc6ax9-1920-80.png",
     "publishedAt": "2026-12-11T02:44:00.000Z"
-  },
-  {
-    "id": "2c7790aff0fead39",
-    "title": "When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions Guide",
-    "summary": "Players exploring Grand Theft Auto 6 can participate in the AudaCity cryptocurrency storyline featuring Papa Audacity. This walkthrough explains when and how to cash out your DaCity Coins before the mission concludes with a massive in-game rug pull.",
-    "content": [
-      "As players explore the state of Leonida in Grand Theft Auto 6, they will eventually stumble upon an initiative called AudaCity. Backed by an enigmatic and energetic frontman known as Papa Audacity, a masked individual famous for his massive PR stunts, this cryptocurrency effort draws players into a wider narrative. By heading toward Ocean Beach, specifically the grassy bottom toward the south of the island, players will spot a character in a stunt suit and helmet preparing to launch off a ramp to drive hype for the blockchain brand.",
-      "Following this initial encounter kicks off a multi-mission storyline spanning Vice City and beyond. As players complete these stunts, they accrue DaCity Coins directly inside the AudaCity app, a decentralized application promoted heavily by Papa Audacity and his team. However, accumulating these digital tokens quickly raises the central question for players: when is the right time to sell DaCity Coins in GTA 6?",
-      "Players only get one chance to sell their accumulated coins, and the opportunity is easily missable. During 'The Audacity', which serves as the final mission for the storyline, players are prompted to check their DaCity balance and decide whether to cash out or hold onto the tokens. The value of DaCity tokens fluctuates wildly during this specific mission, creating a crucial decision point for anyone looking to maximize their in-game payout.",
-      "When the selling option first appears during the elevator ride, the token value has not yet reached its peak. Players must climb the stairs following the elevator ride to watch the ticker hit $5.05, which represents the highest value the token will ever achieve. Failing to sell at this precise moment results in a zeroed-out account after the final stunt, revealing that the entire AudaCity initiative was an in-game rug pull that leaves players empty-handed and surrounded by enraged crypto bros."
-    ],
-    "highlights": [
-      "Locate Papa Audacity in the southern grassy bottom of Ocean Beach to trigger the crypto mission chain.",
-      "Monitor your DaCity Coin balance carefully during the final mission named The Audacity.",
-      "Ignore the initial prompt in the elevator and climb the stairs to sell at the peak price of $5.05.",
-      "Failing to sell your tokens results in a complete rug pull, leaving you with a zeroed-out account."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Community discussions are buzzing over the game's satirical take on cryptocurrency schemes and influencer culture. While many players find the AudaCity storyline hilarious and rewarding to trick out, others are heavily debating the precise window to maximize profits before the inevitable rug pull hits.",
-      "viewpoints": [
-        {
-          "stance": "Satire Appreciation",
-          "detail": "Many players love how Rockstar Games targets real-world crypto culture and influencer scams through Papa Audacity's ridiculous stunts. It adds an entertaining layer of commentary to the open-world experience of Leonida."
-        },
-        {
-          "stance": "Missable Mechanic Frustration",
-          "detail": "Some community members have voiced frustration over how easily the peak selling window can be missed if you do not check the ticker after the elevator ride. Missing the $5.05 peak completely ruins the payout for unsuspecting players."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/when-to-sell-dacity-coin-audacity-missions-gta-6",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI-2026_12_03-22_54_36-1024x576.png",
-    "publishedAt": "2026-12-10T23:53:54.000Z"
   },
   {
     "id": "0b206f02e7bb18a6",
@@ -1066,7 +1169,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 10,
     "source": "Polygon",
     "url": "https://www.polygon.com/grand-theft-auto-6-60-million-units-sold",
@@ -1126,6 +1229,57 @@
     "publishedAt": "2026-12-10T20:33:08.000Z"
   },
   {
+    "id": "bdc0d727d3f9b43a",
+    "title": "Warhammer 40,000: Dawn of War 4 First Major Patch Slashes Matchmaking Times and Fixes Input Delay",
+    "summary": "The first major patch for Warhammer 40,000: Dawn of War 4 has arrived just a week after launch, introducing faster matchmaking, critical input delay fixes, and a wave of balance changes. Players can now enjoy smoother online matches, improved menu hotkeys, and stability fixes for the Necron faction.",
+    "content": [
+      "It has been exactly a week since Warhammer 40,000: Dawn of War 4 bloodily graced our screens, arriving at launch with a patch that smoothed over a couple of rougher edges. And now the game's first major patch is here, bringing in a much broader reach of tweaks, fixes, and improvements that should lead to a more pleasant experience.",
+      "First up, on the multiplayer front, you should now find that matchmaking times for those of you with similar matchmaking ratings have been reduced, thanks to widening the initial matchmaking tolerance and increasing it more quickly during the first three minutes of matchmaking. A timer has been added to show you how long you've been in a queue now too, and you can continue to use text chat once a match has ended while having your matchmaking preferences saved between matches. In a nice quality-of-life improvement, you'll also be returned to the multiplayer or ranked tab after finishing a match as opposed to the main menu.",
+      "In terms of other changes, the input and unit selection systems have been improved to reduce input delay across all game modes, including multiplayer and co-op. An issue where your mouse cursor wouldn't be correctly locked to the game in fullscreen mode has been fixed, as has one where the Build Menu hotkey would not work when the Stratagem, Wargear, or Structure menu was selected. A specific stability problem where an error would occur when extensively using the Necron Reserve has also been resolved.",
+      "This update also brings a range of balancing tweaks, such as Sicarian Ruststalkers being made less effective against vehicles and structures, and more costly to field in large numbers. All Stratagems have seen their anticipation timer reduced, and Gravity Pulse specifically has seen its cooldown duration adjusted. In Last Stand specifically, the developers have increased the damage bonuses granted by several Wargear items to make Commander-focused builds more competitive with builds that emphasise Companion Units."
+    ],
+    "highlights": [
+      "Matchmaking times are significantly reduced with wider initial tolerances and a new queue timer.",
+      "Input delay across multiplayer and co-op modes has been successfully reduced.",
+      "Quality of life updates keep players in the multiplayer menu loop instead of kicking them to the main menu.",
+      "Unit balances adjusted, including nerfs to Sicarian Ruststalkers and buffed Wargear items in Last Stand."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players on Steam and community forums are largely praising the rapid response from developers in pushing out a major patch just a week after release. The reduction in input delay and faster matchmaking times are receiving high praise from competitive and cooperative fans alike. Discussions center around how these quick fixes greatly improve the overall smoothness of the real-time strategy gameplay.",
+      "viewpoints": [
+        {
+          "stance": "Praising Quick Support",
+          "detail": "Many fans are thrilled that the development team acted so quickly to address critical performance issues like input delay and long matchmaking queues. This swift response has restored a lot of goodwill among strategy enthusiasts jumping into the new title."
+        },
+        {
+          "stance": "Eager for Balance Metas",
+          "detail": "Community members are actively dissecting the balance changes, particularly the adjustments to Sicarian Ruststalkers and Last Stand Wargear items. Players are testing whether these updates successfully shake up the early competitive meta."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Warhammer 40,000: Dawn of War 4",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem",
+    "image": "https://assetsio.gnwcdn.com/dawn-of-war-4-iv-_0006_DOW4_SkullsScreenshot_03-2.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-10T17:06:30.000Z"
+  },
+  {
     "id": "d345cc3786b597cb",
     "title": "Get Skull and Bones Free in the Epic Games Store 2026 Holiday Sale",
     "summary": "The Epic Games Store 2026 Holiday Sale has officially launched, featuring deep discounts and a headline-grabbing free giveaway of Ubisoft's self-proclaimed quadruple-A title, Skull and Bones. Running until January 7, 2027, the storefront is offering the deluxe edition of the game alongside heavy price cuts on titles like Red Dead Redemption 2 and Battlefield 6.",
@@ -1176,55 +1330,54 @@
     "publishedAt": "2026-12-10T21:26:28.000Z"
   },
   {
-    "id": "bdc0d727d3f9b43a",
-    "title": "Warhammer 40,000: Dawn of War 4 First Major Patch Slashes Matchmaking Times and Fixes Input Delay",
-    "summary": "The first major patch for Warhammer 40,000: Dawn of War 4 has arrived just a week after launch, introducing faster matchmaking, critical input delay fixes, and a wave of balance changes. Players can now enjoy smoother online matches, improved menu hotkeys, and stability fixes for the Necron faction.",
+    "id": "fbffbe10273a427d",
+    "title": "GTA 6 Online May Not Launch Until Summer 2027, Report Claims",
+    "summary": "A new report suggests that the multiplayer mode for Grand Theft Auto 6 may not arrive until summer 2027 or later, potentially giving Rockstar a window to release a PC version beforehand. The single-player game is slated for a console launch in November, leaving open questions about the exact rollout timeline for online play and platform ports.",
     "content": [
-      "It has been exactly a week since Warhammer 40,000: Dawn of War 4 bloodily graced our screens, arriving at launch with a patch that smoothed over a couple of rougher edges. And now the game's first major patch is here, bringing in a much broader reach of tweaks, fixes, and improvements that should lead to a more pleasant experience.",
-      "First up, on the multiplayer front, you should now find that matchmaking times for those of you with similar matchmaking ratings have been reduced, thanks to widening the initial matchmaking tolerance and increasing it more quickly during the first three minutes of matchmaking. A timer has been added to show you how long you've been in a queue now too, and you can continue to use text chat once a match has ended while having your matchmaking preferences saved between matches. In a nice quality-of-life improvement, you'll also be returned to the multiplayer or ranked tab after finishing a match as opposed to the main menu.",
-      "In terms of other changes, the input and unit selection systems have been improved to reduce input delay across all game modes, including multiplayer and co-op. An issue where your mouse cursor wouldn't be correctly locked to the game in fullscreen mode has been fixed, as has one where the Build Menu hotkey would not work when the Stratagem, Wargear, or Structure menu was selected. A specific stability problem where an error would occur when extensively using the Necron Reserve has also been resolved.",
-      "This update also brings a range of balancing tweaks, such as Sicarian Ruststalkers being made less effective against vehicles and structures, and more costly to field in large numbers. All Stratagems have seen their anticipation timer reduced, and Gravity Pulse specifically has seen its cooldown duration adjusted. In Last Stand specifically, the developers have increased the damage bonuses granted by several Wargear items to make Commander-focused builds more competitive with builds that emphasise Companion Units."
+      "Gamers are continuing to watch closely for details regarding a potential PC port of Grand Theft Auto 6 following its upcoming console debut. While previous reports hinted that a PC version could arrive in the opening months of 2027, new information indicates that the accompanying multiplayer mode may not debut until the summer of next year or later.",
+      "According to sources cited by Kotaku, the multiplayer mode is still actively in development. While various timeframes were discussed, consensus from the report points to summer 2027 as a likely window for the online component to officially roll out.",
+      "This timeline would place the online release roughly six months after the initial single-player launch on consoles in November, giving players ample time to experience the story with Jason and Lucia. It could also strategically line up with rumors of an early 2027 PC port, potentially allowing PC players to join in before the online infrastructure goes live.",
+      "Rockstar faces a complex technical task, recalling the multiple delays that affected the PC port of Grand Theft Auto 5. Furthermore, the studio is likely taking extra time to refine the new multiplayer mode following the performance of Red Dead Online, which failed to reach the long-term success of the original GTA Online before receiving its final major update in 2022.",
+      "With Take-Two's legal team actively shutting down unofficial, AI-driven porting attempts, Rockstar holds significant leverage regardless of when official versions drop. Whether timed to precede an online launch or held back for additional polish, the game's commercial success remains virtually guaranteed."
     ],
     "highlights": [
-      "Matchmaking times are significantly reduced with wider initial tolerances and a new queue timer.",
-      "Input delay across multiplayer and co-op modes has been successfully reduced.",
-      "Quality of life updates keep players in the multiplayer menu loop instead of kicking them to the main menu.",
-      "Unit balances adjusted, including nerfs to Sicarian Ruststalkers and buffed Wargear items in Last Stand."
+      "GTA 6's multiplayer mode is rumored to target a summer 2027 release window.",
+      "The timeline could strategically align with an early 2027 PC port launch.",
+      "Rockstar is reportedly taking lessons from Red Dead Online to ensure the new multiplayer mode thrives."
     ],
     "socialPulse": {
-      "sentiment": "Hyped",
+      "sentiment": "Mixed",
       "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter"
+        "X / Twitter",
+        "Reddit"
       ],
-      "summary": "Players on Steam and community forums are largely praising the rapid response from developers in pushing out a major patch just a week after release. The reduction in input delay and faster matchmaking times are receiving high praise from competitive and cooperative fans alike. Discussions center around how these quick fixes greatly improve the overall smoothness of the real-time strategy gameplay.",
+      "summary": "Community discussions are heavily focused on the lengthy wait times for a potential PC port and online mode, alongside side-discussions involving rumors and legal takedowns of unofficial projects. Fans are debating whether Rockstar's staggered release strategy helps with game stability or simply prolongs the wait for non-console players.",
       "viewpoints": [
         {
-          "stance": "Praising Quick Support",
-          "detail": "Many fans are thrilled that the development team acted so quickly to address critical performance issues like input delay and long matchmaking queues. This swift response has restored a lot of goodwill among strategy enthusiasts jumping into the new title."
+          "stance": "Strategic Staggering",
+          "detail": "Some fans believe waiting to launch online play gives developers essential time to ensure stability and incorporate PC players right at the start of the multiplayer era. Others worry that delaying the PC version unnecessarily fragments the player base and frustrates desktop gamers."
         },
         {
-          "stance": "Eager for Balance Metas",
-          "detail": "Community members are actively dissecting the balance changes, particularly the adjustments to Sicarian Ruststalkers and Last Stand Wargear items. Players are testing whether these updates successfully shake up the early competitive meta."
+          "stance": "Cautious Optimism",
+          "detail": "Community members note that learning from Red Dead Online's shortcomings is necessary to keep GTA 6 Online engaging for the long term. However, skepticism remains over whether Rockstar can avoid the port delays that plagued previous franchise releases."
         }
       ]
     },
-    "category": "PC",
-    "gameTitle": "Warhammer 40,000: Dawn of War 4",
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": true,
+    "releaseWindow": "Summer 2027",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
+    "isTrending": false,
+    "importance": 9,
     "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem",
-    "image": "https://assetsio.gnwcdn.com/dawn-of-war-4-iv-_0006_DOW4_SkullsScreenshot_03-2.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-10T17:06:30.000Z"
+    "url": "https://www.rockpapershotgun.com/gta-6s-online-mode-may-not-arrive-until-summer-2027-or-later-report-claims-which-would-give-rockstar-a-nice-window-to-get-pc-folks-on-board-beforehand",
+    "image": "https://assetsio.gnwcdn.com/gta-6-discord-respond-potential-subpoena-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-10T10:47:20.000Z"
   },
   {
     "id": "bd7a51334a9f92c7",
@@ -1279,54 +1432,56 @@
     "publishedAt": "2026-12-10T15:18:20.000Z"
   },
   {
-    "id": "fbffbe10273a427d",
-    "title": "GTA 6 Online May Not Launch Until Summer 2027, Report Claims",
-    "summary": "A new report suggests that the multiplayer mode for Grand Theft Auto 6 may not arrive until summer 2027 or later, potentially giving Rockstar a window to release a PC version beforehand. The single-player game is slated for a console launch in November, leaving open questions about the exact rollout timeline for online play and platform ports.",
+    "id": "e44806aeb712ed50",
+    "title": "Microsoft Store Accidentally Leaks Star Wars: Knights of the Old Republic Remake Trailer",
+    "summary": "An unreleased trailer for Saber's Star Wars: Knights of the Old Republic remake was accidentally uploaded to the Microsoft Store before being quickly pulled down. The footage reveals upgraded visuals, classic returning voice actors, fully voiced protagonists, and a shift to real-time action combat with tactical pause mechanics.",
     "content": [
-      "Gamers are continuing to watch closely for details regarding a potential PC port of Grand Theft Auto 6 following its upcoming console debut. While previous reports hinted that a PC version could arrive in the opening months of 2027, new information indicates that the accompanying multiplayer mode may not debut until the summer of next year or later.",
-      "According to sources cited by Kotaku, the multiplayer mode is still actively in development. While various timeframes were discussed, consensus from the report points to summer 2027 as a likely window for the online component to officially roll out.",
-      "This timeline would place the online release roughly six months after the initial single-player launch on consoles in November, giving players ample time to experience the story with Jason and Lucia. It could also strategically line up with rumors of an early 2027 PC port, potentially allowing PC players to join in before the online infrastructure goes live.",
-      "Rockstar faces a complex technical task, recalling the multiple delays that affected the PC port of Grand Theft Auto 5. Furthermore, the studio is likely taking extra time to refine the new multiplayer mode following the performance of Red Dead Online, which failed to reach the long-term success of the original GTA Online before receiving its final major update in 2022.",
-      "With Take-Two's legal team actively shutting down unofficial, AI-driven porting attempts, Rockstar holds significant leverage regardless of when official versions drop. Whether timed to precede an online launch or held back for additional polish, the game's commercial success remains virtually guaranteed."
+      "Following screenshots that leaked from Aspyr's previously canned version of the Star Wars: Knights of the Old Republic remake, Microsoft seemingly made a major slip-up by uploading a trailer for Saber's currently-in-production version to the Microsoft Store. The trailer was quickly taken down, but not before giving fans a clear look at what the project has to offer.",
+      "The leaked trailer opens with a snippet of the original game's opening cutscene before showcasing dramatically enhanced resolution and texture quality. Notable locations like the Endar Spire look vastly more detailed, alongside appearances by Darth Malak, Carth Onasi, Bastila Shan, and an HK-47 post-trailer stinger.",
+      "The accompanying Microsoft Store description, preserved by Gematsu, revealed two major changes coming to the remake. The player character will now be fully voiced instead of remaining mute, and the original game's turn-based combat system has been replaced with new real-time action combat featuring tactical pause mechanics.",
+      "Promisingly, the trailer also features snippets of gameplay showcasing familiar locales such as Tatooine and Manaan, which now sports a sleeker aesthetic. Furthermore, original voice actors Jennifer Hale, Raphael Sbarge, and Kristoffer Tabori appear to be returning as Bastila, Carth, and HK-47, though Darth Malak and Jedi Master Vandar feature new voice actors.",
+      "While original Canderous Ordo voice actor John Cygan passed away in 2017, leaving massive shoes to fill for a replacement, the overall reveal has generated plenty of excitement. The trailer offers a first substantial look at Saber's take on the classic RPG, though an official release date and window remain unannounced."
     ],
     "highlights": [
-      "GTA 6's multiplayer mode is rumored to target a summer 2027 release window.",
-      "The timeline could strategically align with an early 2027 PC port launch.",
-      "Rockstar is reportedly taking lessons from Red Dead Online to ensure the new multiplayer mode thrives."
+      "A KOTOR remake trailer was accidentally uploaded and leaked early via the Microsoft Store.",
+      "The remake shifts to real-time action combat with tactical pause mechanics and a fully voiced protagonist.",
+      "Original voice actors Jennifer Hale, Raphael Sbarge, and Kristoffer Tabori appear to reprise their iconic roles.",
+      "Footage showcases enhanced visuals of the Endar Spire, Tatooine, and Manaan."
     ],
     "socialPulse": {
-      "sentiment": "Mixed",
+      "sentiment": "Hyped",
       "viralPlatforms": [
         "X / Twitter",
-        "Reddit"
+        "Reddit",
+        "YouTube"
       ],
-      "summary": "Community discussions are heavily focused on the lengthy wait times for a potential PC port and online mode, alongside side-discussions involving rumors and legal takedowns of unofficial projects. Fans are debating whether Rockstar's staggered release strategy helps with game stability or simply prolongs the wait for non-console players.",
+      "summary": "Fans on social media are expressing immense excitement over the unexpected trailer leak and the return of beloved original voice actors. Discussions are heavily focused on the visual upgrades, the controversial transition to real-time action combat, and the confirmation that key characters are being voiced by their original actors.",
       "viewpoints": [
         {
-          "stance": "Strategic Staggering",
-          "detail": "Some fans believe waiting to launch online play gives developers essential time to ensure stability and incorporate PC players right at the start of the multiplayer era. Others worry that delaying the PC version unnecessarily fragments the player base and frustrates desktop gamers."
+          "stance": "Thrilled by Return of Original Cast",
+          "detail": "Many players are ecstatic to hear Jennifer Hale, Raphael Sbarge, and Kristoffer Tabori returning to voice Bastila, Carth, and HK-47. Fans feel that these iconic performances are deeply tied to their nostalgia for the original game."
         },
         {
-          "stance": "Cautious Optimism",
-          "detail": "Community members note that learning from Red Dead Online's shortcomings is necessary to keep GTA 6 Online engaging for the long term. However, skepticism remains over whether Rockstar can avoid the port delays that plagued previous franchise releases."
+          "stance": "Divided Over Combat Changes",
+          "detail": "Some diehard fans are expressing concern or ideological opposition to replacing the original turn-based combat with new real-time action combat featuring tactical pause mechanics. Others are welcoming the modernization of the gameplay loop."
         }
       ]
     },
     "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
+    "gameTitle": "Star Wars: Knights of the Old Republic",
     "gameScale": "AAA",
     "fanbaseScore": 10,
     "isUpcoming": true,
-    "isRumor": true,
-    "releaseWindow": "Summer 2027",
+    "isRumor": false,
+    "releaseWindow": "Coming Soon",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
     "importance": 9,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/gta-6s-online-mode-may-not-arrive-until-summer-2027-or-later-report-claims-which-would-give-rockstar-a-nice-window-to-get-pc-folks-on-board-beforehand",
-    "image": "https://assetsio.gnwcdn.com/gta-6-discord-respond-potential-subpoena-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-10T10:47:20.000Z"
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices",
+    "image": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
+    "publishedAt": "2026-12-10T11:42:33.000Z"
   },
   {
     "id": "4ee08c5fa3ed95c9",
@@ -1382,56 +1537,55 @@
     "publishedAt": "2026-12-11T01:06:25.000Z"
   },
   {
-    "id": "e44806aeb712ed50",
-    "title": "Microsoft Store Accidentally Leaks Star Wars: Knights of the Old Republic Remake Trailer",
-    "summary": "An unreleased trailer for Saber's Star Wars: Knights of the Old Republic remake was accidentally uploaded to the Microsoft Store before being quickly pulled down. The footage reveals upgraded visuals, classic returning voice actors, fully voiced protagonists, and a shift to real-time action combat with tactical pause mechanics.",
+    "id": "5fb1921a7bb0f302",
+    "title": "Star Wars: Knights of the Old Republic Remake Trailer and Screenshots Leaked Early by Xbox Store",
+    "summary": "Microsoft accidentally published the trailer and screenshots for Saber Interactive's Star Wars: Knights of the Old Republic remake on the Xbox store ahead of its planned Game Awards reveal. The accidental leak confirms the game is still alive after years of development trouble and features modernized real-time action combat with a tactical pause system.",
     "content": [
-      "Following screenshots that leaked from Aspyr's previously canned version of the Star Wars: Knights of the Old Republic remake, Microsoft seemingly made a major slip-up by uploading a trailer for Saber's currently-in-production version to the Microsoft Store. The trailer was quickly taken down, but not before giving fans a clear look at what the project has to offer.",
-      "The leaked trailer opens with a snippet of the original game's opening cutscene before showcasing dramatically enhanced resolution and texture quality. Notable locations like the Endar Spire look vastly more detailed, alongside appearances by Darth Malak, Carth Onasi, Bastila Shan, and an HK-47 post-trailer stinger.",
-      "The accompanying Microsoft Store description, preserved by Gematsu, revealed two major changes coming to the remake. The player character will now be fully voiced instead of remaining mute, and the original game's turn-based combat system has been replaced with new real-time action combat featuring tactical pause mechanics.",
-      "Promisingly, the trailer also features snippets of gameplay showcasing familiar locales such as Tatooine and Manaan, which now sports a sleeker aesthetic. Furthermore, original voice actors Jennifer Hale, Raphael Sbarge, and Kristoffer Tabori appear to be returning as Bastila, Carth, and HK-47, though Darth Malak and Jedi Master Vandar feature new voice actors.",
-      "While original Canderous Ordo voice actor John Cygan passed away in 2017, leaving massive shoes to fill for a replacement, the overall reveal has generated plenty of excitement. The trailer offers a first substantial look at Saber's take on the classic RPG, though an official release date and window remain unannounced."
+      "Saber Interactive's long-awaited Star Wars: Knights of the Old Republic remake suffered an early leak when Microsoft accidentally published its trailer and screenshots on the Xbox store ahead of the Game Awards. Although the store page was quickly pulled down, the materials were preserved by outlets like Gematsu, giving fans an early look at the project hours before its official conference showing.",
+      "The leaked assets reveal significant visual upgrades over the original classic role-playing game, showcasing modern graphics, detailed hair follicles, intricate ship greebling, laser turrets, and enhanced environmental fidelity. Alongside the polished aesthetic, the leaked store bulletpoints confirm that the title features all-new animations, audio, and gameplay systems designed to bring the dated classic into the modern era.",
+      "Perhaps the most significant gameplay revelation from the leak is the confirmation of a re-imagined combat system. The game shifts away from pure traditional turn-based mechanics toward a new real-time action combat framework complemented by tactical pause mechanics. Players will be able to draw on Force abilities, pausing the action to plan out their next moves and coordinate their companions.",
+      "The sudden appearance of the KOTOR remake provides a reassuring pulse check for fans who feared the project was lost forever following years of well-documented development hell. While an official release window has not yet been detailed in the leaked store materials, the emergence of concrete footage, screenshots, and system descriptions proves the ambitious remake is actively moving forward under Saber Interactive."
     ],
     "highlights": [
-      "A KOTOR remake trailer was accidentally uploaded and leaked early via the Microsoft Store.",
-      "The remake shifts to real-time action combat with tactical pause mechanics and a fully voiced protagonist.",
-      "Original voice actors Jennifer Hale, Raphael Sbarge, and Kristoffer Tabori appear to reprise their iconic roles.",
-      "Footage showcases enhanced visuals of the Endar Spire, Tatooine, and Manaan."
+      "Microsoft accidentally leaked the KOTOR remake trailer and screenshots early on the Xbox store.",
+      "The game features completely overhauled visuals, including modern hair follicles, ship greebling, and enhanced environmental fidelity.",
+      "Combat has been re-imagined to use real-time action mechanics combined with a tactical pause system.",
+      "Development is being handled by Saber Interactive following years of reported production struggles."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
-        "X / Twitter",
         "Reddit",
+        "X / Twitter",
         "YouTube"
       ],
-      "summary": "Fans on social media are expressing immense excitement over the unexpected trailer leak and the return of beloved original voice actors. Discussions are heavily focused on the visual upgrades, the controversial transition to real-time action combat, and the confirmation that key characters are being voiced by their original actors.",
+      "summary": "Fans on social media are expressing immense relief and excitement that the KOTOR remake actually exists after years of turbulent development hell. Many veteran players are thrilled to see modern graphics and a tactical pause combat system, noting that the original game is far too rough for modern audiences to easily revisit without nostalgia. Meanwhile, some skeptical observers question how the monetization and modern AAA adaptation will handle the beloved Star Wars franchise.",
       "viewpoints": [
         {
-          "stance": "Thrilled by Return of Original Cast",
-          "detail": "Many players are ecstatic to hear Jennifer Hale, Raphael Sbarge, and Kristoffer Tabori returning to voice Bastila, Carth, and HK-47. Fans feel that these iconic performances are deeply tied to their nostalgia for the original game."
+          "stance": "Excited for Modernization",
+          "detail": "Many veteran fans are thrilled that the game is finally surfacing with updated visuals and a tactical pause system that makes it playable for modern gamers. They believe that while nostalgia carries the original, a remake is desperately needed to introduce younger players to the classic story."
         },
         {
-          "stance": "Divided Over Combat Changes",
-          "detail": "Some diehard fans are expressing concern or ideological opposition to replacing the original turn-based combat with new real-time action combat featuring tactical pause mechanics. Others are welcoming the modernization of the gameplay loop."
+          "stance": "Skeptical of Corporate Execution",
+          "detail": "Some community members are wary of Saber Interactive taking over the project given the industry's current monetization trends. They worry that corporate meddling could dilute the soul of the original BioWare classic."
         }
       ]
     },
     "category": "Industry",
-    "gameTitle": "Star Wars: Knights of the Old Republic",
+    "gameTitle": "Star Wars: Knights of the Old Republic Remake",
     "gameScale": "AAA",
     "fanbaseScore": 10,
     "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "Coming Soon",
+    "releaseWindow": "TBA",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
     "importance": 9,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices",
-    "image": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
-    "publishedAt": "2026-12-10T11:42:33.000Z"
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-escape-geoff-keighleys-tractor-beam-showing-off-new-ebon-hawk-and-redesigned-cast",
+    "image": "https://assetsio.gnwcdn.com/kotor-revan.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-10T10:17:10.000Z"
   },
   {
     "id": "fb9abf02b2bf096b",
@@ -2655,107 +2809,6 @@
     "publishedAt": "2026-12-09T19:12:10.000Z"
   },
   {
-    "id": "0e045818389ddca2",
-    "title": "Witcher 4 Studio Defends AI Adoption for Efficiency While Promising Human-Made Art",
-    "summary": "CD Projekt Red executives have clarified their stance on artificial intelligence, assuring fans that the technology will only be used to boost studio efficiency rather than replace human creativity. Meanwhile, industry-wide debates continue to swirl around AI implementation, job security, and recent exploits involving AI platforms.",
-    "content": [
-      "CD Projekt Red has confirmed that it is actively developing and utilizing new artificial intelligence tools, though studio leadership insists these technologies will not be used to create game assets or art. Speaking to Reuters, CFO Piotr Nielubowicz emphasized that player-facing elements will remain strictly human-crafted. Essentially, everything the player sees and experiences, including the storyline, graphics, animations, and music, is created by people for people.",
-      "Prior to Nielubowicz's comments, CD Projekt Red CEO Michał Nowakowski noted that there are meaningful and real benefits to incorporating AI technology to streamline game development. However, the executive firmly pushed back against the notion that AI could ever craft an entire game without human intervention. While fears persist across the industry that broader AI adoption could trigger widespread job losses, Nowakowski dismissed the idea that the studio plans to rely on AI to build complete games.",
-      "The ongoing integration of artificial intelligence remains a sensitive topic within the gaming sector. Surveys indicate that a majority of game studios currently utilize AI in some capacity, even as workers voice significant concerns regarding potential negative impacts on employment. In related industry news, Electronic Arts recently scrubbed references to generative AI from the official Steam page for its upcoming Iron Man game after the mention drew public scrutiny.",
-      "CD Projekt Red is currently pressing forward with its massive multi-project slate. The Witcher 4 is officially slated for release in 2028, serving as the opening chapter of a brand-new trilogy that will eventually include The Witcher 5 and The Witcher 6. Beyond the flagship fantasy series, the Polish studio is also hard at work on Cyberpunk 2, a multiplayer Witcher spin-off, and a full remake of the original Witcher game."
-    ],
-    "highlights": [
-      "CD Projekt Red insists AI tools will only be used for studio efficiency, not to create art or storyline assets.",
-      "CEO Michał Nowakowski stated that AI is just a tool and will not be used to make complete games.",
-      "The Witcher 4 is targeted for a 2028 release date, launching a brand-new trilogy.",
-      "Industry-wide anxiety surrounding AI remains high, with developers expressing concerns over job security and automation."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers and online communities are closely monitoring how major studios like CD Projekt Red integrate artificial intelligence into their development pipelines. While some users joke about AI prompts and systemic exploits, others remain deeply skeptical and vocal about the ethical implications of generative tools in game development.",
-      "viewpoints": [
-        {
-          "stance": "Cautiously Optimistic",
-          "detail": "Some fans believe that utilizing AI purely for backend efficiency and administrative tasks is acceptable if it helps prevent studio crunch and speeds up production without sacrificing creative quality. They trust CD Projekt Red's promise to keep storytelling and art strictly human-driven."
-        },
-        {
-          "stance": "Deeply Skeptical",
-          "detail": "Other community members argue that any adoption of AI tools by major publishers is a slippery slope that will eventually lead to workforce reductions and lower-quality creative output. They remain distrustful of corporate assurances regarding automation."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "The Witcher 4",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2028",
-    "isControversy": true,
-    "controversyAngle": "AI Mandate Backlash",
-    "isTrending": false,
-    "importance": 9,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/witcher-4-dev-is-embracing-ai-for-efficiency-not-creativity-studio-claims",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/witcher4-Large.jpeg?w=1200",
-    "publishedAt": "2026-12-08T17:11:38.000Z"
-  },
-  {
-    "id": "2671b81d9fb9bd94",
-    "title": "Rayman Legends Retold Cheat Code Uncovers Scathing Anti-AI Message",
-    "summary": "Players have discovered a secret cheat code in Rayman Legends Retold that triggers a harsh rebuke of corporate artificial intelligence adoption and remote work restrictions. The hidden voice message, uncovered via the game's menu narration, underscores deep friction between developers and studio leadership over AI tools.",
-    "content": [
-      "A hidden message has been uncovered in the recently released Rayman Legends Retold which appears to have been left behind by developers taking issue with Ubisoft’s continued embrace of AI tools. Originally shared by Got4n on X, players can hear the message for themselves by pausing the game, turning on menu narration in the audio settings, and entering a specific directional code.",
-      "If entered correctly, a pixel sprite of a bearded man giving a thumbs up will appear alongside the word 'Shintaro' in the corner. The menu narration tool then speaks a pointed debug string rebuking management for viewing developers as numbers and pawns, stating that AI will never reach the same level of love, soul, and passion, while also protesting the elimination of remote work.",
-      "We tested this for ourselves using the PC version and confirmed it exists, though it remains to be seen if Ubisoft will patch it out. As for the name Shintaro, it may reference Shintaro Takayama from Cyberpunk 2020, a character fiercely opposed to cybernetic add-ons, fitting a rebellion against technological tools linked to industry layoffs.",
-      "Ubisoft has yet to comment on the hidden message, but has openly pursued generative AI through initiatives like Motherbrain and its 'Teammates' project. The publisher recently laid off 166 employees across its Montreal and Quebec branches, fueling ongoing community debate regarding studio priorities."
-    ],
-    "highlights": [
-      "A secret cheat code in Rayman Legends Retold triggers a hidden anti-AI audio message.",
-      "The voiceover criticizes management for treating developers as numbers and ending remote work.",
-      "Ubisoft has faced scrutiny for ongoing generative AI initiatives and recent studio layoffs.",
-      "The publisher has not yet commented on the discovery or whether it will be patched out."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "The community on social media has strongly rallied behind the developers responsible for the hidden message, praising their courage. At the same time, players express deep concern that Ubisoft will respond with corporate crackdowns, mandatory software scans, or further crackdowns on staff.",
-      "viewpoints": [
-        {
-          "stance": "Supportive of Developers",
-          "detail": "Fans on Reddit and X praised the anonymous developers for bravely speaking out against corporate automation and the push for generative AI. Many called it a brilliant way to voice industry frustrations over job security and remote work policies."
-        },
-        {
-          "stance": "Fearful of Corporate Retaliation",
-          "detail": "Other community members worry that Ubisoft will react punitively by launching internal inquisitions or implementing automated code checks. Commenters feared the message would prompt stricter oversight rather than reflection from leadership."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Rayman Legends Retold",
-    "gameScale": "AAA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "AI Mandate Backlash",
-    "isTrending": false,
-    "importance": 8,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/rayman-legends-retold-cheat-code-reveals-scathing-anti-ai-message",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_a3fd7362c9cb740c06a9bb29b9c486a5e051be32.1920x1080.jpg?w=1200",
-    "publishedAt": "2026-12-08T17:08:27.000Z"
-  },
-  {
     "id": "3138da710f576292",
     "title": "Magic: The Gathering Announces Multi-Year Star Wars Crossover Sets",
     "summary": "Wizards of the Coast has officially announced a multi-year collaboration to bring Star Wars to Magic: The Gathering through its Universes Beyond line. The first set is scheduled to release next year for both tabletop and Magic: The Gathering Arena.",
@@ -2806,58 +2859,6 @@
     "url": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming",
     "image": "https://cdn.mos.cms.futurecdn.net/7XdohwM9iJprqeWWWyxDL8-1920-80.jpg",
     "publishedAt": "2026-12-08T23:02:17.000Z"
-  },
-  {
-    "id": "9a96627b4f9b9f85",
-    "title": "GTA 6 Dominates BAFTA Games Awards 2027 Longlist With 12 Nominations",
-    "summary": "Grand Theft Auto 6 has secured an impressive 12 nominations on the newly announced BAFTA Games Awards 2027 longlist. The sprawling multi-platform release leads a diverse field that also highlights major titles from PlayStation, Microsoft, and Nintendo.",
-    "content": [
-      "The BAFTA Game Awards 2027 longlist has officially been announced, with Rockstar Games' upcoming blockbuster Grand Theft Auto 6 leading the entire field with a massive 12 nominations. The list, which will eventually be trimmed down to the official BAFTA shortlist ahead of the spring ceremony, spans a wide array of titles across the gaming industry.",
-      "The longlist features strong showings from all three major console makers. PlayStation accumulated six nominations driven by Saros and Wolverine, while Microsoft's stable pulled in 12 nods largely fueled by Forza Horizon 6 and Call of Duty: Modern Warfare 4. Nintendo titles are also prominently featured, including The Legend of Zelda Ocarina of Time, Nintendo Switch Sports Resort, and Pokémon Pokopia.",
-      "Some observers noted that the critically acclaimed Ocarina of Time remake was omitted from the Best Game category. However, BAFTA previously explained to VGC that remakes and remasters of older games remain ineligible for consideration in the top categories, though they can still compete in craft awards such as audio and technical achievement.",
-      "A total of 252 games released between November 15, 2025, and November 19, 2026, were considered by BAFTA members this year. Every longlisted title is currently in the running for at least one nomination across 17 distinct categories.",
-      "BAFTA members will begin voting for the Best Game and British Game categories in February 2027, while specialist juries handle the remaining categories. The final winners will be revealed at the 2027 BAFTA Games Awards ceremony on Wednesday, April 14."
-    ],
-    "highlights": [
-      "Grand Theft Auto 6 leads the BAFTA Games Awards 2027 longlist with 12 total nominations.",
-      "Microsoft secured 12 nods backed by Forza Horizon 6 and Call of Duty: Modern Warfare 4.",
-      "PlayStation and Nintendo also earned multiple longlist positions across various categories.",
-      "The official winners will be announced at the awards ceremony on April 14, 2027."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gaming communities on social media are buzzing over the massive awards dominance shown by Grand Theft Auto 6 ahead of its release window. Fans are discussing the unexpected studio lineups on the BAFTA longlist, while debating award rules regarding classic remakes like Ocarina of Time.",
-      "viewpoints": [
-        {
-          "stance": "Excited for GTA 6",
-          "detail": "Fans view the 12 BAFTA nominations as an early validation of the blockbuster's massive scale and ambition. Supporters believe the game will sweep multiple categories once the official shortlist is finalized."
-        },
-        {
-          "stance": "Remake Eligibility Debate",
-          "detail": "Community members discussed why classic remakes face restrictions from competing in top categories like Best Game. Many agree that separating remasters from primary craft awards keeps the competition fair for new releases."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2026-2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/09/Jason_and_Lucia_09-scaled.jpg",
-    "publishedAt": "2026-12-08T17:10:10.000Z"
   },
   {
     "id": "a0a48a5a5d9a7008",
@@ -2963,57 +2964,6 @@
     "publishedAt": "2026-12-08T18:51:42.000Z"
   },
   {
-    "id": "26051395711e83e8",
-    "title": "Assetto Corsa Evo Takes on Forza Horizon With New Free Roam Mode",
-    "summary": "Developer Kunos Simulazioni has released update 0.10 for Assetto Corsa Evo, introducing a highly anticipated free roam mode set in a 1:1 recreation of Germany's Eifel region. The update allows players to cruise beyond the Nürburgring Nordschleife through surrounding villages, offering serious competition to arcade-focused open-world racers.",
-    "content": [
-      "Developer Kunos Simulazioni has officially rolled out the free roam mode for the early access sim racer Assetto Corsa Evo, marking a major milestone for the title. The mode is part of update 0.10, which launched on December 9th alongside a variety of new cars and general tweaks.",
-      "The newly playable free roam area features a slavishly recreated, 1:1 mapping of Germany's Eifel region, complete with exact real-world dimensions for roads, corners, hairpins, bridges, and elevation changes. Players can seamlessly drive through local villages and roll right up to the entrance of the Nürburgring Nordschleife for a virtual tourist day experience.",
-      "Drivers can explore the countryside alone or with friends in multiplayer, supported by a full day-and-night cycle, changing weather conditions, sprint races, and time attacks. The update even introduces a feature allowing players to step out of their vehicles and walk around villages on foot, as well as a custom music player widget for road trip tunes.",
-      "To bring the world to life, the update includes NPC traffic with randomized patience mechanics that can cause computerized drivers to flash their high beams if stuck behind slower cars. Furthermore, update 0.10 adds six new vehicles to the game: the Lamborghini Temerario, Ferrari Purosangue, Mercedes-AMG A 45 S, Mercedes-AMG G 63, Mercedes-AMG GT 63, and the Morgan Super 3."
-    ],
-    "highlights": [
-      "Update 0.10 introduces a 1:1 scale free roam map of Germany's Eifel region.",
-      "Players can seamlessly transition from local village roads directly onto the Nürburgring Nordschleife track.",
-      "Features include multiplayer support, dynamic weather, day-night cycles, and on-foot exploration.",
-      "Six new vehicles are added, including models from Lamborghini, Ferrari, Mercedes-AMG, and Morgan."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Sim racing fans are overwhelmingly excited about the addition of a realistic open-world free roam mode that combines Kunos' renowned physics engine with road-tripping exploration. Many are comparing the realism and atmosphere favorably against mainstream arcade racers like Forza Horizon. Players are also having fun testing out the quirky NPC traffic rage mechanics and exploring the detailed German countryside.",
-      "viewpoints": [
-        {
-          "stance": "Sim Physics Meets Open World",
-          "detail": "Fans are thrilled to finally experience open-world driving utilizing hardcore simulation physics rather than arcade handling. The seamless integration of local roads straight into the Nordschleife has been praised as a dream come true for track day enthusiasts."
-        },
-        {
-          "stance": "A True Challenger to Forza",
-          "detail": "Many players view this update as a major step toward competing directly with the Forza Horizon series, offering a more grounded and meticulously detailed European countryside. The inclusion of pedestrian walking modes and realistic traffic adds incredible immersion to the driving experience."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Assetto Corsa Evo",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages",
-    "image": "https://assetsio.gnwcdn.com/assetto-corsa-evo-free-roam-mode-debut-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-09T13:00:00.000Z"
-  },
-  {
     "id": "9de11bab18b9a765",
     "title": "Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards",
     "summary": "A SteamDB listing for a closed beta test has seemingly leaked the existence of Back 4 Blood 2 just days before The Game Awards 2026. The discovery points to an imminent reveal by Turtle Rock Studios, reigniting discussions about the cooperative zombie shooter franchise.",
@@ -3063,5 +3013,56 @@
     "url": "https://www.polygon.com/back-4-blood-2-steam-leak",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22179902/Back_4_Blood___Stinger.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-08T19:32:00.000Z"
+  },
+  {
+    "id": "26051395711e83e8",
+    "title": "Assetto Corsa Evo Takes on Forza Horizon With New Free Roam Mode",
+    "summary": "Developer Kunos Simulazioni has released update 0.10 for Assetto Corsa Evo, introducing a highly anticipated free roam mode set in a 1:1 recreation of Germany's Eifel region. The update allows players to cruise beyond the Nürburgring Nordschleife through surrounding villages, offering serious competition to arcade-focused open-world racers.",
+    "content": [
+      "Developer Kunos Simulazioni has officially rolled out the free roam mode for the early access sim racer Assetto Corsa Evo, marking a major milestone for the title. The mode is part of update 0.10, which launched on December 9th alongside a variety of new cars and general tweaks.",
+      "The newly playable free roam area features a slavishly recreated, 1:1 mapping of Germany's Eifel region, complete with exact real-world dimensions for roads, corners, hairpins, bridges, and elevation changes. Players can seamlessly drive through local villages and roll right up to the entrance of the Nürburgring Nordschleife for a virtual tourist day experience.",
+      "Drivers can explore the countryside alone or with friends in multiplayer, supported by a full day-and-night cycle, changing weather conditions, sprint races, and time attacks. The update even introduces a feature allowing players to step out of their vehicles and walk around villages on foot, as well as a custom music player widget for road trip tunes.",
+      "To bring the world to life, the update includes NPC traffic with randomized patience mechanics that can cause computerized drivers to flash their high beams if stuck behind slower cars. Furthermore, update 0.10 adds six new vehicles to the game: the Lamborghini Temerario, Ferrari Purosangue, Mercedes-AMG A 45 S, Mercedes-AMG G 63, Mercedes-AMG GT 63, and the Morgan Super 3."
+    ],
+    "highlights": [
+      "Update 0.10 introduces a 1:1 scale free roam map of Germany's Eifel region.",
+      "Players can seamlessly transition from local village roads directly onto the Nürburgring Nordschleife track.",
+      "Features include multiplayer support, dynamic weather, day-night cycles, and on-foot exploration.",
+      "Six new vehicles are added, including models from Lamborghini, Ferrari, Mercedes-AMG, and Morgan."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Sim racing fans are overwhelmingly excited about the addition of a realistic open-world free roam mode that combines Kunos' renowned physics engine with road-tripping exploration. Many are comparing the realism and atmosphere favorably against mainstream arcade racers like Forza Horizon. Players are also having fun testing out the quirky NPC traffic rage mechanics and exploring the detailed German countryside.",
+      "viewpoints": [
+        {
+          "stance": "Sim Physics Meets Open World",
+          "detail": "Fans are thrilled to finally experience open-world driving utilizing hardcore simulation physics rather than arcade handling. The seamless integration of local roads straight into the Nordschleife has been praised as a dream come true for track day enthusiasts."
+        },
+        {
+          "stance": "A True Challenger to Forza",
+          "detail": "Many players view this update as a major step toward competing directly with the Forza Horizon series, offering a more grounded and meticulously detailed European countryside. The inclusion of pedestrian walking modes and realistic traffic adds incredible immersion to the driving experience."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Assetto Corsa Evo",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages",
+    "image": "https://assetsio.gnwcdn.com/assetto-corsa-evo-free-roam-mode-debut-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-09T13:00:00.000Z"
   }
 ]
