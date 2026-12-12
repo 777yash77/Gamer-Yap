@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK.png::resident evil fragments": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features high-quality animated key art depicting a character from Resident Evil Fragments, making it visually appealing and directly relevant to the article's subject.",
+    "checkedAt": "2026-12-12T20:02:41.749Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/signet-city.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:6-upcom-steam-wishl": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features striking black-and-white game art that fits a general gaming news article about upcoming Steam reveals well, offering strong composition and contrast.",
+    "checkedAt": "2026-12-12T20:02:14.604Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/valorant-short-film-january-2027-fade.jpg::valorant": {
     "ok": true,
     "score": 8,
@@ -1013,12 +1025,6 @@
     "reason": "The image is an in-game gameplay screenshot depicting an action mission set at an airport, complete with HUD elements matching Grand Theft Auto style gameplay, making it both topic",
     "checkedAt": "2026-12-05T14:01:49.569Z"
   },
-  "https://assetsio.gnwcdn.com/EA-Marvel-Motive-Iron-Man-teaser-image.jpg?width=1200&quality=85&format=jpg&auto=webp::marvel's iron man": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is the official announcement key art for Marvel's Iron Man by EA Motive, perfectly fitting the headline about getting a proper look at the game. It features striking, hig",
-    "checkedAt": "2026-12-05T12:01:53.204Z"
-  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014320/b09372df2c53ca10574bdd3f0e04b8dacb4472b5/ss_b09372df2c53ca10574bdd3f0e04b8dacb4472b5.1920x1080.jpg?t=1796386254::octopath traveler 0": {
     "ok": true,
     "score": 9,
@@ -1247,12 +1253,6 @@
     "reason": "The image features Spider-Man in action within a detailed cityscape, perfectly matching the headline about a Spider-Man game post-credits leak. It is sharp, well-composed, and visu",
     "checkedAt": "2026-12-03T10:01:51.011Z"
   },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-flamingos-grasslands.webp?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "This in-game screenshot from Grand Theft Auto 6 displays the Everglades/nature region with flamingos, perfectly fitting the headline about players spending hours on peaceful activi",
-    "checkedAt": "2026-12-03T06:02:15.075Z"
-  },
   "https://assets-prd.ignimgs.com/2026/12/03/hybgs05wyaaefo7-1796257537251.jpeg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1282,12 +1282,6 @@
     "score": 8,
     "reason": "The image features an in-game screenshot likely from Grand Theft Auto 6 depicting a character at night, fitting the game and general tone well, though the lighting is somewhat dark",
     "checkedAt": "2026-12-02T22:01:59.409Z"
-  },
-  "https://kotaku.com/app/uploads/2026/11/Grand-Theft-Auto-VI_20261026150619-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a high quality in-game screenshot from Grand Theft Auto 6 showing a character on a wooden dock at sunset, fitting the game and aesthetic well, though it does not expli",
-    "checkedAt": "2026-12-02T20:01:54.013Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/rdr2-steam-gta-6.jpg::grand theft auto 6": {
     "ok": true,
@@ -1360,6 +1354,12 @@
     "score": 8,
     "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character outdoors, which fits well with the article about GTA 6 PC mods and gameplay.",
     "checkedAt": "2026-11-29T05:21:51.802Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK-1920-80.png::resident evil fragments": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image shows an anime-style character which does not fit the Resident Evil franchise aesthetic or the specific Resident Evil Fragments anthology topic, making it irrelevant desp",
+    "checkedAt": "2026-12-12T20:02:36.983Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/12881931/Veevee_Volley.png?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
     "ok": false,
@@ -1943,6 +1943,12 @@
     "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6, showing characters in a vehicle which directly relates to road-blocking and driving gameplay themes",
     "checkedAt": "2026-12-05T12:02:19.961Z"
   },
+  "https://assetsio.gnwcdn.com/EA-Marvel-Motive-Iron-Man-teaser-image.jpg?width=1200&quality=85&format=jpg&auto=webp::marvel's iron man": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is the official announcement key art for Marvel's Iron Man by EA Motive, perfectly fitting the headline about getting a proper look at the game. It features striking, hig",
+    "checkedAt": "2026-12-05T12:01:53.204Z"
+  },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-30.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2009,6 +2015,12 @@
     "reason": "The image features the official, high-quality key art for Red Dead Redemption 2, which is directly relevant to the article discussing players flocking to the game from GTA 6. The v",
     "checkedAt": "2026-12-03T08:01:41.941Z"
   },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-flamingos-grasslands.webp?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "This in-game screenshot from Grand Theft Auto 6 displays the Everglades/nature region with flamingos, perfectly fitting the headline about players spending hours on peaceful activi",
+    "checkedAt": "2026-12-03T06:02:15.075Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/lucia-arms-gta-6.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2062,6 +2074,12 @@
     "score": 8,
     "reason": "The image shows an in-game cinematic scene from Grand Theft Auto 6 featuring a character driving, which perfectly aligns with the article's headline about auto drive and cinematic ",
     "checkedAt": "2026-12-02T22:01:36.319Z"
+  },
+  "https://kotaku.com/app/uploads/2026/11/Grand-Theft-Auto-VI_20261026150619-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a high quality in-game screenshot from Grand Theft Auto 6 showing a character on a wooden dock at sunset, fitting the game and aesthetic well, though it does not expli",
+    "checkedAt": "2026-12-02T20:01:54.013Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-image.jpg?w=1200::grand theft auto 6": {
     "ok": true,
