@@ -1,4 +1,16 @@
 {
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_4d25ad6f263d48f04550c8ed0d4e787e5a1b6080.1920x1080.jpg?t=1768866317::phoenix wright: ace attorney": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features iconic 'Objection!' artwork directly representing the Ace Attorney series mentioned in the sale article. It is vibrant and visually appealing, although the massi",
+    "checkedAt": "2026-12-12T14:05:32.843Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/b1b119b739b485c0ab0d6778712a622639107d17/ss_b1b119b739b485c0ab0d6778712a622639107d17.1920x1080.jpg?t=1796999425::witchfire": {
+    "ok": true,
+    "score": 9,
+    "reason": "This is an official in-game screenshot from Witchfire showing first-person combat against a distinct enemy in a dark, atmospheric forest setting. The lighting and composition are s",
+    "checkedAt": "2026-12-12T14:05:09.946Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj.jpg::bioshock": {
     "ok": true,
     "score": 9,
@@ -1390,6 +1402,30 @@
     "score": 8,
     "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character outdoors, which fits well with the article about GTA 6 PC mods and gameplay.",
     "checkedAt": "2026-11-29T05:21:51.802Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/TQuo94UemUGU2iraPfmqHb.png::witchfire": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image is extremely dark, muddy, and blurry with an overwhelming red filter, making it difficult to discern any details or connect it specifically to the game Witchfire.",
+    "checkedAt": "2026-12-12T14:05:04.485Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/7jeV8RTuxU7GH3ZjrbGvLH.png::witchfire": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image is a heavily deep-fried, low-quality meme graphic featuring a person in a witch mask holding a gun, which has no connection to the actual game Witchfire and fails profess",
+    "checkedAt": "2026-12-12T14:05:00.258Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/9kHrVWkvexSA3zchspfSgN-2560-80.jpg::witchfire": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a character from Witchfire, making it relevant, but the composition is an awkward extreme close-up head crop with very muddy and dark lighting, rendering it unat",
+    "checkedAt": "2026-12-12T14:04:54.565Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/9kHrVWkvexSA3zchspfSgN-1920-80.jpg::witchfire": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a close-up character render likely from Witchfire, making it topically relevant, but it is extremely dark, poorly lit, and features an awkward low-angle head cro",
+    "checkedAt": "2026-12-12T14:04:40.516Z"
   },
   "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj-1920-80.jpg::bioshock": {
     "ok": false,
