@@ -1,9 +1,15 @@
 {
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1796963379::final fantasy 7 revelation": {
+  "https://assetsio.gnwcdn.com/clutch-header.jpg?width=1200&quality=85&format=jpg&auto=webp::clutch": {
     "ok": true,
     "score": 9,
-    "reason": "The image features high-quality in-game or cinematic artwork fitting for Final Fantasy 7 Revelation, displaying an airship flying over a scenic ocean with vibrant lighting and shar",
-    "checkedAt": "2026-12-11T22:02:38.314Z"
+    "reason": "The image features high-quality cinematic in-game key art depicting characters alongside a sports car, fitting the story-led racing game Clutch developed by Forza Horizon veterans.",
+    "checkedAt": "2026-12-12T00:02:32.496Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11534731/skull_and_bones_ship_classes_3840.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::skull and bones": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art from Skull and Bones showing pirate ships in action, making it topically relevant and visually striking for a gaming article thumbnail.",
+    "checkedAt": "2026-12-12T00:02:23.610Z"
   },
   "https://assetsio.gnwcdn.com/jun-exodus.jpg?width=1200&quality=85&format=jpg&auto=webp::exodus": {
     "ok": true,
@@ -1367,18 +1373,6 @@
     "reason": "The image features high-quality key art from the Rayman series displaying main characters, making it highly relevant and visually vibrant for a review article.",
     "checkedAt": "2026-12-02T12:01:49.070Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-key-art.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image features official key art for Grand Theft Auto 6, showing the main characters with a car and palm trees under a sunset sky. It is extremely high quality, vibrant, and per",
-    "checkedAt": "2026-12-02T08:01:43.377Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-28-2.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6 featuring a character with a rifle leaning out of a car window amidst action, making it ext",
-    "checkedAt": "2026-12-02T04:01:51.086Z"
-  },
   "https://www.gamespot.com/wp-content/uploads/2026/11/gta6-image-1.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1439,11 +1433,29 @@
     "reason": "The image features official-looking key art for Grand Theft Auto 6, which matches the primary game of the article. It is sharp, vibrant, and visually compelling, making it a great ",
     "checkedAt": "2026-11-29T05:23:11.969Z"
   },
-  "https://assetsio.gnwcdn.com/car-gta-6.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/s-box.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::skull and bones": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image shows a wacky homemade vehicle with a character flying through the air amidst shipping containers, which looks like a cheap indie game or a generic physics sandbox title.",
+    "checkedAt": "2026-12-12T00:02:18.322Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/s-box.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::skull and bones": {
+    "ok": false,
+    "score": 3,
+    "reason": "The article is about free games including Skull and Bones, but the image shows a generic indie game screenshot featuring a makeshift vehicle and shipping containers, which has no c",
+    "checkedAt": "2026-12-12T00:02:14.076Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/ff14-evercold-live-letter-94-summary-character-customization-details-mmorpg-final-fantasy-xiv.jpg::final fantasy 7 revelation": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features an awkward close-up crop of a character that does not appear to be from Final Fantasy 7, and the visual quality is low with blurry textures.",
+    "checkedAt": "2026-12-12T00:01:42.349Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1796963379::final fantasy 7 revelation": {
     "ok": true,
-    "score": 8,
-    "reason": "The image features a high-quality Grand Theft Auto 6 in-game vehicle screenshot that is visually striking and well-composed, fitting the article about GTA 6 easter eggs and mission",
-    "checkedAt": "2026-11-29T05:20:35.931Z"
+    "score": 9,
+    "reason": "The image features high-quality in-game or cinematic artwork fitting for Final Fantasy 7 Revelation, displaying an airship flying over a scenic ocean with vibrant lighting and shar",
+    "checkedAt": "2026-12-11T22:02:38.314Z"
   },
   "https://kotaku.com/app/uploads/2026/12/SSD-cloud-ff7-1280x720.jpg::final fantasy 7 revelation": {
     "ok": false,
@@ -1871,6 +1883,12 @@
     "reason": "The image is an in-game or cinematic screenshot featuring Goblins from The Elder Scrolls universe, which fits the Skyblivion (Oblivion mod) context. The visual composition is sharp",
     "checkedAt": "2026-12-02T08:02:04.816Z"
   },
+  "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-key-art.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image features official key art for Grand Theft Auto 6, showing the main characters with a car and palm trees under a sunset sky. It is extremely high quality, vibrant, and per",
+    "checkedAt": "2026-12-02T08:01:43.377Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_c792894199193adc8b04cf16b2fec45c5701b0f2-1920x1080.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::schedule i": {
     "ok": true,
     "score": 8,
@@ -1882,6 +1900,12 @@
     "score": 9,
     "reason": "The image features a high-quality, cinematic screenshot of a male character who strongly fits the appearance of Jason from Grand Theft Auto 6, complete with a distressed expression",
     "checkedAt": "2026-12-02T06:01:49.434Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-28-2.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6 featuring a character with a rifle leaning out of a car window amidst action, making it ext",
+    "checkedAt": "2026-12-02T04:01:51.086Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_and_Lucia_02_66b42e.jpg?w=1200::grand theft auto 6": {
     "ok": false,
@@ -3136,6 +3160,12 @@
     "score": 9,
     "reason": "The image is an in-game screenshot from Grand Theft Auto 6 depicting a realistic nightclub scene, fitting the article headline perfectly with high visual fidelity and good composit",
     "checkedAt": "2026-11-29T05:20:41.621Z"
+  },
+  "https://assetsio.gnwcdn.com/car-gta-6.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a high-quality Grand Theft Auto 6 in-game vehicle screenshot that is visually striking and well-composed, fitting the article about GTA 6 easter eggs and mission",
+    "checkedAt": "2026-11-29T05:20:35.931Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/11/All-GTA-6-Lucia-Naked-Glitches-Sex-Guides.jpg::grand theft auto 6": {
     "ok": false,
