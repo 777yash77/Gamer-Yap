@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj.jpg::bioshock": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-fidelity, atmospheric in-game screenshot depicting a Splicer character in an art deco setting that strongly evokes the updated visual style of Rapture for",
+    "checkedAt": "2026-12-12T12:02:25.928Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/kotorr-1280x721.jpg::bioshock": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Darth Malak from Knights Of The Old Republic, which is explicitly mentioned in the article headline. The visual quality is sharp, high-resolution, and features s",
+    "checkedAt": "2026-12-12T12:02:12.140Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-194237.png?w=1200::mass effect": {
     "ok": true,
     "score": 8,
@@ -839,12 +851,6 @@
     "reason": "The image features King Dodongo from The Legend of Zelda: Ocarina of Time, which directly ties into the article about video game remakes and nostalgia. The visual is clear, vibrant",
     "checkedAt": "2026-12-06T16:02:25.532Z"
   },
-  "https://assetsio.gnwcdn.com/Rayman-Legends-Retold-header.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: ocarina of time": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features Rayman and characters from another franchise, which is completely unrelated to the primary game, The Legend of Zelda: Ocarina of Time.",
-    "checkedAt": "2026-12-06T16:02:18.460Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::the legend of zelda: ocarina of time": {
     "ok": false,
     "score": 3,
@@ -1054,12 +1060,6 @@
     "score": 9,
     "reason": "The image is a high-quality, sharp close-up shot of Wolverine with his iconic claws and mask, directly fitting the Marvel's Wolverine article and providing strong visual appeal for",
     "checkedAt": "2026-12-04T18:02:36.854Z"
-  },
-  "https://assetsio.gnwcdn.com/steam-chart-down.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 7,
-    "reason": "The image features the Steam logo combined with a red declining revenue graph, which directly illustrates the article's topic about Steam's November revenue drop. While it is a gra",
-    "checkedAt": "2026-12-04T18:02:30.627Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-duval-palm-tree.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
@@ -1325,23 +1325,11 @@
     "reason": "The image features a high-quality, detailed render of a zombie creature from State of Decay 3, making it topically relevant and visually striking with great lighting and texture wo",
     "checkedAt": "2026-12-02T16:02:12.185Z"
   },
-  "https://assets-prd.ignimgs.com/2026/12/02/rayman-legends-retold-blogroll-1796193102841.jpg?width=1280&format=jpg&auto=webp&quality=80::rayman legends retold": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image is vibrant, high-quality promotional key art featuring Rayman and characters from Rayman Legends, making it exceptionally relevant and visually appealing for the review a",
-    "checkedAt": "2026-12-02T14:02:28.484Z"
-  },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-23.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
     "reason": "This is an official, vibrant, and highly detailed in-game screenshot from Grand Theft Auto 6 depicting a lively bar scene, perfectly fitting the article context about missions and ",
     "checkedAt": "2026-12-02T12:01:59.802Z"
-  },
-  "https://assetsio.gnwcdn.com/Rayman-Legends-Retold-header.jpg?width=1200&quality=85&format=jpg&auto=webp::rayman legends retold": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art from the Rayman series displaying main characters, making it highly relevant and visually vibrant for a review article.",
-    "checkedAt": "2026-12-02T12:01:49.070Z"
   },
   "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
@@ -1402,6 +1390,12 @@
     "score": 8,
     "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character outdoors, which fits well with the article about GTA 6 PC mods and gameplay.",
     "checkedAt": "2026-11-29T05:21:51.802Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj-1920-80.jpg::bioshock": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image depicts a Splicer character from BioShock, but the visual style and facial features look like fan-made render art or from a different game rather than official BioShock r",
+    "checkedAt": "2026-12-12T12:02:21.455Z"
   },
   "https://assetsio.gnwcdn.com/lady-gaga-witcher-4.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::the witcher 4": {
     "ok": false,
@@ -1853,6 +1847,12 @@
     "reason": "The image features Ichiban Kasuga from the Yakuza/Like a Dragon series, which is completely unrelated to Grand Theft Auto 6.",
     "checkedAt": "2026-12-06T18:01:57.511Z"
   },
+  "https://assetsio.gnwcdn.com/Rayman-Legends-Retold-header.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Rayman and characters from another franchise, which is completely unrelated to the primary game, The Legend of Zelda: Ocarina of Time.",
+    "checkedAt": "2026-12-06T16:02:18.460Z"
+  },
   "https://assetsio.gnwcdn.com/rayman-legends-retold_0000_heroes-on-a-walk.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: ocarina of time": {
     "ok": false,
     "score": 3,
@@ -1943,6 +1943,12 @@
     "reason": "The image shows a person holding a game controller against a backdrop, which violates the rule to reject controller/hardware photos for an in-game quest walkthrough guide. It is no",
     "checkedAt": "2026-12-04T22:02:46.778Z"
   },
+  "https://assetsio.gnwcdn.com/steam-chart-down.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 7,
+    "reason": "The image features the Steam logo combined with a red declining revenue graph, which directly illustrates the article's topic about Steam's November revenue drop. While it is a gra",
+    "checkedAt": "2026-12-04T18:02:30.627Z"
+  },
   "https://assets-prd.ignimgs.com/2026/12/04/gta-6-chap-3-blog-1796386525818.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": false,
     "score": 3,
@@ -2015,11 +2021,23 @@
     "reason": "The image shows an in-game cinematic scene from Grand Theft Auto 6 featuring a character driving, which perfectly aligns with the article's headline about auto drive and cinematic ",
     "checkedAt": "2026-12-02T22:01:36.319Z"
   },
+  "https://assets-prd.ignimgs.com/2026/12/02/rayman-legends-retold-blogroll-1796193102841.jpg?width=1280&format=jpg&auto=webp&quality=80::rayman legends retold": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image is vibrant, high-quality promotional key art featuring Rayman and characters from Rayman Legends, making it exceptionally relevant and visually appealing for the review a",
+    "checkedAt": "2026-12-02T14:02:28.484Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-7-4.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 9,
     "reason": "The image is an official, high-quality promotional screenshot from Grand Theft Auto 6 featuring the protagonists Jason and Lucia, perfectly fitting the game topic and article style",
     "checkedAt": "2026-12-02T14:01:59.789Z"
+  },
+  "https://assetsio.gnwcdn.com/Rayman-Legends-Retold-header.jpg?width=1200&quality=85&format=jpg&auto=webp::rayman legends retold": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art from the Rayman series displaying main characters, making it highly relevant and visually vibrant for a review article.",
+    "checkedAt": "2026-12-02T12:01:49.070Z"
   },
   "https://assetsio.gnwcdn.com/dawn-of-war-4-lion.jpg?width=1200&quality=85&format=jpg&auto=webp::warhammer 40,000: dawn of war 4": {
     "ok": true,
