@@ -51,6 +51,106 @@
     "publishedAt": "2026-12-09T19:12:10.000Z"
   },
   {
+    "id": "f4be8470de708c54",
+    "title": "PlayStation Plus December Lineup Headlined by Mass Effect Legendary Edition",
+    "summary": "PlayStation has officially revealed its latest PlayStation Plus lineup, featuring a stellar collection of titles led by the full Mass Effect Legendary Edition. The bundle includes three phenomenal sci-fi shooters along with over 40 pieces of downloadable content for subscribers.",
+    "content": [
+      "PlayStation has revealed the games coming to PlayStation Plus this month through a blog entry on the official platform, showcasing a diverse and impressive collection of titles for subscribers. Headlining this month's drop is the full Mass Effect Legendary Edition, which packages a beloved trio of sci-fi shooters together for players.",
+      "Alongside the Mass Effect trilogy, the December lineup features several other notable titles, including Astro Bot, Dynasty Warriors: Origins, and Marvel Cosmic Invasion, providing a substantial variety of experiences across different genres for the player base.",
+      "The inclusion of Mass Effect Legendary Edition carries particular weight given recent industry events, notably the closure of BioWare and the reported cancellation of the next entry in the franchise. With this bundle, players gain access to three third-person shooters, all single-player base content, and over 40 pieces of downloadable content.",
+      "PlayStation Plus subscribers can dive into these additions immediately, with the platform encouraging community engagement and reactions through its official Discord server. This robust monthly offering provides dozens of hours of entertainment for returning fans and newcomers alike."
+    ],
+    "highlights": [
+      "Mass Effect Legendary Edition headlines the December PlayStation Plus lineup.",
+      "Lineup also includes Astro Bot, Dynasty Warriors: Origins, and Marvel Cosmic Invasion.",
+      "Bundle features over 40 pieces of downloadable content alongside base games.",
+      "Release comes following recent studio developments surrounding BioWare."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Discord",
+        "X / Twitter"
+      ],
+      "summary": "Gamers on social media are overwhelmingly excited about the inclusion of the Mass Effect trilogy, especially given recent studio closures. Many are praising the massive amount of content and DLC included in the package, viewing it as one of the strongest monthly drops in recent memory.",
+      "viewpoints": [
+        {
+          "stance": "Nostalgic Appreciation",
+          "detail": "Fans are thrilled to have an easy way to experience the entire trilogy on modern hardware with all DLC included. Many note it serves as a bittersweet reminder of the franchise's legacy following recent industry news."
+        },
+        {
+          "stance": "Value Evaluation",
+          "detail": "Subscribers are praising the sheer volume of hours and entertainment provided by packaging three massive AAA base games together. It has sparked active discussions across community channels regarding the overall ongoing value of the subscription service."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Mass Effect Legendary Edition",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/playstation-plus-december-2026-games-revealed",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/ss_3cfdbd8a5d94f9005d33ba17bb6b163dc458ddf7.1920x1080.jpg?t=1777395134",
+    "publishedAt": "2026-12-09T16:41:36.000Z"
+  },
+  {
+    "id": "77c0352a0c527f1f",
+    "title": "World of Warcraft: Forever's First Month Sets the Stage for Classic Revival's Initial Major Raid",
+    "summary": "Ahead of the very first big raid launch, critics and players are reflecting on the opening month of Blizzard's exciting World of Warcraft remix event. The experimental format has injected fresh energy into the enduring MMORPG community.",
+    "content": [
+      "Blizzard's World of Warcraft remix event has officially crossed its one-month milestone, capturing the attention of both veteran adventurers and returning players alike. Ahead of the highly anticipated first big raid launch, the community has had ample time to dive deep into the accelerated progression systems, unique loot rewards, and altered pacing that define this fresh experimental format.",
+      "The remix initiative aims to shake up the traditional leveling and gearing loops that define modern expansions, offering a nostalgic yet completely revamped journey through classic zones and encounters. Throughout the past month, players have experimented with absurd power combinations and speed-running strategies enabled by the event's distinct mechanics, creating a chaotic sandbox environment that stands apart from standard seasonal content.",
+      "As the clock ticks down toward the first major raid debut, excitement and anxiety are running high within guild circles and public matchmaking groups. Blizzard's execution of this high-stakes raid encounter will serve as the ultimate proving ground for whether the remix's exaggerated player power scaling translates well into coordinated endgame group content.",
+      "With participation metrics holding strong and community hubs buzzing with theorycrafting discussions, the first month has successfully re-engaged a massive slice of the MMORPG's massive subscriber base. All eyes are now fixed on the upcoming raid release to see if the experiment can sustain its thrilling momentum through its endgame phase."
+    ],
+    "highlights": [
+      "World of Warcraft's remix event hits the one-month milestone.",
+      "Players test over-the-top character builds and accelerated leveling speeds.",
+      "The community prepares for the release of the event's first major raid encounter."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing immense excitement over the fast-paced leveling and game-breaking abilities enabled by the remix event. Discussion is heavily focused on theorycrafting overpowered builds and eagerly anticipating how the upcoming raid mechanics will handle the inflated player power.",
+      "viewpoints": [
+        {
+          "stance": "Excited for the Chaos",
+          "detail": "Many players praise the remix for bringing a fun, low-stakes sense of discovery back to leveling. The ability to stack crazy traits and abilities has made the routine grind feel fresh and entertaining again."
+        },
+        {
+          "stance": "Raid Balance Concerns",
+          "detail": "Other community members worry that the extreme power scaling will completely break upcoming raid mechanics. Veterans are anxious to see whether Blizzard tuned the boss encounters properly to match the player base's absurd damage output."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "World of Warcraft",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/world-of-warcraft-forever-one-month-later-2001006272",
+    "image": "https://kotaku.com/app/uploads/2026/12/WoWScrnShot_120726_171404-1280x720.jpg",
+    "publishedAt": "2026-12-09T15:00:55.000Z"
+  },
+  {
     "id": "26051395711e83e8",
     "title": "Assetto Corsa Evo Takes on Forza Horizon With New Free Roam Mode",
     "summary": "Developer Kunos Simulazioni has released update 0.10 for Assetto Corsa Evo, introducing a highly anticipated free roam mode set in a 1:1 recreation of Germany's Eifel region. The update allows players to cruise beyond the Nürburgring Nordschleife through surrounding villages, offering serious competition to arcade-focused open-world racers.",
@@ -251,7 +351,7 @@
     "importance": 5,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-easter-egg-throw",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Easter-Egg-scaled.jpg",
+    "image": "https://www.gamespot.com/wp-content/uploads/2025/12/Jason_and_Lucia_11.jpg?w=1200",
     "publishedAt": "2026-12-09T01:41:50.000Z"
   },
   {
@@ -609,7 +709,7 @@
     "importance": 7,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/major-character-deaths-gta-6",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/11/GTA-6-45-MILLION-COPIES-scaled.jpg",
+    "image": "https://kotaku.com/app/uploads/2026/12/gta-6-dancing-1280x731.jpg",
     "publishedAt": "2026-12-08T18:19:38.000Z"
   },
   {
@@ -863,7 +963,7 @@
     "importance": 9,
     "source": "VGC",
     "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/09/Jason_and_Lucia_09-scaled.jpg",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-roger-craig-smith.jpg",
     "publishedAt": "2026-12-08T17:10:10.000Z"
   },
   {
@@ -1270,7 +1370,7 @@
     "importance": 7,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/spend-money-gta-6",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/Every-Way-to-Spend-Money-in-GTA-6—Best-Things-to-Buy-in-GTA-6.jpg",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-mods.jpg",
     "publishedAt": "2026-12-08T14:28:52.000Z"
   },
   {
@@ -1372,7 +1472,7 @@
     "importance": 8,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-post-credit-cutscene",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/11/9d3bab81-f14a-47e5-934e-209973780dda-1024x576.png",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-dslr-camera-zoom.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-08T13:37:57.000Z"
   },
   {
@@ -2087,7 +2187,7 @@
     "importance": 7,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/ea-deletes-ai-iron-man-info",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/Marvels-Iron-Man-Stark.jpg",
+    "image": "https://assetsio.gnwcdn.com/marvel-iron-man-steam-genai-disclosure-briefly-gone-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-07T21:59:42.000Z"
   },
   {
@@ -2341,7 +2441,7 @@
     "importance": 6,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-parlor-apartments-all-key-valuables",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Parlor-Apartments-scaled.jpg",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-image-1.jpg?w=1200",
     "publishedAt": "2026-12-07T19:45:50.000Z"
   },
   {
@@ -2594,7 +2694,7 @@
     "importance": 5,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-outfit-change-without-vehicles",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Outifit-Change-scaled.jpg",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_blackeaglesafecode_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-07T17:01:36.000Z"
   },
   {
@@ -3054,7 +3154,7 @@
     "importance": 8,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/marvel-rivals-season-11-5-release-date-start-times-new-hero",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/11/Marvel-Rivals-Nightcrawler-.jpg",
+    "image": "https://assetsio.gnwcdn.com/Marvel-Rivals-Dracula.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-07T10:42:17.000Z"
   },
   {
@@ -3615,7 +3715,7 @@
     "importance": 9,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-still-gta-higher-stakes",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/does-lucia-die-in-gta-6-1024x576.png",
+    "image": "https://kotaku.com/app/uploads/2026/11/gtajasoncal-1280x720.jpg",
     "publishedAt": "2026-12-06T20:00:41.000Z"
   },
   {
@@ -3973,7 +4073,7 @@
     "importance": 6,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/lucia-steroids-gta-6-gym-missions-explained",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/532320c3-7048-42fe-9fcc-f35a750118aa-1024x576.png",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_secretfacialhair_lead2.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-06T15:27:43.000Z"
   },
   {
@@ -4229,7 +4329,7 @@
     "importance": 7,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-003012-1024x578.png",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-hidden-charges.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-06T00:29:08.000Z"
   },
   {
@@ -4639,7 +4739,7 @@
     "importance": 9,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/fortnite-infinite-trailer-released-match-invasion-mechanic",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/fortnite-infinite.jpg",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/fortnite-infinite-ai-backlash.jpg",
     "publishedAt": "2026-12-05T15:48:56.000Z"
   },
   {
@@ -8215,7 +8315,7 @@
     "importance": 5,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-sticky-bombs-location-unlock",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Sticky-Bombs-scaled.jpg",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-27.jpg?w=1200",
     "publishedAt": "2026-12-03T11:36:41.000Z"
   },
   {
@@ -8677,7 +8777,7 @@
     "importance": 6,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/arthur-morgans-hat-gta-6",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/IMG_9559.jpeg",
+    "image": "https://kotaku.com/app/uploads/2026/12/gta-patch-3-1280x720.jpg",
     "publishedAt": "2026-12-02T22:16:42.000Z"
   },
   {
@@ -9700,55 +9800,5 @@
     "url": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-7-4.jpg?w=1200",
     "publishedAt": "2026-12-02T09:57:39.000Z"
-  },
-  {
-    "id": "5fc7c221244e6f64",
-    "title": "Discover The Secret GTA 6 Setting That Makes Playing Minigames Way Easier",
-    "summary": "Players exploring Grand Theft Auto 6 can bypass tedious button-mashing quick-time events by activating a hidden accessibility option. The Simplified Minigames setting streamlines activities like hotwiring, gym workouts, and crucial main mission sequences.",
-    "content": [
-      "If you've been playing Grand Theft Auto 6, you might have recognized that there are a few minigames or quick-time events that require your manual input. From hotwiring cars to using the gym, and from critical main mission sequences to fighting enemies, there are many scenes that need you to hammer a button like your life depends on it.",
-      "Well, there's a secret GTA 6 setting that eradicates all that manual input. By flicking a switch you make it so that using a Snap Gun, Slim Jim, breaking into a safe, or visiting the gym is as easy as can be. What's better is that you can activate this setting from the start of the game.",
-      "If you enable a setting called Simplified Minigames in GTA 6, you will make your journey through the game much easier. Later in the title, you'll have some crucial sequences unfold in the game's most major missions that require heavy manual input, and by activating this setting, you'll ensure that you get the best chance at the best endings for those missions, just because you've ticked that box.",
-      "Now, everything from shooting hoops to playing pool, and from busting open a lockbox to lifting weights will be made much easier. For instance, before, if you used a treadmill at the highest level, you'd need to mash a button repeatedly, switching your tempo to and fro to match the requirements of the minigame. Now, with this setting enabled, you simply press a button once every 10 to 20 seconds to achieve the same goal."
-    ],
-    "highlights": [
-      "Enable the 'Simplified Minigames' setting to bypass heavy button-mashing sequences.",
-      "The setting simplifies actions like hotwiring, gym activities, safe cracking, and pool.",
-      "Can be activated from the very start of the game to help secure the best mission outcomes."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "Discord",
-        "X / Twitter"
-      ],
-      "summary": "Community members are actively discussing the game's various mechanics and technical performance across platforms. While some fans debate general tech performance and platform compatibility, others share helpful accessibility discoveries.",
-      "viewpoints": [
-        {
-          "stance": "Accessibility Appreciation",
-          "detail": "Many players find the inclusion of simplified minigame settings to be a fantastic quality-of-life feature that prevents hand strain. It lets players focus on the narrative and major missions without getting stuck on frustrating quick-time events."
-        },
-        {
-          "stance": "Skeptical Discussion",
-          "detail": "Other members of the community remain focused on broader technical discussions and performance benchmarks across various systems. Discussions often veer into community debates regarding hardware capabilities and overall polish."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/secret-gta-6-setting-make-game-much-easier",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/11/gta6-image-1.jpg?w=1200",
-    "publishedAt": "2026-12-02T00:49:23.000Z"
   }
 ]

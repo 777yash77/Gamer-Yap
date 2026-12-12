@@ -49,6 +49,57 @@
     "publishedAt": "2026-12-11T22:48:28.000Z"
   },
   {
+    "id": "01333b87986fd9e4",
+    "title": "Final Fantasy 7 Revelation Will Demand 250 GB 'Or More' Of Your SSD",
+    "summary": "Reports indicate that an upcoming Final Fantasy 7 revelation will require a staggering 250 GB or more of SSD storage. This massive file size eclipses even Grand Theft Auto 6, which reportedly needs around 215 GB on PS5 and Xbox.",
+    "content": [
+      "Gamers may soon need to clear out significant space on their solid-state drives, as reports indicate that a Final Fantasy 7 revelation will demand 250 GB or more of storage capacity.",
+      "This colossal footprint surpasses massive upcoming blockbusters such as Grand Theft Auto 6, which is expected to require approximately 215 GB of space on current-generation PlayStation 5 and Xbox hardware.",
+      "The sheer scale of modern game assets, high-resolution textures, and uncompressed audio continues to push storage requirements to unprecedented heights, leaving players to contemplate hardware upgrades.",
+      "As developers push graphical boundaries and scope further, managing installation sizes has become a prominent logistical challenge for both console and PC gamers alike."
+    ],
+    "highlights": [
+      "Final Fantasy 7 revelation points to a massive 250 GB+ SSD requirement.",
+      "Exceeds the storage footprint of Grand Theft Auto 6 at approximately 215 GB.",
+      "Highlights the ongoing trend of ballooning install sizes in modern AAA gaming.",
+      "Poses storage management challenges for players on PS5, Xbox, and PC."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players across social media are expressing shock and frustration over the ballooning file sizes of modern AAA games. While some understand that massive high-fidelity assets demand more space, many are complaining about the necessity of constantly deleting other games or buying expensive SSD expansions.",
+      "viewpoints": [
+        {
+          "stance": "Storage Anxiety",
+          "detail": "Fans are venting about how few games they can keep installed simultaneously on standard console and PC storage drives. Having titles demand a quarter of a terabyte each is becoming unsustainable for many players."
+        },
+        {
+          "stance": "Asset Scale Acceptance",
+          "detail": "Other members of the community argue that bleeding-edge graphics, vast worlds, and detailed audio simply require massive amounts of data. They view these gargantuan file sizes as an inevitable byproduct of next-generation gaming fidelity."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Final Fantasy VII",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 8,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/final-fantasy-7-revelation-will-demand-250-gb-or-more-of-your-ssd-2001007916",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1796963379",
+    "publishedAt": "2026-12-11T20:30:01.000Z"
+  },
+  {
     "id": "0e5e88d859b1d958",
     "title": "GTA 6 Stars Dylan Rourke and Manni Perez Spark Real-Life Dating Rumors",
     "summary": "Fans of Grand Theft Auto 6 are convinced that lead actors Dylan Rourke and Manni Perez are dating in real life following intimate appearances at The Game Awards 2026. From hand-holding on the red carpet to social media hints, the shipping fandom has gone into overdrive trying to prove the on-screen chemistry is genuine.",
@@ -148,7 +199,7 @@
     "importance": 9,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/developers-confirm-the-witcher-4-trailer-was-made-in-game",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/the-witcher-4-forest-scenery.png",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1796997076",
     "publishedAt": "2026-12-11T16:07:53.000Z"
   },
   {
@@ -404,7 +455,7 @@
     "importance": 9,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/you-have-to-play-witcher-3-before-witcher-4-official-account-says",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/Witcher-4-Geralt.jpg",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1796997076",
     "publishedAt": "2026-12-11T12:18:02.000Z"
   },
   {
@@ -604,7 +655,7 @@
     "releaseWindow": "",
     "isControversy": true,
     "controversyAngle": "Broadcast Spoiler Backlash",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "GameSpot",
     "url": "https://www.gamespot.com/articles/the-game-awards-2026-kicked-off-with-a-gta-6-spoiler-and-i-demand-an-explanation",
@@ -655,12 +706,64 @@
     "releaseWindow": "",
     "isControversy": true,
     "controversyAngle": "AI Mandate Backlash",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "GameSpot",
     "url": "https://www.gamespot.com/articles/gta-6-star-takes-shot-at-ai-during-game-awards-acceptance-speech",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-8.24.21-PM.png?w=1200",
     "publishedAt": "2026-12-11T01:39:13.000Z"
+  },
+  {
+    "id": "971b44bc1df1978a",
+    "title": "Resident Evil Gets Animatrix-Style Animated Anthology Fragments and Requiem DLC",
+    "summary": "Capcom surprised fans at The Game Awards with two major Resident Evil announcements, revealing a stylistic animated anthology series called Resident Evil: Fragments and new story DLC titled Echoes of Spencer for Resident Evil: Requiem. Both projects are scheduled to launch on March 19, bringing fresh narrative experiences and returning characters to the franchise.",
+    "content": [
+      "Capcom delivered two major announcements for the Resident Evil franchise at this year's The Game Awards, highlighted by the reveal of Resident Evil: Fragments. The project is an animated anthology series featuring nine episodes that span across the franchise's mainline entries, covering stories from Resident Evil 0 all the way to Village.",
+      "The anthology draws immediate comparisons to The Animatrix due to its striking variety of animation styles that shift wildly between episodes. The trailer confirmed a diverse lineup of studios and unique segments, including a stop-motion dramatization titled 'A Peasant's Tale' that explores Salazar and Saddler's corruption of the village from Resident Evil 4, as well as an episode titled 'Dizang in the Chrysalid.'",
+      "Alongside the anthology, Capcom announced new story DLC for Resident Evil: Requiem titled Echoes of Spencer. The upcoming expansion brings players back to the ruins of Raccoon City and features the return of franchise mainstay Chris Redfield, much to the delight of longtime fans.",
+      "Both Echoes of Spencer and the first episodes of Fragments are set to launch on March 19. The initial three episodes of the anthology will be packaged with Requiem's Anniversary Edition, though streaming availability for the rest of the series has not yet been detailed.",
+      "While the Code Veronica remake was not explicitly shown in the initial anthology trailer, it is still expected to make an appearance in the series as rollout continues. Fans have plenty to look forward to as Capcom expands the universe across both gaming and animation mediums."
+    ],
+    "highlights": [
+      "Resident Evil: Fragments is an animated anthology featuring nine episodes spanning mainline entries from 0 to Village.",
+      "The series utilizes wildly shifting animation styles reminiscent of The Animatrix, including stop-motion segments.",
+      "Resident Evil: Requiem is receiving story DLC titled Echoes of Spencer, featuring the return of Chris Redfield and a return to Raccoon City.",
+      "Both the Echoes of Spencer DLC and the initial episodes of Fragments are scheduled to release on March 19."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "The gaming community is overwhelmingly excited about the unexpected multi-media expansion of the Resident Evil franchise. Fans are particularly thrilled by the creative animation styles shown in the Fragments trailer, while debating the return to Raccoon City in the upcoming Requiem DLC.",
+      "viewpoints": [
+        {
+          "stance": "Animation Enthusiast",
+          "detail": "Many fans are comparing the stylistic variety to The Animatrix and praising Capcom for taking bold creative risks with different animation studios. The stop-motion Resident Evil 4 episode has quickly become a standout favorite across social media."
+        },
+        {
+          "stance": "Franchise Veteran",
+          "detail": "Longtime followers are expressing excitement over the return of Chris Redfield in the Echoes of Spencer DLC. However, some debate whether returning to the ruins of Raccoon City will offer enough fresh gameplay compared to the rest of the campaign."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Resident Evil: Requiem",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "March 19",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 9,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-is-getting-a-wild-animatrix-style-animated-anthology-and-new-requiem-dlc",
+    "image": "https://cdn.mos.cms.futurecdn.net/DPus9uHHHcQibRkXs3e6c4-1920-80.png",
+    "publishedAt": "2026-12-11T03:15:56.000Z"
   },
   {
     "id": "1fb6ec3efe594df1",
@@ -868,56 +971,6 @@
     "publishedAt": "2026-12-11T02:32:12.000Z"
   },
   {
-    "id": "d9a53999d2f9de0e",
-    "title": "Doja Cat Presents Grand Theft Auto 6 Its Best Score Award After Major Twitter Crashout",
-    "summary": "Rap star and avid gamer Doja Cat gracefully presented the Best Score and Music award to Grand Theft Auto 6 at The Game Awards, despite having posted an angry social media rant a month prior over not being featured on the game's soundtrack. The singer handled her hosting duties professionally while promoting her upcoming role in the James Bond game 007 First Light.",
-    "content": [
-      "Rap star Doja Cat recently made an appearance at The Game Awards primarily to promote her involvement in the upcoming James Bond game, 007 First Light. In the upcoming title, she will voice NeeNee, an enforcer and advisor to Lenny Kravitz's character, Bawma. Shortly after delivering her promotional spiel, the singer proceeded to announce the nominees and ultimate winner for The Game Awards Best Score and Music, revealing that Grand Theft Auto 6 took home the trophy.",
-      "For most observers, the win felt like a certainty, given that the blockbuster game's identity is heavily intertwined with its music. The Grand Theft Auto franchise has long possessed the cultural power to elevate artists, famously pulling a decade-old Carly Rae Jepsen song back onto music charts and featuring major music acts like Bad Bunny hosting in-game radio stations.",
-      "Doja Cat, a well-known gamer with her own Twitch channel, understood these cultural facts deeply, which led to a dramatic social media outburst on X following the game's release date. Expressing her frustration over being left off the tracklist, she posted that she would have loved to have her music featured and bluntly told Rockstar Games how she felt about their massive title.",
-      "Fast forward a month later, and the pop diva found herself smiling on stage while handing the winged trophy over to Justice's Xavier de Rosnay and Rockstar's Ivan Pavlovich. Though her earlier profanity-laden posts remain active on her profile, Doja Cat maintained total professionalism throughout her presentation duties at the awards ceremony."
-    ],
-    "highlights": [
-      "Doja Cat presented the Best Score and Music award to Grand Theft Auto 6 at The Game Awards.",
-      "The singer previously posted an angry rant on X expressing bitterness over not being included on the game's soundtrack.",
-      "Doja Cat is also slated to appear as a character named NeeNee in the upcoming 007 First Light game.",
-      "Despite her prior remarks, she acted as a total professional while handing the trophy to Rockstar representatives."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are heavily amused and somewhat sympathetic regarding Doja Cat's public pivot from slamming Rockstar Games on X to presenting them with an award. While some users find the situation hilarious and point out that her music genuinely would have fit the game's vibe, others view the awards show booking decision as slightly awkward given her previous viral outbursts.",
-      "viewpoints": [
-        {
-          "stance": "Sympathetic to the Snub",
-          "detail": "Many online fans argued that Doja Cat was entirely justified in being upset because her musical style would have fit seamlessly into the radio stations of Grand Theft Auto 6. Supporters felt the awkwardness of the award presentation highlighted how unfortunate it was that a vocal gamer and artist missed out on the soundtrack."
-        },
-        {
-          "stance": "Amused by the Irony",
-          "detail": "Other members of the community focused purely on the comedic irony of having a prominent artist present an award to a studio she publicly cursed out just weeks prior. Viewers praised her professional composure on stage while laughing at the bizarre behind-the-scenes drama of industry events."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/doja-cat-the-game-awards-gta-6",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dojacat4.JPG?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-11T05:31:17.000Z"
-  },
-  {
     "id": "3546eb7b17564ff6",
     "title": "The Witcher 4 Trailer Drops at The Game Awards with Ciri, Geralt, and Iorveth's Return",
     "summary": "The Witcher 4 made a massive splash at The Game Awards 2026 with a brand-new trailer showcasing Ciri as the lead, the return of fan-favorite Iorveth, and Geralt passing the torch. The footage also revealed a plague-stricken world and high-profile celebrity cast members.",
@@ -961,7 +1014,7 @@
     "releaseWindow": "TBA",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2",
@@ -1019,6 +1072,56 @@
     "url": "https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis",
     "image": "https://assetsio.gnwcdn.com/project-sanguis-header.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-11T02:12:10.000Z"
+  },
+  {
+    "id": "d9a53999d2f9de0e",
+    "title": "Doja Cat Presents Grand Theft Auto 6 Its Best Score Award After Major Twitter Crashout",
+    "summary": "Rap star and avid gamer Doja Cat gracefully presented the Best Score and Music award to Grand Theft Auto 6 at The Game Awards, despite having posted an angry social media rant a month prior over not being featured on the game's soundtrack. The singer handled her hosting duties professionally while promoting her upcoming role in the James Bond game 007 First Light.",
+    "content": [
+      "Rap star Doja Cat recently made an appearance at The Game Awards primarily to promote her involvement in the upcoming James Bond game, 007 First Light. In the upcoming title, she will voice NeeNee, an enforcer and advisor to Lenny Kravitz's character, Bawma. Shortly after delivering her promotional spiel, the singer proceeded to announce the nominees and ultimate winner for The Game Awards Best Score and Music, revealing that Grand Theft Auto 6 took home the trophy.",
+      "For most observers, the win felt like a certainty, given that the blockbuster game's identity is heavily intertwined with its music. The Grand Theft Auto franchise has long possessed the cultural power to elevate artists, famously pulling a decade-old Carly Rae Jepsen song back onto music charts and featuring major music acts like Bad Bunny hosting in-game radio stations.",
+      "Doja Cat, a well-known gamer with her own Twitch channel, understood these cultural facts deeply, which led to a dramatic social media outburst on X following the game's release date. Expressing her frustration over being left off the tracklist, she posted that she would have loved to have her music featured and bluntly told Rockstar Games how she felt about their massive title.",
+      "Fast forward a month later, and the pop diva found herself smiling on stage while handing the winged trophy over to Justice's Xavier de Rosnay and Rockstar's Ivan Pavlovich. Though her earlier profanity-laden posts remain active on her profile, Doja Cat maintained total professionalism throughout her presentation duties at the awards ceremony."
+    ],
+    "highlights": [
+      "Doja Cat presented the Best Score and Music award to Grand Theft Auto 6 at The Game Awards.",
+      "The singer previously posted an angry rant on X expressing bitterness over not being included on the game's soundtrack.",
+      "Doja Cat is also slated to appear as a character named NeeNee in the upcoming 007 First Light game.",
+      "Despite her prior remarks, she acted as a total professional while handing the trophy to Rockstar representatives."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are heavily amused and somewhat sympathetic regarding Doja Cat's public pivot from slamming Rockstar Games on X to presenting them with an award. While some users find the situation hilarious and point out that her music genuinely would have fit the game's vibe, others view the awards show booking decision as slightly awkward given her previous viral outbursts.",
+      "viewpoints": [
+        {
+          "stance": "Sympathetic to the Snub",
+          "detail": "Many online fans argued that Doja Cat was entirely justified in being upset because her musical style would have fit seamlessly into the radio stations of Grand Theft Auto 6. Supporters felt the awkwardness of the award presentation highlighted how unfortunate it was that a vocal gamer and artist missed out on the soundtrack."
+        },
+        {
+          "stance": "Amused by the Irony",
+          "detail": "Other members of the community focused purely on the comedic irony of having a prominent artist present an award to a studio she publicly cursed out just weeks prior. Viewers praised her professional composure on stage while laughing at the bizarre behind-the-scenes drama of industry events."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/doja-cat-the-game-awards-gta-6",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dojacat4.JPG?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-11T05:31:17.000Z"
   },
   {
     "id": "4afac764f5709605",
@@ -1117,7 +1220,7 @@
     "releaseWindow": "January 26",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "GameSpot",
     "url": "https://www.gamespot.com/articles/the-game-awards-first-look-at-tifa-in-street-fighter-iv-release-date-revealed",
@@ -1274,8 +1377,58 @@
     "importance": 7,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/when-to-sell-dacity-coin-audacity-missions-gta-6",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI-2026_12_03-22_54_36-1024x576.png",
+    "image": "https://kotaku.com/app/uploads/2026/08/gta-6-top-art-1280x720.jpg",
     "publishedAt": "2026-12-10T23:53:54.000Z"
+  },
+  {
+    "id": "1c25f1cc213e2795",
+    "title": "The Game Awards 2026 Live Updates: All Winners, Big Reveals, And Surprises",
+    "summary": "The gaming community gathers to watch The Game Awards 2026 as anticipation builds around major studio reveals and industry awards. Fans and critics alike are actively discussing whether Grand Theft Auto 6 is destined to sweep the major categories.",
+    "content": [
+      "The Game Awards 2026 has officially kicked off, bringing together developers, publishers, and millions of fans worldwide to celebrate the biggest achievements in gaming over the past year. As the live updates roll out, viewers are tracking every major announcement, trailer premiere, and trophy win.",
+      "A massive talking point across the entire event centers on Rockstar Games and their upcoming blockbuster. Discussions are dominating social media feeds regarding whether a potential sweep by Grand Theft Auto 6 is entirely inevitable given its monumental cultural footprint and hype.",
+      "In addition to the heavyweight contender, audiences are eagerly watching for surprise reveals and world premieres from both AAA giants and indie darlings. Industry insiders and fans have been swapping theories and leaks leading up to the broadcast, heightening the overall unpredictability of the night.",
+      "As categories continue to be announced and acceptance speeches are delivered, community reactions remain split between celebrating expected victories and hoping for dark-horse upsets. The full list of winners and shock announcements will continue to shape industry discourse well into the following week."
+    ],
+    "highlights": [
+      "Live updates and winner announcements for The Game Awards 2026.",
+      "Heavy community debate over whether Grand Theft Auto 6 will dominate the award categories.",
+      "Surprise game reveals and trailers premiering throughout the live broadcast."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans are intensely debating the potential sweep of Grand Theft Auto 6 at the awards while reacting in real time to every new trailer drop. Social feeds are overflowing with predictions, excitement over surprise announcements, and good-natured arguments about which titles truly deserve Game of the Year.",
+      "viewpoints": [
+        {
+          "stance": "Inevitable Sweep",
+          "detail": "Many fans argue that Grand Theft Auto 6 has so much cultural weight and commercial dominance that it is impossible for other games to compete in major categories. Supporters believe its sheer scale guarantees a clean sweep of the night's biggest trophies."
+        },
+        {
+          "stance": "Cautious Skepticism",
+          "detail": "Other community members point out that surprise contenders and incredible releases from earlier in the year deserve equal recognition. They argue that assuming a total sweep overlooks the stiff competition present across multiple categories."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 9,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148",
+    "image": "https://kotaku.com/app/uploads/2026/12/GettyImages-2251504541-e1796929221304-1280x721.jpg",
+    "publishedAt": "2026-12-10T19:45:50.000Z"
   },
   {
     "id": "0b206f02e7bb18a6",
@@ -1328,56 +1481,6 @@
     "url": "https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks",
     "image": "https://cdn.mos.cms.futurecdn.net/BcwyFmKigZkQzv2yXvXxPS-1920-80.jpg",
     "publishedAt": "2026-12-10T23:11:34.000Z"
-  },
-  {
-    "id": "1c25f1cc213e2795",
-    "title": "The Game Awards 2026 Live Updates: All Winners, Big Reveals, And Surprises",
-    "summary": "The gaming community gathers to watch The Game Awards 2026 as anticipation builds around major studio reveals and industry awards. Fans and critics alike are actively discussing whether Grand Theft Auto 6 is destined to sweep the major categories.",
-    "content": [
-      "The Game Awards 2026 has officially kicked off, bringing together developers, publishers, and millions of fans worldwide to celebrate the biggest achievements in gaming over the past year. As the live updates roll out, viewers are tracking every major announcement, trailer premiere, and trophy win.",
-      "A massive talking point across the entire event centers on Rockstar Games and their upcoming blockbuster. Discussions are dominating social media feeds regarding whether a potential sweep by Grand Theft Auto 6 is entirely inevitable given its monumental cultural footprint and hype.",
-      "In addition to the heavyweight contender, audiences are eagerly watching for surprise reveals and world premieres from both AAA giants and indie darlings. Industry insiders and fans have been swapping theories and leaks leading up to the broadcast, heightening the overall unpredictability of the night.",
-      "As categories continue to be announced and acceptance speeches are delivered, community reactions remain split between celebrating expected victories and hoping for dark-horse upsets. The full list of winners and shock announcements will continue to shape industry discourse well into the following week."
-    ],
-    "highlights": [
-      "Live updates and winner announcements for The Game Awards 2026.",
-      "Heavy community debate over whether Grand Theft Auto 6 will dominate the award categories.",
-      "Surprise game reveals and trailers premiering throughout the live broadcast."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans are intensely debating the potential sweep of Grand Theft Auto 6 at the awards while reacting in real time to every new trailer drop. Social feeds are overflowing with predictions, excitement over surprise announcements, and good-natured arguments about which titles truly deserve Game of the Year.",
-      "viewpoints": [
-        {
-          "stance": "Inevitable Sweep",
-          "detail": "Many fans argue that Grand Theft Auto 6 has so much cultural weight and commercial dominance that it is impossible for other games to compete in major categories. Supporters believe its sheer scale guarantees a clean sweep of the night's biggest trophies."
-        },
-        {
-          "stance": "Cautious Skepticism",
-          "detail": "Other community members point out that surprise contenders and incredible releases from earlier in the year deserve equal recognition. They argue that assuming a total sweep overlooks the stiff competition present across multiple categories."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148",
-    "image": "https://kotaku.com/app/uploads/2026/12/GettyImages-2251504541-e1796929221304-1280x721.jpg",
-    "publishedAt": "2026-12-10T19:45:50.000Z"
   },
   {
     "id": "3a3497c5e7bdc570",
@@ -1533,7 +1636,7 @@
     "importance": 6,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-industrial-weed-grow-all-key-valuables",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-Industrial-Weed-Grow-scaled.jpg",
+    "image": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-10T20:33:08.000Z"
   },
   {
@@ -1689,56 +1792,6 @@
     "publishedAt": "2026-12-10T10:47:20.000Z"
   },
   {
-    "id": "d345cc3786b597cb",
-    "title": "Get Skull and Bones Free in the Epic Games Store 2026 Holiday Sale",
-    "summary": "The Epic Games Store 2026 Holiday Sale has officially launched, featuring deep discounts and a headline-grabbing free giveaway of Ubisoft's self-proclaimed quadruple-A title, Skull and Bones. Running until January 7, 2027, the storefront is offering the deluxe edition of the game alongside heavy price cuts on titles like Red Dead Redemption 2 and Battlefield 6.",
-    "content": [
-      "The Epic Games Store has kicked off its annual Holiday Sale, delivering an array of game discounts alongside its signature freebie giveaways. Leading the charge is none other than Skull and Bones, the nautical action game famously branded as a 'quadruple-A' title by Ubisoft CEO Yves Guillemot in 2024.",
-      "While that ambitious pricing designation raised eyebrows at launch, the game has received numerous updates and improvements in the nearly three years since its release. Now, players can grab the deluxe edition entirely for free until December 17, which includes three fully equipped ships and a helpful resource pack.",
-      "Alongside the headline-grabbing pirate giveaway, the storefront's holiday event features massive price cuts across several major titles. Notable deals include 007 First Light at half price, Red Dead Redemption 2 and Battlefield 6 discounted by 75 percent, Star Wars: Galactic Racer at 30 percent off, and Metro Exodus Gold Edition slashed by 90 percent to just $5.",
-      "Epic is also offering 'Epic Extras' throughout the event, granting players cosmetic packs, in-game currency, and XP boosts for various games on the storefront. The overall sale event is live now and will continue running until January 7, 2027."
-    ],
-    "highlights": [
-      "Skull and Bones Deluxe Edition is available as a free Epic Games Store giveaway until December 17.",
-      "The Epic Games Store Holiday Sale runs from now until January 7, 2027.",
-      "Major game discounts include Red Dead Redemption 2 and Battlefield 6 at 75 percent off.",
-      "Players can also claim 'Epic Extras' featuring cosmetic packs, in-game currency, and XP boosts."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Social media users are heavily discussing the ironic milestone of getting a self-proclaimed 'quadruple-A' game for free, with many joking about Ubisoft's original marketing claims. At the same time, community members are expressing genuine appreciation for the steep discounts on critically acclaimed titles like Metro Exodus and Red Dead Redemption 2.",
-      "viewpoints": [
-        {
-          "stance": "Amused by the 'Quadruple-A' Irony",
-          "detail": "Many players are laughing about the fact that Ubisoft's heavily mocked marketing term is now being used to promote a literal zero-dollar giveaway. Commenters on social media point out that it is a great price for the game, even if it took years of updates to get there."
-        },
-        {
-          "stance": "Excited for Deep Discounts",
-          "detail": "Bargain hunters on Reddit and X are highlighting the massive price cuts, specifically praising the Metro Exodus Gold Edition drop to five dollars. Players feel that the holiday sale offers plenty of worthwhile deals outside of the headline freebies."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Skull and Bones",
-    "gameScale": "AAA",
-    "fanbaseScore": 6,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale",
-    "image": "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4085376-skull-bones.jpg?w=1200",
-    "publishedAt": "2026-12-10T21:26:28.000Z"
-  },
-  {
     "id": "e44806aeb712ed50",
     "title": "Microsoft Store Accidentally Leaks Star Wars: Knights of the Old Republic Remake Trailer",
     "summary": "An unreleased trailer for Saber's Star Wars: Knights of the Old Republic remake was accidentally uploaded to the Microsoft Store before being quickly pulled down. The footage reveals upgraded visuals, classic returning voice actors, fully voiced protagonists, and a shift to real-time action combat with tactical pause mechanics.",
@@ -1789,6 +1842,56 @@
     "url": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices",
     "image": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
     "publishedAt": "2026-12-10T11:42:33.000Z"
+  },
+  {
+    "id": "d345cc3786b597cb",
+    "title": "Get Skull and Bones Free in the Epic Games Store 2026 Holiday Sale",
+    "summary": "The Epic Games Store 2026 Holiday Sale has officially launched, featuring deep discounts and a headline-grabbing free giveaway of Ubisoft's self-proclaimed quadruple-A title, Skull and Bones. Running until January 7, 2027, the storefront is offering the deluxe edition of the game alongside heavy price cuts on titles like Red Dead Redemption 2 and Battlefield 6.",
+    "content": [
+      "The Epic Games Store has kicked off its annual Holiday Sale, delivering an array of game discounts alongside its signature freebie giveaways. Leading the charge is none other than Skull and Bones, the nautical action game famously branded as a 'quadruple-A' title by Ubisoft CEO Yves Guillemot in 2024.",
+      "While that ambitious pricing designation raised eyebrows at launch, the game has received numerous updates and improvements in the nearly three years since its release. Now, players can grab the deluxe edition entirely for free until December 17, which includes three fully equipped ships and a helpful resource pack.",
+      "Alongside the headline-grabbing pirate giveaway, the storefront's holiday event features massive price cuts across several major titles. Notable deals include 007 First Light at half price, Red Dead Redemption 2 and Battlefield 6 discounted by 75 percent, Star Wars: Galactic Racer at 30 percent off, and Metro Exodus Gold Edition slashed by 90 percent to just $5.",
+      "Epic is also offering 'Epic Extras' throughout the event, granting players cosmetic packs, in-game currency, and XP boosts for various games on the storefront. The overall sale event is live now and will continue running until January 7, 2027."
+    ],
+    "highlights": [
+      "Skull and Bones Deluxe Edition is available as a free Epic Games Store giveaway until December 17.",
+      "The Epic Games Store Holiday Sale runs from now until January 7, 2027.",
+      "Major game discounts include Red Dead Redemption 2 and Battlefield 6 at 75 percent off.",
+      "Players can also claim 'Epic Extras' featuring cosmetic packs, in-game currency, and XP boosts."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Social media users are heavily discussing the ironic milestone of getting a self-proclaimed 'quadruple-A' game for free, with many joking about Ubisoft's original marketing claims. At the same time, community members are expressing genuine appreciation for the steep discounts on critically acclaimed titles like Metro Exodus and Red Dead Redemption 2.",
+      "viewpoints": [
+        {
+          "stance": "Amused by the 'Quadruple-A' Irony",
+          "detail": "Many players are laughing about the fact that Ubisoft's heavily mocked marketing term is now being used to promote a literal zero-dollar giveaway. Commenters on social media point out that it is a great price for the game, even if it took years of updates to get there."
+        },
+        {
+          "stance": "Excited for Deep Discounts",
+          "detail": "Bargain hunters on Reddit and X are highlighting the massive price cuts, specifically praising the Metro Exodus Gold Edition drop to five dollars. Players feel that the holiday sale offers plenty of worthwhile deals outside of the headline freebies."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Skull and Bones",
+    "gameScale": "AAA",
+    "fanbaseScore": 6,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale",
+    "image": "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4085376-skull-bones.jpg?w=1200",
+    "publishedAt": "2026-12-10T21:26:28.000Z"
   },
   {
     "id": "bd7a51334a9f92c7",
@@ -1942,7 +2045,7 @@
     "importance": 9,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/kotor-remake-trailer-leaks-online-day-one-game-pass",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/kotor-remake.jpg",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790",
     "publishedAt": "2026-12-10T08:10:05.000Z"
   },
   {
@@ -1991,7 +2094,7 @@
     "releaseWindow": "TBA",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/games/puzzle/chants-of-sennaar-studio-reveals-its-next-game-a-puzzle-adventure-where-youll-ensure-a-citys-survival-or-seal-its-downfall",
@@ -2146,7 +2249,7 @@
     "importance": 5,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/pay-or-refuse-eddie-acosta-gta-6",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Eddie-Acosta-scaled.jpg",
+    "image": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-10T19:46:39.000Z"
   },
   {
@@ -2404,58 +2507,6 @@
     "publishedAt": "2026-12-10T13:54:58.000Z"
   },
   {
-    "id": "546b26954381a07e",
-    "title": "New Twin Peaks Video Game Announced for PS5, Xbox, Switch 2, and PC",
-    "summary": "A brand new isometric detective and survival horror game based on the cult classic Twin Peaks series is officially on the way. Developed alongside David Lynch’s estate and Paramount, the game lets players step into the shoes of Agent Dale Cooper between seasons 2 and 3.",
-    "content": [
-      "A new video game based on the cult classic television series Twin Peaks is officially heading to Xbox Series X and S, Switch 2, PS5, and PC via Steam. While a concrete release date has not yet been announced, a first look at the title was revealed by Day of the Devs in conjunction with The Game Awards.",
-      "According to details, the game takes place between seasons 2 and 3 of David Lynch's iconic television series, which originally aired on ABC from 1990 to 1991 before its third season arrived on Showtime in 2017. Created alongside David Lynch’s estate and Paramount, the project invites players to step directly into the shoes of Special Agent Dale Cooper.",
-      "The gameplay blends traditional detective work with survival horror elements. Players will explore iconic locations in the small town, investigate strange occurrences, navigate the blurred lines between dreams and reality, and try to solve one of television's greatest mysteries: who killed Laura Palmer.",
-      "The narrative framework sees Agent Dale Cooper trapped in the mysterious Black Lodge, unable to remember the events that brought him to Twin Peaks. Gamers will have to piece together memories, interrogate suspects, gather leads, solve puzzles, and survive the surreal horrors of the Red Rooms to plunge into a true Lynchian nightmare."
-    ],
-    "highlights": [
-      "New Twin Peaks game coming to PS5, Xbox Series X/S, Switch 2, and PC via Steam.",
-      "Set between seasons 2 and 3 of the legendary television series.",
-      "Combines isometric detective gameplay, investigation, and survival horror.",
-      "Developed in collaboration with David Lynch’s estate and Paramount."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube",
-        "Discord"
-      ],
-      "summary": "Fans of the cult classic television series are expressing massive excitement and cautious optimism across social media following the surprise announcement. Many are praising the involvement of David Lynch's estate, while others are eagerly discussing how well the surreal, psychological horror elements will translate into video game format.",
-      "viewpoints": [
-        {
-          "stance": "Faithful Adaptation Hopes",
-          "detail": "Many fans believe that partnering directly with David Lynch's estate guarantees the game will capture the unique, surreal atmosphere of the show. They are thrilled to finally explore the Black Lodge and iconic town locations in an interactive format."
-        },
-        {
-          "stance": "Gameplay Skepticism",
-          "detail": "Some community members are wondering how an isometric perspective and survival horror mechanics will properly match the slow-burn mystery of the television series. They are waiting to see actual gameplay footage before fully jumping on the hype train."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Twin Peaks",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "To be announced",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/twin-peaks-video-game-coming-to-ps5-xbox-switch-2-and-pc",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/Twin-Peaks-The-Game-Revealed-at-Day-of-the-Devs.png",
-    "publishedAt": "2026-12-09T20:08:10.000Z"
-  },
-  {
     "id": "1eec0934a4543bec",
     "title": "Inside Rockstar's Grand Theft Auto 6: Studio Head Details Development",
     "summary": "Rockstar North studio head Rob Nelson opens up about the massive, decade-long development process behind Grand Theft Auto 6. In a recent interview, Nelson discussed navigating early community nitpicks, choosing the Florida-inspired setting of Leonida, and executing an exploratory design approach.",
@@ -2507,6 +2558,58 @@
     "publishedAt": "2026-12-09T12:02:10.000Z"
   },
   {
+    "id": "546b26954381a07e",
+    "title": "New Twin Peaks Video Game Announced for PS5, Xbox, Switch 2, and PC",
+    "summary": "A brand new isometric detective and survival horror game based on the cult classic Twin Peaks series is officially on the way. Developed alongside David Lynch’s estate and Paramount, the game lets players step into the shoes of Agent Dale Cooper between seasons 2 and 3.",
+    "content": [
+      "A new video game based on the cult classic television series Twin Peaks is officially heading to Xbox Series X and S, Switch 2, PS5, and PC via Steam. While a concrete release date has not yet been announced, a first look at the title was revealed by Day of the Devs in conjunction with The Game Awards.",
+      "According to details, the game takes place between seasons 2 and 3 of David Lynch's iconic television series, which originally aired on ABC from 1990 to 1991 before its third season arrived on Showtime in 2017. Created alongside David Lynch’s estate and Paramount, the project invites players to step directly into the shoes of Special Agent Dale Cooper.",
+      "The gameplay blends traditional detective work with survival horror elements. Players will explore iconic locations in the small town, investigate strange occurrences, navigate the blurred lines between dreams and reality, and try to solve one of television's greatest mysteries: who killed Laura Palmer.",
+      "The narrative framework sees Agent Dale Cooper trapped in the mysterious Black Lodge, unable to remember the events that brought him to Twin Peaks. Gamers will have to piece together memories, interrogate suspects, gather leads, solve puzzles, and survive the surreal horrors of the Red Rooms to plunge into a true Lynchian nightmare."
+    ],
+    "highlights": [
+      "New Twin Peaks game coming to PS5, Xbox Series X/S, Switch 2, and PC via Steam.",
+      "Set between seasons 2 and 3 of the legendary television series.",
+      "Combines isometric detective gameplay, investigation, and survival horror.",
+      "Developed in collaboration with David Lynch’s estate and Paramount."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube",
+        "Discord"
+      ],
+      "summary": "Fans of the cult classic television series are expressing massive excitement and cautious optimism across social media following the surprise announcement. Many are praising the involvement of David Lynch's estate, while others are eagerly discussing how well the surreal, psychological horror elements will translate into video game format.",
+      "viewpoints": [
+        {
+          "stance": "Faithful Adaptation Hopes",
+          "detail": "Many fans believe that partnering directly with David Lynch's estate guarantees the game will capture the unique, surreal atmosphere of the show. They are thrilled to finally explore the Black Lodge and iconic town locations in an interactive format."
+        },
+        {
+          "stance": "Gameplay Skepticism",
+          "detail": "Some community members are wondering how an isometric perspective and survival horror mechanics will properly match the slow-burn mystery of the television series. They are waiting to see actual gameplay footage before fully jumping on the hype train."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Twin Peaks",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "To be announced",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/twin-peaks-video-game-coming-to-ps5-xbox-switch-2-and-pc",
+    "image": "https://assetsio.gnwcdn.com/twin-peaks-header-2.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-09T20:08:10.000Z"
+  },
+  {
     "id": "ddbf20a93d060f62",
     "title": "Minecraft Switch 2 Edition Introduces Joy-Con 2 Mouse Mode Support",
     "summary": "Nintendo has announced that Minecraft on the upcoming Switch 2 will feature full mouse mode compatibility using the console's new Joy-Con 2 controllers. The feature, added via The Deep Freeze update, allows players to use either the left or right Joy-Con as a mouse on a flat surface.",
@@ -2554,7 +2657,7 @@
     "importance": 7,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/minecraft-on-switch-2-gets-mouse-mode",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/minecraft-for-switch-2.png",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/d6dde427b695492ec7b36c2bcf1d49c38143a017/ss_d6dde427b695492ec7b36c2bcf1d49c38143a017.1920x1080.jpg?t=1796114035",
     "publishedAt": "2026-12-09T19:00:28.000Z"
   },
   {
@@ -2864,7 +2967,7 @@
     "importance": 6,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-lucia-nude-report-pornhub-searches-gta",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/12/64c24dcf-d6e2-40eb-a462-2a87dc07c01b-1-1024x576.png",
+    "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-09T20:29:21.000Z"
   },
   {
@@ -2966,105 +3069,5 @@
     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location",
     "image": "https://cdn.mos.cms.futurecdn.net/wW5BHACDRceAm38wZ94cEH-1920-80.jpg",
     "publishedAt": "2026-12-09T19:39:00.000Z"
-  },
-  {
-    "id": "f4be8470de708c54",
-    "title": "PlayStation Plus December Lineup Headlined by Mass Effect Legendary Edition",
-    "summary": "PlayStation has officially revealed its latest PlayStation Plus lineup, featuring a stellar collection of titles led by the full Mass Effect Legendary Edition. The bundle includes three phenomenal sci-fi shooters along with over 40 pieces of downloadable content for subscribers.",
-    "content": [
-      "PlayStation has revealed the games coming to PlayStation Plus this month through a blog entry on the official platform, showcasing a diverse and impressive collection of titles for subscribers. Headlining this month's drop is the full Mass Effect Legendary Edition, which packages a beloved trio of sci-fi shooters together for players.",
-      "Alongside the Mass Effect trilogy, the December lineup features several other notable titles, including Astro Bot, Dynasty Warriors: Origins, and Marvel Cosmic Invasion, providing a substantial variety of experiences across different genres for the player base.",
-      "The inclusion of Mass Effect Legendary Edition carries particular weight given recent industry events, notably the closure of BioWare and the reported cancellation of the next entry in the franchise. With this bundle, players gain access to three third-person shooters, all single-player base content, and over 40 pieces of downloadable content.",
-      "PlayStation Plus subscribers can dive into these additions immediately, with the platform encouraging community engagement and reactions through its official Discord server. This robust monthly offering provides dozens of hours of entertainment for returning fans and newcomers alike."
-    ],
-    "highlights": [
-      "Mass Effect Legendary Edition headlines the December PlayStation Plus lineup.",
-      "Lineup also includes Astro Bot, Dynasty Warriors: Origins, and Marvel Cosmic Invasion.",
-      "Bundle features over 40 pieces of downloadable content alongside base games.",
-      "Release comes following recent studio developments surrounding BioWare."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Discord",
-        "X / Twitter"
-      ],
-      "summary": "Gamers on social media are overwhelmingly excited about the inclusion of the Mass Effect trilogy, especially given recent studio closures. Many are praising the massive amount of content and DLC included in the package, viewing it as one of the strongest monthly drops in recent memory.",
-      "viewpoints": [
-        {
-          "stance": "Nostalgic Appreciation",
-          "detail": "Fans are thrilled to have an easy way to experience the entire trilogy on modern hardware with all DLC included. Many note it serves as a bittersweet reminder of the franchise's legacy following recent industry news."
-        },
-        {
-          "stance": "Value Evaluation",
-          "detail": "Subscribers are praising the sheer volume of hours and entertainment provided by packaging three massive AAA base games together. It has sparked active discussions across community channels regarding the overall ongoing value of the subscription service."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Mass Effect Legendary Edition",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/playstation-plus-december-2026-games-revealed",
-    "image": "https://insider-gaming.com/wp-content/uploads/2026/11/PlayStation-Plus-Adds-New-Perks-For-Subscribers-news.jpg",
-    "publishedAt": "2026-12-09T16:41:36.000Z"
-  },
-  {
-    "id": "77c0352a0c527f1f",
-    "title": "World of Warcraft: Forever's First Month Sets the Stage for Classic Revival's Initial Major Raid",
-    "summary": "Ahead of the very first big raid launch, critics and players are reflecting on the opening month of Blizzard's exciting World of Warcraft remix event. The experimental format has injected fresh energy into the enduring MMORPG community.",
-    "content": [
-      "Blizzard's World of Warcraft remix event has officially crossed its one-month milestone, capturing the attention of both veteran adventurers and returning players alike. Ahead of the highly anticipated first big raid launch, the community has had ample time to dive deep into the accelerated progression systems, unique loot rewards, and altered pacing that define this fresh experimental format.",
-      "The remix initiative aims to shake up the traditional leveling and gearing loops that define modern expansions, offering a nostalgic yet completely revamped journey through classic zones and encounters. Throughout the past month, players have experimented with absurd power combinations and speed-running strategies enabled by the event's distinct mechanics, creating a chaotic sandbox environment that stands apart from standard seasonal content.",
-      "As the clock ticks down toward the first major raid debut, excitement and anxiety are running high within guild circles and public matchmaking groups. Blizzard's execution of this high-stakes raid encounter will serve as the ultimate proving ground for whether the remix's exaggerated player power scaling translates well into coordinated endgame group content.",
-      "With participation metrics holding strong and community hubs buzzing with theorycrafting discussions, the first month has successfully re-engaged a massive slice of the MMORPG's massive subscriber base. All eyes are now fixed on the upcoming raid release to see if the experiment can sustain its thrilling momentum through its endgame phase."
-    ],
-    "highlights": [
-      "World of Warcraft's remix event hits the one-month milestone.",
-      "Players test over-the-top character builds and accelerated leveling speeds.",
-      "The community prepares for the release of the event's first major raid encounter."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing immense excitement over the fast-paced leveling and game-breaking abilities enabled by the remix event. Discussion is heavily focused on theorycrafting overpowered builds and eagerly anticipating how the upcoming raid mechanics will handle the inflated player power.",
-      "viewpoints": [
-        {
-          "stance": "Excited for the Chaos",
-          "detail": "Many players praise the remix for bringing a fun, low-stakes sense of discovery back to leveling. The ability to stack crazy traits and abilities has made the routine grind feel fresh and entertaining again."
-        },
-        {
-          "stance": "Raid Balance Concerns",
-          "detail": "Other community members worry that the extreme power scaling will completely break upcoming raid mechanics. Veterans are anxious to see whether Blizzard tuned the boss encounters properly to match the player base's absurd damage output."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "World of Warcraft",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/world-of-warcraft-forever-one-month-later-2001006272",
-    "image": "https://kotaku.com/app/uploads/2026/12/WoWScrnShot_120726_171404-1280x720.jpg",
-    "publishedAt": "2026-12-09T15:00:55.000Z"
   }
 ]
