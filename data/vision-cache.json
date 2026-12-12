@@ -1,4 +1,10 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official-looking, high-quality in-game screenshot/cutscene from Grand Theft Auto 6, featuring the protagonists Jason and Lucia, making it highly relevant to the hea",
+    "checkedAt": "2026-12-12T16:01:57.287Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_4d25ad6f263d48f04550c8ed0d4e787e5a1b6080.1920x1080.jpg?t=1768866317::phoenix wright: ace attorney": {
     "ok": true,
     "score": 8,
@@ -995,12 +1001,6 @@
     "reason": "The image is an in-game gameplay screenshot depicting an action mission set at an airport, complete with HUD elements matching Grand Theft Auto style gameplay, making it both topic",
     "checkedAt": "2026-12-05T14:01:49.569Z"
   },
-  "https://assetsio.gnwcdn.com/Brian_Heder_01_y9CwJAd.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6, showing characters in a vehicle which directly relates to road-blocking and driving gameplay themes",
-    "checkedAt": "2026-12-05T12:02:19.961Z"
-  },
   "https://assetsio.gnwcdn.com/EA-Marvel-Motive-Iron-Man-teaser-image.jpg?width=1200&quality=85&format=jpg&auto=webp::marvel's iron man": {
     "ok": true,
     "score": 9,
@@ -1169,12 +1169,6 @@
     "reason": "The image features official key art for Grand Theft Auto 6, making it topically relevant to the article about the game. Visually, it is vibrant, high-quality, and well-composed as ",
     "checkedAt": "2026-12-03T22:02:16.031Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-16.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, official-looking in-game screenshot or promotional art featuring characters on motorcycles inside a building, directly fitting the Grand Theft Auto the",
-    "checkedAt": "2026-12-03T20:02:09.041Z"
-  },
   "https://assets-prd.ignimgs.com/2026/12/03/mixcollage-03-dec-2026-02-10-pm-2961-1796325108563.jpg?width=1280&format=jpg&auto=webp&quality=80::marvel's iron man": {
     "ok": true,
     "score": 9,
@@ -1325,18 +1319,6 @@
     "reason": "The image features high-quality cinematic in-game or promotional key art from Grand Theft Auto 6, showing a gritty scene with police lights, fitting the game and maintaining strong",
     "checkedAt": "2026-12-02T18:01:45.059Z"
   },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-north-vice-city-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from Grand Theft Auto 6 showcasing vehicles in a parking lot, perfectly matching the article headline about standout vehicles in north Vice City.",
-    "checkedAt": "2026-12-02T16:02:32.768Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/frRKLmybicYbybUmvx64fb.jpg::state of decay 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality, detailed render of a zombie creature from State of Decay 3, making it topically relevant and visually striking with great lighting and texture wo",
-    "checkedAt": "2026-12-02T16:02:12.185Z"
-  },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-23.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1402,6 +1384,18 @@
     "score": 8,
     "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character outdoors, which fits well with the article about GTA 6 PC mods and gameplay.",
     "checkedAt": "2026-11-29T05:21:51.802Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/12881931/Veevee_Volley.png?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 4,
+    "reason": "Although the image features vibrant Pokémon artwork, the headline and primary game are about Grand Theft Auto 6, making this image irrelevant to the story.",
+    "checkedAt": "2026-12-12T16:01:50.541Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/12881931/Veevee_Volley.png?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "While the artwork is vibrant and visually appealing, it depicts Pokémon rather than Grand Theft Auto 6, which is the primary game of the article. It fails relevance despite the hea",
+    "checkedAt": "2026-12-12T16:01:46.364Z"
   },
   "https://cdn.mos.cms.futurecdn.net/TQuo94UemUGU2iraPfmqHb.png::witchfire": {
     "ok": false,
@@ -1967,6 +1961,12 @@
     "reason": "Although the image is visually sharp and well-lit with high production quality, it depicts a character holding a tactical weapon in front of a police car with red flashing lights, ",
     "checkedAt": "2026-12-05T14:01:41.552Z"
   },
+  "https://assetsio.gnwcdn.com/Brian_Heder_01_y9CwJAd.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6, showing characters in a vehicle which directly relates to road-blocking and driving gameplay themes",
+    "checkedAt": "2026-12-05T12:02:19.961Z"
+  },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-30.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2002,6 +2002,12 @@
     "score": 3,
     "reason": "While the image depicts a dark secret ending scene potentially from the game, it is extremely dark, muddy, and visually unappealing as a widescreen thumbnail, featuring mostly pitc",
     "checkedAt": "2026-12-04T08:01:55.723Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-16.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, official-looking in-game screenshot or promotional art featuring characters on motorcycles inside a building, directly fitting the Grand Theft Auto the",
+    "checkedAt": "2026-12-03T20:02:09.041Z"
   },
   "https://assetsio.gnwcdn.com/GTA-frame-rate.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": false,
@@ -2056,6 +2062,18 @@
     "score": 8,
     "reason": "The image shows an in-game cinematic scene from Grand Theft Auto 6 featuring a character driving, which perfectly aligns with the article's headline about auto drive and cinematic ",
     "checkedAt": "2026-12-02T22:01:36.319Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-north-vice-city-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from Grand Theft Auto 6 showcasing vehicles in a parking lot, perfectly matching the article headline about standout vehicles in north Vice City.",
+    "checkedAt": "2026-12-02T16:02:32.768Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/frRKLmybicYbybUmvx64fb.jpg::state of decay 3": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-quality, detailed render of a zombie creature from State of Decay 3, making it topically relevant and visually striking with great lighting and texture wo",
+    "checkedAt": "2026-12-02T16:02:12.185Z"
   },
   "https://assets-prd.ignimgs.com/2026/12/02/rayman-legends-retold-blogroll-1796193102841.jpg?width=1280&format=jpg&auto=webp&quality=80::rayman legends retold": {
     "ok": true,
