@@ -1,4 +1,10 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/D6fcS3BVEv8tL3xkLXtkeP-1920-80.jpg::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image effectively pairs Johnny Silverhand from Cyberpunk 2077 with Ciri from The Witcher 4, perfectly matching the article's focus on how The Witcher 4 is taking cues from Cybe",
+    "checkedAt": "2026-12-13T00:02:24.542Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-boat-chase.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1043,12 +1049,6 @@
     "reason": "The image features an authentic in-game screenshot from Octopath Traveler showing its distinctive HD-2D art style during a dramatic sunset, making it highly relevant and visually a",
     "checkedAt": "2026-12-05T12:01:43.795Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Dodos-Rising-Miami-10-e1796253130634.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly depicts the real-life PETA protest themed around Grand Theft Auto 6's Burger Shot and in-game activist groups, matching the headline perfectly with clear, high-q",
-    "checkedAt": "2026-12-05T10:02:29.828Z"
-  },
   "https://kotaku.com/app/uploads/2026/09/wolfie-1280x720.jpg::marvel's spider-man 2": {
     "ok": true,
     "score": 9,
@@ -1282,6 +1282,12 @@
     "score": 8,
     "reason": "The image clearly features Arthur Morgan from Red Dead Redemption 2 photoshopped against a GTA 6 Vice City background, perfectly matching the headline discussing the crossover in p",
     "checkedAt": "2026-12-02T20:01:44.555Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-writer-on-politics-american-dream-satire-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features high-quality cinematic in-game or promotional key art from Grand Theft Auto 6, showing a gritty scene with police lights, fitting the game and maintaining strong",
+    "checkedAt": "2026-12-02T18:01:45.059Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-23.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1943,6 +1949,12 @@
     "reason": "The image is the official announcement key art for Marvel's Iron Man by EA Motive, perfectly fitting the headline about getting a proper look at the game. It features striking, hig",
     "checkedAt": "2026-12-05T12:01:53.204Z"
   },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Dodos-Rising-Miami-10-e1796253130634.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image directly depicts the real-life PETA protest themed around Grand Theft Auto 6's Burger Shot and in-game activist groups, matching the headline perfectly with clear, high-q",
+    "checkedAt": "2026-12-05T10:02:29.828Z"
+  },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-30.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2098,12 +2110,6 @@
     "score": 9,
     "reason": "The image features high-quality characters and art style directly matching Grand Theft Auto 6, perfectly fitting the article's topic about physical and digital sales milestones wit",
     "checkedAt": "2026-12-02T18:01:54.268Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-writer-on-politics-american-dream-satire-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features high-quality cinematic in-game or promotional key art from Grand Theft Auto 6, showing a gritty scene with police lights, fitting the game and maintaining strong",
-    "checkedAt": "2026-12-02T18:01:45.059Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-north-vice-city-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,

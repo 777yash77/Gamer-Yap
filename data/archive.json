@@ -1,5 +1,56 @@
 [
   {
+    "id": "fa614ac8d68878d9",
+    "title": "Forza Horizon Veterans' Story-Led Open-World Racing Game Clutch Secures March Release Date",
+    "summary": "Clutch, the story-led open-world racing game developed by former Forza Horizon creators at Maverick Games, officially has a release date. Set in the French Riviera and Monaco, the title launches on March 8 for PC, PS5, and Xbox Series S/X.",
+    "content": [
+      "Clutch, the highly anticipated story-led open-world racing game from a team of former Forza Horizon developers, finally has a confirmed release date. The title is scheduled to launch on March 8 for PC, PlayStation 5, and Xbox Series S/X.",
+      "The release date was officially revealed during The Game Awards at the conclusion of a brand-new trailer. The footage gave players another glimpse into the brother-and-sister-led narrative driving the game, showcasing how they must balance legitimate racing careers with underground street races and daring racing-based heists.",
+      "The game is developed by Maverick Games, a studio founded by industry veterans from Playground Games, including Forza Horizon 5 creative director Mike Brown, who is serving as the game's director. Naturally, Clutch shares notable structural similarities with the acclaimed racing franchise it draws talent from.",
+      "Set in the French Riviera and the glitzy city of Monaco, Clutch features an open-world design and a diverse variety of races utilizing everything from standard street cars to high-end supercars. However, its primary distinguishing feature is a heavy narrative focus, acting as a throwback to classic story-driven racing games of the past."
+    ],
+    "highlights": [
+      "Clutch launches on March 8 for PC, PS5, and Xbox Series S/X.",
+      "Developed by Maverick Games, founded by former Forza Horizon 5 developers including director Mike Brown.",
+      "Open-world setting features the French Riviera and Monaco with various car classes.",
+      "Features a heavy narrative focus centered on a brother-and-sister duo balancing legitimate racing, street races, and heists."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "YouTube",
+        "Reddit"
+      ],
+      "summary": "Racing game fans and community members are expressing strong excitement following the new trailer reveal at The Game Awards. Many players are praising the pedigree of the development team and the refreshing return of a heavy story-driven focus in an open-world racing sandbox.",
+      "viewpoints": [
+        {
+          "stance": "High Developer Trust",
+          "detail": "Fans of the Forza Horizon series are thrilled to see key talent like Mike Brown spearheading a fresh, story-driven project. Many believe the team's pedigree guarantees top-tier racing mechanics."
+        },
+        {
+          "stance": "Fresh Narrative Focus",
+          "detail": "Community discussions highlight enthusiasm for a return to classic, story-led progression reminiscent of older arcade racers. The addition of heists and a sibling dynamic has sparked strong curiosity."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Clutch",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "8th March",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game",
+    "image": "https://assetsio.gnwcdn.com/clutch-header.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-11T02:12:00.000Z"
+  },
+  {
     "id": "4ee08c5fa3ed95c9",
     "title": "Chants of Sennaar Developer Rundisc Announces Puzzle Adventure The Fall of Sil Myrrha",
     "summary": "Rundisc, the studio behind the acclaimed Chants of Sennaar, has revealed an upcoming puzzle adventure titled The Fall of Sil Myrrha at The Game Awards. Players will control four distinct characters in a prosperous yet troubled city, making choices that decide its fate.",
@@ -406,6 +457,55 @@
     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist",
     "image": "https://kotaku.com/app/uploads/2026/12/GTA-6-landlords-1280x720.jpg",
     "publishedAt": "2026-12-10T00:41:20.000Z"
+  },
+  {
+    "id": "78eed3fce0acf058",
+    "title": "GTA 6 Dev Behind Unofficial PC Port Arrested Over AI Exploit",
+    "summary": "The developer behind an unofficial Grand Theft Auto 6 PC port has reportedly been arrested over an alleged $600,000 Claude AI exploit. The situation has ignited intense debate across online communities regarding AI token usage and platform security.",
+    "content": [
+      "A live community thread has revealed that the developer behind an unofficial GTA 6 PC port was allegedly arrested over a $600,000 Claude AI exploit. The thread quickly gained significant traction, accumulating 240 upscores and dozens of comments discussing the bizarre nature of the arrest.",
+      "Commenters weighed in heavily on the legality and mechanics of the alleged exploit. Some users questioned the specific laws broken, drawing parallels to taking advantage of obvious retail pricing mistakes, while others joked about instructing chatbots to charge token costs directly to corporate executives.",
+      "The incident has also sparked broader conversations about AI utility, software development, and corporate accountability in the tech space. While some community members treated the exploit with humor—imagining absurd chatbot prompts to solve game porting challenges—others viewed the financial figure as relatively minor compared to broader industry practices.",
+      "This unfolding situation highlights the intersection of underground game development, artificial intelligence, and cybercrime investigations. As details remain centered around community discussions and initial reports, players continue to monitor how the legal fallout will affect unofficial emulation and porting efforts."
+    ],
+    "highlights": [
+      "Unofficial GTA 6 PC port developer allegedly arrested over AI exploit",
+      "Exploit reportedly valued at approximately $600,000 in Claude AI usage",
+      "Community thread sparked hundreds of comments and heavy debate",
+      "Discussion centers on AI platform security, token costs, and legality"
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "Reddit"
+      ],
+      "summary": "Gamers and tech enthusiasts on Reddit are fiercely debating the arrest, with some questioning the legal boundaries of exploiting AI platform limits and others cracking jokes about chatbot prompts. Opinions are split on whether the actions constitute severe cybercrime or an oversight by the AI service provider.",
+      "viewpoints": [
+        {
+          "stance": "Platform Responsibility",
+          "detail": "Some users argue that if the AI platform allowed the usage without proper safeguards, the user shouldn't face criminal charges for taking advantage of it. They compare it to honoring a blatant retail price mistake or a system oversight."
+        },
+        {
+          "stance": "Scale of Theft",
+          "detail": "Other commenters pointed out that the $600,000 figure pales in comparison to the massive amounts of public data scraped by AI companies. They view the entire situation through a satirical lens while criticizing corporate AI practices."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Coming Soon",
+    "isControversy": true,
+    "controversyAngle": "AI Exploit Arrest",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/gta-6-has-taken-over-this-french-retirement-home-2001006754",
+    "image": "https://kotaku.com/app/uploads/2026/12/joy-1280x648.jpg",
+    "publishedAt": "2026-12-09T22:30:45.000Z"
   },
   {
     "id": "c483fd45a9b06cd9",
@@ -9650,157 +9750,5 @@
     "url": "https://www.ign.com/articles/rockstar-games-considered-a-third-protagonist-for-gta-6-and-fans-have-apparently-discovered-references-to-it",
     "image": "https://assets-prd.ignimgs.com/2026/12/03/hybgs05wyaaefo7-1796257537251.jpeg?width=1280&format=jpg&auto=webp&quality=80",
     "publishedAt": "2026-12-03T00:32:49.000Z"
-  },
-  {
-    "id": "1d784f88f5ae3e60",
-    "title": "PETA Hijacks GTA 6 Burger Shot Pop-Up to Protest Factory Farming",
-    "summary": "Rockstar Games and Miami's Skinny Louie restaurant launched an official GTA-themed Burger Shot pop-up, drawing a real-world protest from PETA. Dressed in the game's fictional Dodos Rising eco-activist apparel, PETA members demonstrated outside with signs declaring that 'Cows Don't Respawn.'",
-    "content": [
-      "To promote the upcoming release of Grand Theft Auto 6, Rockstar Games teamed up with Miami's Skinny Louie restaurant to launch an official pop-up burger joint utilizing the branding and imagery of the series' iconic fictional chain, Burger Shot.",
-      "However, the location quickly drew unexpected attention when the animal rights organization PETA arrived at the ordering window to stage a protest. Adopting the persona of the game's in-universe eco-activist group Dodos Rising, PETA members wore the faction's red Dodo t-shirts to decry factory farming.",
-      "During the demonstration, activists carried signs featuring slogans such as 'Cows Don't Respawn,' leveraging the video game's marketing campaign to draw attention to real-world animal rights issues. PETA has a history of using popular video games as an entry point for activism, previously highlighting animal-rescue messaging in titles like Star Wars Outlaws.",
-      "Grand Theft Auto 6 itself features a wide variety of interactions with animals, ranging from wildlife identification and hunting to feeding attack dogs and liberating captive creatures like a chimpanzee and an orca alongside the Dodos Rising group.",
-      "PETA even committed to the bit by offering an in-character response to the game's storyline, joking that it would be 'shuttering the Vice City chapter' of Dodos Rising due to the theft, shootouts, and reckless driving typical of GTA protagonist behavior, even if the activists' hearts were in the right place."
-    ],
-    "highlights": [
-      "Rockstar and Skinny Louie launched an official GTA 6 Burger Shot pop-up in Miami.",
-      "PETA protested the restaurant dressed as the in-game eco-activist group Dodos Rising.",
-      "Activists carried signs featuring slogans such as 'Cows Don't Respawn.'",
-      "PETA joked about shuttering its Vice City chapter due to the reckless behavior of GTA players."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Gamers and social media users have had a largely amused and mixed reaction to PETA's dedication to the bit. While some find the 'Cows Don't Respawn' campaign clever marketing that cleverly ties into the game's universe, others view it as a comical intersection of real-world activism and chaotic open-world video game antics.",
-      "viewpoints": [
-        {
-          "stance": "Clever Marketing Integration",
-          "detail": "Some fans appreciated PETA's commitment to roleplaying as the in-universe Dodos Rising faction. They found the real-world crossover to be a humorous and surprisingly fitting tie-in for the chaotic nature of the franchise."
-        },
-        {
-          "stance": "Skeptical of Gaming Activism",
-          "detail": "Other commenters expressed amusement at the disconnect between real-world animal rights protests and the destructive, high-octane crimes players routinely commit inside Grand Theft Auto games."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/peta-protests-real-life-gta-6-burger-pop-up-using-gtas-in-game-activist-group",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Dodos-Rising-Miami-10-e1796253130634.jpg?w=1200",
-    "publishedAt": "2026-12-02T23:22:04.000Z"
-  },
-  {
-    "id": "1a1785d39564d4e4",
-    "title": "Turtle Beach Launches $25,000 GTA 6 Palm Tree Scavenger Hunt",
-    "summary": "Gaming hardware company Turtle Beach has launched a viral marketing campaign offering $25,000 in cash to the player who can find a palm tree in Grand Theft Auto 6 that matches its corporate logo. Players must submit photos of in-game trees to the company's website, where they will be scored before a real arborist selects the final winner.",
-    "content": [
-      "Turtle Beach has announced an official scavenger hunt within Grand Theft Auto 6, giving players a chance to win $25,000 in cash. For months, numerous brands have capitalized on the massive hype surrounding Rockstar Games' blockbuster, but Turtle Beach's campaign is purely focused on community engagement rather than product purchasing.",
-      "The contest tasks fans with tracking down a specific palm tree in Vice City that closely resembles the palm tree featured in the Turtle Beach logo. Because Vice City is filled with countless variations of palm trees, finding the exact match is a true needle-in-a-haystack challenge. Participants can snap photos of trees they discover in-game and upload them to Turtle Beach's website for an automated matching score.",
-      "The entry period for the contest runs until December 10, after which a real arborist will review the top-scoring submissions to select the ultimate winner. With massive player numbers driving through Leonida and exploring the map following record-breaking pre-sales and launch figures, millions of players are expected to scour the virtual landscape for the winning tree.",
-      "While some players look for post-campaign activities to occupy their time after finishing the main storyline, this unusual marketing stunt provides an entertaining side quest. Alongside community contests, recent reports have highlighted massive licensing investments by Rockstar Games for the title's soundtrack, further underscoring the unprecedented scale surrounding the release."
-    ],
-    "highlights": [
-      "Turtle Beach is offering a $25,000 cash prize for finding a specific in-game palm tree.",
-      "Players must upload photos of palm trees to the company website to receive a logo-matching score.",
-      "A real arborist will review the top submissions to select the official contest winner before December 10.",
-      "The competition offers a unique side-activity for millions of active players exploring Leonida."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans are reacting with a mix of amusement and determination toward the unusual marketing campaign, seeing it as a fun community challenge amid the massive wave of GTA 6 content. Many players enjoy the creative premise of using a real-world arborist to judge virtual trees, while others joke about the sheer difficulty of searching the vast map of Leonida.",
-      "viewpoints": [
-        {
-          "stance": "Creative Marketing",
-          "detail": "Many users praised Turtle Beach for launching a genuinely fun interactive contest rather than just pushing standard promotional ads. Finding a specific tree among thousands in Vice City turns community exploration into an entertaining puzzle."
-        },
-        {
-          "stance": "Impossible Odds",
-          "detail": "Skeptical players pointed out that with tens of millions of people currently playing the game, finding the exact correct tree will feel like searching for a needle in a haystack. However, the hefty cash prize makes the grueling search worth the effort for competitive fans."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/turtle-beach-is-doing-a-scavenger-hunt-inside-gta-6-and-you-can-win-25000-irl",
-    "image": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "publishedAt": "2026-12-02T23:18:43.000Z"
-  },
-  {
-    "id": "3133aeff7d5266d9",
-    "title": "How to Find Arthur Morgan's Iconic Cowboy Hat in GTA 6",
-    "summary": "Players exploring the world of GTA 6 can find a subtle nod to Red Dead Redemption 2 by purchasing Arthur Morgan's famous cowboy hat. The item is tucked away at a yard sale in Kelly County during Chapter 2 for a small fee of $35.",
-    "content": [
-      "Grand Theft Auto 6 is packed with hidden secrets and fun references scattered throughout the state of Leonida, ranging from unique apartments to themed beach houses. Among the most popular Easter eggs discovered so far is a direct nod to Arthur Morgan, the beloved protagonist of Rockstar's Red Dead Redemption 2. Players looking to channel their inner cowboy can purchase and wear Arthur's iconic hat for themselves.",
-      "According to player testing and in-game findings, the cowboy hat becomes available once you reach Chapter 2 of the game. The location is conveniently situated in the neighborhood where most of the early action takes place, specifically at a yard sale on the southern edge of Port Gellhorn in Kelly County.",
-      "Players must visit the location during daytime hours, though some reports indicate the yard sale does not appear every single day, requiring multiple visits. You will know you have found the right spot when you spot the balloons and a cardboard cutout of a cowboy figure near the displays.",
-      "At the back of the yard sale, near a couch with a guitar case resting on it, sits Arthur's hat. Interacting with the item allows players to purchase the Genuine Cowboy Hat for just $35. The hat is an exact replica of the RDR2 version, featuring the characteristic double rope banding and a rope tassel at the back."
-    ],
-    "highlights": [
-      "Arthur Morgan's hat can be found at a yard sale in Kelly County's Port Gellhorn.",
-      "The Easter egg becomes available once players reach Chapter 2 of the game.",
-      "Visiting during daytime hours is required, and players may need to check back multiple times.",
-      "The hat costs $35 and features the exact double rope banding and tassel from Red Dead Redemption 2."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Fans are sharing their excitement over the dense level of detail and classic Rockstar Easter eggs hidden across Leonida. The Red Dead Redemption 2 reference has sparked widespread discussion regarding other potential crossover secrets buried in the massive open world.",
-      "viewpoints": [
-        {
-          "stance": "Easter Egg Appreciation",
-          "detail": "Fans love the subtle crossover between Rockstar's biggest franchises, praising the attention to detail on the hat's model. Finding these small nods makes exploring the vast open world feel rewarding and nostalgic."
-        },
-        {
-          "stance": "Hunting Secrets",
-          "detail": "Players are actively collaborating online to document all unique items and locations tied to past Rockstar titles. The community is eager to discover what other hidden surprises are waiting to be uncovered in Leonida."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/arthur-morgans-hat-gta-6",
-    "image": "https://kotaku.com/app/uploads/2026/12/gta-patch-3-1280x720.jpg",
-    "publishedAt": "2026-12-02T22:16:42.000Z"
   }
 ]
