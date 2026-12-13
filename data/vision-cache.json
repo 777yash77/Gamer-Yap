@@ -1,4 +1,22 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/i4bJsyGY7yuSfNnvpyTxQj-1920-80.jpg::the witcher 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows the narrative director of The Witcher 4 and a colleague during an interview, featuring The Witcher IV logo in the background, making it both topically relevant and ",
+    "checkedAt": "2026-12-13T08:02:46.623Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-art.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is official, high-quality key art for Grand Theft Auto 6, perfectly fitting the article headline. It is sharp, vibrant, and visually compelling.",
+    "checkedAt": "2026-12-13T08:01:52.961Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-mods.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, authentic-looking screenshot from Grand Theft Auto 6 showing a character interacting with a smartphone in a rural setting, making it visually attractiv",
+    "checkedAt": "2026-12-13T08:01:48.524Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/jNnrSAkT44FxraCRLhiKY9-1920-80.jpg::back 4 blood 2": {
     "ok": true,
     "score": 9,
@@ -2956,17 +2974,5 @@
     "score": 3,
     "reason": "The image features promotional merchandise like a t-shirt and cartoon artwork rather than an in-game screenshot or high-quality key art relevant to the article topic about the cred",
     "checkedAt": "2026-11-29T10:02:12.096Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/world-of-warcraft-forever-hotfix-patch-notes-nov-26-blizzard-mmorpg-update.jpg::world of warcraft": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clear in-game screenshot from World of Warcraft showing a Night Elf character, which directly fits the topic of a patch update article.",
-    "checkedAt": "2026-11-29T08:02:28.992Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/phantom-blade-zero-update-wuxia-action-game-improvements-patch-notes.jpg::phantom blade zero": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, striking close-up screenshot from Phantom Blade Zero featuring the protagonist wearing a detailed ornate mask against a fiery background, making it ext",
-    "checkedAt": "2026-11-29T08:02:13.767Z"
   }
 }
