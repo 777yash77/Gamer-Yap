@@ -1,4 +1,16 @@
 {
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Tifa-SF6.jpg?w=1200::street fighter 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Tifa performing a dynamic kicking move surrounded by vibrant fiery effects, perfectly matching the headline about Ehrgeiz and Street Fighter 6.",
+    "checkedAt": "2026-12-13T12:02:34.200Z"
+  },
+  "https://assetsio.gnwcdn.com/gta6-dancing-on-car.jpeg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image is an official, highly vibrant, and visually stunning screenshot from Grand Theft Auto 6 showcasing characters dancing on a car at night, perfectly matching the headline ",
+    "checkedAt": "2026-12-13T12:01:57.854Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/SwitchDuskBloods.png?w=1200::the duskbloods": {
     "ok": true,
     "score": 9,
@@ -1067,12 +1079,6 @@
     "reason": "The image depicts a striking, high-detail in-game cinematic scene fitting for the dark fantasy aesthetic of Divinity, making it visually compelling and relevant as a thumbnail.",
     "checkedAt": "2026-12-05T22:01:45.643Z"
   },
-  "https://assetsio.gnwcdn.com/rockstar-union-gta-6.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a split-screen design showing a corporate meeting setting (fitting the article topic about Rockstar employees and unionization fears) alongside the iconic Rockst",
-    "checkedAt": "2026-12-05T22:01:36.811Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1920-80.jpg::power rangers: battle for the grid": {
     "ok": true,
     "score": 9,
@@ -1372,6 +1378,12 @@
     "score": 8,
     "reason": "The image features a high-quality in-game character model from Grand Theft Auto 6, perfectly matching the article's subject matter. It is visually striking, sharp, and well-compose",
     "checkedAt": "2026-11-29T18:01:34.127Z"
+  },
+  "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Lady Gaga from a music video or external media, not The Witcher 4, making it topically irrelevant despite being visually clear.",
+    "checkedAt": "2026-12-13T12:01:50.999Z"
   },
   "https://cdn.mos.cms.futurecdn.net/cWQtsePKMixyJeFwH4MJ5X-1920-80.jpg::grand theft auto 6": {
     "ok": false,
@@ -1972,6 +1984,12 @@
     "score": 7,
     "reason": "The image features an in-game screenshot showing dramatic weather conditions, fitting the Grand Theft Auto 6 theme, though it depicts a stormy sky rather than snow weather specific",
     "checkedAt": "2026-12-06T02:01:53.724Z"
+  },
+  "https://assetsio.gnwcdn.com/rockstar-union-gta-6.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a split-screen design showing a corporate meeting setting (fitting the article topic about Rockstar employees and unionization fears) alongside the iconic Rockst",
+    "checkedAt": "2026-12-05T22:01:36.811Z"
   },
   "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": false,
@@ -2944,65 +2962,5 @@
     "score": 4,
     "reason": "The image features an anime-style character in a sci-fi setting, which is visually clear and attractive, but the article is an industry/hardware roundup about upcoming Switch 2 gam",
     "checkedAt": "2026-11-29T14:01:54.963Z"
-  },
-  "https://kotaku.com/app/uploads/2026/11/ginuwineai-1280x840.jpg::my ride: the ginuwine story game": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image perfectly depicts the headline's narrative of Ginuwine breaking into a vault to steal his masters, featuring high-quality AI-generated key art that is visually striking a",
-    "checkedAt": "2026-11-29T12:02:20.720Z"
-  },
-  "https://assetsio.gnwcdn.com/Gloomwood-Cursed-Fishdogs.png?width=1200&quality=85&format=jpg&auto=webp::kirby: canvas curse": {
-    "ok": false,
-    "score": 1,
-    "reason": "The image features dark, monstrous creatures from an entirely different franchise, whereas the article is specifically a poll about Kirby: Canvas Curse box art. It is completely ir",
-    "checkedAt": "2026-11-29T12:02:11.285Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/JG6brzcCtL4wRDdMBaAvf6.jpg::the witcher 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Geralt of Rivia from The Witcher 3 in the iconic bathtub scene, which is highly relevant to the article. It is sharp, well-lit, visually engaging, and makes for ",
-    "checkedAt": "2026-11-29T12:01:47.042Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/deadlock-update-hotfix-november-28-baba-apollo-buffs-valve-moba.jpg::deadlock": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly features the Deadlock character known as the old lady (McGinnis or similar character concept/hero), perfectly matching the article headline about an emergency pa",
-    "checkedAt": "2026-11-29T10:03:26.932Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4541297-hela.jpg?w=1200::topic:xbox-pass-kicks-off": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a charming, high-quality in-game screenshot of a cute mouse character in a natural setting, fitting the 'cozy adventures' theme mentioned in the Xbox Game Pass D",
-    "checkedAt": "2026-11-29T10:03:05.501Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/11/Rayman-Legends-Retold-Story-PV_11-25-26.jpg::the legend of zelda: ocarina of time": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image features Rayman, which is completely unrelated to The Legend of Zelda: Ocarina of Time.",
-    "checkedAt": "2026-11-29T10:02:33.534Z"
-  },
-  "https://assetsio.gnwcdn.com/blood-of-dawnwalker-time-mechanics-not-lock-future-entries-01.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: ocarina of time": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image depicts characters from an unrelated game with a dark fantasy setting against a red background, whereas the article is specifically an opinion piece about the credits seq",
-    "checkedAt": "2026-11-29T10:02:29.570Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/ff14-evercold-torgal-mount-returns-final-fantasy-16-event-limited-time-crossover-mmorpg.jpg::the legend of zelda: ocarina of time": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image features characters from Final Fantasy XIV, which is completely unrelated to the article topic about The Legend of Zelda: Ocarina of Time.",
-    "checkedAt": "2026-11-29T10:02:26.880Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/league-of-legends-worlds-2026-lol-esports-interview-chris-greeley-winter.jpg::the legend of zelda: ocarina of time": {
-    "ok": false,
-    "score": 2,
-    "reason": "Although the image is visually appealing high-quality artwork, it depicts a character from League of Legends (Ashe) rather than The Legend of Zelda: Ocarina of Time, making it comp",
-    "checkedAt": "2026-11-29T10:02:17.553Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/29/zelda-walmart-tee-10-dollar-blogroll-1795923988977.png?width=1280&format=jpg&auto=webp&quality=80::the legend of zelda: ocarina of time": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features promotional merchandise like a t-shirt and cartoon artwork rather than an in-game screenshot or high-quality key art relevant to the article topic about the cred",
-    "checkedAt": "2026-11-29T10:02:12.096Z"
   }
 }
