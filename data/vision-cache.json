@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/W5734Y9sbGgVqVEejKtj9a-1920-80.jpg::armored core 6: fires of rubicon": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly shows an in-game boss fight from Armored Core VI, matching the article's topic about a streamer fighting a boss. It is a sharp, well-composed, and dynamic screens",
+    "checkedAt": "2026-12-13T18:02:00.577Z"
+  },
+  "https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=1200&quality=85&format=jpg&auto=webp::persona 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly features promotional artwork and the logo for Persona 6, making it topically relevant and visually striking for an article discussing its appearance at The Game A",
+    "checkedAt": "2026-12-13T18:01:51.683Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/dQcQxtUhjK7tpNhFNpfj2T-1920-80.png::hollow knight: silksong": {
     "ok": true,
     "score": 9,
@@ -1019,12 +1031,6 @@
     "reason": "The image features Rayman and unrelated characters, which does not match the article's primary game, The Legend of Zelda: Ocarina of Time, making it topically irrelevant despite be",
     "checkedAt": "2026-12-06T16:02:04.072Z"
   },
-  "https://assetsio.gnwcdn.com/ciri-witcher-4-(1).jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Ciri from The Witcher franchise, perfectly fitting The Witcher 4 article context. It is sharp, visually striking, and well-composed as a widescreen thumbnail.",
-    "checkedAt": "2026-12-06T14:01:59.456Z"
-  },
   "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1241,12 +1247,6 @@
     "reason": "The image is a high-quality, official in-game screenshot/cutscene from Grand Theft Auto 6, showing Lucia holding a hostage, which fits the article topic about GTA 6 gameplay and mi",
     "checkedAt": "2026-12-04T10:01:44.778Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-steam-page-suspicious-listing-grand-theft-auto-vi-pc.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a high-quality in-game character model from Grand Theft Auto 6, making it topically relevant. While the article is specifically about motorcycles, this character",
-    "checkedAt": "2026-12-04T08:02:32.025Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-port-gellhorn-money-moses.jpg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1294,18 +1294,6 @@
     "score": 9,
     "reason": "The image directly features characters from EA's Marvel's Iron Man reveal trailer, fitting the headline perfectly. It is a sharp, well-composed collage showcasing multiple heroes a",
     "checkedAt": "2026-12-03T20:01:58.651Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/Marvels-Iron-Man-PV_12-03-26.jpg::marvel's iron man": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a sharp, high-quality, and visually striking close-up of Iron Man's suit, perfectly matching the headline about the game's debut trailer and release window.",
-    "checkedAt": "2026-12-03T18:02:57.026Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/06/10/halothumb-1781104289843.png?width=1280&format=jpg&auto=webp&quality=80::halo": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art of Master Chief from Halo against a vibrant backdrop, perfectly fitting the article headline about a new Halo game.",
-    "checkedAt": "2026-12-03T18:02:33.520Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-nicole-cartel-heist-outcome-1.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1366,18 +1354,6 @@
     "score": 9,
     "reason": "The image features an authentic, high-quality in-game screenshot from Grand Theft Auto 6 depicting characters holding weapons inside a car, which directly fits the primary game of ",
     "checkedAt": "2026-11-30T00:01:45.297Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly features Jason from Grand Theft Auto 6 inside a convenience store holding a sandwich, perfectly matching the headline about characters holding items and showcasi",
-    "checkedAt": "2026-11-29T18:01:43.071Z"
-  },
-  "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a high-quality in-game character model from Grand Theft Auto 6, perfectly matching the article's subject matter. It is visually striking, sharp, and well-compose",
-    "checkedAt": "2026-11-29T18:01:34.127Z"
   },
   "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
     "ok": false,
@@ -1949,6 +1925,12 @@
     "reason": "The image features Lucia working out in a gym setting directly relating to the article's theme about gym missions and steroids, with sharp in-game graphics and great composition.",
     "checkedAt": "2026-12-06T16:01:47.637Z"
   },
+  "https://assetsio.gnwcdn.com/ciri-witcher-4-(1).jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Ciri from The Witcher franchise, perfectly fitting The Witcher 4 article context. It is sharp, visually striking, and well-composed as a widescreen thumbnail.",
+    "checkedAt": "2026-12-06T14:01:59.456Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/514ab001dcd93773ce4bf6b6abced22563391478/ss_514ab001dcd93773ce4bf6b6abced22563391478.1920x1080.jpg?t=1796208543::professor layton and the new world of steam": {
     "ok": true,
     "score": 9,
@@ -2063,6 +2045,12 @@
     "reason": "The image features high-quality, official Grand Theft Auto 6 cutscene art showing the main character Lucia aiming a gun from a vehicle, making it extremely relevant and visually st",
     "checkedAt": "2026-12-04T10:02:47.452Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-steam-page-suspicious-listing-grand-theft-auto-vi-pc.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a high-quality in-game character model from Grand Theft Auto 6, making it topically relevant. While the article is specifically about motorcycles, this character",
+    "checkedAt": "2026-12-04T08:02:32.025Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-port-paul-walker-car.jpg::grand theft auto 6": {
     "ok": false,
     "score": 3,
@@ -2080,6 +2068,18 @@
     "score": 9,
     "reason": "The image is a high-quality, official-looking in-game screenshot or promotional art featuring characters on motorcycles inside a building, directly fitting the Grand Theft Auto the",
     "checkedAt": "2026-12-03T20:02:09.041Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Marvels-Iron-Man-PV_12-03-26.jpg::marvel's iron man": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a sharp, high-quality, and visually striking close-up of Iron Man's suit, perfectly matching the headline about the game's debut trailer and release window.",
+    "checkedAt": "2026-12-03T18:02:57.026Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/06/10/halothumb-1781104289843.png?width=1280&format=jpg&auto=webp&quality=80::halo": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art of Master Chief from Halo against a vibrant backdrop, perfectly fitting the article headline about a new Halo game.",
+    "checkedAt": "2026-12-03T18:02:33.520Z"
   },
   "https://kotaku.com/app/uploads/2026/12/vibe-codes-1-1280x732.jpg::grand theft auto 6": {
     "ok": true,
