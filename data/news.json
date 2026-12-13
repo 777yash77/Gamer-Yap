@@ -103,6 +103,57 @@
     "publishedAt": "2026-12-12T22:00:17.000Z"
   },
   {
+    "id": "fc8a9214f85230a1",
+    "title": "Star Wars: KOTOR Remake Director Confirms Story Will Stay True to the Original",
+    "summary": "The director of the upcoming Star Wars Knights of the Old Republic remake has shared new details regarding the project's creative vision, confirming that the core narrative and characters will remain faithful to the original game. Utilizing what they call 'the campfire principle,' the development team aims to recapture the original magic while leveraging modern gaming standards to add depth and recontextualize events.",
+    "content": [
+      "The director of the Star Wars Knights of the Old Republic remake, Ivan Zorkic, recently spoke about his vision for the upcoming title in an interview with the official Star Wars website. Zorkic emphasized that the development team's primary goal is to preserve the essence and magic of the original story without fundamentally altering it.",
+      "Following a trailer that aired during the 2026 Game Awards, the staff has begun sharing deeper insights into their approach. Zorkic explained that the project follows what the team calls 'the campfire principle,' describing it as the same legend being retold by a different storyteller.",
+      "As part of staying true to the source material, the studio is bringing back the original voice actors for the companion characters, with the sole exception of John Cygan, who has passed away. Furthermore, developers are using the past two decades of evolving player expectations and gaming experience to find opportunities to reinforce the original narrative and give certain events more depth.",
+      "Zorkic clarified that these changes are not intended to take the narrative in a completely new direction, but rather to stay true to the original intent while accommodating modern standards. As of now, a definitive release date has not yet been announced for the Knights of the Old Republic remake."
+    ],
+    "highlights": [
+      "The KOTOR remake director confirms the core story and character essences will remain unchanged.",
+      "The team is utilizing 'the campfire principle' to retell the classic legend with modern depth.",
+      "Original voice actors for the companion characters are returning, with the exception of the late John Cygan.",
+      "No official release date has been set for the upcoming remake yet."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers across social media platforms are sharing mixed reactions regarding the continuous wave of industry remakes and remasters. While many fans are thrilled about the return of a beloved classic and the commitment to keeping the story intact, others express fatigue over modern studios relying heavily on remaking older titles instead of introducing entirely new experiences.",
+      "viewpoints": [
+        {
+          "stance": "Cautious Optimism",
+          "detail": "Many longtime fans are relieved to hear that the developers are keeping the original story intact and bringing back the classic voice cast. They believe this approach honors the legacy of the original masterpiece while updating its presentation for modern audiences."
+        },
+        {
+          "stance": "Remake Fatigue",
+          "detail": "Some community members have expressed frustration over the industry's heavy reliance on remakes and remasters instead of new IP development. They argue that major studios should focus on innovating rather than repeatedly revisiting nostalgia."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Star Wars Knights of the Old Republic Remake",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 9,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/kotor-remake-director-story-true-to-original",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790",
+    "publishedAt": "2026-12-12T21:27:08.000Z"
+  },
+  {
     "id": "85d92503690b02d5",
     "title": "Lost Order Writer Yasumi Matsuno Embraces Class Struggle Themes in Re-Revealed RPG",
     "summary": "Following its surprise re-reveal a decade after initial announcement, Lost Order writer Yasumi Matsuno has confirmed that the game will heavily feature themes of class struggle and politics. Matsuno noted that these themes are universal because players around the world are facing similar problems right now.",
@@ -206,58 +257,6 @@
     "publishedAt": "2026-12-12T17:31:18.000Z"
   },
   {
-    "id": "32d1e99745869bbb",
-    "title": "New Details Surface on Riot's Unannounced VALORANT Extraction Shooter",
-    "summary": "Insider Gaming has uncovered new details regarding Riot Games' secret VALORANT-universe extraction shooter, known internally as Project T. Despite facing DMCA strikes against leakers, studio layoffs, and a slow development pace, the game features a hideout system, hunger and fatigue mechanics, and familiar characters from the core franchise.",
-    "content": [
-      "Recently, it emerged on social media that Riot Games was working on an extraction shooter set in the VALORANT universe, attempting to capitalize on the genre's recent success. Reputable leakers and dataminers posted content pertaining to this game, known as Project T, but were swiftly pursued by Riot Games issuing DMCA strikes.",
-      "Insider Gaming Esports has learned exclusive new information about VALORANT's extraction shooter, which appears to have been retooled or is taking a fresh direction following layoffs earlier earlier this year. Leaks posted on social media claimed the last known playtest took place in February, featuring a very early build that was little more than a fundamental framework.",
-      "Leakers and insider sources revealed that the extraction title would feature a hideout system, upgradeable equipment, multiple weapon tiers, a hunger and fatigue system, and extensive character customization mechanics. The game plans to utilize weapons and characters known from VALORANT's core multiplayer platform, but with significant tweaks.",
-      "The extraction project was designed with one main map, upgraded movement mechanics including fall damage, and a vastly expanded set of equippable items. It also incorporates a medical system, inventory management, in-game vendor stores, factions, NPCs, an expansive quest system, and hundreds of items representing a loot-based ecosystem.",
-      "Despite these insights, there is currently no clear indication of where the project stands. It has been almost a year since the last known playtest surfaced, and studio layoffs may have left the team without the resources to move forward quickly, though sources indicate the project has not been officially cancelled."
-    ],
-    "highlights": [
-      "Riot Games is developing a VALORANT-universe extraction shooter known as Project T.",
-      "Leaked mechanics include a hideout system, hunger and fatigue mechanics, and tiered weapons.",
-      "The game features characters and weapons from core VALORANT alongside vendor stores, quests, and factions.",
-      "Development has slowed down following studio layoffs and DMCA takedowns, though the project is not cancelled."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Fans are divided and intrigued by the prospect of a VALORANT extraction shooter, though many express skepticism given the troubled development timeline and studio layoffs. While some players are excited about survival mechanics like hunger and fatigue combined with familiar characters, others worry that Riot is chasing trends too late in the genre cycle.",
-      "viewpoints": [
-        {
-          "stance": "Cautiously Excited",
-          "detail": "Some fans love the idea of combining VALORANT's tight gunplay and character roster with deep extraction survival mechanics like hideouts and loot tiers. They feel that adding hunger, fatigue, and extensive quests could create a unique tactical experience."
-        },
-        {
-          "stance": "Skeptical of Trend Chasing",
-          "detail": "Other community members worry that the project is bogged down by development hell and corporate trend-chasing. They point to recent studio layoffs and the lack of recent playtests as signs that the game might struggle to find its footing."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "VALORANT",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBD",
-    "isControversy": true,
-    "controversyAngle": "DMCA Leak Takedowns",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/valorant-extraction-shooter-leaks-exclusive",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/valorant-short-film-january-2027-fade.jpg",
-    "publishedAt": "2026-12-12T16:14:00.000Z"
-  },
-  {
     "id": "075800558e4435e3",
     "title": "Resident Evil Fragments Announced: Capcom Reveals Canon Animated Anthology Series",
     "summary": "Capcom has announced Resident Evil Fragments, a nine-episode animated anthology series featuring different studios and directors for each installment. The series will span events from Resident Evil 0 through Resident Evil 8, serving as official canon that expands the franchise's deep lore.",
@@ -308,6 +307,58 @@
     "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-fragments-is-the-lore-drop-ive-been-craving-from-capcom-heres-what-i-think-well-see-in-the-anthology-series",
     "image": "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK.png",
     "publishedAt": "2026-12-12T16:00:00.000Z"
+  },
+  {
+    "id": "32d1e99745869bbb",
+    "title": "New Details Surface on Riot's Unannounced VALORANT Extraction Shooter",
+    "summary": "Insider Gaming has uncovered new details regarding Riot Games' secret VALORANT-universe extraction shooter, known internally as Project T. Despite facing DMCA strikes against leakers, studio layoffs, and a slow development pace, the game features a hideout system, hunger and fatigue mechanics, and familiar characters from the core franchise.",
+    "content": [
+      "Recently, it emerged on social media that Riot Games was working on an extraction shooter set in the VALORANT universe, attempting to capitalize on the genre's recent success. Reputable leakers and dataminers posted content pertaining to this game, known as Project T, but were swiftly pursued by Riot Games issuing DMCA strikes.",
+      "Insider Gaming Esports has learned exclusive new information about VALORANT's extraction shooter, which appears to have been retooled or is taking a fresh direction following layoffs earlier earlier this year. Leaks posted on social media claimed the last known playtest took place in February, featuring a very early build that was little more than a fundamental framework.",
+      "Leakers and insider sources revealed that the extraction title would feature a hideout system, upgradeable equipment, multiple weapon tiers, a hunger and fatigue system, and extensive character customization mechanics. The game plans to utilize weapons and characters known from VALORANT's core multiplayer platform, but with significant tweaks.",
+      "The extraction project was designed with one main map, upgraded movement mechanics including fall damage, and a vastly expanded set of equippable items. It also incorporates a medical system, inventory management, in-game vendor stores, factions, NPCs, an expansive quest system, and hundreds of items representing a loot-based ecosystem.",
+      "Despite these insights, there is currently no clear indication of where the project stands. It has been almost a year since the last known playtest surfaced, and studio layoffs may have left the team without the resources to move forward quickly, though sources indicate the project has not been officially cancelled."
+    ],
+    "highlights": [
+      "Riot Games is developing a VALORANT-universe extraction shooter known as Project T.",
+      "Leaked mechanics include a hideout system, hunger and fatigue mechanics, and tiered weapons.",
+      "The game features characters and weapons from core VALORANT alongside vendor stores, quests, and factions.",
+      "Development has slowed down following studio layoffs and DMCA takedowns, though the project is not cancelled."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Fans are divided and intrigued by the prospect of a VALORANT extraction shooter, though many express skepticism given the troubled development timeline and studio layoffs. While some players are excited about survival mechanics like hunger and fatigue combined with familiar characters, others worry that Riot is chasing trends too late in the genre cycle.",
+      "viewpoints": [
+        {
+          "stance": "Cautiously Excited",
+          "detail": "Some fans love the idea of combining VALORANT's tight gunplay and character roster with deep extraction survival mechanics like hideouts and loot tiers. They feel that adding hunger, fatigue, and extensive quests could create a unique tactical experience."
+        },
+        {
+          "stance": "Skeptical of Trend Chasing",
+          "detail": "Other community members worry that the project is bogged down by development hell and corporate trend-chasing. They point to recent studio layoffs and the lack of recent playtests as signs that the game might struggle to find its footing."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "VALORANT",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBD",
+    "isControversy": true,
+    "controversyAngle": "DMCA Leak Takedowns",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/valorant-extraction-shooter-leaks-exclusive",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/valorant-short-film-january-2027-fade.jpg",
+    "publishedAt": "2026-12-12T16:14:00.000Z"
   },
   {
     "id": "d71b4e63e01b824c",
@@ -411,56 +462,55 @@
     "publishedAt": "2026-12-12T15:39:51.000Z"
   },
   {
-    "id": "129fcc5eafa3efe1",
-    "title": "6 Upcoming Steam Games To Wishlist From Recent December Showcase Reveals",
-    "summary": "December showcases like The Game Awards, Day of the Devs, and Devolver Digital events have brought a wave of fresh game announcements. Amidst the major reveals, several indie and AA projects have emerged that deserve a spot on your Steam wishlist.",
+    "id": "c358cb5d03c2dd7e",
+    "title": "The Duskbloods Release Date and Switch 2 Updates Dominate The Weekend Gaming Plans",
+    "summary": "Following a busy week of Game Awards announcements and numerous patches, Nintendo Life editors and fans discuss what games they are playing this weekend. The highlight of the week includes major reveals for The Duskbloods alongside a wave of Switch 2 and game firmware updates.",
     "content": [
-      "While new game releases typically slow down during December, video game showcases ramp up significantly. Following recent broadcasts from The Game Awards and Day of the Devs, additional showcases from Devolver and PC Gamer have revealed a fresh slate of upcoming titles scheduled to arrive around 2027.",
-      "Citizen Sleeper developer Jump Over the Age has announced Signet City, a first-person RPG set in a dystopian city plagued by both invasive new technology and mushrooms. The game features striking inky visuals that tease a handcrafted aesthetic, though specific details remain under wraps for now.",
-      "Other notable discoveries include Breathless, a first-person thriller set inside a capsized sea vessel infiltrated by sharks and other predators with a dash of psychological horror. Meanwhile, Apomo District combines a Studio Ghibli-inspired pixel art look with the intriguing premise of being a cozy Soulslike experience.",
-      "Rounding out the highlights are Rollergirl, an extreme sports slice-of-life adventure about a girl exploring her small town on rollerblades with a playtest available now; PVKK, a cockpit management sim framed around political intrigue and bunker defense; and Inari: The Seven Daughters, a fast-paced 2D steampunk action game inspired by Katana Zero.",
-      "These titles showcase the diverse range of experiences currently being built by independent studios. Gamers looking to pad out their backlog without making immediate purchases can easily add these promising projects to their Steam wishlists."
+      "Welcome folks, to another edition of Box Art Brawls for the weekend following a very busy news cycle. The Game Awards recently concluded, with Nintendo managing to scoop up a few prizes alongside a massive wave of brand-new industry announcements.",
+      "While not every reveal was covered in detail, the absolute standout highlight was the long-awaited release date, collector's edition, and special edition console announcement for The Duskbloods, capturing the attention of the entire community.",
+      "In addition to awards and reveals, it was a major week for patches across multiple platforms. The Switch 2 received a fresh firmware update alongside notable technical updates for major titles including Tears of the Kingdom, Cyberpunk 2077, Rayman Legends Retold, Bioshock, and Pokémon Pokopia.",
+      "With so many updates rolling out across the ecosystem, players and editors alike are finally putting their feet up to dive into their weekend gaming sessions and catch up on their backlogs."
     ],
     "highlights": [
-      "Signet City brings dystopian first-person RPG action with inky visuals from the creator of Citizen Sleeper.",
-      "Breathless offers a claustrophobic psychological thriller experience featuring capsized ships and sharks.",
-      "Apomo District aims to blend a Studio Ghibli aesthetic with cozy Soulslike gameplay.",
-      "Inari: The Seven Daughters delivers fast-paced 2D steampunk action focused on momentum and precision."
+      "The Duskbloods received an official release date, collector's edition, and special edition console.",
+      "Nintendo scooped up several awards at The Game Awards.",
+      "Switch 2 received a fresh firmware update alongside multiple game patches.",
+      "Patches rolled out for Tears of the Kingdom, Cyberpunk 2077, Rayman Legends Retold, Bioshock, and Pokémon Pokopia."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
-        "X / Twitter",
+        "Nintendo Life",
         "Reddit",
-        "YouTube"
+        "X / Twitter"
       ],
-      "summary": "Players across social media are expressing excitement over the eclectic mix of indie titles shown during the December showcase window. Many users are highlighting unique mashups like the cozy Soulslike concept of Apomo District and the distinctive visual direction of Signet City, while others are diving into the available playtests.",
+      "summary": "Community members are buzzing with excitement following The Game Awards announcements and the flurry of new game updates. Fans are particularly discussing their weekend gaming rotations and eagerly sharing their thoughts on The Duskbloods special editions.",
       "viewpoints": [
         {
-          "stance": "Indie Showcase Appreciation",
-          "detail": "Fans on social media are praising the smaller developer showcases for highlighting distinct, creative concepts that get overshadowed by massive AAA announcements. Titles like Signet City and Apomo District are generating significant wishlist momentum."
+          "stance": "Excited for The Duskbloods",
+          "detail": "Many fans are thrilled about the newly announced release date and are eyeing the collector's edition and special console. It has quickly become the most talked-about reveal of the recent showcase."
         },
         {
-          "stance": "Genre Mashup Curiosity",
-          "detail": "Community discussions are heavily focused on unusual combinations like a cozy Soulslike, with players debating whether such contrasting design philosophies can successfully work together in practice."
+          "stance": "Overwhelmed by Updates",
+          "detail": "Other players are noting how difficult it is to keep up with the massive wave of patches dropping for systems like the Switch 2 and games like Cyberpunk 2077. However, it provides plenty of fresh excuses to jump back into favorite titles for the weekend."
         }
       ]
     },
-    "category": "PC",
-    "gameTitle": "",
-    "gameScale": "Indie",
-    "fanbaseScore": 5,
+    "category": "Console",
+    "gameTitle": "The Duskbloods",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
     "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "2027",
+    "releaseWindow": "2026",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": true,
-    "importance": 5,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/wishlister-dec-12",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/signet-city.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-12T18:44:58.000Z"
+    "importance": 7,
+    "source": "Nintendo Life",
+    "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december",
+    "image": "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-12T10:00:00.000Z"
   },
   {
     "id": "60017ccf30620bca",
@@ -514,6 +564,58 @@
     "publishedAt": "2026-12-12T06:30:00.000Z"
   },
   {
+    "id": "129fcc5eafa3efe1",
+    "title": "6 Upcoming Steam Games To Wishlist From Recent December Showcase Reveals",
+    "summary": "December showcases like The Game Awards, Day of the Devs, and Devolver Digital events have brought a wave of fresh game announcements. Amidst the major reveals, several indie and AA projects have emerged that deserve a spot on your Steam wishlist.",
+    "content": [
+      "While new game releases typically slow down during December, video game showcases ramp up significantly. Following recent broadcasts from The Game Awards and Day of the Devs, additional showcases from Devolver and PC Gamer have revealed a fresh slate of upcoming titles scheduled to arrive around 2027.",
+      "Citizen Sleeper developer Jump Over the Age has announced Signet City, a first-person RPG set in a dystopian city plagued by both invasive new technology and mushrooms. The game features striking inky visuals that tease a handcrafted aesthetic, though specific details remain under wraps for now.",
+      "Other notable discoveries include Breathless, a first-person thriller set inside a capsized sea vessel infiltrated by sharks and other predators with a dash of psychological horror. Meanwhile, Apomo District combines a Studio Ghibli-inspired pixel art look with the intriguing premise of being a cozy Soulslike experience.",
+      "Rounding out the highlights are Rollergirl, an extreme sports slice-of-life adventure about a girl exploring her small town on rollerblades with a playtest available now; PVKK, a cockpit management sim framed around political intrigue and bunker defense; and Inari: The Seven Daughters, a fast-paced 2D steampunk action game inspired by Katana Zero.",
+      "These titles showcase the diverse range of experiences currently being built by independent studios. Gamers looking to pad out their backlog without making immediate purchases can easily add these promising projects to their Steam wishlists."
+    ],
+    "highlights": [
+      "Signet City brings dystopian first-person RPG action with inky visuals from the creator of Citizen Sleeper.",
+      "Breathless offers a claustrophobic psychological thriller experience featuring capsized ships and sharks.",
+      "Apomo District aims to blend a Studio Ghibli aesthetic with cozy Soulslike gameplay.",
+      "Inari: The Seven Daughters delivers fast-paced 2D steampunk action focused on momentum and precision."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players across social media are expressing excitement over the eclectic mix of indie titles shown during the December showcase window. Many users are highlighting unique mashups like the cozy Soulslike concept of Apomo District and the distinctive visual direction of Signet City, while others are diving into the available playtests.",
+      "viewpoints": [
+        {
+          "stance": "Indie Showcase Appreciation",
+          "detail": "Fans on social media are praising the smaller developer showcases for highlighting distinct, creative concepts that get overshadowed by massive AAA announcements. Titles like Signet City and Apomo District are generating significant wishlist momentum."
+        },
+        {
+          "stance": "Genre Mashup Curiosity",
+          "detail": "Community discussions are heavily focused on unusual combinations like a cozy Soulslike, with players debating whether such contrasting design philosophies can successfully work together in practice."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "",
+    "gameScale": "Indie",
+    "fanbaseScore": 5,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/wishlister-dec-12",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/signet-city.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-12T18:44:58.000Z"
+  },
+  {
     "id": "dfe10c7c4f7b0c28",
     "title": "Roger Craig Smith Takes Over as Batman in Injustice 3 Launching April 2027",
     "summary": "Voice actor Roger Craig Smith is officially succeeding the late Kevin Conroy to voice Batman in Injustice 3, which is set to launch on April 27, 2027. Smith previously voiced the Caped Crusader in Batman: Arkham Origins and expressed both humility and gratitude regarding honoring Conroy's iconic legacy.",
@@ -557,7 +659,7 @@
     "releaseWindow": "April 27, 2027",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/roger-craig-smith-batman-injustice-3-april-27",
@@ -924,57 +1026,6 @@
     "publishedAt": "2026-12-11T15:25:10.000Z"
   },
   {
-    "id": "e820a6c6ec78a373",
-    "title": "BioShock And Knights Of The Old Republic Need To Be Put Back On The 'Do Not Spoil' List Ahead Of 2028",
-    "summary": "As remakes for both BioShock and Knights of the Old Republic eye windows around 2028, communities are debating the preservation of classic plot twists for a new generation of players. Gamers are weighing the nostalgia and potential of fully realized modern remakes against the fatigue of industry-wide reliance on remakes over original ideas.",
-    "content": [
-      "Remakes for both BioShock and Knights of the Old Republic are reportedly due around 2028, prompting discussions across gaming platforms about how to handle major narrative twists for incoming players. With these classic titles returning to the spotlight, critics and fans alike emphasize the importance of allowing a new generation to experience the games as original players once did.",
-      "The upcoming BioShock remake aims to fully realize the underwater metropolis of Rapture in a way the original hardware limitations prevented. Developers note that numerous areas had to scale back their ambitions during the initial release, making a modern reimagining an opportunity to bring that original creative vision completely to life.",
-      "Community reception to the BioShock remake news remains heavily divided across forums like Reddit. While some fans argue that a 20-year-old beloved classic is aging and deserves a polished second chance—especially alongside work on a new entry in the series—others express fatigue over major publishers constantly relying on remakes and sequels rather than taking risks on new intellectual properties.",
-      "Further debate highlights mechanical critiques of the original BioShock, with some players pointing out that its linear structure and closed-off world design felt restrictive once the initial awe of Rapture wore off. Meanwhile, industry observers note that the reliance on old franchises stems from the high failure rate of novel game ideas, making proven classic remakes a safer financial bet for major studios."
-    ],
-    "highlights": [
-      "Remakes for BioShock and Knights of the Old Republic are currently targeted around 2028.",
-      "The BioShock remake intends to fully realize the original vision of Rapture without previous technical limitations.",
-      "Community discussions are heavily divided between welcoming modern updates and suffering from remake fatigue.",
-      "Debates also center around protecting classic narrative twists and spoilers for a new generation of players."
-    ],
-    "socialPulse": {
-      "sentiment": "Divided",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players on social media are sharply split over the announcement of upcoming remakes for classic titles like BioShock. One side praises the chance to see beloved worlds reimagined with modern technology and scale, while the other criticizes major publishers for leaning too heavily on safe remakes instead of creating fresh original experiences.",
-      "viewpoints": [
-        {
-          "stance": "Pro-Remake & Reimagining",
-          "detail": "Supporters argue that a 20-year-old classic deserves a modern technical overhaul to fix aging elements and let developers fully realize ambitions that were previously cut due to hardware limitations. They also point out that these remakes often run alongside parallel development for entirely new entries in the franchise."
-        },
-        {
-          "stance": "Remake Fatigue & Originality",
-          "detail": "Detractors express frustration that major studios and publishers are merely reapplying formulas to old hits rather than investing in new game ideas. They feel the industry relies too heavily on nostalgic re-rolls because new intellectual properties are deemed too risky by corporate executives."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "BioShock",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2028",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/zip-it-bioshock-and-knights-of-the-old-republic-need-to-be-put-back-on-the-do-not-spoil-list-2001007853",
-    "image": "https://kotaku.com/app/uploads/2026/12/kotorr-1280x721.jpg",
-    "publishedAt": "2026-12-11T18:30:31.000Z"
-  },
-  {
     "id": "74a736edb630bec0",
     "title": "The Witcher 4 Director Promises GTA 5 to GTA 6-Style Generation Leap",
     "summary": "CD Projekt Red's game director Sebastian Kalemba confirmed that The Witcher 4 will feature a massive generational leap in scale and fidelity comparable to the gap between GTA 5 and GTA 6. Set to arrive in 2028, the RPG will combine lessons learned from both The Witcher 3 and Cyberpunk 2077.",
@@ -1024,6 +1075,57 @@
     "url": "https://www.ign.com/articles/the-witcher-4s-game-director-on-a-gta-5-to-gta-6-style-generation-leap-for-sure-the-scale-the-fidelity",
     "image": "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-ciri-1796986236753.jpg?width=1280&format=jpg&auto=webp&quality=80",
     "publishedAt": "2026-12-11T14:30:00.000Z"
+  },
+  {
+    "id": "e820a6c6ec78a373",
+    "title": "BioShock And Knights Of The Old Republic Need To Be Put Back On The 'Do Not Spoil' List Ahead Of 2028",
+    "summary": "As remakes for both BioShock and Knights of the Old Republic eye windows around 2028, communities are debating the preservation of classic plot twists for a new generation of players. Gamers are weighing the nostalgia and potential of fully realized modern remakes against the fatigue of industry-wide reliance on remakes over original ideas.",
+    "content": [
+      "Remakes for both BioShock and Knights of the Old Republic are reportedly due around 2028, prompting discussions across gaming platforms about how to handle major narrative twists for incoming players. With these classic titles returning to the spotlight, critics and fans alike emphasize the importance of allowing a new generation to experience the games as original players once did.",
+      "The upcoming BioShock remake aims to fully realize the underwater metropolis of Rapture in a way the original hardware limitations prevented. Developers note that numerous areas had to scale back their ambitions during the initial release, making a modern reimagining an opportunity to bring that original creative vision completely to life.",
+      "Community reception to the BioShock remake news remains heavily divided across forums like Reddit. While some fans argue that a 20-year-old beloved classic is aging and deserves a polished second chance—especially alongside work on a new entry in the series—others express fatigue over major publishers constantly relying on remakes and sequels rather than taking risks on new intellectual properties.",
+      "Further debate highlights mechanical critiques of the original BioShock, with some players pointing out that its linear structure and closed-off world design felt restrictive once the initial awe of Rapture wore off. Meanwhile, industry observers note that the reliance on old franchises stems from the high failure rate of novel game ideas, making proven classic remakes a safer financial bet for major studios."
+    ],
+    "highlights": [
+      "Remakes for BioShock and Knights of the Old Republic are currently targeted around 2028.",
+      "The BioShock remake intends to fully realize the original vision of Rapture without previous technical limitations.",
+      "Community discussions are heavily divided between welcoming modern updates and suffering from remake fatigue.",
+      "Debates also center around protecting classic narrative twists and spoilers for a new generation of players."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players on social media are sharply split over the announcement of upcoming remakes for classic titles like BioShock. One side praises the chance to see beloved worlds reimagined with modern technology and scale, while the other criticizes major publishers for leaning too heavily on safe remakes instead of creating fresh original experiences.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Remake & Reimagining",
+          "detail": "Supporters argue that a 20-year-old classic deserves a modern technical overhaul to fix aging elements and let developers fully realize ambitions that were previously cut due to hardware limitations. They also point out that these remakes often run alongside parallel development for entirely new entries in the franchise."
+        },
+        {
+          "stance": "Remake Fatigue & Originality",
+          "detail": "Detractors express frustration that major studios and publishers are merely reapplying formulas to old hits rather than investing in new game ideas. They feel the industry relies too heavily on nostalgic re-rolls because new intellectual properties are deemed too risky by corporate executives."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "BioShock",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2028",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/zip-it-bioshock-and-knights-of-the-old-republic-need-to-be-put-back-on-the-do-not-spoil-list-2001007853",
+    "image": "https://kotaku.com/app/uploads/2026/12/kotorr-1280x721.jpg",
+    "publishedAt": "2026-12-11T18:30:31.000Z"
   },
   {
     "id": "6b2a8e731341ac60",
@@ -1077,57 +1179,6 @@
     "publishedAt": "2026-12-11T14:08:35.000Z"
   },
   {
-    "id": "3eb2c6afad542b9b",
-    "title": "Hollow Knight: Silksong Surges Past 250k Concurrent Players on Steam Following Sea of Sorrow Update",
-    "summary": "Team Cherry has released the free Sea of Sorrow update for Hollow Knight: Silksong, sending Hornet on a nautical adventure across Pharloom. The major content drop immediately drew over 250,000 concurrent players on Steam, propelling the game back into the top 10 most played rankings over a year after its initial release.",
-    "content": [
-      "The blistering pace of the media information ecosystem often makes games from just last year feel like distant history, but Team Cherry is pulling players back into their bug era. The studio just dropped Sea of Sorrow, a completely free update that sends protagonist Hornet on a nautical adventure across the tides of Pharloom.",
-      "According to SteamDB metrics, there was a massive wave of players waiting for a reason to return, with over 250,000 Steam users playing Silksong shortly after the patch went live. That figure represents nearly half of the game's colossal launch day peak of 587,000 players, successfully returning it to a top 10 seat in Steam's Most Played rankings more than a year post-launch.",
-      "Team Cherry's description details Sea of Sorrow as a hefty addition packed with content, introducing a new crest, fresh tools, new quests, additional friends and foes, hidden secrets, and a pirate theme. The community has responded enthusiastically to the unexpected scale of the free expansion, proving the enduring appetite for Team Cherry's metroidvania masterpiece.",
-      "Unsurprisingly, the community on social media and the Silksong subreddit have been celebrating the drop with a tidal wave of memes, shitposts, and community celebrations. Guides are already emerging to help players figure out how to start the new nautical quests, track down Groll Egg locations, and reach Gamorga."
-    ],
-    "highlights": [
-      "Sea of Sorrow is a free update for Hollow Knight: Silksong featuring a nautical theme.",
-      "The patch drove over 250,000 concurrent players on Steam shortly after launch.",
-      "Silksong re-entered the top 10 most played games on Steam over a year after release.",
-      "The update adds a new crest, tools, quests, foes, and secrets to explore."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Steam"
-      ],
-      "summary": "The community is overwhelmingly thrilled and energized by the surprise drop of substantial new content. Fans on Reddit and Steam are diving back into the game en masse while celebrating the update with a wave of creative memes and lighthearted community jokes.",
-      "viewpoints": [
-        {
-          "stance": "Ecstatic Return",
-          "detail": "Many players are amazed that a free update managed to bring back over a quarter of a million concurrent users on Steam. Fans are praising Team Cherry for delivering a hefty expansion without any microtransactions or paid DLC hurdles."
-        },
-        {
-          "stance": "Meme Celebration",
-          "detail": "Community members who spent over a year suffering from terminal 'Silksanity' are using the new nautical theme to flood social media with elaborate shitposting. The sudden surge in activity has revitalized fan discussions across online forums."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Hollow Knight: Silksong",
-    "gameScale": "AA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players",
-    "image": "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg",
-    "publishedAt": "2026-12-11T20:56:18.000Z"
-  },
-  {
     "id": "a8a6985fac3c6641",
     "title": "GTA 6 Smashes The Game Awards Record With Eight Wins But Lands Major Asterisk",
     "summary": "Rockstar's blockbuster sequel dominated The Game Awards by capturing eight trophies, including overall Game of the Year and multiple creative awards. However, an asterisk remains on its historic sweep because Clair Obscur: Expedition 33 still holds the record for most wins from a single show.",
@@ -1177,6 +1228,57 @@
     "url": "https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk",
     "image": "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-11T14:13:12.000Z"
+  },
+  {
+    "id": "3eb2c6afad542b9b",
+    "title": "Hollow Knight: Silksong Surges Past 250k Concurrent Players on Steam Following Sea of Sorrow Update",
+    "summary": "Team Cherry has released the free Sea of Sorrow update for Hollow Knight: Silksong, sending Hornet on a nautical adventure across Pharloom. The major content drop immediately drew over 250,000 concurrent players on Steam, propelling the game back into the top 10 most played rankings over a year after its initial release.",
+    "content": [
+      "The blistering pace of the media information ecosystem often makes games from just last year feel like distant history, but Team Cherry is pulling players back into their bug era. The studio just dropped Sea of Sorrow, a completely free update that sends protagonist Hornet on a nautical adventure across the tides of Pharloom.",
+      "According to SteamDB metrics, there was a massive wave of players waiting for a reason to return, with over 250,000 Steam users playing Silksong shortly after the patch went live. That figure represents nearly half of the game's colossal launch day peak of 587,000 players, successfully returning it to a top 10 seat in Steam's Most Played rankings more than a year post-launch.",
+      "Team Cherry's description details Sea of Sorrow as a hefty addition packed with content, introducing a new crest, fresh tools, new quests, additional friends and foes, hidden secrets, and a pirate theme. The community has responded enthusiastically to the unexpected scale of the free expansion, proving the enduring appetite for Team Cherry's metroidvania masterpiece.",
+      "Unsurprisingly, the community on social media and the Silksong subreddit have been celebrating the drop with a tidal wave of memes, shitposts, and community celebrations. Guides are already emerging to help players figure out how to start the new nautical quests, track down Groll Egg locations, and reach Gamorga."
+    ],
+    "highlights": [
+      "Sea of Sorrow is a free update for Hollow Knight: Silksong featuring a nautical theme.",
+      "The patch drove over 250,000 concurrent players on Steam shortly after launch.",
+      "Silksong re-entered the top 10 most played games on Steam over a year after release.",
+      "The update adds a new crest, tools, quests, foes, and secrets to explore."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Steam"
+      ],
+      "summary": "The community is overwhelmingly thrilled and energized by the surprise drop of substantial new content. Fans on Reddit and Steam are diving back into the game en masse while celebrating the update with a wave of creative memes and lighthearted community jokes.",
+      "viewpoints": [
+        {
+          "stance": "Ecstatic Return",
+          "detail": "Many players are amazed that a free update managed to bring back over a quarter of a million concurrent users on Steam. Fans are praising Team Cherry for delivering a hefty expansion without any microtransactions or paid DLC hurdles."
+        },
+        {
+          "stance": "Meme Celebration",
+          "detail": "Community members who spent over a year suffering from terminal 'Silksanity' are using the new nautical theme to flood social media with elaborate shitposting. The sudden surge in activity has revitalized fan discussions across online forums."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Hollow Knight: Silksong",
+    "gameScale": "AA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players",
+    "image": "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg",
+    "publishedAt": "2026-12-11T20:56:18.000Z"
   },
   {
     "id": "bbc1e117b2e11e9f",
@@ -1740,57 +1842,6 @@
     "publishedAt": "2026-12-11T03:36:13.000Z"
   },
   {
-    "id": "4870d6a169559aaa",
-    "title": "Supernatural RPG Shooter Witchfire Sets Full 1.0 Release Date After Three Years in Early Access",
-    "summary": "The supernatural roguelite shooter Witchfire is finally exiting early access for its official 1.0 launch. Developed by The Astronauts, the Vatican-themed kill-em-up is set to arrive in February with its blend of aggressive combat, exploration, and grim fantasy worldbuilding.",
-    "content": [
-      "After more than three years in early access, the supernatural kill-em-up Witchfire is just about ready to go into full release. Developer The Astronauts announced at The Game Awards that Witchfire 1.0 is finally set to arrive on February 16.",
-      "Witchfire combines guns, powers, and puzzles with roguelite gameplay in an unrelentingly grim fantasy world in which players act as one of the Vatican's top killers. As a supernaturally-infused murder machine sent to deal with witches and their army of minions, players must navigate a dark conflict where the boundary between good and evil is blurred.",
-      "The game encourages an aggressive approach to combat while rewarding slower exploration once enemies are cleared out. Alongside unavoidable boss fights, there are numerous secrets to unlock and hidden areas to discover, creating a deeply immersive world with a compelling story to tell.",
-      "Witchfire is currently available in early access on Steam at a discounted price for players looking to jump in before the full release. The title represents the latest project from veterans of People Can Fly, bringing fast-paced action and atmospheric worldbuilding together."
-    ],
-    "highlights": [
-      "Witchfire 1.0 official launch arrives on February 16 after three years in early access.",
-      "Combines fast-paced roguelite shooter mechanics with dark fantasy exploration.",
-      "Developed by industry veterans from People Can Fly.",
-      "Currently available on Steam with a temporary early access discount."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players on social media are expressing strong enthusiasm for Witchfire finally hitting its 1.0 milestone. Many community members are praising the atmospheric worldbuilding and the satisfying evolution of the shooter's gameplay mechanics throughout its early access run.",
-      "viewpoints": [
-        {
-          "stance": "Early Access Success",
-          "detail": "Fans praise how much the game has improved over three years of iterative updates by The Astronauts. The polish and depth added during early access have built high confidence for the upcoming 1.0 launch."
-        },
-        {
-          "stance": "Combat and Worldbuilding",
-          "detail": "Players highlight the unique combination of aggressive shooter mechanics and grim Vatican-themed lore as a standout concept. The detailed hidden areas and secrets make exploration just as engaging as the intense combat encounters."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Witchfire",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "February 16",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/b1b119b739b485c0ab0d6778712a622639107d17/ss_b1b119b739b485c0ab0d6778712a622639107d17.1920x1080.jpg?t=1796999425",
-    "publishedAt": "2026-12-11T17:29:05.000Z"
-  },
-  {
     "id": "3546eb7b17564ff6",
     "title": "The Witcher 4 Trailer Drops at The Game Awards with Ciri, Geralt, and Iorveth's Return",
     "summary": "The Witcher 4 made a massive splash at The Game Awards 2026 with a brand-new trailer showcasing Ciri as the lead, the return of fan-favorite Iorveth, and Geralt passing the torch. The footage also revealed a plague-stricken world and high-profile celebrity cast members.",
@@ -1944,57 +1995,6 @@
     "publishedAt": "2026-12-11T02:32:12.000Z"
   },
   {
-    "id": "4f5ea3c64b877d63",
-    "title": "New Armored Core Announced, And It's Coming Sooner Than You Think",
-    "summary": "From Software has officially announced Armored Core: Prisoner's Vigil, continuing the mech franchise following 2023's Fires of Rubicon. The new title is slated to release in 2027 with groundbreaking features for the series like cross-play and a new co-op approach.",
-    "content": [
-      "Mech fans have reasons to be happy as From Software has announced Armored Core: Prisoner's Vigil, the next instalment to its long-running mech series since 2023's Armored Core 6: Fires of Rubicon. While the announcement trailer didn't reveal too much, we won't have to wait too long, as it is set to release in 2027.",
-      "The upcoming title will launch for PC, PlayStation 5, and Xbox Series X/S platforms. Additionally, Geoff Keighley confirmed that the game will support cross-play multiplayer for the first time in the series, alongside a new approach to co-op gameplay.",
-      "This announcement highlights From Software's busy upcoming release slate. Alongside Armored Core: Prisoner's Vigil, the studio is also preparing for the launch of its PvPvE-based Nintendo Switch 2 exclusive, The Duskbloods.",
-      "The Duskbloods has been officially confirmed for release on March 18, 2027, after previously being delayed out of its initial 2026 window."
-    ],
-    "highlights": [
-      "From Software announced Armored Core: Prisoner's Vigil for a 2027 release.",
-      "The game will launch on PC, PlayStation 5, and Xbox Series X/S.",
-      "It introduces series-first cross-play multiplayer and a new co-op approach.",
-      "Studio stablemate The Duskbloods is locked in for March 18, 2027."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are overwhelmingly thrilled by the sudden announcement of a new Armored Core game following the success of Fires of Rubicon. The inclusion of series-first cross-play and co-op features has sparked heavy discussion and high expectations across community boards.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Co-op",
-          "detail": "Many players believe that introducing a new approach to co-op and cross-play will revitalize the community and make multiplayer much more accessible. They are eager to see how From Software integrates these features into the traditionally single-player focused mission structure."
-        },
-        {
-          "stance": "Busy Studio Concerns",
-          "detail": "Some fans wonder if From Software is stretching its development resources too thin by working on multiple major projects like Prisoner's Vigil and The Duskbloods simultaneously. However, the majority remain optimistic given the studio's stellar recent track record."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Armored Core: Prisoner's Vigil",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/new-armored-core-announced-and-its-coming-sooner-than-you-think",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-033053.png?w=1200",
-    "publishedAt": "2026-12-11T03:36:48.000Z"
-  },
-  {
     "id": "e356b629cd176e2b",
     "title": "Street Fighter 6 Reveals Gameplay and January Release Date for Final Fantasy VII Guest Tifa",
     "summary": "Capcom has debuted a brand-new trailer at The Game Awards 2026 showing off Final Fantasy VII guest character Tifa in Street Fighter 6. Tifa is set to launch as DLC on January 26, bringing her iconic dolphin-themed attacks and an alternate cocktail dress costume to the fighting game.",
@@ -2044,6 +2044,108 @@
     "url": "https://www.gamespot.com/articles/the-game-awards-first-look-at-tifa-in-street-fighter-iv-release-date-revealed",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-170437.png?w=1200",
     "publishedAt": "2026-12-11T01:06:53.000Z"
+  },
+  {
+    "id": "4870d6a169559aaa",
+    "title": "Supernatural RPG Shooter Witchfire Sets Full 1.0 Release Date After Three Years in Early Access",
+    "summary": "The supernatural roguelite shooter Witchfire is finally exiting early access for its official 1.0 launch. Developed by The Astronauts, the Vatican-themed kill-em-up is set to arrive in February with its blend of aggressive combat, exploration, and grim fantasy worldbuilding.",
+    "content": [
+      "After more than three years in early access, the supernatural kill-em-up Witchfire is just about ready to go into full release. Developer The Astronauts announced at The Game Awards that Witchfire 1.0 is finally set to arrive on February 16.",
+      "Witchfire combines guns, powers, and puzzles with roguelite gameplay in an unrelentingly grim fantasy world in which players act as one of the Vatican's top killers. As a supernaturally-infused murder machine sent to deal with witches and their army of minions, players must navigate a dark conflict where the boundary between good and evil is blurred.",
+      "The game encourages an aggressive approach to combat while rewarding slower exploration once enemies are cleared out. Alongside unavoidable boss fights, there are numerous secrets to unlock and hidden areas to discover, creating a deeply immersive world with a compelling story to tell.",
+      "Witchfire is currently available in early access on Steam at a discounted price for players looking to jump in before the full release. The title represents the latest project from veterans of People Can Fly, bringing fast-paced action and atmospheric worldbuilding together."
+    ],
+    "highlights": [
+      "Witchfire 1.0 official launch arrives on February 16 after three years in early access.",
+      "Combines fast-paced roguelite shooter mechanics with dark fantasy exploration.",
+      "Developed by industry veterans from People Can Fly.",
+      "Currently available on Steam with a temporary early access discount."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players on social media are expressing strong enthusiasm for Witchfire finally hitting its 1.0 milestone. Many community members are praising the atmospheric worldbuilding and the satisfying evolution of the shooter's gameplay mechanics throughout its early access run.",
+      "viewpoints": [
+        {
+          "stance": "Early Access Success",
+          "detail": "Fans praise how much the game has improved over three years of iterative updates by The Astronauts. The polish and depth added during early access have built high confidence for the upcoming 1.0 launch."
+        },
+        {
+          "stance": "Combat and Worldbuilding",
+          "detail": "Players highlight the unique combination of aggressive shooter mechanics and grim Vatican-themed lore as a standout concept. The detailed hidden areas and secrets make exploration just as engaging as the intense combat encounters."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Witchfire",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "February 16",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/b1b119b739b485c0ab0d6778712a622639107d17/ss_b1b119b739b485c0ab0d6778712a622639107d17.1920x1080.jpg?t=1796999425",
+    "publishedAt": "2026-12-11T17:29:05.000Z"
+  },
+  {
+    "id": "4f5ea3c64b877d63",
+    "title": "New Armored Core Announced, And It's Coming Sooner Than You Think",
+    "summary": "From Software has officially announced Armored Core: Prisoner's Vigil, continuing the mech franchise following 2023's Fires of Rubicon. The new title is slated to release in 2027 with groundbreaking features for the series like cross-play and a new co-op approach.",
+    "content": [
+      "Mech fans have reasons to be happy as From Software has announced Armored Core: Prisoner's Vigil, the next instalment to its long-running mech series since 2023's Armored Core 6: Fires of Rubicon. While the announcement trailer didn't reveal too much, we won't have to wait too long, as it is set to release in 2027.",
+      "The upcoming title will launch for PC, PlayStation 5, and Xbox Series X/S platforms. Additionally, Geoff Keighley confirmed that the game will support cross-play multiplayer for the first time in the series, alongside a new approach to co-op gameplay.",
+      "This announcement highlights From Software's busy upcoming release slate. Alongside Armored Core: Prisoner's Vigil, the studio is also preparing for the launch of its PvPvE-based Nintendo Switch 2 exclusive, The Duskbloods.",
+      "The Duskbloods has been officially confirmed for release on March 18, 2027, after previously being delayed out of its initial 2026 window."
+    ],
+    "highlights": [
+      "From Software announced Armored Core: Prisoner's Vigil for a 2027 release.",
+      "The game will launch on PC, PlayStation 5, and Xbox Series X/S.",
+      "It introduces series-first cross-play multiplayer and a new co-op approach.",
+      "Studio stablemate The Duskbloods is locked in for March 18, 2027."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are overwhelmingly thrilled by the sudden announcement of a new Armored Core game following the success of Fires of Rubicon. The inclusion of series-first cross-play and co-op features has sparked heavy discussion and high expectations across community boards.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Co-op",
+          "detail": "Many players believe that introducing a new approach to co-op and cross-play will revitalize the community and make multiplayer much more accessible. They are eager to see how From Software integrates these features into the traditionally single-player focused mission structure."
+        },
+        {
+          "stance": "Busy Studio Concerns",
+          "detail": "Some fans wonder if From Software is stretching its development resources too thin by working on multiple major projects like Prisoner's Vigil and The Duskbloods simultaneously. However, the majority remain optimistic given the studio's stellar recent track record."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Armored Core: Prisoner's Vigil",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 9,
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/new-armored-core-announced-and-its-coming-sooner-than-you-think",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-033053.png?w=1200",
+    "publishedAt": "2026-12-11T03:36:48.000Z"
   },
   {
     "id": "486f0150dba5a815",
@@ -2098,57 +2200,6 @@
     "publishedAt": "2026-12-11T02:12:10.000Z"
   },
   {
-    "id": "6401ce6dc2117410",
-    "title": "Capcom Finally Stopped Holding Out And Revealed The Next Ace Attorney Game",
-    "summary": "Capcom has officially announced the next installment in the long-running Ace Attorney series, bringing an end to years of waiting for fans of the legal visual novel franchise. The surprise announcement has sent waves of excitement through the community as players look forward to stepping back into the courtroom.",
-    "content": [
-      "Capcom has finally broken its silence regarding the future of the beloved Ace Attorney franchise by officially announcing a brand-new game in the series. For years, fans have eagerly anticipated any news concerning the next courtroom drama, following the successful localized re-releases of earlier titles and spin-offs.",
-      "The announcement has immediately re-energized the passionate fanbase, who have spent years discussing potential storylines, returning defense attorneys, and desired quality-of-life updates for future entries. While specific plot details and platform availability remain sparse, the confirmation alone has validated the patience of devoted followers.",
-      "As one of Capcom's most enduring and culturally unique franchises, Ace Attorney has maintained a dedicated global following despite long gaps between mainline entries. The community is now speculating wildly on whether the game will feature entirely new protagonists or bring back familiar fan-favorite lawyers like Phoenix Wright and Apollo Justice.",
-      "Further updates regarding release windows, gameplay innovations, and platforms are expected from Capcom in the coming months as development progresses. For now, the mere existence of the new Ace Attorney title is more than enough to dominate gaming discussions across social media."
-    ],
-    "highlights": [
-      "Capcom officially announces the next game in the Ace Attorney franchise.",
-      "Fans have waited years for news following previous collections and spin-offs.",
-      "Community speculation focuses on returning characters and platform details.",
-      "More information is expected from Capcom in future developer updates."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are overwhelmingly ecstatic that the long-dormant franchise is finally returning with a brand-new installment. Discussions are currently filled with celebratory memes, fervent hopes for localized multi-platform releases, and passionate debates over which defense attorneys should make a return.",
-      "viewpoints": [
-        {
-          "stance": "Excited Veteran Fans",
-          "detail": "Longtime players are thrilled to see Capcom investing back into the visual novel genre after years of compilation releases. Many are hoping the new game retains the classic courtroom mechanics while introducing fresh narrative twists."
-        },
-        {
-          "stance": "Cautious Optimists",
-          "detail": "Some community members are eager for gameplay trailers to confirm whether the title will be a brand-new mainline entry or a spin-off. They emphasize that while the announcement is huge, concrete details are still desperately needed."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Ace Attorney",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/capcom-finally-stopped-holding-out-and-revealed-the-next-ace-attorney-game-2001007409",
-    "image": "https://kotaku.com/app/uploads/2026/12/VS-19thegameawards-Twitch-22009-1280x720.jpg",
-    "publishedAt": "2026-12-11T04:16:37.000Z"
-  },
-  {
     "id": "4afac764f5709605",
     "title": "Exodus Playable Demo Drops Now Ahead of April 2027 Release",
     "summary": "Archetype Entertainment has released a playable 90-minute to two-hour demo for the Mass Effect-like sci-fi RPG Exodus on PC, PS5, and Xbox Series X/S. The demo drops alongside a new trailer at The Game Awards, revealing a release date of April 7, 2027.",
@@ -2200,6 +2251,57 @@
     "url": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg",
     "image": "https://assetsio.gnwcdn.com/jun-exodus.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-11T02:08:30.000Z"
+  },
+  {
+    "id": "6401ce6dc2117410",
+    "title": "Capcom Finally Stopped Holding Out And Revealed The Next Ace Attorney Game",
+    "summary": "Capcom has officially announced the next installment in the long-running Ace Attorney series, bringing an end to years of waiting for fans of the legal visual novel franchise. The surprise announcement has sent waves of excitement through the community as players look forward to stepping back into the courtroom.",
+    "content": [
+      "Capcom has finally broken its silence regarding the future of the beloved Ace Attorney franchise by officially announcing a brand-new game in the series. For years, fans have eagerly anticipated any news concerning the next courtroom drama, following the successful localized re-releases of earlier titles and spin-offs.",
+      "The announcement has immediately re-energized the passionate fanbase, who have spent years discussing potential storylines, returning defense attorneys, and desired quality-of-life updates for future entries. While specific plot details and platform availability remain sparse, the confirmation alone has validated the patience of devoted followers.",
+      "As one of Capcom's most enduring and culturally unique franchises, Ace Attorney has maintained a dedicated global following despite long gaps between mainline entries. The community is now speculating wildly on whether the game will feature entirely new protagonists or bring back familiar fan-favorite lawyers like Phoenix Wright and Apollo Justice.",
+      "Further updates regarding release windows, gameplay innovations, and platforms are expected from Capcom in the coming months as development progresses. For now, the mere existence of the new Ace Attorney title is more than enough to dominate gaming discussions across social media."
+    ],
+    "highlights": [
+      "Capcom officially announces the next game in the Ace Attorney franchise.",
+      "Fans have waited years for news following previous collections and spin-offs.",
+      "Community speculation focuses on returning characters and platform details.",
+      "More information is expected from Capcom in future developer updates."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are overwhelmingly ecstatic that the long-dormant franchise is finally returning with a brand-new installment. Discussions are currently filled with celebratory memes, fervent hopes for localized multi-platform releases, and passionate debates over which defense attorneys should make a return.",
+      "viewpoints": [
+        {
+          "stance": "Excited Veteran Fans",
+          "detail": "Longtime players are thrilled to see Capcom investing back into the visual novel genre after years of compilation releases. Many are hoping the new game retains the classic courtroom mechanics while introducing fresh narrative twists."
+        },
+        {
+          "stance": "Cautious Optimists",
+          "detail": "Some community members are eager for gameplay trailers to confirm whether the title will be a brand-new mainline entry or a spin-off. They emphasize that while the announcement is huge, concrete details are still desperately needed."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Ace Attorney",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/capcom-finally-stopped-holding-out-and-revealed-the-next-ace-attorney-game-2001007409",
+    "image": "https://kotaku.com/app/uploads/2026/12/VS-19thegameawards-Twitch-22009-1280x720.jpg",
+    "publishedAt": "2026-12-11T04:16:37.000Z"
   },
   {
     "id": "d9a53999d2f9de0e",
@@ -2456,6 +2558,57 @@
     "publishedAt": "2026-12-10T16:37:22.000Z"
   },
   {
+    "id": "2c7790aff0fead39",
+    "title": "When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions Guide",
+    "summary": "Players exploring Grand Theft Auto 6 can participate in the AudaCity cryptocurrency storyline featuring Papa Audacity. This walkthrough explains when and how to cash out your DaCity Coins before the mission concludes with a massive in-game rug pull.",
+    "content": [
+      "As players explore the state of Leonida in Grand Theft Auto 6, they will eventually stumble upon an initiative called AudaCity. Backed by an enigmatic and energetic frontman known as Papa Audacity, a masked individual famous for his massive PR stunts, this cryptocurrency effort draws players into a wider narrative. By heading toward Ocean Beach, specifically the grassy bottom toward the south of the island, players will spot a character in a stunt suit and helmet preparing to launch off a ramp to drive hype for the blockchain brand.",
+      "Following this initial encounter kicks off a multi-mission storyline spanning Vice City and beyond. As players complete these stunts, they accrue DaCity Coins directly inside the AudaCity app, a decentralized application promoted heavily by Papa Audacity and his team. However, accumulating these digital tokens quickly raises the central question for players: when is the right time to sell DaCity Coins in GTA 6?",
+      "Players only get one chance to sell their accumulated coins, and the opportunity is easily missable. During 'The Audacity', which serves as the final mission for the storyline, players are prompted to check their DaCity balance and decide whether to cash out or hold onto the tokens. The value of DaCity tokens fluctuates wildly during this specific mission, creating a crucial decision point for anyone looking to maximize their in-game payout.",
+      "When the selling option first appears during the elevator ride, the token value has not yet reached its peak. Players must climb the stairs following the elevator ride to watch the ticker hit $5.05, which represents the highest value the token will ever achieve. Failing to sell at this precise moment results in a zeroed-out account after the final stunt, revealing that the entire AudaCity initiative was an in-game rug pull that leaves players empty-handed and surrounded by enraged crypto bros."
+    ],
+    "highlights": [
+      "Locate Papa Audacity in the southern grassy bottom of Ocean Beach to trigger the crypto mission chain.",
+      "Monitor your DaCity Coin balance carefully during the final mission named The Audacity.",
+      "Ignore the initial prompt in the elevator and climb the stairs to sell at the peak price of $5.05.",
+      "Failing to sell your tokens results in a complete rug pull, leaving you with a zeroed-out account."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Community discussions are buzzing over the game's satirical take on cryptocurrency schemes and influencer culture. While many players find the AudaCity storyline hilarious and rewarding to trick out, others are heavily debating the precise window to maximize profits before the inevitable rug pull hits.",
+      "viewpoints": [
+        {
+          "stance": "Satire Appreciation",
+          "detail": "Many players love how Rockstar Games targets real-world crypto culture and influencer scams through Papa Audacity's ridiculous stunts. It adds an entertaining layer of commentary to the open-world experience of Leonida."
+        },
+        {
+          "stance": "Missable Mechanic Frustration",
+          "detail": "Some community members have voiced frustration over how easily the peak selling window can be missed if you do not check the ticker after the elevator ride. Missing the $5.05 peak completely ruins the payout for unsuspecting players."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/when-to-sell-dacity-coin-audacity-missions-gta-6",
+    "image": "https://kotaku.com/app/uploads/2026/08/gta-6-top-art-1280x720.jpg",
+    "publishedAt": "2026-12-10T23:53:54.000Z"
+  },
+  {
     "id": "aa1587a55599299f",
     "title": "Review: Barbie Rewind (Switch 2) - Nostalgia Can't Fix Our Pinkwashed Past",
     "summary": "Barbie Rewind compiles 17 historical Barbie games, aimed at catering to women's nostalgia, but even Digital Eclipse's framing and historical curation cannot mask the inherent sexism and rough gameplay of the titles. While the compilation includes neat features, museum-quality historical scans, and a fun Dream House decoration framing device, playing through the actual games leaves much to be desired.",
@@ -2506,57 +2659,6 @@
     "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4082030/684eef84938d871e9f693b07a8d26f774440c27d/ss_684eef84938d871e9f693b07a8d26f774440c27d.1920x1080.jpg?t=1794516600",
     "publishedAt": "2026-12-11T16:00:00.000Z"
-  },
-  {
-    "id": "2c7790aff0fead39",
-    "title": "When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions Guide",
-    "summary": "Players exploring Grand Theft Auto 6 can participate in the AudaCity cryptocurrency storyline featuring Papa Audacity. This walkthrough explains when and how to cash out your DaCity Coins before the mission concludes with a massive in-game rug pull.",
-    "content": [
-      "As players explore the state of Leonida in Grand Theft Auto 6, they will eventually stumble upon an initiative called AudaCity. Backed by an enigmatic and energetic frontman known as Papa Audacity, a masked individual famous for his massive PR stunts, this cryptocurrency effort draws players into a wider narrative. By heading toward Ocean Beach, specifically the grassy bottom toward the south of the island, players will spot a character in a stunt suit and helmet preparing to launch off a ramp to drive hype for the blockchain brand.",
-      "Following this initial encounter kicks off a multi-mission storyline spanning Vice City and beyond. As players complete these stunts, they accrue DaCity Coins directly inside the AudaCity app, a decentralized application promoted heavily by Papa Audacity and his team. However, accumulating these digital tokens quickly raises the central question for players: when is the right time to sell DaCity Coins in GTA 6?",
-      "Players only get one chance to sell their accumulated coins, and the opportunity is easily missable. During 'The Audacity', which serves as the final mission for the storyline, players are prompted to check their DaCity balance and decide whether to cash out or hold onto the tokens. The value of DaCity tokens fluctuates wildly during this specific mission, creating a crucial decision point for anyone looking to maximize their in-game payout.",
-      "When the selling option first appears during the elevator ride, the token value has not yet reached its peak. Players must climb the stairs following the elevator ride to watch the ticker hit $5.05, which represents the highest value the token will ever achieve. Failing to sell at this precise moment results in a zeroed-out account after the final stunt, revealing that the entire AudaCity initiative was an in-game rug pull that leaves players empty-handed and surrounded by enraged crypto bros."
-    ],
-    "highlights": [
-      "Locate Papa Audacity in the southern grassy bottom of Ocean Beach to trigger the crypto mission chain.",
-      "Monitor your DaCity Coin balance carefully during the final mission named The Audacity.",
-      "Ignore the initial prompt in the elevator and climb the stairs to sell at the peak price of $5.05.",
-      "Failing to sell your tokens results in a complete rug pull, leaving you with a zeroed-out account."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Community discussions are buzzing over the game's satirical take on cryptocurrency schemes and influencer culture. While many players find the AudaCity storyline hilarious and rewarding to trick out, others are heavily debating the precise window to maximize profits before the inevitable rug pull hits.",
-      "viewpoints": [
-        {
-          "stance": "Satire Appreciation",
-          "detail": "Many players love how Rockstar Games targets real-world crypto culture and influencer scams through Papa Audacity's ridiculous stunts. It adds an entertaining layer of commentary to the open-world experience of Leonida."
-        },
-        {
-          "stance": "Missable Mechanic Frustration",
-          "detail": "Some community members have voiced frustration over how easily the peak selling window can be missed if you do not check the ticker after the elevator ride. Missing the $5.05 peak completely ruins the payout for unsuspecting players."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/when-to-sell-dacity-coin-audacity-missions-gta-6",
-    "image": "https://kotaku.com/app/uploads/2026/08/gta-6-top-art-1280x720.jpg",
-    "publishedAt": "2026-12-10T23:53:54.000Z"
   },
   {
     "id": "0b206f02e7bb18a6",
@@ -2764,6 +2866,58 @@
     "publishedAt": "2026-12-10T20:33:08.000Z"
   },
   {
+    "id": "e44806aeb712ed50",
+    "title": "Microsoft Store Accidentally Leaks Star Wars: Knights of the Old Republic Remake Trailer",
+    "summary": "An unreleased trailer for Saber's Star Wars: Knights of the Old Republic remake was accidentally uploaded to the Microsoft Store before being quickly pulled down. The footage reveals upgraded visuals, classic returning voice actors, fully voiced protagonists, and a shift to real-time action combat with tactical pause mechanics.",
+    "content": [
+      "Following screenshots that leaked from Aspyr's previously canned version of the Star Wars: Knights of the Old Republic remake, Microsoft seemingly made a major slip-up by uploading a trailer for Saber's currently-in-production version to the Microsoft Store. The trailer was quickly taken down, but not before giving fans a clear look at what the project has to offer.",
+      "The leaked trailer opens with a snippet of the original game's opening cutscene before showcasing dramatically enhanced resolution and texture quality. Notable locations like the Endar Spire look vastly more detailed, alongside appearances by Darth Malak, Carth Onasi, Bastila Shan, and an HK-47 post-trailer stinger.",
+      "The accompanying Microsoft Store description, preserved by Gematsu, revealed two major changes coming to the remake. The player character will now be fully voiced instead of remaining mute, and the original game's turn-based combat system has been replaced with new real-time action combat featuring tactical pause mechanics.",
+      "Promisingly, the trailer also features snippets of gameplay showcasing familiar locales such as Tatooine and Manaan, which now sports a sleeker aesthetic. Furthermore, original voice actors Jennifer Hale, Raphael Sbarge, and Kristoffer Tabori appear to be returning as Bastila, Carth, and HK-47, though Darth Malak and Jedi Master Vandar feature new voice actors.",
+      "While original Canderous Ordo voice actor John Cygan passed away in 2017, leaving massive shoes to fill for a replacement, the overall reveal has generated plenty of excitement. The trailer offers a first substantial look at Saber's take on the classic RPG, though an official release date and window remain unannounced."
+    ],
+    "highlights": [
+      "A KOTOR remake trailer was accidentally uploaded and leaked early via the Microsoft Store.",
+      "The remake shifts to real-time action combat with tactical pause mechanics and a fully voiced protagonist.",
+      "Original voice actors Jennifer Hale, Raphael Sbarge, and Kristoffer Tabori appear to reprise their iconic roles.",
+      "Footage showcases enhanced visuals of the Endar Spire, Tatooine, and Manaan."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing immense excitement over the unexpected trailer leak and the return of beloved original voice actors. Discussions are heavily focused on the visual upgrades, the controversial transition to real-time action combat, and the confirmation that key characters are being voiced by their original actors.",
+      "viewpoints": [
+        {
+          "stance": "Thrilled by Return of Original Cast",
+          "detail": "Many players are ecstatic to hear Jennifer Hale, Raphael Sbarge, and Kristoffer Tabori returning to voice Bastila, Carth, and HK-47. Fans feel that these iconic performances are deeply tied to their nostalgia for the original game."
+        },
+        {
+          "stance": "Divided Over Combat Changes",
+          "detail": "Some diehard fans are expressing concern or ideological opposition to replacing the original turn-based combat with new real-time action combat featuring tactical pause mechanics. Others are welcoming the modernization of the gameplay loop."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Star Wars: Knights of the Old Republic",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Coming Soon",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 9,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices",
+    "image": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
+    "publishedAt": "2026-12-10T11:42:33.000Z"
+  },
+  {
     "id": "3a3497c5e7bdc570",
     "title": "Big Walk Developer Calls For Xbox Boycott And Free Palestine At The Game Awards",
     "summary": "During his acceptance speech at The Game Awards, House House co-founder Jake Strasser urged viewers to cancel Xbox Game Pass and boycott Xbox games while speaking out against the ongoing genocide in Gaza. The speech received the biggest applause of the night and highlighted Microsoft's inclusion as a prime target of the BDS movement.",
@@ -2815,58 +2969,6 @@
     "url": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games",
     "image": "https://cdn.mos.cms.futurecdn.net/phCfLGu7pwPELiwbWc6ax9-1920-80.png",
     "publishedAt": "2026-12-11T02:44:00.000Z"
-  },
-  {
-    "id": "e44806aeb712ed50",
-    "title": "Microsoft Store Accidentally Leaks Star Wars: Knights of the Old Republic Remake Trailer",
-    "summary": "An unreleased trailer for Saber's Star Wars: Knights of the Old Republic remake was accidentally uploaded to the Microsoft Store before being quickly pulled down. The footage reveals upgraded visuals, classic returning voice actors, fully voiced protagonists, and a shift to real-time action combat with tactical pause mechanics.",
-    "content": [
-      "Following screenshots that leaked from Aspyr's previously canned version of the Star Wars: Knights of the Old Republic remake, Microsoft seemingly made a major slip-up by uploading a trailer for Saber's currently-in-production version to the Microsoft Store. The trailer was quickly taken down, but not before giving fans a clear look at what the project has to offer.",
-      "The leaked trailer opens with a snippet of the original game's opening cutscene before showcasing dramatically enhanced resolution and texture quality. Notable locations like the Endar Spire look vastly more detailed, alongside appearances by Darth Malak, Carth Onasi, Bastila Shan, and an HK-47 post-trailer stinger.",
-      "The accompanying Microsoft Store description, preserved by Gematsu, revealed two major changes coming to the remake. The player character will now be fully voiced instead of remaining mute, and the original game's turn-based combat system has been replaced with new real-time action combat featuring tactical pause mechanics.",
-      "Promisingly, the trailer also features snippets of gameplay showcasing familiar locales such as Tatooine and Manaan, which now sports a sleeker aesthetic. Furthermore, original voice actors Jennifer Hale, Raphael Sbarge, and Kristoffer Tabori appear to be returning as Bastila, Carth, and HK-47, though Darth Malak and Jedi Master Vandar feature new voice actors.",
-      "While original Canderous Ordo voice actor John Cygan passed away in 2017, leaving massive shoes to fill for a replacement, the overall reveal has generated plenty of excitement. The trailer offers a first substantial look at Saber's take on the classic RPG, though an official release date and window remain unannounced."
-    ],
-    "highlights": [
-      "A KOTOR remake trailer was accidentally uploaded and leaked early via the Microsoft Store.",
-      "The remake shifts to real-time action combat with tactical pause mechanics and a fully voiced protagonist.",
-      "Original voice actors Jennifer Hale, Raphael Sbarge, and Kristoffer Tabori appear to reprise their iconic roles.",
-      "Footage showcases enhanced visuals of the Endar Spire, Tatooine, and Manaan."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing immense excitement over the unexpected trailer leak and the return of beloved original voice actors. Discussions are heavily focused on the visual upgrades, the controversial transition to real-time action combat, and the confirmation that key characters are being voiced by their original actors.",
-      "viewpoints": [
-        {
-          "stance": "Thrilled by Return of Original Cast",
-          "detail": "Many players are ecstatic to hear Jennifer Hale, Raphael Sbarge, and Kristoffer Tabori returning to voice Bastila, Carth, and HK-47. Fans feel that these iconic performances are deeply tied to their nostalgia for the original game."
-        },
-        {
-          "stance": "Divided Over Combat Changes",
-          "detail": "Some diehard fans are expressing concern or ideological opposition to replacing the original turn-based combat with new real-time action combat featuring tactical pause mechanics. Others are welcoming the modernization of the gameplay loop."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Star Wars: Knights of the Old Republic",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Coming Soon",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices",
-    "image": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
-    "publishedAt": "2026-12-10T11:42:33.000Z"
   },
   {
     "id": "5fb1921a7bb0f302",
@@ -2969,109 +3071,5 @@
     "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem",
     "image": "https://assetsio.gnwcdn.com/dawn-of-war-4-iv-_0006_DOW4_SkullsScreenshot_03-2.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-10T17:06:30.000Z"
-  },
-  {
-    "id": "bd7a51334a9f92c7",
-    "title": "Control Resonant Drops Free Steam Demo Alongside Major 1.5 Update",
-    "summary": "Remedy Entertainment has launched a substantial Steam demo for Control Resonant, giving players a taste of the action-RPG's surreal mid-game levels. Released alongside update 1.5, the demo arrives with a new photo mode, collectibles tracker, and quality-of-life upgrades.",
-    "content": [
-      "Brilliantly offbeat action-RPG Control Resonant is now the proud owner of a sizeable Steam demo, which developers Remedy Entertainment launched today alongside the game's also-not-insubstantial 1.5 update. Given that Resonant launched right in the middle of an unreasonably busy late September and early October release window, the new demo shifts the imperative from suggesting friends should play it to letting them try it firsthand.",
-      "The newly released demo mirrors the press preview from June, pulling together the tutorial-flavored introductory sequence and a training arena. Players can test out variations of shapeshifting melee weapons and paranatural superpowers, alongside experiencing the Into the Sinkhole mission, a mid-game level that has earned a reputation for its visually striking and atmospherically surreal spectacle.",
-      "Meanwhile, the 1.5 update adds the game's promised photo mode, arriving just ten days late from its initial November release window. The update also introduces a new equippable artifact designed to help players track down resource crates and SCP Foundation-style document collectibles.",
-      "Rounding out the 1.5 patch are a few bonus outfits, including a hilariously over-sleeved piece, and an easier Story Mode difficulty preset. The complete patch notes additionally reveal a handful of minor improvements and bug fixes, including the addition of Recommended Build Power information directly to the Quest Log."
-    ],
-    "highlights": [
-      "Remedy Entertainment released a sizeable Steam demo for Control Resonant.",
-      "The demo features the tutorial sequence, training arena, and the surreal Into the Sinkhole mission.",
-      "Update 1.5 brings the promised photo mode, an easier Story Mode difficulty, and bonus outfits.",
-      "A new equippable artifact helps players track down resource crates and document collectibles."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players on social media are expressing excitement over the new demo, praising Remedy for giving newcomers an easy way to sample the game's unique atmosphere and combat. Fans are also celebrating the arrival of the heavily requested photo mode and collectible-tracking artifact in the 1.5 update.",
-      "viewpoints": [
-        {
-          "stance": "Demo Praise",
-          "detail": "Fans argue that including the surreal Into the Sinkhole level in the demo is a brilliant move that showcases the game's best artistic qualities. They believe it gives fence-sitting players a genuine taste of Remedy's signature style without spoiling the entire narrative."
-        },
-        {
-          "stance": "Update Satisfaction",
-          "detail": "Community members are thrilled with the addition of the photo mode and the new collectible-tracking artifact. Many noted that the inclusion of an easier Story Mode difficulty makes the challenging action-RPG more accessible to casual players."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Control Resonant",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
-    "image": "https://assetsio.gnwcdn.com/Control-Resonant-patterned-outfit.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-10T15:18:20.000Z"
-  },
-  {
-    "id": "fb9abf02b2bf096b",
-    "title": "KOTOR Remake Trailer Leaks Online, Revealing Day One Xbox Game Pass Launch",
-    "summary": "A nearly two-minute trailer for the highly anticipated Knights of the Old Republic Remake has leaked online ahead of The Game Awards. The footage showcases updated visuals and confirms that the game will launch on Xbox Game Pass on day one.",
-    "content": [
-      "A full-length trailer for the upcoming Knights of the Old Republic Remake has surfaced on social media, appearing to stem from an early post by Xbox. Spanning nearly two minutes, the footage highlights sumptuous visuals and a faithful recreation of the beloved BioWare title originally released in 2003.",
-      "Beyond the updated presentation, the leaked trailer explicitly reveals that the title will be coming to Xbox Game Pass on day one. However, a specific release date was not provided alongside the leaked video, leaving fans waiting to find out when they can finally get their hands on the game.",
-      "The leak comes during a quiet period for the project, though concept art has surfaced over the last year and the team at Saber Interactive has previously reassured fans that development remains ongoing. Fans have endured years of waiting since the initial announcement of the ambitious Star Wars remake.",
-      "With The Game Awards set to air tonight and draw tens of millions of viewers, speculation points toward the trailer potentially being scheduled for an official broadcast before the accidental early leak occurred. Insider Gaming has reached out to Xbox for clarification on the incident.",
-      "Knights of the Old Republic remains a legendary title in gaming history, renowned for its beloved narrative and character development. Players across platforms continue to monitor social channels like the Insider Gaming Discord for any further updates on the remake's official status."
-    ],
-    "highlights": [
-      "A two-minute gameplay and cinematic trailer for the KOTOR Remake leaked online via social media.",
-      "The leaked footage indicates that the game will launch day one on Xbox Game Pass.",
-      "No official release date was included in the trailer.",
-      "Saber Interactive has previously confirmed that development on the remake is still moving forward."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Discord",
-        "Reddit"
-      ],
-      "summary": "Fans on social media are expressing immense excitement over the sudden leak of the KOTOR Remake trailer and its confirmation for Xbox Game Pass. Many are thrilled to see visual proof that the game is still alive after years of silence, while others remain cautiously skeptical given the turbulent development history.",
-      "viewpoints": [
-        {
-          "stance": "Overjoyed by Game Pass Launch",
-          "detail": "Many players are celebrating the confirmation that the title will arrive on Xbox Game Pass on day one, making it much more accessible. This news has instantly revitalized community interest after a long period of silence from the developers."
-        },
-        {
-          "stance": "Cautiously Optimistic",
-          "detail": "Some community members are tempering their excitement due to the troubled development history and previous studio shifts surrounding the project. They want to see official confirmation and gameplay before fully believing the remake is close to release."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Star Wars: Knights of the Old Republic Remake",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/kotor-remake-trailer-leaks-online-day-one-game-pass",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790",
-    "publishedAt": "2026-12-10T08:10:05.000Z"
   }
 ]
