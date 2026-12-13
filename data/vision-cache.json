@@ -1,4 +1,16 @@
 {
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/422f3eed36d3033c4b0f4fde485c29b980e49454/ss_422f3eed36d3033c4b0f4fde485c29b980e49454.1920x1080.jpg?t=1796909401::control resonant": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a stunning, high-action in-game screenshot featuring dynamic lighting and combat elements that fit the theme of an update announcement for Control Resonant.",
+    "checkedAt": "2026-12-13T04:02:48.821Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/06/RE-Veronica_2853b3.jpg?w=1200::resident evil: veronica": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a striking, high-quality promotional shot or cinematic still of Claire Redfield from Resident Evil: Code Veronica, with dramatic red lighting and clear framing t",
+    "checkedAt": "2026-12-13T04:02:00.068Z"
+  },
   "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=1200&quality=85&format=jpg&auto=webp::the duskbloods": {
     "ok": true,
     "score": 9,
@@ -1265,12 +1277,6 @@
     "reason": "The image features high-quality key art from Grand Theft Auto 6, showing the main protagonists in a classic car scene that is vibrant, visually appealing, and highly relevant to th",
     "checkedAt": "2026-12-03T12:02:05.196Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979690/ss_8632397359039045fc6c638f843272bf775b7efa.1920x1080.jpg?t=1795056640::the ascent": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, high-quality in-game screenshot from The Ascent showcasing its signature isometric cyberpunk action and combat, making it highly relevant and visually str",
-    "checkedAt": "2026-12-03T10:02:26.832Z"
-  },
   "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1354,6 +1360,36 @@
     "score": 8,
     "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character outdoors, which fits well with the article about GTA 6 PC mods and gameplay.",
     "checkedAt": "2026-11-29T05:21:51.802Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.1920x1080.jpg?t=1796909401::control resonant": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image is a review scores roundup graphic full of text and publication names rather than an in-game screenshot, key art, or photo relevant to the update story.",
+    "checkedAt": "2026-12-13T04:02:44.314Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/09/Control-Resonant-1.jpg?w=1200::control resonant": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image is visually striking and well-composed promotional art, but it depicts a character holding a large hammer in a city skyline setting (resembling a game like Nioh, Dynasty ",
+    "checkedAt": "2026-12-13T04:02:39.699Z"
+  },
+  "https://assetsio.gnwcdn.com/control-resonant-action-combat-screen-1.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::control resonant": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is visually striking and well-rendered, it depicts a character fighting red supernatural entities in a city street resembling Alan Wake or a similar urban horror",
+    "checkedAt": "2026-12-13T04:02:35.012Z"
+  },
+  "https://assetsio.gnwcdn.com/control-resonant-action-combat-screen-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::control resonant": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is visually striking and well-composed as an action screenshot, it does not depict Control Resonant; it features gameplay from Slitterhead, making it irrelevant ",
+    "checkedAt": "2026-12-13T04:02:30.400Z"
+  },
+  "https://assetsio.gnwcdn.com/control-resonant-action-combat-screen-1.jpg?width=1200&quality=85&format=jpg&auto=webp::control resonant": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image is visually striking and well-composed as an action screenshot, but it is not from Control Resonant; it depicts a scene from another game entirely (specifically, a game r",
+    "checkedAt": "2026-12-13T04:02:25.720Z"
   },
   "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK-1920-80.png::resident evil fragments": {
     "ok": false,
@@ -2008,6 +2044,12 @@
     "score": 3,
     "reason": "The image features Grand Theft Auto Online content rather than Grand Theft Auto 6, combined with a stark split-screen Rockstar logo graphic that is unappealing for a modern article",
     "checkedAt": "2026-12-03T14:02:09.288Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979690/ss_8632397359039045fc6c638f843272bf775b7efa.1920x1080.jpg?t=1795056640::the ascent": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official, high-quality in-game screenshot from The Ascent showcasing its signature isometric cyberpunk action and combat, making it highly relevant and visually str",
+    "checkedAt": "2026-12-03T10:02:26.832Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/spider-man-brand-new-day.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:spide-man-brand-day": {
     "ok": true,
