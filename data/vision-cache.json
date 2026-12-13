@@ -1,4 +1,28 @@
 {
+  "https://www.gamespot.com/wp-content/uploads/2026/12/SwitchDuskBloods.png?w=1200::the duskbloods": {
+    "ok": true,
+    "score": 9,
+    "reason": "The headline specifically discusses the game getting a console release, and the image features a clean, high-quality promotional render of the special edition Switch 2 console, per",
+    "checkedAt": "2026-12-13T10:02:09.227Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/cWQtsePKMixyJeFwH4MJ5X-2560-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows an awards ceremony setting fitting for The Game Awards 2026, featuring a person holding a trophy. While it does not show direct Grand Theft Auto 6 gameplay, it dire",
+    "checkedAt": "2026-12-13T10:01:55.331Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-vice-city-characters-gold-ak-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, sharp in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the primary game and article context. It is visually compelling with grea",
+    "checkedAt": "2026-12-13T10:01:42.496Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clear, high-quality in-game cutscene screenshot featuring the protagonist from Grand Theft Auto 6, perfectly matching the article's topic and maintaining high visual",
+    "checkedAt": "2026-12-13T10:01:37.770Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/i4bJsyGY7yuSfNnvpyTxQj-1920-80.jpg::the witcher 4": {
     "ok": true,
     "score": 8,
@@ -1295,12 +1319,6 @@
     "reason": "The image features an authentic in-game screenshot from Grand Theft Auto 6 depicting the main characters, making it highly relevant to the article. It is visually clear, well-compo",
     "checkedAt": "2026-12-03T12:02:22.923Z"
   },
-  "https://assets-prd.ignimgs.com/2026/11/27/vintage-vice-city-pack-vapid-stanier-02-1795782728767.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art from Grand Theft Auto 6, showing the main protagonists in a classic car scene that is vibrant, visually appealing, and highly relevant to th",
-    "checkedAt": "2026-12-03T12:02:05.196Z"
-  },
   "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1354,6 +1372,12 @@
     "score": 8,
     "reason": "The image features a high-quality in-game character model from Grand Theft Auto 6, perfectly matching the article's subject matter. It is visually striking, sharp, and well-compose",
     "checkedAt": "2026-11-29T18:01:34.127Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/cWQtsePKMixyJeFwH4MJ5X-1920-80.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows a person holding an award at what appears to be an awards ceremony, but it does not feature Grand Theft Auto 6 or clearly represent the game dominating The Game Awa",
+    "checkedAt": "2026-12-13T10:01:50.859Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.1920x1080.jpg?t=1796909401::control resonant": {
     "ok": false,
@@ -2038,6 +2062,12 @@
     "score": 3,
     "reason": "The image features Grand Theft Auto Online content rather than Grand Theft Auto 6, combined with a stark split-screen Rockstar logo graphic that is unappealing for a modern article",
     "checkedAt": "2026-12-03T14:02:09.288Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/11/27/vintage-vice-city-pack-vapid-stanier-02-1795782728767.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art from Grand Theft Auto 6, showing the main protagonists in a classic car scene that is vibrant, visually appealing, and highly relevant to th",
+    "checkedAt": "2026-12-03T12:02:05.196Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979690/ss_8632397359039045fc6c638f843272bf775b7efa.1920x1080.jpg?t=1795056640::the ascent": {
     "ok": true,

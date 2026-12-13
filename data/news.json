@@ -558,7 +558,7 @@
     "releaseWindow": "2026",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "Nintendo Life",
     "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december",
@@ -719,58 +719,6 @@
     "publishedAt": "2026-12-12T00:21:54.000Z"
   },
   {
-    "id": "129fcc5eafa3efe1",
-    "title": "6 Upcoming Steam Games To Wishlist From Recent December Showcase Reveals",
-    "summary": "December showcases like The Game Awards, Day of the Devs, and Devolver Digital events have brought a wave of fresh game announcements. Amidst the major reveals, several indie and AA projects have emerged that deserve a spot on your Steam wishlist.",
-    "content": [
-      "While new game releases typically slow down during December, video game showcases ramp up significantly. Following recent broadcasts from The Game Awards and Day of the Devs, additional showcases from Devolver and PC Gamer have revealed a fresh slate of upcoming titles scheduled to arrive around 2027.",
-      "Citizen Sleeper developer Jump Over the Age has announced Signet City, a first-person RPG set in a dystopian city plagued by both invasive new technology and mushrooms. The game features striking inky visuals that tease a handcrafted aesthetic, though specific details remain under wraps for now.",
-      "Other notable discoveries include Breathless, a first-person thriller set inside a capsized sea vessel infiltrated by sharks and other predators with a dash of psychological horror. Meanwhile, Apomo District combines a Studio Ghibli-inspired pixel art look with the intriguing premise of being a cozy Soulslike experience.",
-      "Rounding out the highlights are Rollergirl, an extreme sports slice-of-life adventure about a girl exploring her small town on rollerblades with a playtest available now; PVKK, a cockpit management sim framed around political intrigue and bunker defense; and Inari: The Seven Daughters, a fast-paced 2D steampunk action game inspired by Katana Zero.",
-      "These titles showcase the diverse range of experiences currently being built by independent studios. Gamers looking to pad out their backlog without making immediate purchases can easily add these promising projects to their Steam wishlists."
-    ],
-    "highlights": [
-      "Signet City brings dystopian first-person RPG action with inky visuals from the creator of Citizen Sleeper.",
-      "Breathless offers a claustrophobic psychological thriller experience featuring capsized ships and sharks.",
-      "Apomo District aims to blend a Studio Ghibli aesthetic with cozy Soulslike gameplay.",
-      "Inari: The Seven Daughters delivers fast-paced 2D steampunk action focused on momentum and precision."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players across social media are expressing excitement over the eclectic mix of indie titles shown during the December showcase window. Many users are highlighting unique mashups like the cozy Soulslike concept of Apomo District and the distinctive visual direction of Signet City, while others are diving into the available playtests.",
-      "viewpoints": [
-        {
-          "stance": "Indie Showcase Appreciation",
-          "detail": "Fans on social media are praising the smaller developer showcases for highlighting distinct, creative concepts that get overshadowed by massive AAA announcements. Titles like Signet City and Apomo District are generating significant wishlist momentum."
-        },
-        {
-          "stance": "Genre Mashup Curiosity",
-          "detail": "Community discussions are heavily focused on unusual combinations like a cozy Soulslike, with players debating whether such contrasting design philosophies can successfully work together in practice."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "",
-    "gameScale": "Indie",
-    "fanbaseScore": 5,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/wishlister-dec-12",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/signet-city.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-12T18:44:58.000Z"
-  },
-  {
     "id": "62b8217c3ce02001",
     "title": "BioShock Remake Will 'Fully Realize' Rapture as Developers Overcome Original Technical Limitations",
     "summary": "Developers working on the upcoming BioShock remake explain that modern hardware will finally allow them to fully realize the underwater city of Rapture without the ambition compromises of the 2007 original. The title is currently slated for release in early 2028 around the franchise's 20th anniversary.",
@@ -874,6 +822,58 @@
     "publishedAt": "2026-12-11T20:30:01.000Z"
   },
   {
+    "id": "129fcc5eafa3efe1",
+    "title": "6 Upcoming Steam Games To Wishlist From Recent December Showcase Reveals",
+    "summary": "December showcases like The Game Awards, Day of the Devs, and Devolver Digital events have brought a wave of fresh game announcements. Amidst the major reveals, several indie and AA projects have emerged that deserve a spot on your Steam wishlist.",
+    "content": [
+      "While new game releases typically slow down during December, video game showcases ramp up significantly. Following recent broadcasts from The Game Awards and Day of the Devs, additional showcases from Devolver and PC Gamer have revealed a fresh slate of upcoming titles scheduled to arrive around 2027.",
+      "Citizen Sleeper developer Jump Over the Age has announced Signet City, a first-person RPG set in a dystopian city plagued by both invasive new technology and mushrooms. The game features striking inky visuals that tease a handcrafted aesthetic, though specific details remain under wraps for now.",
+      "Other notable discoveries include Breathless, a first-person thriller set inside a capsized sea vessel infiltrated by sharks and other predators with a dash of psychological horror. Meanwhile, Apomo District combines a Studio Ghibli-inspired pixel art look with the intriguing premise of being a cozy Soulslike experience.",
+      "Rounding out the highlights are Rollergirl, an extreme sports slice-of-life adventure about a girl exploring her small town on rollerblades with a playtest available now; PVKK, a cockpit management sim framed around political intrigue and bunker defense; and Inari: The Seven Daughters, a fast-paced 2D steampunk action game inspired by Katana Zero.",
+      "These titles showcase the diverse range of experiences currently being built by independent studios. Gamers looking to pad out their backlog without making immediate purchases can easily add these promising projects to their Steam wishlists."
+    ],
+    "highlights": [
+      "Signet City brings dystopian first-person RPG action with inky visuals from the creator of Citizen Sleeper.",
+      "Breathless offers a claustrophobic psychological thriller experience featuring capsized ships and sharks.",
+      "Apomo District aims to blend a Studio Ghibli aesthetic with cozy Soulslike gameplay.",
+      "Inari: The Seven Daughters delivers fast-paced 2D steampunk action focused on momentum and precision."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players across social media are expressing excitement over the eclectic mix of indie titles shown during the December showcase window. Many users are highlighting unique mashups like the cozy Soulslike concept of Apomo District and the distinctive visual direction of Signet City, while others are diving into the available playtests.",
+      "viewpoints": [
+        {
+          "stance": "Indie Showcase Appreciation",
+          "detail": "Fans on social media are praising the smaller developer showcases for highlighting distinct, creative concepts that get overshadowed by massive AAA announcements. Titles like Signet City and Apomo District are generating significant wishlist momentum."
+        },
+        {
+          "stance": "Genre Mashup Curiosity",
+          "detail": "Community discussions are heavily focused on unusual combinations like a cozy Soulslike, with players debating whether such contrasting design philosophies can successfully work together in practice."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "",
+    "gameScale": "Indie",
+    "fanbaseScore": 5,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/wishlister-dec-12",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/signet-city.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-12T18:44:58.000Z"
+  },
+  {
     "id": "8fd70be646b95d16",
     "title": "How To Get a Camera in GTA 6: Easiest Location and Method Explained",
     "summary": "Discover how to track down and grab a physical camera in Grand Theft Auto 6 by tracking down tourists at the Grassrivers Visitor Centre. Players looking to add this unique item to their inventory must force an NPC to drop it, though it functions more like binoculars than a working photo tool.",
@@ -918,7 +918,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 5,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gta-6-camera-location-where-to-find-camera-how",
@@ -976,6 +976,57 @@
     "url": "https://www.polygon.com/gta-6-are-jason-lucia-dating-manni-perez-dylan-rourke-tga-2026",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jasonlucia2.JPG?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-11T18:09:40.000Z"
+  },
+  {
+    "id": "adeed0bf095963e6",
+    "title": "Nintendo Unveils Stunning Limited-Edition Switch 2 Console for From Software's The Duskbloods",
+    "summary": "Nintendo has revealed a special limited-edition Switch 2 console themed around From Software's upcoming multiplayer PvPvE game, The Duskbloods. Priced at $520, the custom bundle features a blood moon dock design and blood-red Joy-Con controllers, launching alongside the game on March 18, 2027.",
+    "content": [
+      "In addition to revealing the official release date for the Switch 2-exclusive title The Duskbloods, Nintendo has announced a gorgeous limited-edition console. The system and dock feature intricate designs inspired by the game, most notably a striking blood moon design emblazoned on the back of the dock, perfectly complemented by blood-red Joy-Con controllers.",
+      "The special-edition console is priced at $520, which sits at $20 more expensive than the standard hardware system. It is scheduled to release alongside the game on March 18, 2027, though prospective buyers should note that The Duskbloods game itself is sold separately from the hardware bundle.",
+      "The Duskbloods was originally slated to launch in 2026 before developer From Software pushed the release window back to 2027 to afford the studio additional time to refine and polish the experience. The official March 18 release date was finally locked in during a major announcement at The Game Awards this week by Nintendo and From Software.",
+      "Directed by From Software veteran Hidetaka Miyazaki—whose previous credits include critically acclaimed masterpieces like Demon's Souls, Bloodborne, Sekiro: Shadows Die Twice, and Elden Ring—The Duskbloods is an ambitious multiplayer PvPvE game. Early hands-on previews have generated strong enthusiasm, with GameSpot's Jake Dekker stating he had never played anything quite like it and was eager to dive back in."
+    ],
+    "highlights": [
+      "Limited-edition Switch 2 console features a blood moon dock design and blood-red Joy-Con controllers.",
+      "The special hardware bundle will retail for $520 and release on March 18, 2027, with the game sold separately.",
+      "The game was previously delayed from 2026 to 2027 to give From Software more polish time.",
+      "Directed by Hidetaka Miyazaki, the multiplayer PvPvE title has drawn early praise from hands-on previews."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are overwhelmingly excited about the aesthetic design of the limited-edition Switch 2 console and the pedigree of developer From Software. Many users are praising the blood-red Joy-Cons and blood moon dock details, while others are expressing relief that the game received extra polish time following its delay to 2027.",
+      "viewpoints": [
+        {
+          "stance": "Aesthetic Appreciation",
+          "detail": "Many community members are sharing praise for the striking red and black color scheme of the hardware bundle. Fans feel the blood moon dock design is one of the best special-edition console concepts Nintendo has produced in years."
+        },
+        {
+          "stance": "Trust in Miyazaki",
+          "detail": "Players are expressing massive confidence in the upcoming title due to director Hidetaka Miyazaki's incredible track record. The transition into a multiplayer PvPvE format has sparked intense speculation and excitement across forums."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "The Duskbloods",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "March 18, 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 9,
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/the-duskbloods-is-getting-switch-2-console-and-it-looks-incredible",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/SwitchDuskBloods.png?w=1200",
+    "publishedAt": "2026-12-11T16:21:07.000Z"
   },
   {
     "id": "0ccb56fc4a5ee965",
@@ -1539,55 +1590,6 @@
     "publishedAt": "2026-12-11T10:11:51.000Z"
   },
   {
-    "id": "e60be9cbda42f040",
-    "title": "Skull and Bones Deluxe, s&box, and More Free Games Available This Week",
-    "summary": "Gamers looking to expand their digital libraries without spending money can take advantage of several limited-time free game offers across the Epic Games Store, Steam, and Xbox platforms. Notable highlights include Skull and Bones Deluxe Edition on Epic and s&box transitioning to a free-to-play model.",
-    "content": [
-      "Every week, digital storefronts feature limited-time offers that allow players to enjoy games for free as temporary or permanent additions to their libraries. Between Dec. 11 and Dec. 17, frugal gaming fans have access to several notable titles across multiple platforms.",
-      "Skull and Bones Deluxe Edition is currently available as a free-to-keep game on the Epic Games Store until Dec. 17. The bundle includes the Legendary Kingpin Boost, providing three fully equipped ships and a resource pack. Players who previously purchased the game on Epic can also claim the Deluxe upgrade at no additional cost.",
-      "Facepunch Studios is making changes to s&box, the spiritual successor to the popular physics sandbox Garry's Mod. After launching earlier this year for $9.99, s&box will become entirely free-to-play on Dec. 15, with early buyers receiving an exclusive reward as a thank-you.",
-      "In addition to these permanent additions, various free-to-try games are accessible across Steam and Xbox platforms. F1 25 is playable for all Game Pass members until Dec. 13, and Xbox's Free to Play program offers an array of sports titles for the weekend."
-    ],
-    "highlights": [
-      "Skull and Bones Deluxe Edition is free to keep on Epic Games Store until Dec. 17.",
-      "Facepunch Studios' s&box transitions to free-to-play on Dec. 15.",
-      "F1 25 is playable for Game Pass members through Dec. 13.",
-      "Various sports titles are accessible via the Xbox Free to Play program this weekend."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit"
-      ],
-      "summary": "Community discussions highlight frustration over modern monetization practices, specifically contrasting current free game offerings with long-standing grievances regarding classic software like Windows Solitaire. While players appreciate discovering free games and alternative retro solutions, they actively debate the rising trend of subscription models for basic applications.",
-      "viewpoints": [
-        {
-          "stance": "Frustration over Subscriptions",
-          "detail": "Users expressed disbelief at modern software charging annual subscription fees for basic single-player applications like Solitaire. Many community members advocated for downloading older, ad-free versions out of spite."
-        },
-        {
-          "stance": "Appreciation for Freebies",
-          "detail": "Gamers welcomed weekly roundups highlighting genuinely free-to-keep titles and platform trials. Finding unexpected value in digital storefront promotions remains a favorite topic among frugal players."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Skull and Bones",
-    "gameScale": "AAA",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Dec. 11-17",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-11-17",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11534731/skull_and_bones_ship_classes_3840.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp",
-    "publishedAt": "2026-12-11T22:48:28.000Z"
-  },
-  {
     "id": "d149cc6f570a16e9",
     "title": "The Game Awards 2026 Opening Night Kicks Off With A Massive GTA 6 Story Spoiler",
     "summary": "The Game Awards 2026 surprised viewers by opening with a musical performance and gameplay montage that reportedly included major story spoilers for Chapter 4 of Grand Theft Auto 6. The unexpected reveal left many fans and attendees frustrated as they are still working their way through earlier parts of the game.",
@@ -1741,55 +1743,104 @@
     "publishedAt": "2026-12-11T01:39:13.000Z"
   },
   {
-    "id": "1c0ad79b52955143",
-    "title": "Fanatical Winter Sale Discounting the Entire Ace Attorney Series Following New Game News",
-    "summary": "Fanatical has launched its major Winter Sale, offering massive discounts on thousands of PC Steam games including the complete Ace Attorney franchise. The sale follows recent confirmation that a brand new Phoenix Wright game is currently in development.",
+    "id": "e60be9cbda42f040",
+    "title": "Skull and Bones Deluxe, s&box, and More Free Games Available This Week",
+    "summary": "Gamers looking to expand their digital libraries without spending money can take advantage of several limited-time free game offers across the Epic Games Store, Steam, and Xbox platforms. Notable highlights include Skull and Bones Deluxe Edition on Epic and s&box transitioning to a free-to-play model.",
     "content": [
-      "Fanatical's big Winter Sale has officially kicked off, bringing substantial discounts to thousands of PC Steam games on the storefront. This timing coincides perfectly with the recent news that a new Phoenix Wright game is in development, giving players an ideal opportunity to catch up on earlier entries.",
-      "Shoppers on the Fanatical store can currently pick up the original Phoenix Wright: Ace Attorney Trilogy for $8.69 / £7.24, marking a steep drop from its usual $29.99 / £24.98 price tag. Additionally, the Apollo Justice: Ace Attorney Trilogy, which contains the fourth through sixth games, is available for $21.74 / £17.39 down from $49.99 / £39.98.",
-      "For those looking for the most comprehensive savings, a special 2-in-1 bundle featuring both the Phoenix Wright and Apollo Justice trilogies is priced at $23.69 / £19.74, compared to its standard $59.99 / £49.99 cost. Fans who have already finished the six mainline games can also grab the Ace Attorney Investigations Collection for $20.99 / £17.31.",
-      "Furthermore, The Great Ace Attorney Chronicles, which bundles two previously Japan-only spin-offs in English, is discounted to $13.99 / £11.54 down from $39.99 / £32.98. Purchasing the entire series together during the sale amounts to a total of $58.67 / £48.59, a major saving from the standard combined price of $139.97 / £115.95."
+      "Every week, digital storefronts feature limited-time offers that allow players to enjoy games for free as temporary or permanent additions to their libraries. Between Dec. 11 and Dec. 17, frugal gaming fans have access to several notable titles across multiple platforms.",
+      "Skull and Bones Deluxe Edition is currently available as a free-to-keep game on the Epic Games Store until Dec. 17. The bundle includes the Legendary Kingpin Boost, providing three fully equipped ships and a resource pack. Players who previously purchased the game on Epic can also claim the Deluxe upgrade at no additional cost.",
+      "Facepunch Studios is making changes to s&box, the spiritual successor to the popular physics sandbox Garry's Mod. After launching earlier this year for $9.99, s&box will become entirely free-to-play on Dec. 15, with early buyers receiving an exclusive reward as a thank-you.",
+      "In addition to these permanent additions, various free-to-try games are accessible across Steam and Xbox platforms. F1 25 is playable for all Game Pass members until Dec. 13, and Xbox's Free to Play program offers an array of sports titles for the weekend."
     ],
     "highlights": [
-      "Fanatical Winter Sale features major discounts across thousands of PC Steam games.",
-      "The entire Ace Attorney series is heavily discounted following recent news of a new Phoenix Wright game in development.",
-      "Trilogies and spin-off collections like The Great Ace Attorney Chronicles see price cuts of over fifty percent.",
-      "Buying the entire franchise bundle drops the total cost from nearly $140 down to under $60."
+      "Skull and Bones Deluxe Edition is free to keep on Epic Games Store until Dec. 17.",
+      "Facepunch Studios' s&box transitions to free-to-play on Dec. 15.",
+      "F1 25 is playable for Game Pass members through Dec. 13.",
+      "Various sports titles are accessible via the Xbox Free to Play program this weekend."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit"
+      ],
+      "summary": "Community discussions highlight frustration over modern monetization practices, specifically contrasting current free game offerings with long-standing grievances regarding classic software like Windows Solitaire. While players appreciate discovering free games and alternative retro solutions, they actively debate the rising trend of subscription models for basic applications.",
+      "viewpoints": [
+        {
+          "stance": "Frustration over Subscriptions",
+          "detail": "Users expressed disbelief at modern software charging annual subscription fees for basic single-player applications like Solitaire. Many community members advocated for downloading older, ad-free versions out of spite."
+        },
+        {
+          "stance": "Appreciation for Freebies",
+          "detail": "Gamers welcomed weekly roundups highlighting genuinely free-to-keep titles and platform trials. Finding unexpected value in digital storefront promotions remains a favorite topic among frugal players."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Skull and Bones",
+    "gameScale": "AAA",
+    "fanbaseScore": 6,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Dec. 11-17",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-11-17",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11534731/skull_and_bones_ship_classes_3840.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp",
+    "publishedAt": "2026-12-11T22:48:28.000Z"
+  },
+  {
+    "id": "c1478f50729b40d6",
+    "title": "Grand Theft Auto 6 Dominates The Game Awards 2026 With Eight Trophies Including Game of the Year",
+    "summary": "The Game Awards 2026 concluded with Rockstar's blockbuster Grand Theft Auto 6 taking home eight trophies, including the coveted Game of the Year award. Other notable winners included The Witcher 4 for Most Anticipated Game and Big Walk securing two wins.",
+    "content": [
+      "The lights are down, the seats are empty, and the show is over: The Game Awards 2026 is officially in the books. Games were announced, trailers revealed, updates promised, and plenty of awards were handed out over the course of the festivities. Grand Theft Auto 6 was the undisputed big winner of the evening, with Rockstar taking home eight trophies for its magnum opus, including Game of the Year.",
+      "Among its numerous accolades, Grand Theft Auto 6 won Best Performance for Manni L. Perez, Best Score and Music, Best Audio Design, Best Narrative, Best Action/Adventure Game, Players' Voice, Best Game Direction, and the ultimate Game of the Year prize. Meanwhile, League of Legends claimed Best Esports Game, The Witcher 4 won Most Anticipated Game, and Big Walk earned two wins for Best Multiplayer Game and Games for Impact.",
+      "Other category winners spanned a wide variety of genres and platforms. Star Wars: Galactic Racer took Best Sports/Racing Game, Marvel's Wolverine won Innovation in Accessibility, Pokémon Pokopia secured both Best Sim/Strategy Game and Best Family Game, and Mina the Hollower won Best Independent Game.",
+      "The ceremony also featured memorable live moments, such as House House co-founder Jake Strasser drawing one of the night's biggest rounds of applause when he called for a free Palestine during his speech. Additionally, awards were handed out across esports categories, creator fields, and user creations, cementing a massive night for the gaming industry in 2026."
+    ],
+    "highlights": [
+      "Grand Theft Auto 6 won eight trophies at The Game Awards 2026, including Game of the Year.",
+      "The Witcher 4 was awarded Most Anticipated Game.",
+      "Big Walk captured two wins for Best Multiplayer Game and Games for Impact.",
+      "House House co-founder Jake Strasser received massive applause for calling for a free Palestine."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
-        "Reddit",
         "X / Twitter",
-        "Steam"
+        "Reddit",
+        "YouTube"
       ],
-      "summary": "Fans are buzzing with excitement following both the announcement of a new Phoenix Wright game and the timing of these deep discounts. Many players in the community are sharing the deal to help newcomers jump into the franchise for the first time without breaking the bank. Others are discussing the incredible value of picking up the spin-off collections alongside the mainline trilogies.",
+      "summary": "Social media is buzzing with excitement over Grand Theft Auto 6 sweeping the awards show, while fans are also debating the various category winners and discussing the surprise announcements made during the event.",
       "viewpoints": [
         {
-          "stance": "Perfect Entry Point",
-          "detail": "Many long-time fans are thrilled that newcomers have a cheap way to experience the entire storyline before the upcoming sequel launches. Purchasing the massive bundle for under twenty-five dollars is being widely praised as an absolute steal."
+          "stance": "GTA Dominance",
+          "detail": "Fans are thrilled to see Grand Theft Auto 6 sweep the major categories, arguing that the eight-trophy haul is completely well-deserved for Rockstar's massive title. Many point to the performance by Manni L. Perez and the audio design as absolute standouts."
         },
         {
-          "stance": "Spin-off Appreciation",
-          "detail": "Community members are particularly glad to see deep discounts on the Investigations Collection and The Great Ace Attorney Chronicles. These spin-offs are finally getting the broader player attention they deserve at a fraction of their regular cost."
+          "stance": "Surprise Wins",
+          "detail": "Community members are actively discussing unexpected category victories, such as League of Legends winning Best Esports Game despite launching all the way back in 2009. Others are praising indie titles like Mina the Hollower for getting their well-earned time in the spotlight."
         }
       ]
     },
-    "category": "PC",
-    "gameTitle": "Phoenix Wright: Ace Attorney",
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
-    "fanbaseScore": 8,
+    "fanbaseScore": 10,
     "isUpcoming": false,
     "isRumor": false,
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 6,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-started-including-big-discounts-on-the-entire-ace-attorney-series",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_4d25ad6f263d48f04550c8ed0d4e787e5a1b6080.1920x1080.jpg?t=1768866317",
-    "publishedAt": "2026-12-11T15:26:08.000Z"
+    "importance": 10,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026",
+    "image": "https://cdn.mos.cms.futurecdn.net/cWQtsePKMixyJeFwH4MJ5X-2560-80.jpg",
+    "publishedAt": "2026-12-11T04:34:23.000Z"
   },
   {
     "id": "7e3cbc7e13b62a00",
@@ -1840,6 +1891,57 @@
     "url": "https://www.gematsu.com/2026/12/resident-evil-veronica-launches-in-fall-2027",
     "image": "https://www.gematsu.com/wp-content/uploads/2026/12/RE-Veronica-Date_12-10-26.jpg",
     "publishedAt": "2026-12-11T03:38:06.000Z"
+  },
+  {
+    "id": "1c0ad79b52955143",
+    "title": "Fanatical Winter Sale Discounting the Entire Ace Attorney Series Following New Game News",
+    "summary": "Fanatical has launched its major Winter Sale, offering massive discounts on thousands of PC Steam games including the complete Ace Attorney franchise. The sale follows recent confirmation that a brand new Phoenix Wright game is currently in development.",
+    "content": [
+      "Fanatical's big Winter Sale has officially kicked off, bringing substantial discounts to thousands of PC Steam games on the storefront. This timing coincides perfectly with the recent news that a new Phoenix Wright game is in development, giving players an ideal opportunity to catch up on earlier entries.",
+      "Shoppers on the Fanatical store can currently pick up the original Phoenix Wright: Ace Attorney Trilogy for $8.69 / £7.24, marking a steep drop from its usual $29.99 / £24.98 price tag. Additionally, the Apollo Justice: Ace Attorney Trilogy, which contains the fourth through sixth games, is available for $21.74 / £17.39 down from $49.99 / £39.98.",
+      "For those looking for the most comprehensive savings, a special 2-in-1 bundle featuring both the Phoenix Wright and Apollo Justice trilogies is priced at $23.69 / £19.74, compared to its standard $59.99 / £49.99 cost. Fans who have already finished the six mainline games can also grab the Ace Attorney Investigations Collection for $20.99 / £17.31.",
+      "Furthermore, The Great Ace Attorney Chronicles, which bundles two previously Japan-only spin-offs in English, is discounted to $13.99 / £11.54 down from $39.99 / £32.98. Purchasing the entire series together during the sale amounts to a total of $58.67 / £48.59, a major saving from the standard combined price of $139.97 / £115.95."
+    ],
+    "highlights": [
+      "Fanatical Winter Sale features major discounts across thousands of PC Steam games.",
+      "The entire Ace Attorney series is heavily discounted following recent news of a new Phoenix Wright game in development.",
+      "Trilogies and spin-off collections like The Great Ace Attorney Chronicles see price cuts of over fifty percent.",
+      "Buying the entire franchise bundle drops the total cost from nearly $140 down to under $60."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "Steam"
+      ],
+      "summary": "Fans are buzzing with excitement following both the announcement of a new Phoenix Wright game and the timing of these deep discounts. Many players in the community are sharing the deal to help newcomers jump into the franchise for the first time without breaking the bank. Others are discussing the incredible value of picking up the spin-off collections alongside the mainline trilogies.",
+      "viewpoints": [
+        {
+          "stance": "Perfect Entry Point",
+          "detail": "Many long-time fans are thrilled that newcomers have a cheap way to experience the entire storyline before the upcoming sequel launches. Purchasing the massive bundle for under twenty-five dollars is being widely praised as an absolute steal."
+        },
+        {
+          "stance": "Spin-off Appreciation",
+          "detail": "Community members are particularly glad to see deep discounts on the Investigations Collection and The Great Ace Attorney Chronicles. These spin-offs are finally getting the broader player attention they deserve at a fraction of their regular cost."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Phoenix Wright: Ace Attorney",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-started-including-big-discounts-on-the-entire-ace-attorney-series",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_4d25ad6f263d48f04550c8ed0d4e787e5a1b6080.1920x1080.jpg?t=1768866317",
+    "publishedAt": "2026-12-11T15:26:08.000Z"
   },
   {
     "id": "971b44bc1df1978a",
@@ -2253,57 +2355,6 @@
     "publishedAt": "2026-12-11T02:12:10.000Z"
   },
   {
-    "id": "4f5ea3c64b877d63",
-    "title": "New Armored Core Announced, And It's Coming Sooner Than You Think",
-    "summary": "From Software has officially announced Armored Core: Prisoner's Vigil, continuing the mech franchise following 2023's Fires of Rubicon. The new title is slated to release in 2027 with groundbreaking features for the series like cross-play and a new co-op approach.",
-    "content": [
-      "Mech fans have reasons to be happy as From Software has announced Armored Core: Prisoner's Vigil, the next instalment to its long-running mech series since 2023's Armored Core 6: Fires of Rubicon. While the announcement trailer didn't reveal too much, we won't have to wait too long, as it is set to release in 2027.",
-      "The upcoming title will launch for PC, PlayStation 5, and Xbox Series X/S platforms. Additionally, Geoff Keighley confirmed that the game will support cross-play multiplayer for the first time in the series, alongside a new approach to co-op gameplay.",
-      "This announcement highlights From Software's busy upcoming release slate. Alongside Armored Core: Prisoner's Vigil, the studio is also preparing for the launch of its PvPvE-based Nintendo Switch 2 exclusive, The Duskbloods.",
-      "The Duskbloods has been officially confirmed for release on March 18, 2027, after previously being delayed out of its initial 2026 window."
-    ],
-    "highlights": [
-      "From Software announced Armored Core: Prisoner's Vigil for a 2027 release.",
-      "The game will launch on PC, PlayStation 5, and Xbox Series X/S.",
-      "It introduces series-first cross-play multiplayer and a new co-op approach.",
-      "Studio stablemate The Duskbloods is locked in for March 18, 2027."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are overwhelmingly thrilled by the sudden announcement of a new Armored Core game following the success of Fires of Rubicon. The inclusion of series-first cross-play and co-op features has sparked heavy discussion and high expectations across community boards.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Co-op",
-          "detail": "Many players believe that introducing a new approach to co-op and cross-play will revitalize the community and make multiplayer much more accessible. They are eager to see how From Software integrates these features into the traditionally single-player focused mission structure."
-        },
-        {
-          "stance": "Busy Studio Concerns",
-          "detail": "Some fans wonder if From Software is stretching its development resources too thin by working on multiple major projects like Prisoner's Vigil and The Duskbloods simultaneously. However, the majority remain optimistic given the studio's stellar recent track record."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Armored Core: Prisoner's Vigil",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/new-armored-core-announced-and-its-coming-sooner-than-you-think",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-033053.png?w=1200",
-    "publishedAt": "2026-12-11T03:36:48.000Z"
-  },
-  {
     "id": "4afac764f5709605",
     "title": "Exodus Playable Demo Drops Now Ahead of April 2027 Release",
     "summary": "Archetype Entertainment has released a playable 90-minute to two-hour demo for the Mass Effect-like sci-fi RPG Exodus on PC, PS5, and Xbox Series X/S. The demo drops alongside a new trailer at The Game Awards, revealing a release date of April 7, 2027.",
@@ -2357,6 +2408,57 @@
     "publishedAt": "2026-12-11T02:08:30.000Z"
   },
   {
+    "id": "4f5ea3c64b877d63",
+    "title": "New Armored Core Announced, And It's Coming Sooner Than You Think",
+    "summary": "From Software has officially announced Armored Core: Prisoner's Vigil, continuing the mech franchise following 2023's Fires of Rubicon. The new title is slated to release in 2027 with groundbreaking features for the series like cross-play and a new co-op approach.",
+    "content": [
+      "Mech fans have reasons to be happy as From Software has announced Armored Core: Prisoner's Vigil, the next instalment to its long-running mech series since 2023's Armored Core 6: Fires of Rubicon. While the announcement trailer didn't reveal too much, we won't have to wait too long, as it is set to release in 2027.",
+      "The upcoming title will launch for PC, PlayStation 5, and Xbox Series X/S platforms. Additionally, Geoff Keighley confirmed that the game will support cross-play multiplayer for the first time in the series, alongside a new approach to co-op gameplay.",
+      "This announcement highlights From Software's busy upcoming release slate. Alongside Armored Core: Prisoner's Vigil, the studio is also preparing for the launch of its PvPvE-based Nintendo Switch 2 exclusive, The Duskbloods.",
+      "The Duskbloods has been officially confirmed for release on March 18, 2027, after previously being delayed out of its initial 2026 window."
+    ],
+    "highlights": [
+      "From Software announced Armored Core: Prisoner's Vigil for a 2027 release.",
+      "The game will launch on PC, PlayStation 5, and Xbox Series X/S.",
+      "It introduces series-first cross-play multiplayer and a new co-op approach.",
+      "Studio stablemate The Duskbloods is locked in for March 18, 2027."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are overwhelmingly thrilled by the sudden announcement of a new Armored Core game following the success of Fires of Rubicon. The inclusion of series-first cross-play and co-op features has sparked heavy discussion and high expectations across community boards.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Co-op",
+          "detail": "Many players believe that introducing a new approach to co-op and cross-play will revitalize the community and make multiplayer much more accessible. They are eager to see how From Software integrates these features into the traditionally single-player focused mission structure."
+        },
+        {
+          "stance": "Busy Studio Concerns",
+          "detail": "Some fans wonder if From Software is stretching its development resources too thin by working on multiple major projects like Prisoner's Vigil and The Duskbloods simultaneously. However, the majority remain optimistic given the studio's stellar recent track record."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Armored Core: Prisoner's Vigil",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 9,
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/new-armored-core-announced-and-its-coming-sooner-than-you-think",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-033053.png?w=1200",
+    "publishedAt": "2026-12-11T03:36:48.000Z"
+  },
+  {
     "id": "6401ce6dc2117410",
     "title": "Capcom Finally Stopped Holding Out And Revealed The Next Ace Attorney Game",
     "summary": "Capcom has officially announced the next installment in the long-running Ace Attorney series, bringing an end to years of waiting for fans of the legal visual novel franchise. The surprise announcement has sent waves of excitement through the community as players look forward to stepping back into the courtroom.",
@@ -2406,57 +2508,6 @@
     "url": "https://kotaku.com/capcom-finally-stopped-holding-out-and-revealed-the-next-ace-attorney-game-2001007409",
     "image": "https://kotaku.com/app/uploads/2026/12/VS-19thegameawards-Twitch-22009-1280x720.jpg",
     "publishedAt": "2026-12-11T04:16:37.000Z"
-  },
-  {
-    "id": "4870d6a169559aaa",
-    "title": "Supernatural RPG Shooter Witchfire Sets Full 1.0 Release Date After Three Years in Early Access",
-    "summary": "The supernatural roguelite shooter Witchfire is finally exiting early access for its official 1.0 launch. Developed by The Astronauts, the Vatican-themed kill-em-up is set to arrive in February with its blend of aggressive combat, exploration, and grim fantasy worldbuilding.",
-    "content": [
-      "After more than three years in early access, the supernatural kill-em-up Witchfire is just about ready to go into full release. Developer The Astronauts announced at The Game Awards that Witchfire 1.0 is finally set to arrive on February 16.",
-      "Witchfire combines guns, powers, and puzzles with roguelite gameplay in an unrelentingly grim fantasy world in which players act as one of the Vatican's top killers. As a supernaturally-infused murder machine sent to deal with witches and their army of minions, players must navigate a dark conflict where the boundary between good and evil is blurred.",
-      "The game encourages an aggressive approach to combat while rewarding slower exploration once enemies are cleared out. Alongside unavoidable boss fights, there are numerous secrets to unlock and hidden areas to discover, creating a deeply immersive world with a compelling story to tell.",
-      "Witchfire is currently available in early access on Steam at a discounted price for players looking to jump in before the full release. The title represents the latest project from veterans of People Can Fly, bringing fast-paced action and atmospheric worldbuilding together."
-    ],
-    "highlights": [
-      "Witchfire 1.0 official launch arrives on February 16 after three years in early access.",
-      "Combines fast-paced roguelite shooter mechanics with dark fantasy exploration.",
-      "Developed by industry veterans from People Can Fly.",
-      "Currently available on Steam with a temporary early access discount."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players on social media are expressing strong enthusiasm for Witchfire finally hitting its 1.0 milestone. Many community members are praising the atmospheric worldbuilding and the satisfying evolution of the shooter's gameplay mechanics throughout its early access run.",
-      "viewpoints": [
-        {
-          "stance": "Early Access Success",
-          "detail": "Fans praise how much the game has improved over three years of iterative updates by The Astronauts. The polish and depth added during early access have built high confidence for the upcoming 1.0 launch."
-        },
-        {
-          "stance": "Combat and Worldbuilding",
-          "detail": "Players highlight the unique combination of aggressive shooter mechanics and grim Vatican-themed lore as a standout concept. The detailed hidden areas and secrets make exploration just as engaging as the intense combat encounters."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Witchfire",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "February 16",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/b1b119b739b485c0ab0d6778712a622639107d17/ss_b1b119b739b485c0ab0d6778712a622639107d17.1920x1080.jpg?t=1796999425",
-    "publishedAt": "2026-12-11T17:29:05.000Z"
   },
   {
     "id": "260404755dc19c00",
@@ -2561,6 +2612,57 @@
     "url": "https://www.pushsquare.com/features/poll-how-would-you-rate-the-game-awards-2026",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1796997076",
     "publishedAt": "2026-12-11T04:20:00.000Z"
+  },
+  {
+    "id": "4870d6a169559aaa",
+    "title": "Supernatural RPG Shooter Witchfire Sets Full 1.0 Release Date After Three Years in Early Access",
+    "summary": "The supernatural roguelite shooter Witchfire is finally exiting early access for its official 1.0 launch. Developed by The Astronauts, the Vatican-themed kill-em-up is set to arrive in February with its blend of aggressive combat, exploration, and grim fantasy worldbuilding.",
+    "content": [
+      "After more than three years in early access, the supernatural kill-em-up Witchfire is just about ready to go into full release. Developer The Astronauts announced at The Game Awards that Witchfire 1.0 is finally set to arrive on February 16.",
+      "Witchfire combines guns, powers, and puzzles with roguelite gameplay in an unrelentingly grim fantasy world in which players act as one of the Vatican's top killers. As a supernaturally-infused murder machine sent to deal with witches and their army of minions, players must navigate a dark conflict where the boundary between good and evil is blurred.",
+      "The game encourages an aggressive approach to combat while rewarding slower exploration once enemies are cleared out. Alongside unavoidable boss fights, there are numerous secrets to unlock and hidden areas to discover, creating a deeply immersive world with a compelling story to tell.",
+      "Witchfire is currently available in early access on Steam at a discounted price for players looking to jump in before the full release. The title represents the latest project from veterans of People Can Fly, bringing fast-paced action and atmospheric worldbuilding together."
+    ],
+    "highlights": [
+      "Witchfire 1.0 official launch arrives on February 16 after three years in early access.",
+      "Combines fast-paced roguelite shooter mechanics with dark fantasy exploration.",
+      "Developed by industry veterans from People Can Fly.",
+      "Currently available on Steam with a temporary early access discount."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players on social media are expressing strong enthusiasm for Witchfire finally hitting its 1.0 milestone. Many community members are praising the atmospheric worldbuilding and the satisfying evolution of the shooter's gameplay mechanics throughout its early access run.",
+      "viewpoints": [
+        {
+          "stance": "Early Access Success",
+          "detail": "Fans praise how much the game has improved over three years of iterative updates by The Astronauts. The polish and depth added during early access have built high confidence for the upcoming 1.0 launch."
+        },
+        {
+          "stance": "Combat and Worldbuilding",
+          "detail": "Players highlight the unique combination of aggressive shooter mechanics and grim Vatican-themed lore as a standout concept. The detailed hidden areas and secrets make exploration just as engaging as the intense combat encounters."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Witchfire",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "February 16",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/b1b119b739b485c0ab0d6778712a622639107d17/ss_b1b119b739b485c0ab0d6778712a622639107d17.1920x1080.jpg?t=1796999425",
+    "publishedAt": "2026-12-11T17:29:05.000Z"
   },
   {
     "id": "aedd137319dea015",
@@ -2969,107 +3071,5 @@
     "url": "https://www.gematsu.com/2026/12/for-the-stars-the-game-awards-2026-trailer-screenshots",
     "image": "https://www.gematsu.com/wp-content/uploads/2026/12/For-the-Stars_2026_12-10-26_004.jpg",
     "publishedAt": "2026-12-11T03:09:49.000Z"
-  },
-  {
-    "id": "aa1587a55599299f",
-    "title": "Review: Barbie Rewind (Switch 2) - Nostalgia Can't Fix Our Pinkwashed Past",
-    "summary": "Barbie Rewind compiles 17 historical Barbie games, aimed at catering to women's nostalgia, but even Digital Eclipse's framing and historical curation cannot mask the inherent sexism and rough gameplay of the titles. While the compilation includes neat features, museum-quality historical scans, and a fun Dream House decoration framing device, playing through the actual games leaves much to be desired.",
-    "content": [
-      "Barbie Rewind is a complicated collection of 17 Barbie games aimed at a demographic of women who rarely get catered to with nostalgia-bait. Despite the efforts of developer Digital Eclipse to recontextualise and frame the titles through a modern lens, the collection struggles to soften the sharp edges of sexism inherent in the original games, leaving players feeling deeply conflicted.",
-      "The titles begin in the early '90s with rudimentary shopping mall platformers like Barbie SNES and Barbie: Game Girl, where Barbie uses jewellery to fight mall-themed enemies and possessed outfits. Following these are minigame-heavy titles focusing heavily on shopping and makeup, alongside brief forays into other careers like vets, princesses, or riding horses in Barbie Race & Ride and Barbie Horse Adventures.",
-      "A few standouts like WayForward's Barbie in the 12 Dancing Princesses, The Barbie Diaries: High School Mystery, and Detective Barbie: The Mystery Cruise provide varying degrees of quality, from moderately cared-for platforming to endearingly bad voice acting and impossibly hard minigames. Digital Eclipse presents these titles within a new Barbie Dream House decoration framing device, allowing players to unlock rooms and vintage pixel furniture as they progress.",
-      "The technical implementation includes great new music from an all-female lineup of game soundtrack composers, along with thoughtful features like a generous save system, screen filters, and invincibility options. However, the emulation itself suffers from audio bugs, crashes, unskippable pop-ups, unsynced voice-over, and lag that hinders rhythm-based gameplay.",
-      "The true highlight of the package is the comprehensive historical catalog created with the help of the Video Game History Foundation and historian Rachel Simone Weil. Featuring manual scans, magazine clippings, and insightful text backgrounds, this archival effort outshines many of the actual games included, offering a respectful tribute to girls' media despite Mattel's heavy involvement limiting deeper critical commentary."
-    ],
-    "highlights": [
-      "A collection of 17 historical Barbie games curated by Digital Eclipse for modern platforms.",
-      "Includes a cute Dream House decoration mechanic and great new music by all-female composers.",
-      "Technical issues plague the emulation, featuring audio bugs, crashes, and input lag.",
-      "An exceptional historical catalog featuring manual scans and insights from the Video Game History Foundation."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Community discussions highlight a deep appreciation for the historical preservation effort and the nostalgic aesthetic, contrasted by disappointment over the poor quality of the actual 90s and 2000s gameplay. Players are debating whether the nostalgic value outweighs the inherent limitations and sexism of the original titles included in the package.",
-      "viewpoints": [
-        {
-          "stance": "Appreciation for Archival Work",
-          "detail": "Many players praise the inclusion of the Video Game History Foundation and rare historical scans as a monumental win for preserving neglected media. Fans note that the catalog and memorabilia aspects alone make the release worth discussing."
-        },
-        {
-          "stance": "Frustration with Aging Gameplay",
-          "detail": "Others point out that the original games simply hold up poorly, feeling like low-effort cash grabs designed for young girls in past decades. Critics argue that nostalgia can only carry clumsy platforming and repetitive minigames so far."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Barbie Rewind",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4082030/684eef84938d871e9f693b07a8d26f774440c27d/ss_684eef84938d871e9f693b07a8d26f774440c27d.1920x1080.jpg?t=1794516600",
-    "publishedAt": "2026-12-11T16:00:00.000Z"
-  },
-  {
-    "id": "fbffbe10273a427d",
-    "title": "GTA 6 Online May Not Launch Until Summer 2027, Report Claims",
-    "summary": "A new report suggests that the multiplayer mode for Grand Theft Auto 6 may not arrive until summer 2027 or later, potentially giving Rockstar a window to release a PC version beforehand. The single-player game is slated for a console launch in November, leaving open questions about the exact rollout timeline for online play and platform ports.",
-    "content": [
-      "Gamers are continuing to watch closely for details regarding a potential PC port of Grand Theft Auto 6 following its upcoming console debut. While previous reports hinted that a PC version could arrive in the opening months of 2027, new information indicates that the accompanying multiplayer mode may not debut until the summer of next year or later.",
-      "According to sources cited by Kotaku, the multiplayer mode is still actively in development. While various timeframes were discussed, consensus from the report points to summer 2027 as a likely window for the online component to officially roll out.",
-      "This timeline would place the online release roughly six months after the initial single-player launch on consoles in November, giving players ample time to experience the story with Jason and Lucia. It could also strategically line up with rumors of an early 2027 PC port, potentially allowing PC players to join in before the online infrastructure goes live.",
-      "Rockstar faces a complex technical task, recalling the multiple delays that affected the PC port of Grand Theft Auto 5. Furthermore, the studio is likely taking extra time to refine the new multiplayer mode following the performance of Red Dead Online, which failed to reach the long-term success of the original GTA Online before receiving its final major update in 2022.",
-      "With Take-Two's legal team actively shutting down unofficial, AI-driven porting attempts, Rockstar holds significant leverage regardless of when official versions drop. Whether timed to precede an online launch or held back for additional polish, the game's commercial success remains virtually guaranteed."
-    ],
-    "highlights": [
-      "GTA 6's multiplayer mode is rumored to target a summer 2027 release window.",
-      "The timeline could strategically align with an early 2027 PC port launch.",
-      "Rockstar is reportedly taking lessons from Red Dead Online to ensure the new multiplayer mode thrives."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Community discussions are heavily focused on the lengthy wait times for a potential PC port and online mode, alongside side-discussions involving rumors and legal takedowns of unofficial projects. Fans are debating whether Rockstar's staggered release strategy helps with game stability or simply prolongs the wait for non-console players.",
-      "viewpoints": [
-        {
-          "stance": "Strategic Staggering",
-          "detail": "Some fans believe waiting to launch online play gives developers essential time to ensure stability and incorporate PC players right at the start of the multiplayer era. Others worry that delaying the PC version unnecessarily fragments the player base and frustrates desktop gamers."
-        },
-        {
-          "stance": "Cautious Optimism",
-          "detail": "Community members note that learning from Red Dead Online's shortcomings is necessary to keep GTA 6 Online engaging for the long term. However, skepticism remains over whether Rockstar can avoid the port delays that plagued previous franchise releases."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": true,
-    "releaseWindow": "Summer 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/gta-6s-online-mode-may-not-arrive-until-summer-2027-or-later-report-claims-which-would-give-rockstar-a-nice-window-to-get-pc-folks-on-board-beforehand",
-    "image": "https://assetsio.gnwcdn.com/gta-6-discord-respond-potential-subpoena-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-10T10:47:20.000Z"
   }
 ]
