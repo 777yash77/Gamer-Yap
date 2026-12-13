@@ -1,4 +1,28 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/tLSMqadpch44gnK34XX8MG-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features characters from Grand Theft Auto 6 in a vibrant club setting, which fits the article's focus on the game's music and soundtrack. It is high quality and visually ",
+    "checkedAt": "2026-12-13T20:02:16.340Z"
+  },
+  "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=1200&quality=85&format=jpg&auto=webp::the simpsons: hit & run": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Homer Simpson and his pink car outside the iconic Simpsons house, perfectly matching the theme of The Simpsons: Hit & Run. It is sharp, vibrant, well-composed, a",
+    "checkedAt": "2026-12-13T20:02:05.069Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an in-game screenshot of Grand Theft Auto 6, depicting Jason inside a store holding a sandwich, which is highly relevant to the article and visually clear and ap",
+    "checkedAt": "2026-12-13T20:01:50.431Z"
+  },
+  "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6, showing a character in a dramatic setting with excellent lighting, making it highly relevant and vi",
+    "checkedAt": "2026-12-13T20:01:48.916Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/W5734Y9sbGgVqVEejKtj9a-1920-80.jpg::armored core 6: fires of rubicon": {
     "ok": true,
     "score": 9,
@@ -1247,12 +1271,6 @@
     "reason": "The image is a high-quality, official in-game screenshot/cutscene from Grand Theft Auto 6, showing Lucia holding a hostage, which fits the article topic about GTA 6 gameplay and mi",
     "checkedAt": "2026-12-04T10:01:44.778Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-port-gellhorn-money-moses.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 showing a classic car outside an auto parts shop, fitting well as a thumbnail for a game guide or feature art",
-    "checkedAt": "2026-12-04T08:02:03.553Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/bYRfUDJE9tRGznkn69AG8G-1920-80.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1288,12 +1306,6 @@
     "score": 9,
     "reason": "The image features official key art for Grand Theft Auto 6, making it topically relevant to the article about the game. Visually, it is vibrant, high-quality, and well-composed as ",
     "checkedAt": "2026-12-03T22:02:16.031Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/03/mixcollage-03-dec-2026-02-10-pm-2961-1796325108563.jpg?width=1280&format=jpg&auto=webp&quality=80::marvel's iron man": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly features characters from EA's Marvel's Iron Man reveal trailer, fitting the headline perfectly. It is a sharp, well-composed collage showcasing multiple heroes a",
-    "checkedAt": "2026-12-03T20:01:58.651Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-nicole-cartel-heist-outcome-1.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1354,6 +1366,12 @@
     "score": 9,
     "reason": "The image features an authentic, high-quality in-game screenshot from Grand Theft Auto 6 depicting characters holding weapons inside a car, which directly fits the primary game of ",
     "checkedAt": "2026-11-30T00:01:45.297Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lady-gaga-witcher-4.png?w=1200&h=675&fit=crop&fm=webp&q=85::the witcher 4": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image features Lady Gaga from a live-action production or music video rather than The Witcher 4 or The Witcher 3, making it completely irrelevant to the article topic.",
+    "checkedAt": "2026-12-13T20:01:40.265Z"
   },
   "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
     "ok": false,
@@ -2051,6 +2069,12 @@
     "reason": "The image features a high-quality in-game character model from Grand Theft Auto 6, making it topically relevant. While the article is specifically about motorcycles, this character",
     "checkedAt": "2026-12-04T08:02:32.025Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-port-gellhorn-money-moses.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 showing a classic car outside an auto parts shop, fitting well as a thumbnail for a game guide or feature art",
+    "checkedAt": "2026-12-04T08:02:03.553Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-port-paul-walker-car.jpg::grand theft auto 6": {
     "ok": false,
     "score": 3,
@@ -2068,6 +2092,12 @@
     "score": 9,
     "reason": "The image is a high-quality, official-looking in-game screenshot or promotional art featuring characters on motorcycles inside a building, directly fitting the Grand Theft Auto the",
     "checkedAt": "2026-12-03T20:02:09.041Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/03/mixcollage-03-dec-2026-02-10-pm-2961-1796325108563.jpg?width=1280&format=jpg&auto=webp&quality=80::marvel's iron man": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image directly features characters from EA's Marvel's Iron Man reveal trailer, fitting the headline perfectly. It is a sharp, well-composed collage showcasing multiple heroes a",
+    "checkedAt": "2026-12-03T20:01:58.651Z"
   },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Marvels-Iron-Man-PV_12-03-26.jpg::marvel's iron man": {
     "ok": true,
@@ -2944,11 +2974,5 @@
     "score": 9,
     "reason": "The image features official key art from Red Dead Redemption 2, which is the main subject of the headline discussing its new Steam player peak and connection to Rockstar Games. The",
     "checkedAt": "2026-11-29T22:01:36.216Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/03/celebrating-40-years-of-bethesda-game-studios-7-46-screenshot-1793718533009.png?width=1280&format=jpg&auto=webp&quality=80::the elder scrolls 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, recognizable promotional still or teaser frame directly associated with The Elder Scrolls 6, featuring thematic desert and artifact imagery. It is visu",
-    "checkedAt": "2026-11-29T20:01:40.472Z"
   }
 }
