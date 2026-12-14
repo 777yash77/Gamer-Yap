@@ -1,4 +1,10 @@
 {
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/subnautica-2-tar-trek-update-release-date-gameplay-preview-unknown-worlds-survival-game.jpg::subnautica 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly shows an underwater mech suit from Subnautica 2, fitting the primary game and the creative director's work background. It is visually striking, vibrant, and well-",
+    "checkedAt": "2026-12-14T14:07:32.490Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767480/6e300b19df2d25ee2435c848dca5da277ce7ebff/ss_6e300b19df2d25ee2435c848dca5da277ce7ebff.1920x1080.jpg?t=1796983317::lords of the fallen 2": {
     "ok": true,
     "score": 9,
@@ -1109,12 +1115,6 @@
     "reason": "The image features characters from Grand Theft Auto 6, which directly aligns with the primary game mentioned in the headline about Steam sales performance and GTA 6's market impact",
     "checkedAt": "2026-12-06T20:01:42.130Z"
   },
-  "https://assetsio.gnwcdn.com/halo-campaign-evolved-apprent-halo-studios-layoffs-01.jpg?width=1200&quality=85&format=jpg&auto=webp::halo": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Master Chief and an alien combatant from the Halo series in an action-oriented shot. It is visually sharp, vibrant, and well-composed, making it an excellent thu",
-    "checkedAt": "2026-12-06T18:02:34.767Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-lori.webp?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1241,12 +1241,6 @@
     "reason": "The image is an in-game screenshot from Grand Theft Auto 6 depicting a character looking at a smartphone next to a vehicle, directly connecting to the headline about texting and dr",
     "checkedAt": "2026-12-05T08:02:54.852Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2025/11/upcoming-pc-games-2027.jpg::topic:upcom-pc-relea-sched": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features striking red lighting and high-contrast character art that fits well as a general gaming feature thumbnail for upcoming releases, although the subject is a bit a",
-    "checkedAt": "2026-12-05T04:01:49.277Z"
-  },
   "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1289,23 +1283,11 @@
     "reason": "The image features a high-quality in-game screenshot/cutscene from Grand Theft Auto 6, showing a character in a tropical setting fitting for the franchise, making it both topically",
     "checkedAt": "2026-12-04T18:02:16.690Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Jason from Grand Theft Auto 6 aiming a rifle from inside a car with bullet holes, directly connecting to the headline about Jason's car and vehicle-related gamep",
-    "checkedAt": "2026-12-04T16:03:01.685Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::world of warcraft": {
     "ok": true,
     "score": 8,
     "reason": "The image features an in-game World of Warcraft dragon, fitting the raid and update theme of the article well, and is vibrant and well-composed despite slightly dated character mod",
     "checkedAt": "2026-12-04T14:02:52.308Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/04/gtavi-16-1796387738542.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, highly detailed screenshot from Grand Theft Auto 6 depicting the main characters relaxing on inner tubes, perfectly matching the game and maintaining exce",
-    "checkedAt": "2026-12-04T14:02:16.301Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1366,6 +1348,18 @@
     "score": 9,
     "reason": "The image features Lucia from Grand Theft Auto 6 sitting in a car, perfectly aligning with the article's focus on a GTA 6 walkthrough. Visually, it is sharp, well-composed, feature",
     "checkedAt": "2026-12-01T10:02:08.703Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/y5xF7f7D3uyVohVFgjxb7U.png::subnautica 2": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a person overlaid on a game tree background with a loud YouTube-style text and icon overlay reading DISK CLEANUP, which is completely irrelevant to the article a",
+    "checkedAt": "2026-12-14T14:07:29.972Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/vVjAHLyJUZkGY3A2xgWQ7d.jpg::subnautica 2": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts a completely unrelated game with cartoon characters in a laboratory setting, which has nothing to do with Subnautica 2 or Rainbow Six Siege.",
+    "checkedAt": "2026-12-14T14:07:23.072Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::fortnite": {
     "ok": false,
@@ -1919,6 +1913,12 @@
     "reason": "The image shows physical game box art (PlayStation and Nintendo Switch cases) rather than widescreen in-game key art or screenshots, and features multiple unrelated titles instead ",
     "checkedAt": "2026-12-06T20:01:51.607Z"
   },
+  "https://assetsio.gnwcdn.com/halo-campaign-evolved-apprent-halo-studios-layoffs-01.jpg?width=1200&quality=85&format=jpg&auto=webp::halo": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Master Chief and an alien combatant from the Halo series in an action-oriented shot. It is visually sharp, vibrant, and well-composed, making it an excellent thu",
+    "checkedAt": "2026-12-06T18:02:34.767Z"
+  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Doom-Breaker-Game_12-04-26.jpg::doom breaker": {
     "ok": true,
     "score": 9,
@@ -2087,6 +2087,12 @@
     "reason": "The image directly depicts the real-life PETA protest themed around Grand Theft Auto 6's Burger Shot and in-game activist groups, matching the headline perfectly with clear, high-q",
     "checkedAt": "2026-12-05T10:02:29.828Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2025/11/upcoming-pc-games-2027.jpg::topic:upcom-pc-relea-sched": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features striking red lighting and high-contrast character art that fits well as a general gaming feature thumbnail for upcoming releases, although the subject is a bit a",
+    "checkedAt": "2026-12-05T04:01:49.277Z"
+  },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-30.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2105,11 +2111,23 @@
     "reason": "The image features the Steam logo combined with a red declining revenue graph, which directly illustrates the article's topic about Steam's November revenue drop. While it is a gra",
     "checkedAt": "2026-12-04T18:02:30.627Z"
   },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Jason from Grand Theft Auto 6 aiming a rifle from inside a car with bullet holes, directly connecting to the headline about Jason's car and vehicle-related gamep",
+    "checkedAt": "2026-12-04T16:03:01.685Z"
+  },
   "https://assets-prd.ignimgs.com/2026/12/04/gta-6-chap-3-blog-1796386525818.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": false,
     "score": 3,
     "reason": "While the image is visually well-composed and sharp, it depicts characters from Grand Theft Auto Online or another unrelated franchise/content rather than GTA 6 or the specific sub",
     "checkedAt": "2026-12-04T16:02:16.334Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/04/gtavi-16-1796387738542.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official, highly detailed screenshot from Grand Theft Auto 6 depicting the main characters relaxing on inner tubes, perfectly matching the game and maintaining exce",
+    "checkedAt": "2026-12-04T14:02:16.301Z"
   },
   "https://assetsio.gnwcdn.com/disaptch-season-2.jpg?width=1200&quality=85&format=jpg&auto=webp::dispatch": {
     "ok": true,
@@ -2842,29 +2860,5 @@
     "score": 9,
     "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the headline about a game update and release notes. It features sharp detail, in",
     "checkedAt": "2026-11-30T16:01:40.189Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/3YTAELxTw5feihDvYLGATk-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a sharp, high-quality in-game cutscene screenshot from Grand Theft Auto 6, showing characters in a hospital setting which directly aligns with the mission-related arti",
-    "checkedAt": "2026-11-30T14:02:01.171Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/11/Jason_Duval_10-scaled.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an in-game character shot related to Grand Theft Auto 6, showing high graphical fidelity, good lighting, and strong visual composition that fits the article them",
-    "checkedAt": "2026-11-30T14:01:51.587Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/11/image-97-1024x571.png::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from Grand Theft Auto 6 clearly showing a mod menu interface on the right side of the screen, perfectly matching the headline about using a mod m",
-    "checkedAt": "2026-11-30T12:02:15.123Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/11/gta-6-mod-menu.jpg::grand theft auto 6": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image depicts a character that appears to be from a different game or franchise (potentially Resident Evil or similar), not Grand Theft Auto 6, and is extremely dark and muddy.",
-    "checkedAt": "2026-11-30T12:02:09.816Z"
   }
 }
