@@ -1,4 +1,28 @@
 {
+  "https://kotaku.com/app/uploads/2026/12/sea-of-sorrow-1280x720.jpg::hollow knight: silksong": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a gorgeous, authentic in-game screenshot from Hollow Knight: Silksong featuring Hornet. It is highly relevant to the article and visually striking with clear character",
+    "checkedAt": "2026-12-14T20:03:00.082Z"
+  },
+  "https://kotaku.com/app/uploads/2025/05/664884946713ee52e5cc332862bd8a12-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "This is an in-game screenshot from Grand Theft Auto 6 depicting a car interior scene, which perfectly matches the guide article about stealing expensive cars and using car-related ",
+    "checkedAt": "2026-12-14T20:02:38.421Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg::star wars: knights of the old republic": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art from the Star Wars: Knights of the Old Republic remake, showing a Jedi with a double-bladed yellow lightsaber. It is visually striking, shar",
+    "checkedAt": "2026-12-14T20:02:26.619Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/witcher-411.jpg::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image directly matches the headline and article context, depicting the character model from The Witcher 4 featuring Lady Gaga with high visual fidelity and good composition.",
+    "checkedAt": "2026-12-14T20:01:56.166Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg::the witcher 4": {
     "ok": true,
     "score": 10,
@@ -1265,12 +1289,6 @@
     "reason": "The image is a high-quality, vibrant in-game screenshot depicting a stunt on a pink and black biplane over a coastal city resembling Vice City in Grand Theft Auto 6, making it visu",
     "checkedAt": "2026-12-04T22:02:17.104Z"
   },
-  "https://kotaku.com/app/uploads/2026/11/gtacrj-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game cutscene screenshot from Grand Theft Auto 6, featuring characters in a matching setting which fits the game's theme well. It is visually sharp, ",
-    "checkedAt": "2026-12-04T20:02:25.011Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::world of warcraft": {
     "ok": true,
     "score": 8,
@@ -2129,6 +2147,12 @@
     "reason": "The image shows a person holding a game controller against a backdrop, which violates the rule to reject controller/hardware photos for an in-game quest walkthrough guide. It is no",
     "checkedAt": "2026-12-04T22:02:46.778Z"
   },
+  "https://kotaku.com/app/uploads/2026/11/gtacrj-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game cutscene screenshot from Grand Theft Auto 6, featuring characters in a matching setting which fits the game's theme well. It is visually sharp, ",
+    "checkedAt": "2026-12-04T20:02:25.011Z"
+  },
   "https://assets-prd.ignimgs.com/2026/12/04/gtavi-48-1796400313551.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2842,29 +2866,5 @@
     "score": 3,
     "reason": "Although the image is visually clear and well-composed promotional art, it depicts a character from a different game franchise and is not related to Grand Theft Auto 6.",
     "checkedAt": "2026-11-30T22:01:44.115Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/30/gta-6-ending-1796052319983.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art/cutscene imagery from Grand Theft Auto 6, showing the main protagonists in a striking pose. It is visually sharp, high-quality, and highly relev",
-    "checkedAt": "2026-11-30T20:02:30.275Z"
-  },
-  "https://kotaku.com/app/uploads/2026/11/balloon-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an in-game screenshot from Grand Theft Auto 6 showing a boat on the water with a large blimp/balloon visible in the distance, perfectly matching the headline about ste",
-    "checkedAt": "2026-11-30T20:02:20.623Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-jason-and-lucia-2.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is official, high-quality key art for Grand Theft Auto 6, featuring the main protagonists Lucia and Jason, making it highly relevant and visually striking for the article",
-    "checkedAt": "2026-11-30T20:01:54.933Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/30/gtavi-18-1796059994242.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official-looking, high-quality key art from Grand Theft Auto 6 depicting the main protagonists in a cinematic scene, making it visually appealing and topically r",
-    "checkedAt": "2026-11-30T20:01:46.114Z"
   }
 }
