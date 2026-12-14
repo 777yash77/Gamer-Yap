@@ -1,4 +1,34 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dr-doom-avengers-fortnite.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::fortnite": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly features Fortnite characters and Doctor Doom, perfectly tying into the Avengers collaboration theme of the article with high visual appeal.",
+    "checkedAt": "2026-12-14T04:02:49.880Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Halo-Firefight_12-12-26.jpg::halo: campaign evolved": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is high-quality key art featuring multiple Spartans in combat, perfectly fitting a Halo update story like Firefight. It is vibrant, dynamic, and visually engaging.",
+    "checkedAt": "2026-12-14T04:02:31.274Z"
+  },
+  "https://assetsio.gnwcdn.com/MSFT-blood-2_TA2utcq.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:take-human-right-serio": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly depicts the subject of the headline regarding protests against Microsoft's involvement in political issues, making it topically relevant. Visually, the outdoor p",
+    "checkedAt": "2026-12-14T04:02:22.192Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::rainbow six mobile": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art for Rainbow Six Mobile, showing recognizable operators in front of a breaching charge. It is sharp, well-composed, visually appealing, and highl",
+    "checkedAt": "2026-12-14T04:01:56.516Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21852109/thrawn_treason_interview_tall.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:star-wars-offic-bring": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Grand Admiral Thrawn, directly tying into the headline about Star Wars bringing back Thrawn and Ezra for a new release. The artwork is high quality, visually str",
+    "checkedAt": "2026-12-14T04:01:47.402Z"
+  },
   "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=1200&quality=85&format=jpg&auto=webp::until dawn 2": {
     "ok": true,
     "score": 8,
@@ -1360,6 +1390,18 @@
     "score": 9,
     "reason": "The image features Lucia from Grand Theft Auto 6 sitting in a car, perfectly aligning with the article's focus on a GTA 6 walkthrough. Visually, it is sharp, well-composed, feature",
     "checkedAt": "2026-12-01T10:02:08.703Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::fortnite": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image features a live-action actor (Sir Ian McKellen) from an unrelated franchise rather than Fortnite or Avengers: Doomsday, failing both relevance and attractiveness rules.",
+    "checkedAt": "2026-12-14T04:02:44.602Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::fortnite": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image features an actor (Ian McKellen) from an unrelated franchise rather than anything related to Fortnite or Avengers: Doomsday gameplay/collaboration.",
+    "checkedAt": "2026-12-14T04:02:40.747Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lady-gaga-witcher-4.png?w=1200&h=675&fit=crop&fm=webp&q=85::the witcher 4": {
     "ok": false,
@@ -2878,53 +2920,5 @@
     "score": 3,
     "reason": "While the image is visually stunning and depicts Sekiro, the article is specifically about a Crunchyroll samurai-action anime format change rather than Sekiro: Shadows Die Twice it",
     "checkedAt": "2026-11-30T06:01:34.510Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg::queen's domain": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a striking, stylized in-game screenshot or character art fitting for 'Queen's Domain', showcasing sharp composition and good visual detail that makes an engaging",
-    "checkedAt": "2026-11-30T04:02:22.903Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/jack-reacher-in-season-4.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::topic:reach-star-offic-revea": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features a live-action still from the Reacher TV series, which violates the rule against using live-action TV show or actor photos for general gaming and entertainment ne",
-    "checkedAt": "2026-11-30T04:02:13.375Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23224411/RCHR_S1_UT_104_210603_MAHSHA_00102R.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:reach-star-offic-revea": {
-    "ok": false,
-    "score": 2,
-    "reason": "The headline is about the Reacher star discussing Lee Child books, which is a TV/book entertainment news topic rather than general gaming or hardware, and the image depicts a live-",
-    "checkedAt": "2026-11-30T04:02:08.640Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23224411/RCHR_S1_UT_104_210603_MAHSHA_00102R.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:reach-star-offic-revea": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features actors from a live-action TV show (Reacher), whereas the publication is Gamer Yap and the topic is general gaming/industry related to a book adaptation, making i",
-    "checkedAt": "2026-11-30T04:02:04.200Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/ff14-evercold-torgal-mount-returns-final-fantasy-16-event-limited-time-crossover-mmorpg.jpg::final fantasy 15": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features characters from Final Fantasy XIV, not Final Fantasy 15, making it topically irrelevant despite being visually clear.",
-    "checkedAt": "2026-11-30T04:01:55.142Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/stellaris-willpower-dlc-final-developer-blog-paradox-4x-strategy-game.jpg::final fantasy 15": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image depicts a space station from Stellaris, which is entirely unrelated to the article topic about Final Fantasy 15.",
-    "checkedAt": "2026-11-30T04:01:50.664Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/final-fantasy-14-cross-server-travel.jpg::final fantasy 15": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features a character from Final Fantasy 14 (specifically the Cinematic Trailer for the Dawntrail expansion featuring the Viper job), whereas the article is about Final Fa",
-    "checkedAt": "2026-11-30T04:01:46.021Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/A5SeDT4A9p7LLg5uujEnm8-1920-80.jpg::fallout": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official high-quality key art from the Fallout franchise showing Dogmeat being petted outside the Red Rocket truck stop, making it perfectly relevant to the head",
-    "checkedAt": "2026-11-30T04:01:36.460Z"
   }
 }
