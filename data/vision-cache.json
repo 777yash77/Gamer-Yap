@@ -1,4 +1,10 @@
 {
+  "https://assetsio.gnwcdn.com/armed-fantasia_7RU1wFs.jpg?width=1200&quality=85&format=jpg&auto=webp::armed fantasia": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an official in-game screenshot/cutscene from Armed Fantasia, showing the protagonist wielding a weapon, which is directly relevant to the article and visually st",
+    "checkedAt": "2026-12-14T08:02:09.013Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/QRtkHyqE2jDm6nwbNrUkbV-1920-80.jpg::state of decay 3": {
     "ok": true,
     "score": 9,
@@ -1103,12 +1109,6 @@
     "reason": "The image features Master Chief and an alien combatant from the Halo series in an action-oriented shot. It is visually sharp, vibrant, and well-composed, making it an excellent thu",
     "checkedAt": "2026-12-06T18:02:34.767Z"
   },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/Doom-Breaker-Game_12-04-26.jpg::doom breaker": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art for Doom Breaker, displaying the main character with a glowing sword and the game title clearly visible. It is vibrant, sharp, and perfectly sui",
-    "checkedAt": "2026-12-06T18:02:20.831Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-lori.webp?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1936,6 +1936,12 @@
     "score": 3,
     "reason": "The image shows physical game box art (PlayStation and Nintendo Switch cases) rather than widescreen in-game key art or screenshots, and features multiple unrelated titles instead ",
     "checkedAt": "2026-12-06T20:01:51.607Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Doom-Breaker-Game_12-04-26.jpg::doom breaker": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art for Doom Breaker, displaying the main character with a glowing sword and the game title clearly visible. It is vibrant, sharp, and perfectly sui",
+    "checkedAt": "2026-12-06T18:02:20.831Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-shark-hunt.webp?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
     "ok": false,
@@ -2890,11 +2896,5 @@
     "score": 9,
     "reason": "The image features high-quality key art from Assassin's Creed Black Flag showing dynamic sword combat in the rain, perfectly fitting the pirate and Assassin's Creed theme of the ar",
     "checkedAt": "2026-11-30T08:02:09.405Z"
-  },
-  "https://assetsio.gnwcdn.com/dow4-unit-painter-dreadnought.jpg?width=1200&quality=85&format=jpg&auto=webp::warhammer 40,000: dawn of war 4": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image directly shows the model painter demo interface and customizer for Warhammer 40,000: Dawn of War 4 as described in the headline, making it highly relevant and visually cl",
-    "checkedAt": "2026-11-30T08:01:46.372Z"
   }
 }
