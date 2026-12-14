@@ -1,4 +1,22 @@
 {
+  "https://kotaku.com/app/uploads/2026/12/discovery-days.jpg::bioshock": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly features the logo and event details for the 'Discovery Days' event mentioned in the headline, making it highly relevant and visually clean despite the mismatch w",
+    "checkedAt": "2026-12-14T22:02:50.640Z"
+  },
+  "https://assetsio.gnwcdn.com/hollow-knight-silksong-expansion-sea-of-sorrow-01.jpg?width=1200&quality=85&format=jpg&auto=webp::hollow knight: silksong": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image features official key art of Hornet from Hollow Knight: Silksong, perfectly matching the headline about the game's recent update. It is visually striking, high-resolution",
+    "checkedAt": "2026-12-14T22:02:24.703Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/geraltw4.png?w=1200::the witcher 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a high-quality in-game screenshot/cutscene from The Witcher 4, making it topically relevant. It is visually clear, well-composed, and engaging, although slightly",
+    "checkedAt": "2026-12-14T22:01:51.113Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/sea-of-sorrow-1280x720.jpg::hollow knight: silksong": {
     "ok": true,
     "score": 9,
@@ -1139,12 +1157,6 @@
     "reason": "The image features an authentic in-game cutscene from Grand Theft Auto 6 depicting characters relaxing on a couch with a controller, making it highly relevant to an article about G",
     "checkedAt": "2026-12-07T02:02:04.581Z"
   },
-  "https://assets-prd.ignimgs.com/2026/12/04/fortnite-extended-treasure-hours-1796413748466.png?width=1280&format=jpg&auto=webp&quality=80::fortnite": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly features Fortnite characters and styling, directly matching the game and article context. It is sharp, vibrant, and visually compelling with great composition.",
-    "checkedAt": "2026-12-07T00:02:36.126Z"
-  },
   "https://assets-prd.ignimgs.com/2026/12/06/bethesda-helps-terminally-ill-fan-1796595102179.png?width=1280&format=jpg&auto=webp&quality=80::the elder scrolls 6": {
     "ok": true,
     "score": 9,
@@ -1198,12 +1210,6 @@
     "score": 9,
     "reason": "The image is an official piece of key art / event illustration for Victoria 3 featuring Qing officials inspecting industrial machinery, perfectly matching the article's headline ab",
     "checkedAt": "2026-12-06T12:01:58.164Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg?width=1280&format=jpg&auto=webp&quality=80::marvel's iron man": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a sharp, high-quality, and vibrant close-up of Iron Man's helmet, which directly fits the primary game and article topic without any unwanted overlays.",
-    "checkedAt": "2026-12-06T08:01:54.141Z"
   },
   "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1920-80.jpg::crusader kings 3": {
     "ok": true,
@@ -1271,23 +1277,11 @@
     "reason": "The image is an in-game gameplay screenshot depicting an action mission set at an airport, complete with HUD elements matching Grand Theft Auto style gameplay, making it both topic",
     "checkedAt": "2026-12-05T14:01:49.569Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_04.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an in-game screenshot from Grand Theft Auto 6 depicting a character looking at a smartphone next to a vehicle, directly connecting to the headline about texting and dr",
-    "checkedAt": "2026-12-05T08:02:54.852Z"
-  },
   "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
     "score": 8,
     "reason": "The image clearly connects to the headline by featuring an in-game character alongside a side-by-side or composite layout that works well for a voice actor article, and the visual ",
     "checkedAt": "2026-12-05T02:01:54.151Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_papaaudacity_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, vibrant in-game screenshot depicting a stunt on a pink and black biplane over a coastal city resembling Vice City in Grand Theft Auto 6, making it visu",
-    "checkedAt": "2026-12-04T22:02:17.104Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::world of warcraft": {
     "ok": true,
@@ -1342,6 +1336,12 @@
     "score": 9,
     "reason": "The image features Lucia from Grand Theft Auto 6 sitting in a car, perfectly aligning with the article's focus on a GTA 6 walkthrough. Visually, it is sharp, well-composed, feature",
     "checkedAt": "2026-12-01T10:02:08.703Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/witcher-4-tankred-1280x720.jpg::the witcher 4": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image depicts a character that appears to be from a completely different game or franchise (such as Dragon Age or similar fantasy titles) rather than The Witcher series or The ",
+    "checkedAt": "2026-12-14T22:01:55.049Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/FF-SSD-2.jpg?w=1200::final fantasy 7 revelation": {
     "ok": false,
@@ -1907,6 +1907,12 @@
     "reason": "The image is a low-quality, bizarre 3D meme render rather than an actual official screenshot or artwork from Grand Theft Auto 6. It depicts characters holding real-world Coca-Cola ",
     "checkedAt": "2026-12-07T00:02:44.803Z"
   },
+  "https://assets-prd.ignimgs.com/2026/12/04/fortnite-extended-treasure-hours-1796413748466.png?width=1280&format=jpg&auto=webp&quality=80::fortnite": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly features Fortnite characters and styling, directly matching the game and article context. It is sharp, vibrant, and visually compelling with great composition.",
+    "checkedAt": "2026-12-07T00:02:36.126Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/39210/ss_a70cbc9141d47a6e97f03da381a05bda44ceb847.1920x1080.jpg?t=1796009269::final fantasy xiv": {
     "ok": true,
     "score": 8,
@@ -2014,6 +2020,12 @@
     "score": 4,
     "reason": "The image features in-game gameplay from Professor Layton and the New World of Steam, making it topically relevant. However, it is an in-game puzzle screenshot heavily cluttered wi",
     "checkedAt": "2026-12-06T10:02:26.726Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg?width=1280&format=jpg&auto=webp&quality=80::marvel's iron man": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a sharp, high-quality, and vibrant close-up of Iron Man's helmet, which directly fits the primary game and article topic without any unwanted overlays.",
+    "checkedAt": "2026-12-06T08:01:54.141Z"
   },
   "https://cdn.mos.cms.futurecdn.net/eN26P3DRLi8uyqm9zcUu5B-1920-80.jpg::grand theft auto 6": {
     "ok": true,
@@ -2123,6 +2135,12 @@
     "reason": "The image features a high-quality in-game screenshot/cutscene of Wolverine in his iconic yellow and black suit, directly matching the article about Marvel's Wolverine game update. ",
     "checkedAt": "2026-12-05T08:04:23.147Z"
   },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_04.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an in-game screenshot from Grand Theft Auto 6 depicting a character looking at a smartphone next to a vehicle, directly connecting to the headline about texting and dr",
+    "checkedAt": "2026-12-05T08:02:54.852Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2025/11/upcoming-pc-games-2027.jpg::topic:upcom-pc-relea-sched": {
     "ok": true,
     "score": 8,
@@ -2146,6 +2164,12 @@
     "score": 2,
     "reason": "The image shows a person holding a game controller against a backdrop, which violates the rule to reject controller/hardware photos for an in-game quest walkthrough guide. It is no",
     "checkedAt": "2026-12-04T22:02:46.778Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_papaaudacity_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game screenshot depicting a stunt on a pink and black biplane over a coastal city resembling Vice City in Grand Theft Auto 6, making it visu",
+    "checkedAt": "2026-12-04T22:02:17.104Z"
   },
   "https://kotaku.com/app/uploads/2026/11/gtacrj-1280x720.jpg::grand theft auto 6": {
     "ok": true,
@@ -2848,23 +2872,5 @@
     "score": 3,
     "reason": "The image features a character from Watch Dogs, not Grand Theft Auto 6, making it irrelevant to the article topic.",
     "checkedAt": "2026-12-01T00:01:50.873Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/11/IMG_9492.jpeg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image successfully combines iconic official key art for Grand Theft Auto 6 with The Game Awards trophy, perfectly fitting the headline about GTA 6 highlighting the Players' Voi",
-    "checkedAt": "2026-11-30T22:01:57.654Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-helmet.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a character from Grand Theft Auto 6 with a motorcycle and off-road vehicles in the background, fitting the game and headline nicely. It is high quality, well-com",
-    "checkedAt": "2026-11-30T22:01:47.505Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-helmet.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "Although the image is visually clear and well-composed promotional art, it depicts a character from a different game franchise and is not related to Grand Theft Auto 6.",
-    "checkedAt": "2026-11-30T22:01:44.115Z"
   }
 }
