@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/QRtkHyqE2jDm6nwbNrUkbV-1920-80.jpg::state of decay 3": {
+    "ok": true,
+    "score": 9,
+    "reason": "This is an official, high-quality in-game screenshot/key art from State of Decay 3 showing a survivor facing off against zombies, fitting the game and article topic perfectly while",
+    "checkedAt": "2026-12-14T06:02:27.187Z"
+  },
+  "https://assetsio.gnwcdn.com/MSFT-blood-2_TA2utcq.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:micro-defen-human-right": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly depicts a protest scene at the Microsoft campus involving red paint/liquid, perfectly aligning with an article about developers calling for an Xbox boycott and M",
+    "checkedAt": "2026-12-14T06:01:37.508Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dr-doom-avengers-fortnite.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::fortnite": {
     "ok": true,
     "score": 9,
@@ -1151,12 +1163,6 @@
     "reason": "The image features in-game character models from Crusader Kings 3, making it topically relevant. Furthermore, the central character's expression of dismay/facepalming perfectly mat",
     "checkedAt": "2026-12-06T08:01:44.925Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/eN26P3DRLi8uyqm9zcUu5B-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows a clear, high-quality in-game screenshot of a luxury sports car parked in front of a villa, matching the subject of the guide for GTA 6.",
-    "checkedAt": "2026-12-06T06:02:02.103Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzwtqpakaapxw_.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::fortnite": {
     "ok": true,
     "score": 10,
@@ -1330,12 +1336,6 @@
     "score": 9,
     "reason": "The image is a high-quality, official in-game screenshot/cutscene from Grand Theft Auto 6, showing Lucia holding a hostage, which fits the article topic about GTA 6 gameplay and mi",
     "checkedAt": "2026-12-04T10:01:44.778Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/bYRfUDJE9tRGznkn69AG8G-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly shows the Gallivanter Baller ST-D vehicle from Grand Theft Auto 6, perfectly matching the article headline. It is a sharp, vibrant, well-composed in-game screensh",
-    "checkedAt": "2026-12-04T06:01:44.991Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-nicole-cartel-heist-outcome-1.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1997,6 +1997,12 @@
     "reason": "The image features in-game gameplay from Professor Layton and the New World of Steam, making it topically relevant. However, it is an in-game puzzle screenshot heavily cluttered wi",
     "checkedAt": "2026-12-06T10:02:26.726Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/eN26P3DRLi8uyqm9zcUu5B-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows a clear, high-quality in-game screenshot of a luxury sports car parked in front of a villa, matching the subject of the guide for GTA 6.",
+    "checkedAt": "2026-12-06T06:02:02.103Z"
+  },
   "https://assetsio.gnwcdn.com/Divinity-header.jpg?width=1200&quality=85&format=jpg&auto=webp::divinity": {
     "ok": true,
     "score": 9,
@@ -2128,6 +2134,12 @@
     "score": 3,
     "reason": "While the image depicts a dark secret ending scene potentially from the game, it is extremely dark, muddy, and visually unappealing as a widescreen thumbnail, featuring mostly pitc",
     "checkedAt": "2026-12-04T08:01:55.723Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/bYRfUDJE9tRGznkn69AG8G-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly shows the Gallivanter Baller ST-D vehicle from Grand Theft Auto 6, perfectly matching the article headline. It is a sharp, vibrant, well-composed in-game screensh",
+    "checkedAt": "2026-12-04T06:01:44.991Z"
   },
   "https://kotaku.com/app/uploads/2026/12/Grand_Theft_Auto_VI_20261130151428-e1796310809182-1280x772.jpg::grand theft auto 6": {
     "ok": true,
@@ -2884,41 +2896,5 @@
     "score": 8,
     "reason": "The image directly shows the model painter demo interface and customizer for Warhammer 40,000: Dawn of War 4 as described in the headline, making it highly relevant and visually cl",
     "checkedAt": "2026-11-30T08:01:46.372Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/XUibMxV6viKMp8vQzgpUSc-1920-80.jpg::quake": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features John Romero, who is the subject of the headline discussing Quake and Doom. It is a clear, professional portrait that fits the story well.",
-    "checkedAt": "2026-11-30T06:02:07.412Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg?t=1762888662::sekiro: shadows die twice": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art from Sekiro: Shadows Die Twice, portraying a dynamic samurai-action combat scene that fits the theme of the article perfectly.",
-    "checkedAt": "2026-11-30T06:01:53.301Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg?t=1762888662::sekiro: shadows die twice": {
-    "ok": false,
-    "score": 3,
-    "reason": "Although this is a stunning and high-quality screenshot from Sekiro: Shadows Die Twice, the article headline specifically discusses an anime announcement from Crunchyroll regarding",
-    "checkedAt": "2026-11-30T06:01:48.303Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/7.jpeg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::sekiro: shadows die twice": {
-    "ok": false,
-    "score": 3,
-    "reason": "Although the image is visually striking and features anime action, it depicts an unrelated anime/franchise rather than Sekiro: Shadows Die Twice, making it topically irrelevant for",
-    "checkedAt": "2026-11-30T06:01:43.796Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/15977804/cover.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::sekiro: shadows die twice": {
-    "ok": false,
-    "score": 3,
-    "reason": "Although the image is a high-quality key art from Sekiro: Shadows Die Twice, it is not relevant to the headline which discusses a Crunchyroll samurai-action anime format change, ma",
-    "checkedAt": "2026-11-30T06:01:38.752Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/15977804/cover.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::sekiro: shadows die twice": {
-    "ok": false,
-    "score": 3,
-    "reason": "While the image is visually stunning and depicts Sekiro, the article is specifically about a Crunchyroll samurai-action anime format change rather than Sekiro: Shadows Die Twice it",
-    "checkedAt": "2026-11-30T06:01:34.510Z"
   }
 }
