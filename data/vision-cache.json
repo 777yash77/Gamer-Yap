@@ -1,4 +1,10 @@
 {
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767480/6e300b19df2d25ee2435c848dca5da277ce7ebff/ss_6e300b19df2d25ee2435c848dca5da277ce7ebff.1920x1080.jpg?t=1796983317::lords of the fallen 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality promotional artwork or in-game key art depicting dark fantasy armor, gothic architecture, and dynamic combat fitting for Lords of the Fallen 2. It i",
+    "checkedAt": "2026-12-14T12:02:07.180Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/titsass-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1061,12 +1067,6 @@
     "reason": "The image clearly shows the interior of Pierre's General Store (or a shop setting) in Stardew Valley, perfectly fitting the article topic discussing the JojaMart route and in-game ",
     "checkedAt": "2026-12-07T08:02:11.494Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/65bx2jmZHJ6ibaxNKfwxFX-1920-80.png::dispatch": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality animated art directly related to the game Dispatch, depicting a scene from the title, making it both topically relevant and visually appealing for a",
-    "checkedAt": "2026-12-07T08:01:50.114Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/55-sylveon.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::pokemon trading card game": {
     "ok": true,
     "score": 9,
@@ -1151,12 +1151,6 @@
     "reason": "The image is an official piece of key art / event illustration for Victoria 3 featuring Qing officials inspecting industrial machinery, perfectly matching the article's headline ab",
     "checkedAt": "2026-12-06T12:01:58.164Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/ZF2EqvDR8JEm2GFnstf6Yd-1920-80.jpg::resident evil requiem": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality in-game cutscene graphics showing a character from Resident Evil, fitting the game and article topic well with great visual appeal.",
-    "checkedAt": "2026-12-06T10:02:45.467Z"
-  },
   "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg?width=1280&format=jpg&auto=webp&quality=80::marvel's iron man": {
     "ok": true,
     "score": 9,
@@ -1235,12 +1229,6 @@
     "reason": "The image is an in-game gameplay screenshot depicting an action mission set at an airport, complete with HUD elements matching Grand Theft Auto style gameplay, making it both topic",
     "checkedAt": "2026-12-05T14:01:49.569Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014320/b09372df2c53ca10574bdd3f0e04b8dacb4472b5/ss_b09372df2c53ca10574bdd3f0e04b8dacb4472b5.1920x1080.jpg?t=1796386254::octopath traveler 0": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an authentic in-game screenshot from Octopath Traveler showing its distinctive HD-2D art style during a dramatic sunset, making it highly relevant and visually a",
-    "checkedAt": "2026-12-05T12:01:43.795Z"
-  },
   "https://kotaku.com/app/uploads/2026/09/wolfie-1280x720.jpg::marvel's spider-man 2": {
     "ok": true,
     "score": 9,
@@ -1318,18 +1306,6 @@
     "score": 9,
     "reason": "The image is an official, highly detailed screenshot from Grand Theft Auto 6 depicting the main characters relaxing on inner tubes, perfectly matching the game and maintaining exce",
     "checkedAt": "2026-12-04T14:02:16.301Z"
-  },
-  "https://assetsio.gnwcdn.com/disaptch-season-2.jpg?width=1200&quality=85&format=jpg&auto=webp::dispatch": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly shows the official title script for Dispatch Season 2 by AdHoc Studio, matching the article's confirmation headline. It is sharp, clean, and serves as great promo",
-    "checkedAt": "2026-12-04T12:02:17.877Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, high-quality in-game screenshot/still from Grand Theft Auto 6 showing a bank robbery scene, fitting the game title perfectly. While it doesn't explicitly ",
-    "checkedAt": "2026-12-04T12:01:59.477Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1907,6 +1883,12 @@
     "reason": "The image features a live-action actor (Brad Pitt) from a film context, which violates the rule against using live-action TV show or actor photos for gaming industry news articles.",
     "checkedAt": "2026-12-07T12:05:21.305Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/65bx2jmZHJ6ibaxNKfwxFX-1920-80.png::dispatch": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality animated art directly related to the game Dispatch, depicting a scene from the title, making it both topically relevant and visually appealing for a",
+    "checkedAt": "2026-12-07T08:01:50.114Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/gtacocacola.jpg::grand theft auto 6": {
     "ok": false,
     "score": 1,
@@ -1990,6 +1972,12 @@
     "score": 9,
     "reason": "The image features Ciri from The Witcher franchise, perfectly fitting The Witcher 4 article context. It is sharp, visually striking, and well-composed as a widescreen thumbnail.",
     "checkedAt": "2026-12-06T14:01:59.456Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/ZF2EqvDR8JEm2GFnstf6Yd-1920-80.jpg::resident evil requiem": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality in-game cutscene graphics showing a character from Resident Evil, fitting the game and article topic well with great visual appeal.",
+    "checkedAt": "2026-12-06T10:02:45.467Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/514ab001dcd93773ce4bf6b6abced22563391478/ss_514ab001dcd93773ce4bf6b6abced22563391478.1920x1080.jpg?t=1796208543::professor layton and the new world of steam": {
     "ok": true,
@@ -2087,6 +2075,12 @@
     "reason": "The image is the official announcement key art for Marvel's Iron Man by EA Motive, perfectly fitting the headline about getting a proper look at the game. It features striking, hig",
     "checkedAt": "2026-12-05T12:01:53.204Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014320/b09372df2c53ca10574bdd3f0e04b8dacb4472b5/ss_b09372df2c53ca10574bdd3f0e04b8dacb4472b5.1920x1080.jpg?t=1796386254::octopath traveler 0": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an authentic in-game screenshot from Octopath Traveler showing its distinctive HD-2D art style during a dramatic sunset, making it highly relevant and visually a",
+    "checkedAt": "2026-12-05T12:01:43.795Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/Dodos-Rising-Miami-10-e1796253130634.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2116,6 +2110,18 @@
     "score": 3,
     "reason": "While the image is visually well-composed and sharp, it depicts characters from Grand Theft Auto Online or another unrelated franchise/content rather than GTA 6 or the specific sub",
     "checkedAt": "2026-12-04T16:02:16.334Z"
+  },
+  "https://assetsio.gnwcdn.com/disaptch-season-2.jpg?width=1200&quality=85&format=jpg&auto=webp::dispatch": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly shows the official title script for Dispatch Season 2 by AdHoc Studio, matching the article's confirmation headline. It is sharp, clean, and serves as great promo",
+    "checkedAt": "2026-12-04T12:02:17.877Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official, high-quality in-game screenshot/still from Grand Theft Auto 6 showing a bank robbery scene, fitting the game title perfectly. While it doesn't explicitly ",
+    "checkedAt": "2026-12-04T12:01:59.477Z"
   },
   "https://assets-prd.ignimgs.com/2026/11/25/gtavi-10-1795610461067.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
@@ -2860,35 +2866,5 @@
     "score": 2,
     "reason": "The image depicts a character that appears to be from a different game or franchise (potentially Resident Evil or similar), not Grand Theft Auto 6, and is extremely dark and muddy.",
     "checkedAt": "2026-11-30T12:02:09.816Z"
-  },
-  "https://assetsio.gnwcdn.com/GTA6_5nov-(9).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality in-game promotional or screenshot art from Grand Theft Auto 6 showing characters on motorcycles indoors, which fits the update headline perfectly an",
-    "checkedAt": "2026-11-30T12:02:01.208Z"
-  },
-  "https://assetsio.gnwcdn.com/GTA6_5nov-(9).jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "Although the image is visually well-composed and clear, it depicts a scene from Grand Theft Auto Online / GTA V involving motorcycle riders indoors rather than Grand Theft Auto 6, ",
-    "checkedAt": "2026-11-30T12:01:56.793Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/path-of-exile-2-jonathan-rogers-1-0-interview-future-plans-ggg-arpg.jpg::path of exile 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art from Path of Exile 2, displaying a character with clear detail and vibrant colors against a stained glass background, making it very suitabl",
-    "checkedAt": "2026-11-30T10:02:42.474Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637650/ss_5892506e2db87eb44cb0c4a2d6844c2bd2f57fbb.1920x1080.jpg?t=1775105127::final fantasy xv": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a stunning, high-quality in-game screenshot from Final Fantasy XV showing the main cast facing a massive, fiery multi-headed beast. It is visually dramatic, relevant t",
-    "checkedAt": "2026-11-30T10:02:13.535Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637650/ss_031800eb49e2c1da5d8a31f8fe0bbb64544c2d0a.1920x1080.jpg?t=1775105127::final fantasy xv": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features official Final Fantasy XV key art making it relevant, but it is heavily cluttered with quote text boxes, review snippets, and promotional overlays that ruin its ",
-    "checkedAt": "2026-11-30T10:02:08.259Z"
   }
 }

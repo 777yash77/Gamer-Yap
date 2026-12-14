@@ -50,6 +50,108 @@
     "publishedAt": "2026-12-14T10:00:52.000Z"
   },
   {
+    "id": "66e21fd7269119e6",
+    "title": "Xbox Confirms Players Incorrectly Suspended Over GTA 6 Achievement Profanity",
+    "summary": "Xbox has acknowledged and fixed an issue where players were receiving two-day suspensions due to an automated moderation trap triggered by a Grand Theft Auto 6 achievement title containing profanity. The problem occurred when automated activity feed shares of the achievement were reported by other users.",
+    "content": [
+      "Over the past week, several Xbox players reported receiving unexpected two-day suspensions for reasons that initially remained unclear. The automated notice from Xbox stated that the accounts violated Community Standards by being unable to communicate, join multiplayer games, or upload media to the Xbox network.",
+      "Investigation by the community eventually pointed toward a specific achievement in Grand Theft Auto 6 titled 'T**s Ass Drug Money', which players unlock upon completing Chapter 2. While countless players earned the achievement, only some faced suspensions, raising questions about why certain accounts were singled out.",
+      "The mystery was solved when the official Xbox Support account on X clarified the situation. When players earn achievements, they can automatically or manually post to their activity feeds, making them visible to others on the network.",
+      "According to Xbox Support, some community members were seeing the profanity-laden achievement title on their feeds and reporting it, which inadvertently triggered the platform's automated moderation systems to issue unjust penalties.",
+      "Xbox has since issued a fix and started reversing all incorrect suspensions handed out for this reason. Players still concerned about the issue can disable activity feed sharing by going into their profile preferences."
+    ],
+    "highlights": [
+      "Xbox players received two-day suspensions after unlocking a specific Grand Theft Auto 6 Chapter 2 achievement.",
+      "The automated bans were triggered when other users reported the achievement title for profanity on activity feeds.",
+      "Xbox has rolled out a fix and is actively removing the incorrect suspensions from affected accounts.",
+      "Players can turn off activity feed sharing in their settings to prevent automatic sharing of achievements."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Players expressed a mix of frustration over the automated moderation failures and amusement at the absurdity of getting banned for earning a standard game achievement. Many criticized the heavy-handed automated reporting system, while others pointed out that simple profile settings could mitigate the issue.",
+      "viewpoints": [
+        {
+          "stance": "Automated Moderation Flaw",
+          "detail": "Many users argued that platforms should not penalize players for automated game system integrations like achievement tracking. Punishing users for developer-chosen achievement text highlights a major disconnect in platform safety automation."
+        },
+        {
+          "stance": "User Reporting Abuse",
+          "detail": "Some community members noted that snitching on automated activity feed posts is an unnecessary overreaction. Players should be able to share their progress without fear of malicious or overly sensitive reports."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": true,
+    "controversyAngle": "Automated Suspension Ban",
+    "isTrending": true,
+    "importance": 8,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title",
+    "image": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-14T10:02:14.000Z"
+  },
+  {
+    "id": "f15b34848c9ca34b",
+    "title": "Lords of the Fallen 2 Expansion Set for 2028 as Pre-Orders Surge Past Predecessor",
+    "summary": "CI Games has confirmed a 2028 post-launch expansion for Lords of the Fallen 2 following a strong opening two days of pre-orders. The sequel, scheduled for April 29, 2027, is seeing high demand with 83% of early buyers opting for the Ultimate Edition.",
+    "content": [
+      "Lords of the Fallen 2 is officially set to launch on April 29, 2027, following a release date confirmation at The Game Awards 2026. The sequel was previously expected to arrive near the end of 2026 but was pushed back to avoid overshadowing by Grand Theft Auto 6 and to give the development team ample time for polish.",
+      "Following this revelation, CI Games founder Marek Tyminski announced that a post-launch expansion is already planned for 2028. This expansion will introduce a brand new biome, alongside fresh bosses, enemies, quests, and equipment, though full production will not begin until late March 2027 as the studio focuses on finishing the core game.",
+      "Early financial and pre-order indicators have painted an encouraging picture for CI Games. According to Tyminski, pre-orders during the first two days doubled those of the 2023 original, with an impressive 83% of customers purchasing the Ultimate Edition.",
+      "This strong early consumer response may also be aided by pricing strategy, as Lords of the Fallen 2 is retailing at $10 less than its predecessor to offer better value. Additionally, CI Games confirmed that the game's in-game Performance Mode is already largely hitting its targeted 60 FPS ahead of launch."
+    ],
+    "highlights": [
+      "Lords of the Fallen 2 launches on April 29, 2027.",
+      "A major post-launch expansion is officially slated for release in 2028.",
+      "First two days of pre-orders doubled the original game's numbers, with 83% buying the Ultimate Edition.",
+      "The sequel is priced $10 cheaper than its predecessor and targets 60 FPS in Performance Mode."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Discord",
+        "Reddit"
+      ],
+      "summary": "The gaming community is expressing significant enthusiasm over the early pre-order numbers and developer transparency regarding Lords of the Fallen 2. Players are particularly praising the lower price point and the confirmation of a post-launch expansion, though some remain cautiously optimistic about performance targets following the delays.",
+      "viewpoints": [
+        {
+          "stance": "Excited by Value and Transparency",
+          "detail": "Fans on social media are thrilled that CI Games dropped the price by $10 compared to the first game while offering a massive Ultimate Edition. The upfront roadmap detailing a 2028 expansion has also given players high confidence in long-term support."
+        },
+        {
+          "stance": "Cautious Optimism on Performance",
+          "detail": "Some community members are keeping expectations in check regarding the targeted 60 FPS Performance Mode until they see independent technical benchmarks. However, the decision to delay the game out of 2026 to avoid blockbusters like GTA 6 is widely viewed as a smart move."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Lords of the Fallen 2",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "April 29, 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/lords-of-the-fallen-2-expansion-2028-pre-orders",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767480/6e300b19df2d25ee2435c848dca5da277ce7ebff/ss_6e300b19df2d25ee2435c848dca5da277ce7ebff.1920x1080.jpg?t=1796983317",
+    "publishedAt": "2026-12-14T11:25:15.000Z"
+  },
+  {
     "id": "84c71a7df7499932",
     "title": "Star Wars Officially Bringing Back Ezra and Thrawn for New 2027 Release",
     "summary": "Lucasfilm has announced a new five-issue comic miniseries titled Star Wars: Ahsoka — Escape from Thrawn, filling in the gaps before Ahsoka season 2. Written by Rodney Barnes from a story by Dave Filoni, the comic will launch on January 20, 2027, alongside the premiere of the Disney+ show's second season.",
@@ -253,57 +355,6 @@
     "publishedAt": "2026-12-13T22:07:36.000Z"
   },
   {
-    "id": "ea46b378b1ba917d",
-    "title": "GTA 6 Kill or Spare Halifax Guide: What Happens in Dubious Provenance",
-    "summary": "This guide outlines the consequences of choosing to kill or spare antiques dealer Benedict Halifax at the end of the Dubious Provenance mission in Grand Theft Auto 6. Discover how your choice impacts your criminal profile, police alert status, and the final rewards you can claim from the lockup.",
-    "content": [
-      "The decision to kill or spare Benedict Halifax comes at the end of the Dubious Provenance mission, where protagonists Jason and Lucia finally catch up with the antiques dealer after chasing him across Capri. With Halifax cornered following an escape attempt in a golf cart, players must shoot him in the leg to bring his getaway to an end before approaching him to make the pivotal choice.",
-      "If you decide to spare Halifax, he flees the scene, allowing Jason and Lucia to loot the lockup they chased him to without drawing unwanted attention. Sparing him lets you seamlessly complete the mission and claim your rewards while avoiding an unnecessary execution.",
-      "Choosing to shoot Halifax ends his involvement in a much more violent fashion, but it comes with distinct drawbacks. Opting to execute him results in a hit to your criminal profile and immediately alerts the police, adding heat to your current situation.",
-      "Ultimately, killing Halifax does not change the broader GTA 6 story arc. Whether you choose to spare him to avoid police heat or blast him to bits for satisfaction, you can still finish the Dubious Provenance mission and move on with Jason and Lucia's story."
-    ],
-    "highlights": [
-      "The choice occurs at the conclusion of the Dubious Provenance mission after chasing Benedict Halifax across Capri.",
-      "Sparing Halifax allows Jason and Lucia to loot the nearby lockup without triggering police heat.",
-      "Shooting Halifax results in a negative hit to your criminal profile and alerts the police.",
-      "Killing or sparing Halifax does not alter the main storyline of Grand Theft Auto 6."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players on social media have been heavily discussing various elements of Grand Theft Auto 6, ranging from mission choices like the Halifax encounter to debates over the game's radio stations. Community members have pointed out how specific radio hosts and playlists reflect distinct musical tastes, sparking widespread discussion about the soundtrack curation.",
-      "viewpoints": [
-        {
-          "stance": "Appreciative of the Soundtrack",
-          "detail": "Many players praise the musical depth and atmosphere integrated into chase sequences and missions across the game world. Others note that certain tracks and nostalgic inclusions add tremendous flavor to the overall open-world experience."
-        },
-        {
-          "stance": "Critical of Station Curations",
-          "detail": "Some fans argue that certain radio station playlists feel too old-school or disconnected from newer musical movements. Critics feel that host choices and song rejections occasionally miss the mark for broader modern player demographics."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-13T23:00:05.000Z"
-  },
-  {
     "id": "f70f52793cfb101f",
     "title": "GTA 6 Launch Sparks Massive Player Surges for Red Dead Redemption 2 and Classic GTA Titles on Steam",
     "summary": "The monumental release of Grand Theft Auto 6 has caused an unprecedented resurgence across Rockstar's back catalog, pushing titles like Red Dead Redemption 2 and Grand Theft Auto 4 to new peak player counts on Steam. Fans have been flocking back to experience older classics or run through the entire series in the wake of the blockbuster's launch.",
@@ -353,6 +404,57 @@
     "url": "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak",
     "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-13T21:09:16.000Z"
+  },
+  {
+    "id": "ea46b378b1ba917d",
+    "title": "GTA 6 Kill or Spare Halifax Guide: What Happens in Dubious Provenance",
+    "summary": "This guide outlines the consequences of choosing to kill or spare antiques dealer Benedict Halifax at the end of the Dubious Provenance mission in Grand Theft Auto 6. Discover how your choice impacts your criminal profile, police alert status, and the final rewards you can claim from the lockup.",
+    "content": [
+      "The decision to kill or spare Benedict Halifax comes at the end of the Dubious Provenance mission, where protagonists Jason and Lucia finally catch up with the antiques dealer after chasing him across Capri. With Halifax cornered following an escape attempt in a golf cart, players must shoot him in the leg to bring his getaway to an end before approaching him to make the pivotal choice.",
+      "If you decide to spare Halifax, he flees the scene, allowing Jason and Lucia to loot the lockup they chased him to without drawing unwanted attention. Sparing him lets you seamlessly complete the mission and claim your rewards while avoiding an unnecessary execution.",
+      "Choosing to shoot Halifax ends his involvement in a much more violent fashion, but it comes with distinct drawbacks. Opting to execute him results in a hit to your criminal profile and immediately alerts the police, adding heat to your current situation.",
+      "Ultimately, killing Halifax does not change the broader GTA 6 story arc. Whether you choose to spare him to avoid police heat or blast him to bits for satisfaction, you can still finish the Dubious Provenance mission and move on with Jason and Lucia's story."
+    ],
+    "highlights": [
+      "The choice occurs at the conclusion of the Dubious Provenance mission after chasing Benedict Halifax across Capri.",
+      "Sparing Halifax allows Jason and Lucia to loot the nearby lockup without triggering police heat.",
+      "Shooting Halifax results in a negative hit to your criminal profile and alerts the police.",
+      "Killing or sparing Halifax does not alter the main storyline of Grand Theft Auto 6."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players on social media have been heavily discussing various elements of Grand Theft Auto 6, ranging from mission choices like the Halifax encounter to debates over the game's radio stations. Community members have pointed out how specific radio hosts and playlists reflect distinct musical tastes, sparking widespread discussion about the soundtrack curation.",
+      "viewpoints": [
+        {
+          "stance": "Appreciative of the Soundtrack",
+          "detail": "Many players praise the musical depth and atmosphere integrated into chase sequences and missions across the game world. Others note that certain tracks and nostalgic inclusions add tremendous flavor to the overall open-world experience."
+        },
+        {
+          "stance": "Critical of Station Curations",
+          "detail": "Some fans argue that certain radio station playlists feel too old-school or disconnected from newer musical movements. Critics feel that host choices and song rejections occasionally miss the mark for broader modern player demographics."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance",
+    "image": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-13T23:00:05.000Z"
   },
   {
     "id": "cf217f3c6f264861",
@@ -1793,58 +1895,6 @@
     "publishedAt": "2026-12-11T18:09:24.000Z"
   },
   {
-    "id": "0777f509c80770d4",
-    "title": "Microsoft Defends Human Rights Record After Game Awards Developers Call For Xbox Boycott",
-    "summary": "During The Game Awards, developers from House House and Yacht Club Games used their acceptance speeches to call for a boycott of Xbox and Game Pass over Microsoft's military technology ties to Israel. Microsoft responded by defending its human rights record and highlighting changes made following an internal investigation.",
-    "content": [
-      "Microsoft has issued another defense of its human rights record after House House co-founder Strasser called on players to cancel their Game Pass subscriptions and boycott Xbox during an acceptance speech at The Game Awards. House House, accepting the award for 'Games for Impact' for Big Walk, used the platform to declare 'Free Palestine' and urge industry-wide action against Microsoft's involvement with Israel's military.",
-      "The protest was not isolated to House House. Sean Velasco and Alec Faulkner of Yacht Club Games also shouted 'free Palestine' later in the broadcast while accepting the award for 'Best Independent Game' for Mina the Hollower. Host Geoff Keighley's visibly stunned reaction following the speeches quickly became a talking point on social media platforms.",
-      "The protests stem from reports by outlets such as the Guardian and +972 magazine indicating that Microsoft supplied Azure and generative AI technology utilized by the Israeli military. Following these reports, advocacy groups like the Boycott, Divest, Sanctions movement called for a shunning of Xbox and Microsoft products, while several indie studios pulled their games from Microsoft storefronts entirely.",
-      "In response to the public callouts during the live broadcast, a Microsoft spokesperson issued a statement to Variety emphasizing that the company takes human rights seriously. Microsoft stated that an internal investigation led them to discontinue certain cloud storage and AI services to the Israeli Ministry of Defense while strengthening oversight and safeguards, though broader business ties remain.",
-      "House House's opposition to Microsoft's military partnerships is long-standing. The studio previously pulled Untitled Goose Game from Microsoft stores and declined to release Big Walk on Xbox platforms altogether, culminating in the high-profile protest on stage during the industry awards show."
-    ],
-    "highlights": [
-      "House House and Yacht Club Games called for an Xbox and Game Pass boycott during The Game Awards.",
-      "The protests highlight ongoing scrutiny over Microsoft's Azure and generative AI contracts with the Israeli military.",
-      "Microsoft defended its human rights record, pointing to a previous investigation that halted certain cloud and AI services to the Israeli Ministry of Defense.",
-      "Several indie developers have previously pulled their games from Xbox stores in protest of the defense contracts."
-    ],
-    "socialPulse": {
-      "sentiment": "Heated",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Social media is heavily divided over the unexpected political statements made during a mainstream gaming awards show. Many users are praising the developers for using their platform to highlight global human rights issues and criticizing Microsoft's corporate defense contracts, while others argue that awards ceremonies are not the appropriate venue for political messaging.",
-      "viewpoints": [
-        {
-          "stance": "Supportive of Developers",
-          "detail": "Many online commentators praised House House and Yacht Club Games for risking their industry standing to speak out against military tech partnerships. Users highlighted that real-world issues should be brought to light even during major entertainment events."
-        },
-        {
-          "stance": "Critical of Live Protests",
-          "detail": "Other community members expressed frustration that acceptance speeches were hijacked for political statements instead of celebrating game development achievements. Some users also debated the practical impact of boycotting consumer platforms compared to direct enterprise action."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Military Tech Ties",
-    "isTrending": false,
-    "importance": 9,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech",
-    "image": "https://assetsio.gnwcdn.com/MSFT-blood-2_TA2utcq.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-11T10:37:10.000Z"
-  },
-  {
     "id": "adeed0bf095963e6",
     "title": "Nintendo Unveils Stunning Limited-Edition Switch 2 Console for From Software's The Duskbloods",
     "summary": "Nintendo has revealed a special limited-edition Switch 2 console themed around From Software's upcoming multiplayer PvPvE game, The Duskbloods. Priced at $520, the custom bundle features a blood moon dock design and blood-red Joy-Con controllers, launching alongside the game on March 18, 2027.",
@@ -2356,55 +2406,56 @@
     "publishedAt": "2026-12-11T14:13:12.000Z"
   },
   {
-    "id": "5aa22bd03ca9b636",
-    "title": "How to Catch the Candy Fish in GTA 6: Candy Cane Lure and Fishing Spots",
-    "summary": "Players looking to take a break from the action in Grand Theft Auto 6 can unwind by catching rare mutant fish like the Candy Fish. This guide outlines the exact locations of the Candy Cane Lure in Ambrosia and the optimal fishing spot at Lake Leonida.",
+    "id": "bbc1e117b2e11e9f",
+    "title": "CD Projekt Red Warns Newcomers: You 'Have To Play' The Witcher 3 Before The Witcher 4",
+    "summary": "Following a major new trailer at The Game Awards, the official Witcher social media account told curious newcomers that they must play The Witcher 3 first. With Lady Gaga slated to appear and Ciri taking center stage, anticipation for the 2028 title is reaching a fever pitch.",
     "content": [
-      "If you are looking to take a break from the killing, stealing, and high-intensity sequences in Grand Theft Auto 6, then one of the best ways to wind down is fishing. Rockstar has provided players with a checklist of fishing spots they can hit in the game to get some rare catches, and some of these require special lures to successfully reel them in.",
-      "The Candy Cane Lure needed for this rare catch is located in Ambrosia at a residence known as the Anti Sugar Residence. Situated in the southwestern region of Ambrosia, players must break into the garage of this house to find a classic vehicle, a collectible card, and the Candy Cane Lure resting on a table.",
-      "Once you secure the Candy Cane Lure, your next destination is Lake Leonida, which is just a short drive away from Ambrosia. Head out into the center of the body of water to cast your line and hook the rare mutant pink Candy Fish.",
-      "After catching the Candy Fish, you will need to send a picture of the mutated species to Cal as requested. Fortunately, players only need to hold onto the fish for a few seconds before throwing it safely back into the water."
+      "We got another look at The Witcher 4 during last night's The Game Awards, with CD Projekt Red's latest trailer undoubtedly being one of the show's biggest highlights. Having also taken home the award for Most Anticipated Game, excitement surrounding the upcoming sequel is arguably higher than ever.",
+      "It's also catching the attention of newcomers, many of whom have taken to social media to ask whether they need to play The Witcher 3 before jumping into 2028's The Witcher 4. Well, the game's official social media account seems to think so, with one particularly enthusiastic response telling newcomers that they 'have to play' the previous entry first.",
+      "That might seem like an obvious question, given that The Witcher 4 is a direct sequel to 2015's The Witcher 3. However, it's becoming increasingly common for major sequels to accommodate newcomers, offering stories that can largely be enjoyed without experiencing everything that came before.",
+      "Well, if The Witcher 4's social media account is anything to go by, you'd be doing yourself a disservice by skipping the previous game. Responding to questions from curious newcomers, the account noted that players need to experience the third game to understand Ciri's character development and her importance in the story.",
+      "Of course, it's worth remembering that these responses are coming from the game's social media account, which is clearly having some fun engaging with the excitement surrounding the sequel. Besides, with Geralt also making an appearance in the latest trailer and a new Songs of the Pass expansion on the horizon, there are plenty of reasons to dive back into the franchise."
     ],
     "highlights": [
-      "Find the Candy Cane Lure in the garage of the Anti Sugar Residence in Ambrosia.",
-      "Break into the garage to also discover a classic vehicle and a collectible card alongside the lure.",
-      "Head to Lake Leonida to cast your line in the center of the water for the Candy Fish.",
-      "Send a picture of the mutant pink fish to Cal before throwing it back into the water."
+      "The official Witcher account strongly advised newcomers to play The Witcher 3 before the sequel.",
+      "The Witcher 4 picked up the award for Most Anticipated Game at The Game Awards.",
+      "A shocking reveal confirmed that Lady Gaga will appear in the game.",
+      "The Witcher 4 is currently slated for a 2028 release window."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
         "X / Twitter",
-        "Reddit",
-        "YouTube"
+        "Discord",
+        "Reddit"
       ],
-      "summary": "Players are sharing excitement over the detailed side activities and collectibles hidden throughout the open world of Grand Theft Auto 6. Many are comparing notes on where to find specific lures, rare fish, and quirky easter eggs while taking a break from the main storyline.",
+      "summary": "Fans are intensely buzzing on social media following the latest trailer debut at The Game Awards. Much of the online debate focuses on the unexpected Lady Gaga casting reveal and whether newcomers will be entirely lost without playing the previous masterpiece.",
       "viewpoints": [
         {
-          "stance": "Appreciative of Side Content",
-          "detail": "Fans love that Rockstar includes relaxing side activities like fishing and hunting for unique collectibles to flesh out the open world. It gives players a fun diversion when they want to slow down and explore the environment at a leisurely pace."
+          "stance": "Essential Prerequisite",
+          "detail": "Many veteran fans and the social media team argue that playing the third game is vital to fully grasping Ciri's deep character arc. Skipping it would completely rob her new role in the upcoming sequel of its emotional weight."
         },
         {
-          "stance": "Hunting Secrets",
-          "detail": "Community members are actively scouring every garage and lake to uncover hidden items like the Candy Cane Lure and WaiNK scans. Sharing exact map coordinates helps newer players navigate tricky location puzzles much faster."
+          "stance": "Accessible Storytelling",
+          "detail": "Other community members wonder if modern AAA sequels will streamline the narrative so that fresh players can jump right in without homework. However, most agree that revisiting one of the greatest RPGs of all time is time well spent regardless."
         }
       ]
     },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
+    "category": "Social Opinions",
+    "gameTitle": "The Witcher 4",
     "gameScale": "AAA",
     "fanbaseScore": 10,
-    "isUpcoming": false,
+    "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "",
+    "releaseWindow": "2028",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 4,
+    "importance": 9,
     "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/candy-fish-candy-cane-lure-gta-6",
-    "image": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-12T15:39:51.000Z"
+    "url": "https://insider-gaming.com/you-have-to-play-witcher-3-before-witcher-4-official-account-says",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1796997076",
+    "publishedAt": "2026-12-11T12:18:02.000Z"
   },
   {
     "id": "2113e6c1ec77b972",
@@ -2457,56 +2508,55 @@
     "publishedAt": "2026-12-11T18:30:00.000Z"
   },
   {
-    "id": "bbc1e117b2e11e9f",
-    "title": "CD Projekt Red Warns Newcomers: You 'Have To Play' The Witcher 3 Before The Witcher 4",
-    "summary": "Following a major new trailer at The Game Awards, the official Witcher social media account told curious newcomers that they must play The Witcher 3 first. With Lady Gaga slated to appear and Ciri taking center stage, anticipation for the 2028 title is reaching a fever pitch.",
+    "id": "5aa22bd03ca9b636",
+    "title": "How to Catch the Candy Fish in GTA 6: Candy Cane Lure and Fishing Spots",
+    "summary": "Players looking to take a break from the action in Grand Theft Auto 6 can unwind by catching rare mutant fish like the Candy Fish. This guide outlines the exact locations of the Candy Cane Lure in Ambrosia and the optimal fishing spot at Lake Leonida.",
     "content": [
-      "We got another look at The Witcher 4 during last night's The Game Awards, with CD Projekt Red's latest trailer undoubtedly being one of the show's biggest highlights. Having also taken home the award for Most Anticipated Game, excitement surrounding the upcoming sequel is arguably higher than ever.",
-      "It's also catching the attention of newcomers, many of whom have taken to social media to ask whether they need to play The Witcher 3 before jumping into 2028's The Witcher 4. Well, the game's official social media account seems to think so, with one particularly enthusiastic response telling newcomers that they 'have to play' the previous entry first.",
-      "That might seem like an obvious question, given that The Witcher 4 is a direct sequel to 2015's The Witcher 3. However, it's becoming increasingly common for major sequels to accommodate newcomers, offering stories that can largely be enjoyed without experiencing everything that came before.",
-      "Well, if The Witcher 4's social media account is anything to go by, you'd be doing yourself a disservice by skipping the previous game. Responding to questions from curious newcomers, the account noted that players need to experience the third game to understand Ciri's character development and her importance in the story.",
-      "Of course, it's worth remembering that these responses are coming from the game's social media account, which is clearly having some fun engaging with the excitement surrounding the sequel. Besides, with Geralt also making an appearance in the latest trailer and a new Songs of the Pass expansion on the horizon, there are plenty of reasons to dive back into the franchise."
+      "If you are looking to take a break from the killing, stealing, and high-intensity sequences in Grand Theft Auto 6, then one of the best ways to wind down is fishing. Rockstar has provided players with a checklist of fishing spots they can hit in the game to get some rare catches, and some of these require special lures to successfully reel them in.",
+      "The Candy Cane Lure needed for this rare catch is located in Ambrosia at a residence known as the Anti Sugar Residence. Situated in the southwestern region of Ambrosia, players must break into the garage of this house to find a classic vehicle, a collectible card, and the Candy Cane Lure resting on a table.",
+      "Once you secure the Candy Cane Lure, your next destination is Lake Leonida, which is just a short drive away from Ambrosia. Head out into the center of the body of water to cast your line and hook the rare mutant pink Candy Fish.",
+      "After catching the Candy Fish, you will need to send a picture of the mutated species to Cal as requested. Fortunately, players only need to hold onto the fish for a few seconds before throwing it safely back into the water."
     ],
     "highlights": [
-      "The official Witcher account strongly advised newcomers to play The Witcher 3 before the sequel.",
-      "The Witcher 4 picked up the award for Most Anticipated Game at The Game Awards.",
-      "A shocking reveal confirmed that Lady Gaga will appear in the game.",
-      "The Witcher 4 is currently slated for a 2028 release window."
+      "Find the Candy Cane Lure in the garage of the Anti Sugar Residence in Ambrosia.",
+      "Break into the garage to also discover a classic vehicle and a collectible card alongside the lure.",
+      "Head to Lake Leonida to cast your line in the center of the water for the Candy Fish.",
+      "Send a picture of the mutant pink fish to Cal before throwing it back into the water."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
         "X / Twitter",
-        "Discord",
-        "Reddit"
+        "Reddit",
+        "YouTube"
       ],
-      "summary": "Fans are intensely buzzing on social media following the latest trailer debut at The Game Awards. Much of the online debate focuses on the unexpected Lady Gaga casting reveal and whether newcomers will be entirely lost without playing the previous masterpiece.",
+      "summary": "Players are sharing excitement over the detailed side activities and collectibles hidden throughout the open world of Grand Theft Auto 6. Many are comparing notes on where to find specific lures, rare fish, and quirky easter eggs while taking a break from the main storyline.",
       "viewpoints": [
         {
-          "stance": "Essential Prerequisite",
-          "detail": "Many veteran fans and the social media team argue that playing the third game is vital to fully grasping Ciri's deep character arc. Skipping it would completely rob her new role in the upcoming sequel of its emotional weight."
+          "stance": "Appreciative of Side Content",
+          "detail": "Fans love that Rockstar includes relaxing side activities like fishing and hunting for unique collectibles to flesh out the open world. It gives players a fun diversion when they want to slow down and explore the environment at a leisurely pace."
         },
         {
-          "stance": "Accessible Storytelling",
-          "detail": "Other community members wonder if modern AAA sequels will streamline the narrative so that fresh players can jump right in without homework. However, most agree that revisiting one of the greatest RPGs of all time is time well spent regardless."
+          "stance": "Hunting Secrets",
+          "detail": "Community members are actively scouring every garage and lake to uncover hidden items like the Candy Cane Lure and WaiNK scans. Sharing exact map coordinates helps newer players navigate tricky location puzzles much faster."
         }
       ]
     },
-    "category": "Social Opinions",
-    "gameTitle": "The Witcher 4",
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
     "fanbaseScore": 10,
-    "isUpcoming": true,
+    "isUpcoming": false,
     "isRumor": false,
-    "releaseWindow": "2028",
+    "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 9,
+    "importance": 4,
     "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/you-have-to-play-witcher-3-before-witcher-4-official-account-says",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1796997076",
-    "publishedAt": "2026-12-11T12:18:02.000Z"
+    "url": "https://insider-gaming.com/candy-fish-candy-cane-lure-gta-6",
+    "image": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-12T15:39:51.000Z"
   },
   {
     "id": "19caee1dfec18c0e",
@@ -2608,57 +2658,6 @@
     "url": "https://kotaku.com/zip-it-bioshock-and-knights-of-the-old-republic-need-to-be-put-back-on-the-do-not-spoil-list-2001007853",
     "image": "https://kotaku.com/app/uploads/2026/12/kotorr-1280x721.jpg",
     "publishedAt": "2026-12-11T18:30:31.000Z"
-  },
-  {
-    "id": "ff678f90d9980458",
-    "title": "Resident Evil Requiem DLC Echoes of Spencer Announced for March 2025",
-    "summary": "Capcom has revealed Echoes of Spencer, the first story DLC for Resident Evil Requiem, launching on March 19. The expansion follows the Hound Wolf Squad and a new recruit tracking down Umbrella Corporation founder Oswell E. Spencer in the ruins of Raccoon City.",
-    "content": [
-      "Capcom came out swinging at The Game Awards by revealing a first look at Resident Evil Requiem's story DLC, titled Echoes of Spencer. The expansion is scheduled to launch on March 19, coming a little over a year after Resident Evil Requiem originally hit store shelves. The narrative picks up in 2021 and follows the Hound Wolf Squad on a dangerous mission to track down Umbrella Corporation founder Oswell E. Spencer.",
-      "Questions regarding Spencer's survival immediately sparked fan curiosity, as established Resident Evil lore dictated that he suffered a fatal chest wound delivered by Albert Wesker back in 2006. The upcoming DLC will see the Hound Wolf Squad visiting the decaying ruins of Raccoon City to locate Spencer. According to Capcom, the story focuses primarily on a new recruit named Canine, described as an extremely careful and cautious operative who brings the latest intel to every assignment despite his relatively low combat experience. Series veteran Chris Redfield also makes an appearance in the trailer, though it appears he will be sitting this particular operation out.",
-      "The new expansion aims to shed further light on Spencer, who remains one of the most enigmatic antagonists in the wider Resident Evil universe. While earlier entries in the franchise portrayed him strictly as an immoral tycoon driven by delusions of grandeur, Resident Evil Requiem reframed him as a somewhat more tragic figure seeking redemption. Writer Haris Orkin noted earlier this year that the base game introduced a specific arc for Spencer, and this upcoming downloadable content will expand upon those themes even deeper.",
-      "Alongside the reveal of Resident Evil Requiem's new expansion, Capcom used the spotlight to deliver two additional franchise announcements. The company unveiled a release window and a fresh gameplay trailer for Resident Evil Veronica, while also announcing an upcoming Resident Evil animated anthology series to expand the multimedia footprint of the survival horror franchise."
-    ],
-    "highlights": [
-      "Echoes of Spencer launches on March 19, following the Hound Wolf Squad in 2021.",
-      "The story features a new recruit named Canine exploring the ruins of Raccoon City.",
-      "The expansion explores the survival and tragic redemption arc of Umbrella founder Oswell E. Spencer.",
-      "Capcom also announced a Resident Evil Veronica release window and an animated anthology series."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing immense excitement over the return of classic lore elements and the mysterious survival of Oswell E. Spencer. Community discussions on Reddit and X are heavily focused on piecing together how Spencer could still be alive after the events of Resident Evil 5. Meanwhile, lore enthusiasts are praising Capcom for continuing to flesh out the deeper narrative questions surrounding the Umbrella Corporation.",
-      "viewpoints": [
-        {
-          "stance": "Lore Enthusiast",
-          "detail": "Fans are thrilled to see Capcom digging deeper into the overarching history of Umbrella and Oswell E. Spencer. Uncovering how Spencer survived his supposed death in 2006 has reignited massive speculation across community forums."
-        },
-        {
-          "stance": "Cautious Newcomer",
-          "detail": "Some players are curious to see how the new recruit Canine handles the heavy lore baggage of the franchise without prior heavy combat experience. The inclusion of the Hound Wolf Squad gives confidence that the action sequences will still deliver."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Resident Evil Requiem",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "March 19",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/resident-evil-requiem-first-story-dlc-revisits-the-man-behind-umbrella-horrors",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Echoes-of-Spencer.jpg?w=1200",
-    "publishedAt": "2026-12-11T10:11:51.000Z"
   },
   {
     "id": "3eb2c6afad542b9b",
@@ -2815,55 +2814,6 @@
     "publishedAt": "2026-12-11T15:26:08.000Z"
   },
   {
-    "id": "9c87d3b701ff244c",
-    "title": "Armed Fantasia Developers Refuse to Give Up After 505 Games Cancellation",
-    "summary": "Although 505 Games recently cancelled the Wild Arms spiritual successor Armed Fantasia, its developers have released a statement expressing their commitment to finding new partners and keeping the project alive. The Kickstarter-backed JRPG originally surpassed two million pounds in funding alongside its sibling project, Penny Blood.",
-    "content": [
-      "Back in September, publisher 505 Games announced that they had decided to cancel Armed Fantasia, a spiritual successor to the PlayStation 2 classic Wild Arms created by former producer Akifumi Kaneko. It was an unsurprising disappointment to many backers, given that the game's Kickstarter campaign, which doubled up as a crowdfunding effort for a Shadow Hearts successor called Penny Blood, raised over two million pounds.",
-      "However, the game may not be entirely dead yet, as its developers have released a public statement offering a small dash of hope to the community. They issued a sincere apology for both the long silence and the fact that the cancellation news leaked to the public before they could communicate it directly to their supporters.",
-      "The developers explained that they were busy determining their options when the news broke out, which prevented them from sharing the change in publishing plans themselves. They stressed that they are actively exploring every possible avenue to move development forward, including seeking partnerships with new publishers and development studios.",
-      "Reiterating their dedication to the project, the creators stated that nothing has changed for them as developers and they maintain full confidence that it will be a great game. Meanwhile, the sibling project Penny Blood has faced its own distinct challenges, but plans to secure a new publisher and get that game released are also still ongoing."
-    ],
-    "highlights": [
-      "505 Games previously cancelled Armed Fantasia, shocking its Kickstarter backers.",
-      "Developers are actively looking for new publishing partners to revive the JRPG project.",
-      "The game raised over two million pounds alongside its sibling project, Penny Blood."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans are experiencing a roller coaster of emotions, shifting from initial devastation over the 505 Games cancellation to cautious optimism following the developers' new statement. Many backers are expressing frustration over how the cancellation news leaked, while others are praising the team's resilience and promising to support future crowdfunding or publishing efforts.",
-      "viewpoints": [
-        {
-          "stance": "Cautiously Hopeful",
-          "detail": "Many community members are relieved to hear that the developers are actively seeking new publishing partners to save the project. Supporters believe that the massive Kickstarter backing proves there is a strong enough market demand to attract another publisher."
-        },
-        {
-          "stance": "Frustrated with Publishers",
-          "detail": "Other backers expressed heavy criticism toward 505 Games for mishandling the announcement and blindsiding the community. Players feel that crowdfunding campaigns deserve much better transparency and direct communication when things go wrong."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Armed Fantasia",
-    "gameScale": "Indie",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBD",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
-    "image": "https://assetsio.gnwcdn.com/armed-fantasia_7RU1wFs.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-12T19:09:40.000Z"
-  },
-  {
     "id": "e60be9cbda42f040",
     "title": "Skull and Bones Deluxe, s&box, and More Free Games Available This Week",
     "summary": "Gamers looking to expand their digital libraries without spending money can take advantage of several limited-time free game offers across the Epic Games Store, Steam, and Xbox platforms. Notable highlights include Skull and Bones Deluxe Edition on Epic and s&box transitioning to a free-to-play model.",
@@ -2911,6 +2861,55 @@
     "url": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-11-17",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11534731/skull_and_bones_ship_classes_3840.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp",
     "publishedAt": "2026-12-11T22:48:28.000Z"
+  },
+  {
+    "id": "9c87d3b701ff244c",
+    "title": "Armed Fantasia Developers Refuse to Give Up After 505 Games Cancellation",
+    "summary": "Although 505 Games recently cancelled the Wild Arms spiritual successor Armed Fantasia, its developers have released a statement expressing their commitment to finding new partners and keeping the project alive. The Kickstarter-backed JRPG originally surpassed two million pounds in funding alongside its sibling project, Penny Blood.",
+    "content": [
+      "Back in September, publisher 505 Games announced that they had decided to cancel Armed Fantasia, a spiritual successor to the PlayStation 2 classic Wild Arms created by former producer Akifumi Kaneko. It was an unsurprising disappointment to many backers, given that the game's Kickstarter campaign, which doubled up as a crowdfunding effort for a Shadow Hearts successor called Penny Blood, raised over two million pounds.",
+      "However, the game may not be entirely dead yet, as its developers have released a public statement offering a small dash of hope to the community. They issued a sincere apology for both the long silence and the fact that the cancellation news leaked to the public before they could communicate it directly to their supporters.",
+      "The developers explained that they were busy determining their options when the news broke out, which prevented them from sharing the change in publishing plans themselves. They stressed that they are actively exploring every possible avenue to move development forward, including seeking partnerships with new publishers and development studios.",
+      "Reiterating their dedication to the project, the creators stated that nothing has changed for them as developers and they maintain full confidence that it will be a great game. Meanwhile, the sibling project Penny Blood has faced its own distinct challenges, but plans to secure a new publisher and get that game released are also still ongoing."
+    ],
+    "highlights": [
+      "505 Games previously cancelled Armed Fantasia, shocking its Kickstarter backers.",
+      "Developers are actively looking for new publishing partners to revive the JRPG project.",
+      "The game raised over two million pounds alongside its sibling project, Penny Blood."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans are experiencing a roller coaster of emotions, shifting from initial devastation over the 505 Games cancellation to cautious optimism following the developers' new statement. Many backers are expressing frustration over how the cancellation news leaked, while others are praising the team's resilience and promising to support future crowdfunding or publishing efforts.",
+      "viewpoints": [
+        {
+          "stance": "Cautiously Hopeful",
+          "detail": "Many community members are relieved to hear that the developers are actively seeking new publishing partners to save the project. Supporters believe that the massive Kickstarter backing proves there is a strong enough market demand to attract another publisher."
+        },
+        {
+          "stance": "Frustrated with Publishers",
+          "detail": "Other backers expressed heavy criticism toward 505 Games for mishandling the announcement and blindsiding the community. Players feel that crowdfunding campaigns deserve much better transparency and direct communication when things go wrong."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Armed Fantasia",
+    "gameScale": "Indie",
+    "fanbaseScore": 6,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBD",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
+    "image": "https://assetsio.gnwcdn.com/armed-fantasia_7RU1wFs.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-12T19:09:40.000Z"
   },
   {
     "id": "129fcc5eafa3efe1",
