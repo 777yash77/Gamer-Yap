@@ -1,4 +1,28 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/5b3tAQ7Y2TBiUrXt2shrnJ-1920-80.jpg::subnautica 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an in-game cinematic screenshot directly from Subnautica 2, showing a character in a suit interacting with an alien creature. It is sharp, well-lit, visually app",
+    "checkedAt": "2026-12-15T18:05:16.498Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Metroid-Rav-Direct-Ann_12-15-26.jpg::metroid ravenous": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly matches the headline about a Metroid Ravenous Direct event, featuring official-style key art, clean typography, and relevant branding for the announcement.",
+    "checkedAt": "2026-12-15T18:03:57.592Z"
+  },
+  "https://assetsio.gnwcdn.com/Ciri_qamtuHi.png?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality promotional or cinematic art from The Witcher 4, accurately depicting a character from the game with great lighting and visual appeal, perfectly fit",
+    "checkedAt": "2026-12-15T18:02:05.843Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-buckskin-swamp-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows an in-game screenshot of swamp airboats fitting the Grand Theft Auto 6 setting, particularly relevant to exploring swampy areas for easter eggs like a sea monster.",
+    "checkedAt": "2026-12-15T18:01:50.387Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/The-Witcher-4_8aa558.jpg?w=1200::the witcher 4": {
     "ok": true,
     "score": 9,
@@ -1301,12 +1325,6 @@
     "reason": "The image is a high-quality in-game screenshot featuring a quirky character on a mobility scooter in a sunny residential setting, perfectly matching the headline about 'Leonida Man",
     "checkedAt": "2026-12-05T20:01:39.514Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/YNPRcJjrDG3mhoncdWFeMf-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features artwork directly relating to Dan Houser's American Caper, which is the primary subject of the article comparing it to GTA 6. The comic art style is striking, dyn",
-    "checkedAt": "2026-12-05T18:01:40.747Z"
-  },
   "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1360,6 +1378,18 @@
     "score": 8,
     "reason": "The image features high-quality cinematic in-game or promotional key art from Grand Theft Auto 6, showing a gritty scene with police lights, fitting the game and maintaining strong",
     "checkedAt": "2026-12-02T18:01:45.059Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/The_Witcher_IV_Cinematic_Reveal_CLEAN-1280x720.jpg::the witcher 4": {
+    "ok": false,
+    "score": 4,
+    "reason": "Although the image is visually striking and features The Witcher 4, the article headline is specifically about rating The Game Awards 2026, making this image topically irrelevant.",
+    "checkedAt": "2026-12-15T18:02:09.509Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/The-Witcher-4-Ciri.jpg?w=1200::the witcher 4": {
+    "ok": false,
+    "score": 4,
+    "reason": "While the image is a visually striking shot from The Witcher 4, the article headline is specifically about rating The Game Awards 2026, making the image topically irrelevant.",
+    "checkedAt": "2026-12-15T18:01:55.513Z"
   },
   "https://kotaku.com/app/uploads/2026/12/enterprise.jpg::topic:hbo-takin-star-trek": {
     "ok": false,
@@ -2177,6 +2207,12 @@
     "reason": "The image features high-quality, authentic-looking key art or in-game cutscene footage from Grand Theft Auto 6, showing the main protagonists in a well-composed and visually striki",
     "checkedAt": "2026-12-05T18:01:50.343Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/YNPRcJjrDG3mhoncdWFeMf-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features artwork directly relating to Dan Houser's American Caper, which is the primary subject of the article comparing it to GTA 6. The comic art style is striking, dyn",
+    "checkedAt": "2026-12-05T18:01:40.747Z"
+  },
   "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": false,
     "score": 3,
@@ -2818,29 +2854,5 @@
     "score": 9,
     "reason": "The image perfectly fits the headline about streaming GTA 6 on the Steam Deck, showing the game playing on the handheld device against a themed background. It is visually clean, sh",
     "checkedAt": "2026-12-01T20:01:45.002Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/gtavi-18-1796133698825.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality promotional artwork for Grand Theft Auto 6, showing the main protagonists in a rural setting with an explosion in the background, making it visually",
-    "checkedAt": "2026-12-01T18:02:16.731Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/pgTwJvucXFLqqu5Xn4TNQV-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an in-game screenshot or cutscene from Grand Theft Auto 6 matching the primary game and article topic, showing high visual fidelity and good composition.",
-    "checkedAt": "2026-12-01T18:02:07.066Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-11.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality in-game cutscene artwork from Grand Theft Auto 6, depicting an intense armed confrontation that fits the game and visually complements the article.",
-    "checkedAt": "2026-12-01T18:01:57.536Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/gtavi-55-1796143641187.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 10,
-    "reason": "This is an official, highly detailed, vibrant screenshot from Grand Theft Auto 6 showing Vice City's skyline during a dramatic thunderstorm, making it a perfect and stunning widesc",
-    "checkedAt": "2026-12-01T18:01:48.534Z"
   }
 }
