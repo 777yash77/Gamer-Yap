@@ -1,4 +1,10 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/43CqhJmRfEZevLuLQu7JKA-1920-80.jpg::wuthering waves": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a stunning, high-quality in-game cutscene screenshot from Wuthering Waves, perfectly matching the update article's theme with vibrant colors, excellent composition, an",
+    "checkedAt": "2026-12-15T04:02:04.209Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/geralt-1280x720.jpg::the witcher 3": {
     "ok": true,
     "score": 8,
@@ -2824,17 +2830,5 @@
     "score": 3,
     "reason": "The image features in-game characters from Grand Theft Auto 6, making it topically relevant to the article about glitching into Mandy's house. However, it is marred by heavy visual",
     "checkedAt": "2026-12-01T06:01:52.758Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/GaQgjPPGzuzrnCHdL4xVym-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image shows a high-quality in-game screenshot of a luxury vehicle in Grand Theft Auto 6, perfectly matching the guide headline about getting the Buckingham Jubilee.",
-    "checkedAt": "2026-12-01T04:01:53.431Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/07/07/la-noire-cover-art-1783462785433.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features high-quality key art reminiscent of LA Noire, which directly relates to the article discussing LA Noire 2 theories found within GTA 6 credits. The visual composi",
-    "checkedAt": "2026-12-01T04:01:39.512Z"
   }
 }
