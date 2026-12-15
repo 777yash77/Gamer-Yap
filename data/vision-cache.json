@@ -1,4 +1,10 @@
 {
+  "https://kotaku.com/app/uploads/2026/12/geralt-1280x720.jpg::the witcher 3": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Geralt of Rivia in a high-quality cinematic shot that directly relates to The Witcher franchise and the article topic discussing narrative continuity from The Wi",
+    "checkedAt": "2026-12-15T02:02:16.387Z"
+  },
   "https://kotaku.com/app/uploads/2026/11/gta-6-fps-1280x715.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -857,12 +863,6 @@
     "reason": "The image features a sharp, detailed in-game or cinematic screenshot of the protagonist from South of Midnight, making it highly relevant and visually compelling for the article.",
     "checkedAt": "2026-12-09T18:05:15.542Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/fbcc354766866314c13b429b3d14aabfda4ec3ef/ss_fbcc354766866314c13b429b3d14aabfda4ec3ef.1920x1080.jpg?t=1796829310::professor layton and the new world of steam": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from Professor Layton and the New World of Steam showing a puzzle interface, making it highly relevant to the article about spoiler rules. The vi",
-    "checkedAt": "2026-12-09T18:01:39.492Z"
-  },
   "https://kotaku.com/app/uploads/2026/12/WoWScrnShot_120726_171404-1280x720.jpg::world of warcraft": {
     "ok": true,
     "score": 8,
@@ -1283,11 +1283,11 @@
     "reason": "The image is an in-game gameplay screenshot depicting an action mission set at an airport, complete with HUD elements matching Grand Theft Auto style gameplay, making it both topic",
     "checkedAt": "2026-12-05T14:01:49.569Z"
   },
-  "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200::grand theft auto 6": {
     "ok": true,
-    "score": 8,
-    "reason": "The image clearly connects to the headline by featuring an in-game character alongside a side-by-side or composite layout that works well for a voice actor article, and the visual ",
-    "checkedAt": "2026-12-05T02:01:54.151Z"
+    "score": 9,
+    "reason": "The image features Jason from Grand Theft Auto 6 aiming a rifle from inside a car with bullet holes, directly connecting to the headline about Jason's car and vehicle-related gamep",
+    "checkedAt": "2026-12-04T16:03:01.685Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::world of warcraft": {
     "ok": true,
@@ -1721,6 +1721,12 @@
     "reason": "The image features the official PlayStation Plus logo on a clean blue background, which perfectly matches the headline regarding PlayStation Plus games for December. While it is a ",
     "checkedAt": "2026-12-09T18:02:00.741Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/fbcc354766866314c13b429b3d14aabfda4ec3ef/ss_fbcc354766866314c13b429b3d14aabfda4ec3ef.1920x1080.jpg?t=1796829310::professor layton and the new world of steam": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from Professor Layton and the New World of Steam showing a puzzle interface, making it highly relevant to the article about spoiler rules. The vi",
+    "checkedAt": "2026-12-09T18:01:39.492Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-bulletproof-cars.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2153,6 +2159,12 @@
     "reason": "The image features striking red lighting and high-contrast character art that fits well as a general gaming feature thumbnail for upcoming releases, although the subject is a bit a",
     "checkedAt": "2026-12-05T04:01:49.277Z"
   },
+  "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly connects to the headline by featuring an in-game character alongside a side-by-side or composite layout that works well for a voice actor article, and the visual ",
+    "checkedAt": "2026-12-05T02:01:54.151Z"
+  },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-30.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2206,12 +2218,6 @@
     "score": 9,
     "reason": "The image features a high-quality in-game screenshot/cutscene from Grand Theft Auto 6, showing a character in a tropical setting fitting for the franchise, making it both topically",
     "checkedAt": "2026-12-04T18:02:16.690Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Jason from Grand Theft Auto 6 aiming a rifle from inside a car with bullet holes, directly connecting to the headline about Jason's car and vehicle-related gamep",
-    "checkedAt": "2026-12-04T16:03:01.685Z"
   },
   "https://assets-prd.ignimgs.com/2026/12/04/gta-6-chap-3-blog-1796386525818.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": false,
@@ -2830,35 +2836,5 @@
     "score": 8,
     "reason": "The image features high-quality key art reminiscent of LA Noire, which directly relates to the article discussing LA Noire 2 theories found within GTA 6 credits. The visual composi",
     "checkedAt": "2026-12-01T04:01:39.512Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/gta-6-jason-m4-1796084582769.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character aiming a rifle against a bright sunlit backdrop. It is visually engaging and directly r",
-    "checkedAt": "2026-12-01T02:01:47.282Z"
-  },
-  "https://kotaku.com/app/uploads/2025/05/feed8131c865d8e6c207e1b96f96096e-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "This is an iconic, highly vibrant official screenshot from Grand Theft Auto 6 featuring a character floating on a pink inflatable flamingo in a pool, perfectly capturing the Florid",
-    "checkedAt": "2026-12-01T02:01:37.442Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-saw-trap-5.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The screenshot shows a character in a tense, cinematic red-lit environment that fits the Saw Easter egg theme described in the headline for GTA 6. The composition is atmospheric an",
-    "checkedAt": "2026-12-01T00:02:24.681Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-saw-trap-2.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image shows a map of an island region with names like Moreau and East Lummox County, which does not correspond to Grand Theft Auto 6 or its map regions, making it irrelevant an",
-    "checkedAt": "2026-12-01T00:02:20.023Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-saw-trap.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
-    "ok": false,
-    "score": 4,
-    "reason": "The image is relevant to GTA 6 and appears to depict the referenced Saw trap Easter egg, but it is far too dark and muddy, making it visually unappealing as a website thumbnail.",
-    "checkedAt": "2026-12-01T00:02:17.660Z"
   }
 }
