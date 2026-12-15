@@ -1,4 +1,22 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/E8bY4gZmrGBt6YyBv7f8wc-1920-80.jpg::cyberpunk 2077": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from Cyberpunk 2077 showing a custom photo mode selfie, which fits the context of player-created content and modding. It is bright, clear, and vi",
+    "checkedAt": "2026-12-15T10:03:34.545Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/eshop.png?w=1200::topic:ninte-copyc-eshop-gtfo": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features the official Nintendo Switch branding and logo which directly relates to the headline about Nintendo and the eShop platform. It is clean, sharp, and visually str",
+    "checkedAt": "2026-12-15T10:02:55.088Z"
+  },
+  "https://assetsio.gnwcdn.com/geralt-ciri.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features characters from The Witcher series, which is directly relevant to the article about The Witcher 4, despite the lack of direct Lady Gaga depiction. The compositio",
+    "checkedAt": "2026-12-15T10:01:42.226Z"
+  },
   "https://assetsio.gnwcdn.com/spyro-a-realm-beyond_8C8Z8vc.jpg?width=1200&quality=85&format=jpg&auto=webp::spyro": {
     "ok": true,
     "score": 9,
@@ -1360,12 +1378,6 @@
     "score": 8,
     "reason": "The image features high-quality cinematic in-game or promotional key art from Grand Theft Auto 6, showing a gritty scene with police lights, fitting the game and maintaining strong",
     "checkedAt": "2026-12-02T18:01:45.059Z"
-  },
-  "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Lucia from Grand Theft Auto 6 sitting in a car, perfectly aligning with the article's focus on a GTA 6 walkthrough. Visually, it is sharp, well-composed, feature",
-    "checkedAt": "2026-12-01T10:02:08.703Z"
   },
   "https://kotaku.com/app/uploads/2026/12/witcher-4-tankred-1280x720.jpg::the witcher 4": {
     "ok": false,
@@ -2812,17 +2824,5 @@
     "score": 9,
     "reason": "The image features official key art with the exact title 'Hark the Ghoul' clearly displayed, making it highly relevant to the release date announcement. It is visually striking, vi",
     "checkedAt": "2026-12-01T12:01:51.777Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/baybnPu24xjdbVRFtW4UPU-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image shows a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character aiming a scoped rifle outdoors, which is a perfect fit for a hunting guide article.",
-    "checkedAt": "2026-12-01T10:01:45.186Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/11/Retail-Hell_11-26-26.jpg::retail hell": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is the official key art/title screen for 'Retail Hell', directly matching the headline and game title. It features striking, high-quality horror-themed illustration work ",
-    "checkedAt": "2026-12-01T10:01:32.171Z"
   }
 }
