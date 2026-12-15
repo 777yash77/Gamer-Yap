@@ -1,4 +1,16 @@
 {
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_17.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official high-quality key art from Grand Theft Auto 6, showing the main protagonists Lucia and Jason, making it extremely relevant and visually striking for the ",
+    "checkedAt": "2026-12-15T22:02:06.418Z"
+  },
+  "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=1200&quality=85&format=jpg&auto=webp::final fantasy 7 revelation": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Cloud from Final Fantasy 7 with an expressive, shocked, or stressed facial reaction positioned directly in front of a system storage menu showing hard drive capa",
+    "checkedAt": "2026-12-15T22:01:54.093Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/vignettegta6-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1265,12 +1277,6 @@
     "reason": "The image directly relates to the touching news story about Bethesda inviting a sick fan to play The Elder Scrolls 6 early, showing the fan alongside Todd Howard at the studio. It ",
     "checkedAt": "2026-12-07T00:02:27.302Z"
   },
-  "https://assets-prd.ignimgs.com/2026/12/05/fortnite-infinite-key-art-1796501025926.png?width=1280&format=jpg&auto=webp&quality=80::fortnite": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art from Fortnite showcasing various characters, making it highly relevant to the article update headline. It is visually vibrant, sharp, and well-c",
-    "checkedAt": "2026-12-06T22:01:52.243Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/LYQ9euGgaqKzBnya6b3R4b-1920-80.jpg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -2038,6 +2044,12 @@
     "score": 3,
     "reason": "The image clearly shows a character from Final Fantasy XIV, making it topically relevant to the article. However, it suffers from a very tight, awkward head crop, low fidelity, and",
     "checkedAt": "2026-12-07T00:02:08.386Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/05/fortnite-infinite-key-art-1796501025926.png?width=1280&format=jpg&auto=webp&quality=80::fortnite": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art from Fortnite showcasing various characters, making it highly relevant to the article update headline. It is visually vibrant, sharp, and well-c",
+    "checkedAt": "2026-12-06T22:01:52.243Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/12/does-lucia-die-in-gta-6-1024x576.png::grand theft auto 6": {
     "ok": true,
@@ -2836,35 +2848,5 @@
     "score": 8,
     "reason": "The image is a clear, high-quality in-game screenshot from Grand Theft Auto 6, depicting a character standing in front of holiday decorations. It is visually appealing, well-lit, a",
     "checkedAt": "2026-12-02T00:01:43.324Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-jasopn-lucia-bank-robbery.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official-looking promotional screenshot from Grand Theft Auto 6 depicting a bank robbery scene, which matches the headline about gameplay achievements. However, the",
-    "checkedAt": "2026-12-01T22:02:02.024Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/ultimate_edition_hawk_and_little_morgan_revolvers_01.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image shows a person holding a large scoped revolver, which is unrelated to Grand Theft Auto 6 and contradicts the article's headline about a nonlethal run.",
-    "checkedAt": "2026-12-01T22:01:57.319Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/gta-6-couple-with-gun.jpg?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features AI-generated characters that do not resemble Lucia and Jason from GTA 6, making it irrelevant and misleading for an official Grand Theft Auto article.",
-    "checkedAt": "2026-12-01T22:01:52.382Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jason_and_lucia_02.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "Although the image is visually clean and well-composed, it depicts characters and a setting from a completely different game or generic shooter rather than Grand Setup Auto 6, maki",
-    "checkedAt": "2026-12-01T22:01:47.428Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jason_and_lucia_02.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features generic characters holding assault rifles in front of a bank vault, which does not depict Grand Theft Auto 6 characters or its specific art style, making it irre",
-    "checkedAt": "2026-12-01T22:01:43.628Z"
   }
 }
