@@ -1,5 +1,106 @@
 [
   {
+    "id": "1f4332dc41d491ef",
+    "title": "Epic Games COO Claims Grand Theft Auto 6 Features Are 'Not Out Of Reach Of AI'",
+    "summary": "Epic Games leadership has reignited industry debate surrounding artificial intelligence after suggesting that the complex features seen in upcoming blockbusters like Grand Theft Auto 6 are achievable through generative tech. The remarks have quickly drawn heavy scrutiny from players and developers alike across social media platforms.",
+    "content": [
+      "Epic Games leadership has once again sparked intense discussions across the video game industry regarding the future of artificial intelligence in development. Recent comments suggest that the advanced features showcased in highly anticipated titles like Grand Theft Auto 6 are fundamentally achievable through upcoming AI tools rather than traditional manual development alone.",
+      "The statements arrived amid an ongoing, highly polarized industry-wide conversation concerning the integration of generative AI within game studios. While corporate leadership figures often highlight the potential efficiencies of these technologies, developers and players have grown increasingly vocal about creative authenticity and job security.",
+      "Grand Theft Auto 6, developed by Rockstar Games, stands as one of the most anticipated AAA blockbusters in gaming history, known for its extreme attention to detail, intricate open-world physics, and massive scope. Attributing such complex design milestones to potential AI capabilities has naturally raised eyebrows across the global gaming community.",
+      "As tech companies and major game publishers continue to push forward with new AI initiatives, the friction between corporate vision and community sentiment remains palpable. Observers note that these ongoing remarks will likely fuel further debate as the industry navigates the boundaries of automation in creative spaces."
+    ],
+    "highlights": [
+      "Epic Games COO suggests Grand Theft Auto 6 features could be reached by AI.",
+      "Remarks spark fresh debate regarding generative technology in AAA development.",
+      "Community and industry observers express skepticism over AI capabilities in complex design."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers and industry professionals on social media have expressed strong skepticism and frustration over Epic leadership's comments regarding AI. Many users argue that equating handcrafted open-world mastery with generative automation minimizes the immense labor and artistic vision required by human developers.",
+      "viewpoints": [
+        {
+          "stance": "Skeptical of AI Claims",
+          "detail": "Community members argue that complex game mechanics, bespoke animations, and immersive storytelling cannot simply be replicated by automated tools without sacrificing quality. Critics emphasize that the unique charm of blockbuster games comes directly from human creativity."
+        },
+        {
+          "stance": "Corporate Disconnect",
+          "detail": "Many players noted a growing disconnect between tech executives pushing AI solutions and the actual desires of consumers who value human-made artistry. Observers feel that reducing massive projects like Grand Theft Auto 6 to algorithmic outputs disrespects the developers' craft."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": true,
+    "controversyAngle": "AI Mandate Backlash",
+    "isTrending": true,
+    "importance": 8,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621",
+    "image": "https://kotaku.com/app/uploads/2026/11/gta-6-fps-1280x715.jpg",
+    "publishedAt": "2026-12-14T22:00:13.000Z"
+  },
+  {
+    "id": "6f40fec0c0691afc",
+    "title": "The Witcher 4 Devs Discuss Passing The Torch To Ciri While Lady Gaga Joins The Cast",
+    "summary": "CD Projekt Red has confirmed that The Witcher 4 will kick off a brand new trilogy starring Ciri instead of Geralt, though the beloved witcher will still make appearances. Developers explained that moving on helps prevent the franchise from falling into repetitive patterns, while a surprise new expansion for The Witcher 3 titled Songs of the Past will also bring players back to Geralt in 2027.",
+    "content": [
+      "The Witcher 4 is set to launch in 2028 and will kick off an entirely new trilogy that features Ciri as the main playable character rather than Geralt. Game director Philip Weber told GameSpot that while The Witcher 3's Blood and Wine expansion provided a definitive ending for Geralt, it does not mean he can never appear again. Weber emphasized that the team wanted to avoid falling into the trap of doing the same thing over and over again by introducing a fresh protagonist.",
+      "Complementing the upcoming sequel, CD Projekt Red announced Songs of the Past, an unexpected new expansion for The Witcher 3 that releases in 2027—some 12 years after the original game debuted. This upcoming expansion will let players step into Geralt's boots once more to explore a brand new region, satisfying fans who are eager for more stories featuring the iconic monster slayer.",
+      "The Witcher 4 production director Mitręga Małgorzata expressed excitement over creating a new entry with a different protagonist, noting that Ciri brings a distinct and amazing tone to the series. Although Ciri is different from Geralt, Małgorzata pointed out that players can still see Geralt's influence in her movements and combat style due to her old-school approach.",
+      "Cinematics director Kajetan Kapuściński confirmed to GamesBeat that Geralt will not be playable in The Witcher 4, and that it is still too soon to reveal full details regarding his involvement. However, Kapuściński teased that Geralt's appearances will symbolize a formal passing of the torch. Furthermore, the game will feature a high-profile celebrity cast headlined by Lady Gaga as Aurelia, alongside Vikings actor Travis Fimmel and Harry Potter's Matthew Lewis."
+    ],
+    "highlights": [
+      "The Witcher 4 launches in 2028 and stars Ciri as the main playable protagonist.",
+      "Geralt will not be playable in The Witcher 4, but will appear in scenes symbolizing a passing of the torch.",
+      "An unexpected new Witcher 3 expansion titled Songs of the Past is scheduled to release in 2027.",
+      "The upcoming sequel features a star-studded cast including Lady Gaga, Travis Fimmel, and Matthew Lewis."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players online are currently divided over CD Projekt Red's decision to sideline Geralt as the main playable character in favor of Ciri. While many fans are thrilled to see Ciri take center stage and praise the casting announcements, others express skepticism about shifting away from the franchise's iconic protagonist.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Ciri",
+          "detail": "Many fans believe Ciri is a natural choice for the next protagonist and are eager to see how her combat style and unique narrative tone will shape the new trilogy."
+        },
+        {
+          "stance": "Missing Geralt",
+          "detail": "Some long-time players feel disappointed that Geralt is no longer playable, arguing that the franchise is deeply tied to his specific character and journey."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "The Witcher 4",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2028",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 10,
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/geraltw4.png?w=1200",
+    "publishedAt": "2026-12-14T21:01:22.000Z"
+  },
+  {
     "id": "8cd3cc4a43601a9b",
     "title": "BioShock Community Reflects on Franchise Future After 13 Years and New Trailer Hints",
     "summary": "Fans are discussing the future of the BioShock franchise following a new trailer and years of waiting, comparing it to Ken Levine's upcoming Judas and past entries. Community members are debating thematic ambitions, moral choices, and the lack of concrete gameplay footage so far.",
@@ -204,57 +305,6 @@
     "url": "https://www.pcgamesn.com/divinity/gameplay-pax-2027",
     "image": "https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-14T17:05:27.000Z"
-  },
-  {
-    "id": "ef3c6641fa221607",
-    "title": "Hollow Knight: Silksong DLC Impressions and First Boss Challenge",
-    "summary": "Players returning to Hollow Knight: Silksong are finding its initial downloadable content underwhelming in some aspects, though the first boss serves as an immediate and challenging wake-up call.",
-    "content": [
-      "Hollow Knight: Silksong has captured the attention of the gaming community once again with the rollout of its newest downloadable content.",
-      "Initial player impressions suggest that parts of the new content feel a bit underwhelming compared to the soaring expectations set by the base game.",
-      "However, the experience quickly shifts gears when players encounter the first major boss of the expansion.",
-      "Serving as a brutal and welcome reminder of the series' signature difficulty, this initial boss fight delivers the intense challenge that fans have come to expect."
-    ],
-    "highlights": [
-      "New Hollow Knight: Silksong DLC sparks community discussion",
-      "Initial areas and content feel somewhat underwhelming to some players",
-      "First boss acts as a challenging wake-up call and difficulty reminder",
-      "Brings back the classic intense gameplay loop of the franchise"
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Social media discussions are divided over the new Hollow Knight: Silksong DLC, with some fans feeling underwhelmed by the overall pacing while others praise the intense difficulty of the opening boss encounter.",
-      "viewpoints": [
-        {
-          "stance": "Underwhelmed by Content",
-          "detail": "Some community members feel that the early sections of the DLC lack the punch and expansive feel of the main game. They hope subsequent areas will offer more depth."
-        },
-        {
-          "stance": "Praising the Challenge",
-          "detail": "Other players are thrilled with the first boss, noting it provides the exact kind of skill check and brutal combat the franchise is known for."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Hollow Knight: Silksong",
-    "gameScale": "Indie",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/silksongs-dlc-feels-thin-but-its-first-boss-is-a-welcome-punch-in-the-face-2001008536",
-    "image": "https://kotaku.com/app/uploads/2026/12/sea-of-sorrow-1280x720.jpg",
-    "publishedAt": "2026-12-14T19:00:30.000Z"
   },
   {
     "id": "27883521352fd9ba",
@@ -463,43 +513,43 @@
     "publishedAt": "2026-12-14T15:00:25.000Z"
   },
   {
-    "id": "25f1aca364cd455e",
-    "title": "Hollow Knight: Silksong - Sea Of Sorrow DLC Review: A Beautiful, Free Voyage Worth Plundering",
-    "summary": "The Sea of Sorrow expansion for Hollow Knight: Silksong delivers an entirely free 5-6 hour nautical adventure featuring multiple distinct island maps, sublime music, and memorable boss fights. While enemy variety is somewhat limited, the DLC offers a wonderful change of pace for returning players.",
+    "id": "ef3c6641fa221607",
+    "title": "Hollow Knight: Silksong DLC Impressions and First Boss Challenge",
+    "summary": "Players returning to Hollow Knight: Silksong are finding its initial downloadable content underwhelming in some aspects, though the first boss serves as an immediate and challenging wake-up call.",
     "content": [
-      "Coming back to Hollow Knight: Silksong for the Sea of Sorrow expansion offers a fresh nautical twist on Pharloom's familiar hostility, especially for players diving in with a 100% save file in Act 3. While the expansion leans slightly on the easier side for veteran players, it quickly shakes off any rust and provides another compelling challenge.",
-      "Unlike the main game's sprawling interconnected world, Sea of Sorrow consists of a series of smaller, distinct maps reminiscent of the first half of Castlevania: Order of Ecclesia. Players sail to individual islands, explore, and uncover new paths, creating an experience that feels initially disjointed before opening up into larger, more cohesive locations.",
-      "Pharloom Bay and its surrounding islands boast a beautifully melancholic atmosphere, accompanied by what might be Christopher Larkin's best musical work yet, featuring soft violins and serene pianos set against crashing waves. Alongside tranquil activities like fishing, the DLC ramps up into explosive setpieces, such as a frantic dash across a storm-ravaged fleet of boats.",
-      "Combat remains a highlight, featuring manageable difficulty alongside brutal flying enemies and brilliant boss encounters, including a standout secret boss and an emotional final battle. Although the expansion suffers from limited enemy variety with fewer than ten new types, it provides an exceptional, completely free 5 to 6 hours of additional gameplay."
+      "Hollow Knight: Silksong has captured the attention of the gaming community once again with the rollout of its newest downloadable content.",
+      "Initial player impressions suggest that parts of the new content feel a bit underwhelming compared to the soaring expectations set by the base game.",
+      "However, the experience quickly shifts gears when players encounter the first major boss of the expansion.",
+      "Serving as a brutal and welcome reminder of the series' signature difficulty, this initial boss fight delivers the intense challenge that fans have come to expect."
     ],
     "highlights": [
-      "Completely free DLC offering 5 to 6 hours of new gameplay set across multiple smaller island maps.",
-      "Features sublime music by Christopher Larkin and a beautifully melancholic nautical atmosphere.",
-      "Includes thrilling setpieces like storm-tossed boat dashes and an emotional final boss encounter.",
-      "Minor criticisms include limited enemy variety with fewer than ten new enemy types."
+      "New Hollow Knight: Silksong DLC sparks community discussion",
+      "Initial areas and content feel somewhat underwhelming to some players",
+      "First boss acts as a challenging wake-up call and difficulty reminder",
+      "Brings back the classic intense gameplay loop of the franchise"
     ],
     "socialPulse": {
-      "sentiment": "Hyped",
+      "sentiment": "Mixed",
       "viralPlatforms": [
         "Reddit",
         "X / Twitter",
         "YouTube"
       ],
-      "summary": "Fans are overwhelmingly thrilled that Team Cherry delivered a substantial, completely free expansion for Silksong. Players are heavily discussing the atmospheric music, the surprising addition of fishing mechanics, and the emotional impact of the new boss fights.",
+      "summary": "Social media discussions are divided over the new Hollow Knight: Silksong DLC, with some fans feeling underwhelmed by the overall pacing while others praise the intense difficulty of the opening boss encounter.",
       "viewpoints": [
         {
-          "stance": "Praise for Content Quality",
-          "detail": "Many players are amazed that an expansion of this scale and emotional depth was released completely free of charge. Fans are particularly highlighting the brilliant secret boss and Christopher Larkin's incredible soundtrack."
+          "stance": "Underwhelmed by Content",
+          "detail": "Some community members feel that the early sections of the DLC lack the punch and expansive feel of the main game. They hope subsequent areas will offer more depth."
         },
         {
-          "stance": "Critique on Enemy Variety",
-          "detail": "Some community members note that the limited enemy variety becomes noticeable during late-game gauntlets. However, most agree that the stunning island design and fun nautical mechanics easily outweigh this minor drawback."
+          "stance": "Praising the Challenge",
+          "detail": "Other players are thrilled with the first boss, noting it provides the exact kind of skill check and brutal combat the franchise is known for."
         }
       ]
     },
     "category": "Reviews",
     "gameTitle": "Hollow Knight: Silksong",
-    "gameScale": "AA",
+    "gameScale": "Indie",
     "fanbaseScore": 10,
     "isUpcoming": false,
     "isRumor": false,
@@ -507,11 +557,61 @@
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": true,
+    "importance": 6,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/silksongs-dlc-feels-thin-but-its-first-boss-is-a-welcome-punch-in-the-face-2001008536",
+    "image": "https://kotaku.com/app/uploads/2026/12/sea-of-sorrow-1280x720.jpg",
+    "publishedAt": "2026-12-14T19:00:30.000Z"
+  },
+  {
+    "id": "c1e47b258171f894",
+    "title": "GTA 6 Radio Host Rejected Songs Out of Dislike as Trolls Exploit Xbox AI Moderation",
+    "summary": "Players on Reddit are buzzing over revelations that a GTA 6 radio host intentionally rejected bands they dislike, while a separate wave of Xbox account suspensions hit users due to trolls exploiting automated AI moderation with the achievement name 'Tits Ass Drug Money'.",
+    "content": [
+      "Recent discussions within the gaming community have brought light to behind-the-scenes details regarding GTA 6's in-game radio stations. Fans discovered that a radio host actively rejected songs for his station because he personally dislikes the bands involved, leaving players disappointed by the narrow and overly old-school playlist.",
+      "Community reactions on Reddit highlighted widespread frustration over this curatorial choice. Many users argued that the decision prevents newer bands from getting a spotlight and creates an unnecessary gap between the player base and the radio station's target audience.",
+      "Meanwhile, Xbox users faced a completely separate headache involving platform safety systems. Trolls looking to cause trouble took full advantage of Microsoft's automated AI moderation tools by reporting player profiles referencing the Achievement phrase 'Tits Ass Drug Money'.",
+      "This exploit led directly to multiple unwarranted Xbox account suspensions across the platform. Players criticized the effectiveness of these automated systems, pointing out how easily bad actors can weaponize god-awful AI moderation tools against innocent gamers."
+    ],
+    "highlights": [
+      "A GTA 6 radio host allegedly rejected bands for his in-game station purely out of personal dislike.",
+      "Fans expressed disappointment that the radio playlist leans too heavily into old-school tracks.",
+      "Trolls weaponized Microsoft's AI moderation tools to trigger wrongful Xbox account suspensions.",
+      "Profiles were targeted using the achievement name 'Tits Ass Drug Money' to trick automated systems."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Gamers on social media are heavily criticizing both the curator decisions behind GTA 6's radio stations and Microsoft's flawed automated moderation. Players feel alienated by the narrow music selection and outraged that trolls can easily manipulate Xbox safety systems to issue unfair account bans.",
+      "viewpoints": [
+        {
+          "stance": "Frustrated with Radio Curation",
+          "detail": "Fans feel the radio host's personal bias ruined the soundtrack's potential by excluding newer bands and locking out broader fan appeal. Many believe the playlist ended up too outdated for the majority of the player base."
+        },
+        {
+          "stance": "Outraged by AI Moderation",
+          "detail": "Community members are slamming Microsoft for relying on automated tools that easily fall prey to malicious trolling. The wrongful suspensions have sparked renewed debate over the safety and reliability of current console reporting systems."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": true,
+    "controversyAngle": "AI Moderation Backlash",
+    "isTrending": true,
     "importance": 8,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/hollow-knight-silksong-sea-of-sorrow",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/hollow-knight-silksong-dlc-sea-of-sorrow-special-announcement.jpg",
-    "publishedAt": "2026-12-14T14:00:00.000Z"
+    "source": "Kotaku",
+    "url": "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-achievement-ai-xbox-profile-ban-2001008472",
+    "image": "https://kotaku.com/app/uploads/2026/12/titsass-1280x720.jpg",
+    "publishedAt": "2026-12-14T10:00:52.000Z"
   },
   {
     "id": "0ce8e69662fef8cd",
@@ -565,54 +665,55 @@
     "publishedAt": "2026-12-14T13:06:30.000Z"
   },
   {
-    "id": "c1e47b258171f894",
-    "title": "GTA 6 Radio Host Rejected Songs Out of Dislike as Trolls Exploit Xbox AI Moderation",
-    "summary": "Players on Reddit are buzzing over revelations that a GTA 6 radio host intentionally rejected bands they dislike, while a separate wave of Xbox account suspensions hit users due to trolls exploiting automated AI moderation with the achievement name 'Tits Ass Drug Money'.",
+    "id": "25f1aca364cd455e",
+    "title": "Hollow Knight: Silksong - Sea Of Sorrow DLC Review: A Beautiful, Free Voyage Worth Plundering",
+    "summary": "The Sea of Sorrow expansion for Hollow Knight: Silksong delivers an entirely free 5-6 hour nautical adventure featuring multiple distinct island maps, sublime music, and memorable boss fights. While enemy variety is somewhat limited, the DLC offers a wonderful change of pace for returning players.",
     "content": [
-      "Recent discussions within the gaming community have brought light to behind-the-scenes details regarding GTA 6's in-game radio stations. Fans discovered that a radio host actively rejected songs for his station because he personally dislikes the bands involved, leaving players disappointed by the narrow and overly old-school playlist.",
-      "Community reactions on Reddit highlighted widespread frustration over this curatorial choice. Many users argued that the decision prevents newer bands from getting a spotlight and creates an unnecessary gap between the player base and the radio station's target audience.",
-      "Meanwhile, Xbox users faced a completely separate headache involving platform safety systems. Trolls looking to cause trouble took full advantage of Microsoft's automated AI moderation tools by reporting player profiles referencing the Achievement phrase 'Tits Ass Drug Money'.",
-      "This exploit led directly to multiple unwarranted Xbox account suspensions across the platform. Players criticized the effectiveness of these automated systems, pointing out how easily bad actors can weaponize god-awful AI moderation tools against innocent gamers."
+      "Coming back to Hollow Knight: Silksong for the Sea of Sorrow expansion offers a fresh nautical twist on Pharloom's familiar hostility, especially for players diving in with a 100% save file in Act 3. While the expansion leans slightly on the easier side for veteran players, it quickly shakes off any rust and provides another compelling challenge.",
+      "Unlike the main game's sprawling interconnected world, Sea of Sorrow consists of a series of smaller, distinct maps reminiscent of the first half of Castlevania: Order of Ecclesia. Players sail to individual islands, explore, and uncover new paths, creating an experience that feels initially disjointed before opening up into larger, more cohesive locations.",
+      "Pharloom Bay and its surrounding islands boast a beautifully melancholic atmosphere, accompanied by what might be Christopher Larkin's best musical work yet, featuring soft violins and serene pianos set against crashing waves. Alongside tranquil activities like fishing, the DLC ramps up into explosive setpieces, such as a frantic dash across a storm-ravaged fleet of boats.",
+      "Combat remains a highlight, featuring manageable difficulty alongside brutal flying enemies and brilliant boss encounters, including a standout secret boss and an emotional final battle. Although the expansion suffers from limited enemy variety with fewer than ten new types, it provides an exceptional, completely free 5 to 6 hours of additional gameplay."
     ],
     "highlights": [
-      "A GTA 6 radio host allegedly rejected bands for his in-game station purely out of personal dislike.",
-      "Fans expressed disappointment that the radio playlist leans too heavily into old-school tracks.",
-      "Trolls weaponized Microsoft's AI moderation tools to trigger wrongful Xbox account suspensions.",
-      "Profiles were targeted using the achievement name 'Tits Ass Drug Money' to trick automated systems."
+      "Completely free DLC offering 5 to 6 hours of new gameplay set across multiple smaller island maps.",
+      "Features sublime music by Christopher Larkin and a beautifully melancholic nautical atmosphere.",
+      "Includes thrilling setpieces like storm-tossed boat dashes and an emotional final boss encounter.",
+      "Minor criticisms include limited enemy variety with fewer than ten new enemy types."
     ],
     "socialPulse": {
-      "sentiment": "Backlash",
+      "sentiment": "Hyped",
       "viralPlatforms": [
         "Reddit",
-        "X / Twitter"
+        "X / Twitter",
+        "YouTube"
       ],
-      "summary": "Gamers on social media are heavily criticizing both the curator decisions behind GTA 6's radio stations and Microsoft's flawed automated moderation. Players feel alienated by the narrow music selection and outraged that trolls can easily manipulate Xbox safety systems to issue unfair account bans.",
+      "summary": "Fans are overwhelmingly thrilled that Team Cherry delivered a substantial, completely free expansion for Silksong. Players are heavily discussing the atmospheric music, the surprising addition of fishing mechanics, and the emotional impact of the new boss fights.",
       "viewpoints": [
         {
-          "stance": "Frustrated with Radio Curation",
-          "detail": "Fans feel the radio host's personal bias ruined the soundtrack's potential by excluding newer bands and locking out broader fan appeal. Many believe the playlist ended up too outdated for the majority of the player base."
+          "stance": "Praise for Content Quality",
+          "detail": "Many players are amazed that an expansion of this scale and emotional depth was released completely free of charge. Fans are particularly highlighting the brilliant secret boss and Christopher Larkin's incredible soundtrack."
         },
         {
-          "stance": "Outraged by AI Moderation",
-          "detail": "Community members are slamming Microsoft for relying on automated tools that easily fall prey to malicious trolling. The wrongful suspensions have sparked renewed debate over the safety and reliability of current console reporting systems."
+          "stance": "Critique on Enemy Variety",
+          "detail": "Some community members note that the limited enemy variety becomes noticeable during late-game gauntlets. However, most agree that the stunning island design and fun nautical mechanics easily outweigh this minor drawback."
         }
       ]
     },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
+    "category": "Reviews",
+    "gameTitle": "Hollow Knight: Silksong",
+    "gameScale": "AA",
     "fanbaseScore": 10,
-    "isUpcoming": true,
+    "isUpcoming": false,
     "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": true,
-    "controversyAngle": "AI Moderation Backlash",
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
     "isTrending": true,
     "importance": 8,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-achievement-ai-xbox-profile-ban-2001008472",
-    "image": "https://kotaku.com/app/uploads/2026/12/titsass-1280x720.jpg",
-    "publishedAt": "2026-12-14T10:00:52.000Z"
+    "source": "Nintendo Life",
+    "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/hollow-knight-silksong-sea-of-sorrow",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/hollow-knight-silksong-dlc-sea-of-sorrow-special-announcement.jpg",
+    "publishedAt": "2026-12-14T14:00:00.000Z"
   },
   {
     "id": "66e21fd7269119e6",
@@ -966,7 +1067,7 @@
     "releaseWindow": "Dec. 18, 2026",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "Polygon",
     "url": "https://www.polygon.com/fortnite-avengers-doomsday-trailer",
@@ -1220,7 +1321,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 6,
     "source": "VGC",
     "url": "https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance",
@@ -1433,6 +1534,58 @@
     "publishedAt": "2026-12-13T19:31:40.000Z"
   },
   {
+    "id": "74f6691dd0c9ee89",
+    "title": "Should You Help Mattia in GTA 6? VC Baby Mission, Explained",
+    "summary": "This walkthrough guide explains the consequences of helping or refusing Mattia during the VC Baby mission in Grand Theft Auto 6. Players face critical choices regarding Mattia's escape from Giorgio's penthouse, impacting criminal profiles and narrative flavor.",
+    "content": [
+      "Mattia Tauro serves as a major narrative catalyst in Grand Theft Auto 6, driving the events that lead players out of Chapter One and ultimately setting up the conflicts of Chapter Five. Though his screen time is relatively minor, his actions shape the core trajectory of the story.",
+      "At the end of Chapter Four, players discover that Giorgio Gallo was impersonating Mattia to message Lucia, eventually bringing Mattia back to beg Jason and Lucia for forgiveness. Giorgio hands Jason an unloaded gun to shoot Mattia; pulling the trigger results in a negative mark on your criminal profile, while refusing leaves you marked as restrained, which counts as a positive.",
+      "During Chapter Five's VC Baby mission, Mattia and Katerina are trapped under house arrest in the penthouse with Jason and Lucia. When Katerina goes into labor, Giorgio's goons rush her to the hospital but leave Mattia behind, prompting him to beg Jason and Lucia for help escaping the penthouse guards.",
+      "If you choose to help Mattia, you must distract the guards and drive him to the hospital against the clock before Katerina gives birth. Refusing to help leads Mattia to throw himself off a balcony and break his leg, which similarly forces Giorgio's hand to have him taken to the hospital.",
+      "Upon reaching the hospital, players can choose whether or not to shake Mattia's hand, though this final gesture has no mechanical bearing on the mission's outcome. Interestingly, the only way to see Mattia and Katerina again is by achieving a bad ending, which features a final scene of the pair living happily with their baby."
+    ],
+    "highlights": [
+      "Learn the exact outcomes of helping or refusing Mattia during the Chapter Five VC Baby mission.",
+      "Discover how shooting at Giorgio's gun-test affects your criminal profile.",
+      "Find out why Mattia ends up at the hospital regardless of whether you assist his escape.",
+      "Uncover how to catch a glimpse of Mattia and Katerina's fate during the game's bad ending."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "Discord"
+      ],
+      "summary": "Players across community boards are heavily discussing various gameplay mechanics, story choices, and peripheral elements like the in-game radio station curation. While some fans are deeply engaged in mapping out narrative consequences and character fates, others are actively debating track selections and metal representation on the radio stations.",
+      "viewpoints": [
+        {
+          "stance": "Immersive Storytelling Praise",
+          "detail": "Many players appreciate the intricate moral choices and character interactions scattered throughout missions like the VC Baby sequence. They enjoy how minor dialogue decisions and profile marks add replayability and depth to the criminal underworld experience."
+        },
+        {
+          "stance": "Radio Curation Debate",
+          "detail": "Community discussions on platforms like Reddit have critiqued the metal and rock track selections for being overly dated rather than reflecting modern revivals. Fans feel disappointed that newer subgenres and contemporary bands were largely left off the station playlists."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/should-you-help-mattia-in-gta-6-vc-baby",
+    "image": "https://assetsio.gnwcdn.com/GTA-6-First-Impressions---Header.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-13T13:43:38.000Z"
+  },
+  {
     "id": "0bc5aeefd18799d2",
     "title": "Bungie Unveils Marathon Roadmap: PvE Cryo Archive Incoming and New Alien Map Set for March 2027",
     "summary": "Bungie is keeping up the momentum for its extraction shooter Marathon following the successful Symbiosis update. The studio announced that the Cryo Archive will hit the Expeditions mode on December 15, followed by a brand-new alien-themed map and progression system revamp in March 2027.",
@@ -1484,58 +1637,6 @@
     "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird",
     "image": "https://cdn.mos.cms.futurecdn.net/oSkZFntjoJSp2WERSC49od-1920-80.jpg",
     "publishedAt": "2026-12-13T15:50:27.000Z"
-  },
-  {
-    "id": "74f6691dd0c9ee89",
-    "title": "Should You Help Mattia in GTA 6? VC Baby Mission, Explained",
-    "summary": "This walkthrough guide explains the consequences of helping or refusing Mattia during the VC Baby mission in Grand Theft Auto 6. Players face critical choices regarding Mattia's escape from Giorgio's penthouse, impacting criminal profiles and narrative flavor.",
-    "content": [
-      "Mattia Tauro serves as a major narrative catalyst in Grand Theft Auto 6, driving the events that lead players out of Chapter One and ultimately setting up the conflicts of Chapter Five. Though his screen time is relatively minor, his actions shape the core trajectory of the story.",
-      "At the end of Chapter Four, players discover that Giorgio Gallo was impersonating Mattia to message Lucia, eventually bringing Mattia back to beg Jason and Lucia for forgiveness. Giorgio hands Jason an unloaded gun to shoot Mattia; pulling the trigger results in a negative mark on your criminal profile, while refusing leaves you marked as restrained, which counts as a positive.",
-      "During Chapter Five's VC Baby mission, Mattia and Katerina are trapped under house arrest in the penthouse with Jason and Lucia. When Katerina goes into labor, Giorgio's goons rush her to the hospital but leave Mattia behind, prompting him to beg Jason and Lucia for help escaping the penthouse guards.",
-      "If you choose to help Mattia, you must distract the guards and drive him to the hospital against the clock before Katerina gives birth. Refusing to help leads Mattia to throw himself off a balcony and break his leg, which similarly forces Giorgio's hand to have him taken to the hospital.",
-      "Upon reaching the hospital, players can choose whether or not to shake Mattia's hand, though this final gesture has no mechanical bearing on the mission's outcome. Interestingly, the only way to see Mattia and Katerina again is by achieving a bad ending, which features a final scene of the pair living happily with their baby."
-    ],
-    "highlights": [
-      "Learn the exact outcomes of helping or refusing Mattia during the Chapter Five VC Baby mission.",
-      "Discover how shooting at Giorgio's gun-test affects your criminal profile.",
-      "Find out why Mattia ends up at the hospital regardless of whether you assist his escape.",
-      "Uncover how to catch a glimpse of Mattia and Katerina's fate during the game's bad ending."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Discord"
-      ],
-      "summary": "Players across community boards are heavily discussing various gameplay mechanics, story choices, and peripheral elements like the in-game radio station curation. While some fans are deeply engaged in mapping out narrative consequences and character fates, others are actively debating track selections and metal representation on the radio stations.",
-      "viewpoints": [
-        {
-          "stance": "Immersive Storytelling Praise",
-          "detail": "Many players appreciate the intricate moral choices and character interactions scattered throughout missions like the VC Baby sequence. They enjoy how minor dialogue decisions and profile marks add replayability and depth to the criminal underworld experience."
-        },
-        {
-          "stance": "Radio Curation Debate",
-          "detail": "Community discussions on platforms like Reddit have critiqued the metal and rock track selections for being overly dated rather than reflecting modern revivals. Fans feel disappointed that newer subgenres and contemporary bands were largely left off the station playlists."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/should-you-help-mattia-in-gta-6-vc-baby",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-First-Impressions---Header.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-13T13:43:38.000Z"
   },
   {
     "id": "14c92210b890ce9b",
@@ -2206,57 +2307,6 @@
     "publishedAt": "2026-12-12T15:31:17.000Z"
   },
   {
-    "id": "91e90a8c72dfffff",
-    "title": "Subnautica 2 Creative Director Has 1,200 Hours in Rainbow Six Siege",
-    "summary": "In a recent interview exploring his PC gaming habits, Subnautica 2 creative director Anthony Gallegos revealed his extensive library favorites, including 1,200 hours in Rainbow Six Siege and deep dives into titles like Hunt: Showdown. Despite making a peaceful survival game, Gallegos admits to a long-standing passion for tactical shooters and multiplayer titles.",
-    "content": [
-      "Anthony Gallegos, the creative director of the survival-sim sequel Subnautica 2 at Unknown Worlds Entertainment, recently shared a look into his personal PC gaming habits in a weekend feature. Growing up on classic PC titles like Star Wars: X-Wing, Gallegos transitioned from a games journalist at IGN and GameSpy to a game designer in 2013 before joining Unknown Worlds in 2021.",
-      "Following Subnautica 2's early access debut in May, Unknown Worlds launched its first major update, Tar Trek, which introduces a new biome along with playable story content and progression. Gallegos emphasized that these updates focus on delivering ongoing value to the millions of players who bought the game rather than merely pushing more sales.",
-      "Outside of development duties, Gallegos hosts the long-running RebelFM podcast and maintains an active Steam library filled with multiplayer and deduction games. His most-played game on Steam is Rainbow Six Siege with 1,200 hours, alongside thousands of hours in other intense multiplayer titles like Hunt: Showdown, PUBG, and Rust.",
-      "Reflecting on his taste in games, Gallegos joked about the contrast between his professional work and personal habits, noting that people often assume he is a pacifist because he works on Subnautica. In addition to shooters, he praised recent indie and adventure titles like Funeral for the Sun, comparing its brilliant deduction mechanics to Return of the Obra Dinn."
-    ],
-    "highlights": [
-      "Subnautica 2 creative director Anthony Gallegos has logged 1,200 hours in Rainbow Six Siege.",
-      "Unknown Worlds recently released Tar Trek, the first major update for Subnautica 2 adding a new biome and story content.",
-      "Gallegos balances his survival-sim development work with heavy rotation in tactical shooters like Hunt: Showdown and Rust.",
-      "He is also the host of RebelFM, a gaming podcast that has been running continuously since 2009."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Steam"
-      ],
-      "summary": "Fans on social media are thoroughly amused and delighted by the contrast between Subnautica's peaceful underwater survival theme and its creative director's gritty preference for hardcore shooters. Discussions highlight appreciation for Gallegos' transparent and relatable gaming habits, while others dive into recommendations of the indie deduction games he mentioned.",
-      "viewpoints": [
-        {
-          "stance": "Relatable Gamer Identity",
-          "detail": "Fans love seeing that developers play the same intense competitive multiplayer games as the community, breaking the stereotype of genre-locked preferences. It builds a sense of camaraderie to know the mind behind a peaceful survival game is racking up hundreds of hours in Rainbow Six Siege and Rust."
-        },
-        {
-          "stance": "Indie Spotlight Appreciation",
-          "detail": "Community members praised Gallegos for using his platform to spotlight smaller indie gems like Funeral for the Sun. Players noted that hearing industry veterans geek out over lesser-known deduction masterpieces helps direct well-deserved attention to hidden Steam gems."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Subnautica 2",
-    "gameScale": "AA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/subnautica-2-tar-trek-update-release-date-gameplay-preview-unknown-worlds-survival-game.jpg",
-    "publishedAt": "2026-12-13T17:00:00.000Z"
-  },
-  {
     "id": "85d92503690b02d5",
     "title": "Lost Order Writer Yasumi Matsuno Embraces Class Struggle Themes in Re-Revealed RPG",
     "summary": "Following its surprise re-reveal a decade after initial announcement, Lost Order writer Yasumi Matsuno has confirmed that the game will heavily feature themes of class struggle and politics. Matsuno noted that these themes are universal because players around the world are facing similar problems right now.",
@@ -2306,6 +2356,57 @@
     "url": "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
     "image": "https://assetsio.gnwcdn.com/lost-order.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-12T21:50:40.000Z"
+  },
+  {
+    "id": "91e90a8c72dfffff",
+    "title": "Subnautica 2 Creative Director Has 1,200 Hours in Rainbow Six Siege",
+    "summary": "In a recent interview exploring his PC gaming habits, Subnautica 2 creative director Anthony Gallegos revealed his extensive library favorites, including 1,200 hours in Rainbow Six Siege and deep dives into titles like Hunt: Showdown. Despite making a peaceful survival game, Gallegos admits to a long-standing passion for tactical shooters and multiplayer titles.",
+    "content": [
+      "Anthony Gallegos, the creative director of the survival-sim sequel Subnautica 2 at Unknown Worlds Entertainment, recently shared a look into his personal PC gaming habits in a weekend feature. Growing up on classic PC titles like Star Wars: X-Wing, Gallegos transitioned from a games journalist at IGN and GameSpy to a game designer in 2013 before joining Unknown Worlds in 2021.",
+      "Following Subnautica 2's early access debut in May, Unknown Worlds launched its first major update, Tar Trek, which introduces a new biome along with playable story content and progression. Gallegos emphasized that these updates focus on delivering ongoing value to the millions of players who bought the game rather than merely pushing more sales.",
+      "Outside of development duties, Gallegos hosts the long-running RebelFM podcast and maintains an active Steam library filled with multiplayer and deduction games. His most-played game on Steam is Rainbow Six Siege with 1,200 hours, alongside thousands of hours in other intense multiplayer titles like Hunt: Showdown, PUBG, and Rust.",
+      "Reflecting on his taste in games, Gallegos joked about the contrast between his professional work and personal habits, noting that people often assume he is a pacifist because he works on Subnautica. In addition to shooters, he praised recent indie and adventure titles like Funeral for the Sun, comparing its brilliant deduction mechanics to Return of the Obra Dinn."
+    ],
+    "highlights": [
+      "Subnautica 2 creative director Anthony Gallegos has logged 1,200 hours in Rainbow Six Siege.",
+      "Unknown Worlds recently released Tar Trek, the first major update for Subnautica 2 adding a new biome and story content.",
+      "Gallegos balances his survival-sim development work with heavy rotation in tactical shooters like Hunt: Showdown and Rust.",
+      "He is also the host of RebelFM, a gaming podcast that has been running continuously since 2009."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "Steam"
+      ],
+      "summary": "Fans on social media are thoroughly amused and delighted by the contrast between Subnautica's peaceful underwater survival theme and its creative director's gritty preference for hardcore shooters. Discussions highlight appreciation for Gallegos' transparent and relatable gaming habits, while others dive into recommendations of the indie deduction games he mentioned.",
+      "viewpoints": [
+        {
+          "stance": "Relatable Gamer Identity",
+          "detail": "Fans love seeing that developers play the same intense competitive multiplayer games as the community, breaking the stereotype of genre-locked preferences. It builds a sense of camaraderie to know the mind behind a peaceful survival game is racking up hundreds of hours in Rainbow Six Siege and Rust."
+        },
+        {
+          "stance": "Indie Spotlight Appreciation",
+          "detail": "Community members praised Gallegos for using his platform to spotlight smaller indie gems like Funeral for the Sun. Players noted that hearing industry veterans geek out over lesser-known deduction masterpieces helps direct well-deserved attention to hidden Steam gems."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Subnautica 2",
+    "gameScale": "AA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/subnautica-2-tar-trek-update-release-date-gameplay-preview-unknown-worlds-survival-game.jpg",
+    "publishedAt": "2026-12-13T17:00:00.000Z"
   },
   {
     "id": "60017ccf30620bca",
@@ -2461,58 +2562,6 @@
     "publishedAt": "2026-12-12T00:21:54.000Z"
   },
   {
-    "id": "62b8217c3ce02001",
-    "title": "BioShock Remake Will 'Fully Realize' Rapture as Developers Overcome Original Technical Limitations",
-    "summary": "Developers working on the upcoming BioShock remake explain that modern hardware will finally allow them to fully realize the underwater city of Rapture without the ambition compromises of the 2007 original. The title is currently slated for release in early 2028 around the franchise's 20th anniversary.",
-    "content": [
-      "The recent Games Awards showcase brought major news for BioShock fans, featuring first looks at BioShock: Memento Mori, a full-on BioShock remake, and Ken Levine's spiritual successor, Judas. In a follow-up video released today, developers shed more light on the future of the series, clarifying that Memento Mori and the remake are separate projects handled by different teams.",
-      "Laura Davila, art director at Certain Affinity and veteran of the original BioShock and BioShock Infinite, explained that nearly two decades of technological advancement will let remake developers realize the city of Rapture in ways Irrational Games simply could not handle back in 2007. Davila noted that original ambitions had to be scaled back due to technical limitations, but the remake will finally bring that grand vision and the story of its collapse fully to life.",
-      "Alongside visual overhauls, the BioShock remake will feature modernized combat with smarter enemies and the simultaneous wielding of weapons and plasmids. Developers are also deepening the narrative so that player choices carry greater weight, while collaborating closely with Lightkeeper and publisher 2K to protect the iconic moments that defined the original masterpiece.",
-      "Discussions are also circulating regarding the original game's infamous ending and final boss battle, which series creator Ken Levine famously criticized in past interviews as a weak point born from having no better ideas at the time. Whether the remake will revise this ending remains to be seen, but fans will not have to wait too much longer for details.",
-      "Rod Fergusson noted that more information on the BioShock remake will be shared closer to the franchise's 20th anniversary on August 21, 2027. The BioShock remake is currently slated for release in early 2028, with BioShock Memento Mori scheduled to follow at a later date."
-    ],
-    "highlights": [
-      "A full BioShock remake is officially in development by Certain Affinity and Lightkeeper, slated for early 2028.",
-      "Developers state modern technology will finally allow them to fully realize the grand ambitions of Rapture without original hardware restrictions.",
-      "The remake will feature modernized combat, simultaneous weapon and plasmid usage, and deeper narrative choices.",
-      "BioShock: Memento Mori is also in development and will follow the release of the remake."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Gamers on social media are divided over the announcement of the BioShock remake, balancing nostalgia and excitement for modernized gameplay against fatigue over industry trends leaning heavily on remakes and remasters. While some fans are eager to explore a more ambitious and visually realized Rapture, others argue that major studios rely too much on old formulas rather than taking risks on entirely fresh concepts.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Modernization",
-          "detail": "Many long-time fans are thrilled at the prospect of exploring Rapture without the hardware limitations of 2007 and appreciate the promise of upgraded combat mechanics. Seeing the city rendered the way developers originally envisioned it is seen as a worthwhile endeavor for a beloved classic."
-        },
-        {
-          "stance": "Remake Fatigue",
-          "detail": "Skeptical players argue that modern AAA studios lean far too heavily on remakes, prequels, and sequels instead of innovating with new intellectual properties. Some feel that a 20-year-old game should be left as a product of its time rather than recycled through a predictable corporate formula."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "BioShock",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Early 2028",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life",
-    "image": "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj.jpg",
-    "publishedAt": "2026-12-11T22:48:52.000Z"
-  },
-  {
     "id": "5aa22bd03ca9b636",
     "title": "How to Catch the Candy Fish in GTA 6: Candy Cane Lure and Fishing Spots",
     "summary": "Players looking to take a break from the action in Grand Theft Auto 6 can unwind by catching rare mutant fish like the Candy Fish. This guide outlines the exact locations of the Candy Cane Lure in Ambrosia and the optimal fishing spot at Lake Leonida.",
@@ -2614,55 +2663,6 @@
     "url": "https://insider-gaming.com/gta-6-camera-location-where-to-find-camera-how",
     "image": "https://assetsio.gnwcdn.com/gta-6-writer-on-politics-american-dream-satire-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-12T08:46:03.000Z"
-  },
-  {
-    "id": "e60be9cbda42f040",
-    "title": "Skull and Bones Deluxe, s&box, and More Free Games Available This Week",
-    "summary": "Gamers looking to expand their digital libraries without spending money can take advantage of several limited-time free game offers across the Epic Games Store, Steam, and Xbox platforms. Notable highlights include Skull and Bones Deluxe Edition on Epic and s&box transitioning to a free-to-play model.",
-    "content": [
-      "Every week, digital storefronts feature limited-time offers that allow players to enjoy games for free as temporary or permanent additions to their libraries. Between Dec. 11 and Dec. 17, frugal gaming fans have access to several notable titles across multiple platforms.",
-      "Skull and Bones Deluxe Edition is currently available as a free-to-keep game on the Epic Games Store until Dec. 17. The bundle includes the Legendary Kingpin Boost, providing three fully equipped ships and a resource pack. Players who previously purchased the game on Epic can also claim the Deluxe upgrade at no additional cost.",
-      "Facepunch Studios is making changes to s&box, the spiritual successor to the popular physics sandbox Garry's Mod. After launching earlier this year for $9.99, s&box will become entirely free-to-play on Dec. 15, with early buyers receiving an exclusive reward as a thank-you.",
-      "In addition to these permanent additions, various free-to-try games are accessible across Steam and Xbox platforms. F1 25 is playable for all Game Pass members until Dec. 13, and Xbox's Free to Play program offers an array of sports titles for the weekend."
-    ],
-    "highlights": [
-      "Skull and Bones Deluxe Edition is free to keep on Epic Games Store until Dec. 17.",
-      "Facepunch Studios' s&box transitions to free-to-play on Dec. 15.",
-      "F1 25 is playable for Game Pass members through Dec. 13.",
-      "Various sports titles are accessible via the Xbox Free to Play program this weekend."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit"
-      ],
-      "summary": "Community discussions highlight frustration over modern monetization practices, specifically contrasting current free game offerings with long-standing grievances regarding classic software like Windows Solitaire. While players appreciate discovering free games and alternative retro solutions, they actively debate the rising trend of subscription models for basic applications.",
-      "viewpoints": [
-        {
-          "stance": "Frustration over Subscriptions",
-          "detail": "Users expressed disbelief at modern software charging annual subscription fees for basic single-player applications like Solitaire. Many community members advocated for downloading older, ad-free versions out of spite."
-        },
-        {
-          "stance": "Appreciation for Freebies",
-          "detail": "Gamers welcomed weekly roundups highlighting genuinely free-to-keep titles and platform trials. Finding unexpected value in digital storefront promotions remains a favorite topic among frugal players."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Skull and Bones",
-    "gameScale": "AAA",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Dec. 11-17",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-11-17",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11534731/skull_and_bones_ship_classes_3840.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp",
-    "publishedAt": "2026-12-11T22:48:28.000Z"
   },
   {
     "id": "9c87d3b701ff244c",

@@ -1,4 +1,10 @@
 {
+  "https://kotaku.com/app/uploads/2026/11/gta-6-fps-1280x715.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6 depicting characters playing pool in a bar, making it both topically relevant to the articl",
+    "checkedAt": "2026-12-15T00:02:10.440Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/discovery-days.jpg::bioshock": {
     "ok": true,
     "score": 8,
@@ -2854,23 +2860,5 @@
     "score": 4,
     "reason": "The image is relevant to GTA 6 and appears to depict the referenced Saw trap Easter egg, but it is far too dark and muddy, making it visually unappealing as a website thumbnail.",
     "checkedAt": "2026-12-01T00:02:17.660Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-saw-trap.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": false,
-    "score": 4,
-    "reason": "The image clearly depicts an in-game scene related to the requested Grand Theft Auto 6 Easter egg context, but the lighting is extremely muddy and dark, making the subject difficul",
-    "checkedAt": "2026-12-01T00:02:09.709Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/30/gta-6-fan-survey-shows-players-would-give-up-pets-1796074878354.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clear in-game screenshot/cutscene from Grand Theft Auto 6, featuring characters interacting with a dog indoors, making it directly relevant to the article. Visually,",
-    "checkedAt": "2026-12-01T00:02:02.725Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/30/gta-6-jason-fire-1796076907877.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features a character from Watch Dogs, not Grand Theft Auto 6, making it irrelevant to the article topic.",
-    "checkedAt": "2026-12-01T00:01:50.873Z"
   }
 }
