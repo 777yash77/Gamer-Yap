@@ -1,4 +1,10 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/13135149/PWAAT_HD_8.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::ace attorney: next chapter": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an iconic and sharp in-game screenshot of Phoenix Wright pointing, which is extremely relevant to the Ace Attorney franchise and very visually appealing for a ga",
+    "checkedAt": "2026-12-15T14:05:06.995Z"
+  },
   "https://kotaku.com/app/uploads/2026/11/GTA-6-lucia-shooting-drinka-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1277,12 +1283,6 @@
     "reason": "The image is an official piece of key art / event illustration for Victoria 3 featuring Qing officials inspecting industrial machinery, perfectly matching the article's headline ab",
     "checkedAt": "2026-12-06T12:01:58.164Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1920-80.jpg::crusader kings 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features in-game character models from Crusader Kings 3, making it topically relevant. Furthermore, the central character's expression of dismay/facepalming perfectly mat",
-    "checkedAt": "2026-12-06T08:01:44.925Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzwtqpakaapxw_.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::fortnite": {
     "ok": true,
     "score": 10,
@@ -1330,18 +1330,6 @@
     "score": 9,
     "reason": "The image is a high-quality, professional in-game or cinematic render depicting a male character holding a rifle, which strongly aligns with the Grand Theft Auto 6 theme regarding ",
     "checkedAt": "2026-12-05T16:01:44.411Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/UmXn7GB6fZw97kbHjw9zNW-1920-80.jpg::thief": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art of Garrett from Thief, making it perfectly relevant and visually striking for an article about the Thief remaster.",
-    "checkedAt": "2026-12-05T14:01:58.268Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/grand-theft-auto-6-vcia-takedown.png?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game gameplay screenshot depicting an action mission set at an airport, complete with HUD elements matching Grand Theft Auto style gameplay, making it both topic",
-    "checkedAt": "2026-12-05T14:01:49.569Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200::grand theft auto 6": {
     "ok": true,
@@ -1396,6 +1384,18 @@
     "score": 8,
     "reason": "The image features high-quality cinematic in-game or promotional key art from Grand Theft Auto 6, showing a gritty scene with police lights, fitting the game and maintaining strong",
     "checkedAt": "2026-12-02T18:01:45.059Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/capcom-characters-key-art.png?fit=crop&w=1200&h=675&fm=webp&q=85::ace attorney: next chapter": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a crossover artwork containing characters from various Capcom franchises like Street Fighter, Resident Evil, Devil May Cry, and Monster Hunter, alongside Phoenix",
+    "checkedAt": "2026-12-15T14:04:51.643Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/capcom-characters-key-art.png?w=1200&h=675&fit=crop&fm=webp&q=85::ace attorney: next chapter": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image features Phoenix Wright on the far right, it is a crossover artwork featuring characters from Street Fighter, Resident Evil, Monster Hunter, and Devil May Cry, w",
+    "checkedAt": "2026-12-15T14:04:47.723Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/avengers-doomsday-final-trailer-thumb.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::final fantasy 7 revelation": {
     "ok": false,
@@ -2105,6 +2105,12 @@
     "reason": "The image features a sharp, high-quality, and vibrant close-up of Iron Man's helmet, which directly fits the primary game and article topic without any unwanted overlays.",
     "checkedAt": "2026-12-06T08:01:54.141Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1920-80.jpg::crusader kings 3": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features in-game character models from Crusader Kings 3, making it topically relevant. Furthermore, the central character's expression of dismay/facepalming perfectly mat",
+    "checkedAt": "2026-12-06T08:01:44.925Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/eN26P3DRLi8uyqm9zcUu5B-1920-80.jpg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -2170,6 +2176,18 @@
     "score": 3,
     "reason": "While the image is a genuine screenshot from Grand Theft Auto 6, it features loud YouTube clickbait elements such as a speech bubble with an exclamation mark and a picture-in-pictu",
     "checkedAt": "2026-12-05T16:01:38.874Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/UmXn7GB6fZw97kbHjw9zNW-1920-80.jpg::thief": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art of Garrett from Thief, making it perfectly relevant and visually striking for an article about the Thief remaster.",
+    "checkedAt": "2026-12-05T14:01:58.268Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/grand-theft-auto-6-vcia-takedown.png?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game gameplay screenshot depicting an action mission set at an airport, complete with HUD elements matching Grand Theft Auto style gameplay, making it both topic",
+    "checkedAt": "2026-12-05T14:01:49.569Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-gun.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
     "ok": false,
@@ -2824,17 +2842,5 @@
     "score": 8,
     "reason": "The image shows students in a classroom or lab setting working on game development software and monitors, which directly connects to the article's topic about a new game design GCS",
     "checkedAt": "2026-12-01T16:01:44.818Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality, sharp close-up shot of a character from Grand Theft Auto 6 with vibrant neon lighting, making it extremely visually attractive and topically rele",
-    "checkedAt": "2026-12-01T14:02:11.079Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/gtavi-15-1796129075003.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, official in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the headline about gameplay experiences. It is sharp, vibrant, and vis",
-    "checkedAt": "2026-12-01T14:02:01.864Z"
   }
 }
