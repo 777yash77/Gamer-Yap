@@ -1,4 +1,10 @@
 {
+  "https://www.gamespot.com/wp-content/uploads/2026/12/kotorremake.png?w=1200::star wars: knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality promotional key art for the Star Wars: Knights of the Old Republic Remake, showing a character holding a lightsaber which directly relates to the ar",
+    "checkedAt": "2026-12-15T06:02:36.399Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/43CqhJmRfEZevLuLQu7JKA-1920-80.jpg::wuthering waves": {
     "ok": true,
     "score": 9,
@@ -2812,23 +2818,5 @@
     "score": 9,
     "reason": "The image is a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6, perfectly fitting the article about a character walkthrough and mission context. It featur",
     "checkedAt": "2026-12-01T08:01:50.838Z"
-  },
-  "https://kotaku.com/app/uploads/2026/10/phantom-blade-0-header-1280x720.jpg::phantom blade zero": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a stunning, high-quality gameplay screenshot from Phantom Blade Zero showing atmospheric combat with fire and a boss-like enemy, making it highly relevant and visually",
-    "checkedAt": "2026-12-01T06:02:25.434Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/11/1a22eaa18ff72-screenshotUrl-1024x576.jpeg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6, showing gameplay mechanics near a residential house that fits the article topic about a glitch.",
-    "checkedAt": "2026-12-01T06:02:01.857Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/11/IMG_95051.jpg::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features in-game characters from Grand Theft Auto 6, making it topically relevant to the article about glitching into Mandy's house. However, it is marred by heavy visual",
-    "checkedAt": "2026-12-01T06:01:52.758Z"
   }
 }
