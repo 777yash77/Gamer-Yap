@@ -1,4 +1,10 @@
 {
+  "https://www.gamespot.com/wp-content/uploads/2026/12/The-Witcher-4_8aa558.jpg?w=1200::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a dynamic, high-quality cinematic screenshot clearly from The Witcher franchise, matching the article about The Witcher 4 and previous entries with great visual ",
+    "checkedAt": "2026-12-15T16:02:25.934Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/13135149/PWAAT_HD_8.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::ace attorney: next chapter": {
     "ok": true,
     "score": 9,
@@ -329,12 +335,6 @@
     "reason": "The image features Tifa performing a dynamic kicking move surrounded by vibrant fiery effects, perfectly matching the headline about Ehrgeiz and Street Fighter 6.",
     "checkedAt": "2026-12-13T12:02:34.200Z"
   },
-  "https://assetsio.gnwcdn.com/gta6-dancing-on-car.jpeg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image is an official, highly vibrant, and visually stunning screenshot from Grand Theft Auto 6 showcasing characters dancing on a car at night, perfectly matching the headline ",
-    "checkedAt": "2026-12-13T12:01:57.854Z"
-  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/SwitchDuskBloods.png?w=1200::the duskbloods": {
     "ok": true,
     "score": 9,
@@ -520,12 +520,6 @@
     "score": 8,
     "reason": "The image features a stop-motion style puppet resembling Lord Salazar from Resident Evil 4, perfectly fitting the article's news about a wild animated anthology series and DLC for ",
     "checkedAt": "2026-12-12T02:03:41.263Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/fortnite-infinite-ai-backlash.jpg::fortnite": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art or render assets featuring characters likely associated with Fortnite, fitting the leaked trailer and update theme well. It is visually stri",
-    "checkedAt": "2026-12-12T02:03:06.268Z"
   },
   "https://assetsio.gnwcdn.com/Marvel-Rivals-Dracula.png?width=1200&quality=85&format=jpg&auto=webp::marvel rivals": {
     "ok": true,
@@ -1301,23 +1295,11 @@
     "reason": "The image depicts historical figures in traditional Qing dynasty attire interacting with machinery, which is completely unrelated to Grand Theft Auto 6 or its vehicle locations.",
     "checkedAt": "2026-12-05T22:01:56.144Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1920-80.jpg::power rangers: battle for the grid": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an authentic, high-quality in-game screenshot from Power Rangers: Battle for the Grid, showing action and multiple characters clearly, making it perfectly releva",
-    "checkedAt": "2026-12-05T20:01:49.143Z"
-  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261121192159.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 9,
     "reason": "The image is a high-quality in-game screenshot featuring a quirky character on a mobility scooter in a sunny residential setting, perfectly matching the headline about 'Leonida Man",
     "checkedAt": "2026-12-05T20:01:39.514Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-kiss.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality, authentic-looking key art or in-game cutscene footage from Grand Theft Auto 6, showing the main protagonists in a well-composed and visually striki",
-    "checkedAt": "2026-12-05T18:01:50.343Z"
   },
   "https://cdn.mos.cms.futurecdn.net/YNPRcJjrDG3mhoncdWFeMf-1920-80.jpg::grand theft auto 6": {
     "ok": true,
@@ -1361,12 +1343,6 @@
     "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6, showing the main characters in a vehicle. It is visually sharp, engaging, and directly relevant to ",
     "checkedAt": "2026-12-03T14:02:18.214Z"
   },
-  "https://assetsio.gnwcdn.com/gta-hug-header.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an authentic in-game screenshot from Grand Theft Auto 6 depicting the main characters, making it highly relevant to the article. It is visually clear, well-compo",
-    "checkedAt": "2026-12-03T12:02:22.923Z"
-  },
   "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1384,6 +1360,12 @@
     "score": 8,
     "reason": "The image features high-quality cinematic in-game or promotional key art from Grand Theft Auto 6, showing a gritty scene with police lights, fitting the game and maintaining strong",
     "checkedAt": "2026-12-02T18:01:45.059Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/enterprise.jpg::topic:hbo-takin-star-trek": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features the USS Enterprise-D from Star Trek, which is relevant to the topic of Star Trek. However, the headline specifically discusses an HBO project taking on Star Trek",
+    "checkedAt": "2026-12-15T16:08:07.482Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/capcom-characters-key-art.png?fit=crop&w=1200&h=675&fm=webp&q=85::ace attorney: next chapter": {
     "ok": false,
@@ -1456,6 +1438,12 @@
     "score": 1,
     "reason": "The image features Lady Gaga from a live-action production or music video rather than The Witcher 4 or The Witcher 3, making it completely irrelevant to the article topic.",
     "checkedAt": "2026-12-13T20:01:40.265Z"
+  },
+  "https://assetsio.gnwcdn.com/gta6-dancing-on-car.jpeg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image is an official, highly vibrant, and visually stunning screenshot from Grand Theft Auto 6 showcasing characters dancing on a car at night, perfectly matching the headline ",
+    "checkedAt": "2026-12-13T12:01:57.854Z"
   },
   "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
     "ok": false,
@@ -1570,6 +1558,12 @@
     "score": 3,
     "reason": "The image directly combines Final Fantasy VII with an SSD to match the headline, making it relevant, but it features crude hand-drawn black markings that ruin the visual quality an",
     "checkedAt": "2026-12-12T02:03:58.307Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/fortnite-infinite-ai-backlash.jpg::fortnite": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art or render assets featuring characters likely associated with Fortnite, fitting the leaked trailer and update theme well. It is visually stri",
+    "checkedAt": "2026-12-12T02:03:06.268Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/witchergaga.png?w=1200::the witcher 4": {
     "ok": false,
@@ -2171,6 +2165,18 @@
     "reason": "The image features a split-screen design showing a corporate meeting setting (fitting the article topic about Rockstar employees and unionization fears) alongside the iconic Rockst",
     "checkedAt": "2026-12-05T22:01:36.811Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1920-80.jpg::power rangers: battle for the grid": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an authentic, high-quality in-game screenshot from Power Rangers: Battle for the Grid, showing action and multiple characters clearly, making it perfectly releva",
+    "checkedAt": "2026-12-05T20:01:49.143Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-kiss.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality, authentic-looking key art or in-game cutscene footage from Grand Theft Auto 6, showing the main protagonists in a well-composed and visually striki",
+    "checkedAt": "2026-12-05T18:01:50.343Z"
+  },
   "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": false,
     "score": 3,
@@ -2440,6 +2446,12 @@
     "score": 10,
     "reason": "The image is an official, high-quality, vibrant in-game cutscene screenshot from Grand Theft Auto 6 showing the protagonist Lucia sitting in a car, perfectly matching the article t",
     "checkedAt": "2026-12-03T14:01:59.080Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-hug-header.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an authentic in-game screenshot from Grand Theft Auto 6 depicting the main characters, making it highly relevant to the article. It is visually clear, well-compo",
+    "checkedAt": "2026-12-03T12:02:22.923Z"
   },
   "https://assets-prd.ignimgs.com/2026/11/27/vintage-vice-city-pack-vapid-stanier-02-1795782728767.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
@@ -2830,17 +2842,5 @@
     "score": 10,
     "reason": "This is an official, highly detailed, vibrant screenshot from Grand Theft Auto 6 showing Vice City's skyline during a dramatic thunderstorm, making it a perfect and stunning widesc",
     "checkedAt": "2026-12-01T18:01:48.534Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/b11c4b5e-752a-4779-bfba-a31818fc3637-1-1024x576.png::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game cutscene screenshot from Grand Theft Auto 6, showing characters near a large vault door which fits the theme of a heist mission guide.",
-    "checkedAt": "2026-12-01T16:01:54.661Z"
-  },
-  "https://assetsio.gnwcdn.com/Game-Design-GCSE.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows students in a classroom or lab setting working on game development software and monitors, which directly connects to the article's topic about a new game design GCS",
-    "checkedAt": "2026-12-01T16:01:44.818Z"
   }
 }
