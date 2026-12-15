@@ -1,4 +1,16 @@
 {
+  "https://kotaku.com/app/uploads/2026/12/vignettegta6-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clear, high-quality in-game screenshot from Grand Theft Auto 6 depicting a character on a sunny beach, perfectly fitting the article about early locations and making",
+    "checkedAt": "2026-12-15T20:03:41.989Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Boobie.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game or cinematic screenshot from Grand Theft Auto 6, perfectly matching the game and tone of the article.",
+    "checkedAt": "2026-12-15T20:02:31.138Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/5b3tAQ7Y2TBiUrXt2shrnJ-1920-80.jpg::subnautica 2": {
     "ok": true,
     "score": 9,
@@ -1295,12 +1307,6 @@
     "reason": "The image is a high-quality in-game screenshot fitting Grand Theft Auto 6, depicting a character overlooking a misty body of water from a balcony. It matches the atmospheric and st",
     "checkedAt": "2026-12-06T14:01:40.681Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/victoria-3-dlc-century-of-strife-release-date-paradox-grand-strategy-game.jpg::victoria 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official piece of key art / event illustration for Victoria 3 featuring Qing officials inspecting industrial machinery, perfectly matching the article's headline ab",
-    "checkedAt": "2026-12-06T12:01:58.164Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzwtqpakaapxw_.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::fortnite": {
     "ok": true,
     "score": 10,
@@ -1312,18 +1318,6 @@
     "score": 8,
     "reason": "The image depicts a vibrant, detailed in-game nightlife/club scene fitting for Grand Theft Auto 6. It is visually striking with great lighting, though slightly busy, making it a so",
     "checkedAt": "2026-12-06T00:01:44.491Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/victoria-3-dlc-century-of-strife-release-date-paradox-grand-strategy-game.jpg::grand theft auto 6": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image depicts historical figures in traditional Qing dynasty attire interacting with machinery, which is completely unrelated to Grand Theft Auto 6 or its vehicle locations.",
-    "checkedAt": "2026-12-05T22:01:56.144Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261121192159.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game screenshot featuring a quirky character on a mobility scooter in a sunny residential setting, perfectly matching the headline about 'Leonida Man",
-    "checkedAt": "2026-12-05T20:01:39.514Z"
   },
   "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1378,6 +1372,18 @@
     "score": 8,
     "reason": "The image features high-quality cinematic in-game or promotional key art from Grand Theft Auto 6, showing a gritty scene with police lights, fitting the game and maintaining strong",
     "checkedAt": "2026-12-02T18:01:45.059Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/gtadeer-1280x720.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 4,
+    "reason": "Although the image is a high quality in-game screenshot, it is from Far Cry 5 rather than Grand Theft Auto 6, making it topically irrelevant for a GTA 6 guide.",
+    "checkedAt": "2026-12-15T20:03:35.516Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/witcher-4.jpg?w=1200::the witcher 4": {
+    "ok": false,
+    "score": 4,
+    "reason": "While the image is visually stunning and features The Witcher 4 branding and protagonist, it is not topically relevant to an article specifically about rating The Game Awards 2026 ",
+    "checkedAt": "2026-12-15T20:01:55.035Z"
   },
   "https://kotaku.com/app/uploads/2026/12/The_Witcher_IV_Cinematic_Reveal_CLEAN-1280x720.jpg::the witcher 4": {
     "ok": false,
@@ -2105,6 +2111,12 @@
     "reason": "The image features Ciri from The Witcher franchise, perfectly fitting The Witcher 4 article context. It is sharp, visually striking, and well-composed as a widescreen thumbnail.",
     "checkedAt": "2026-12-06T14:01:59.456Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/victoria-3-dlc-century-of-strife-release-date-paradox-grand-strategy-game.jpg::victoria 3": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official piece of key art / event illustration for Victoria 3 featuring Qing officials inspecting industrial machinery, perfectly matching the article's headline ab",
+    "checkedAt": "2026-12-06T12:01:58.164Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/ZF2EqvDR8JEm2GFnstf6Yd-1920-80.jpg::resident evil requiem": {
     "ok": true,
     "score": 9,
@@ -2183,6 +2195,12 @@
     "reason": "The image is an official-looking, high-quality in-game screenshot from Grand Theft Auto 6 depicting characters at a miniature golf course. While it does not explicitly feature the ",
     "checkedAt": "2026-12-05T22:02:00.459Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/victoria-3-dlc-century-of-strife-release-date-paradox-grand-strategy-game.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts historical figures in traditional Qing dynasty attire interacting with machinery, which is completely unrelated to Grand Theft Auto 6 or its vehicle locations.",
+    "checkedAt": "2026-12-05T22:01:56.144Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/vLxWu72wz3kyBxV5poEgKd-1920-80.jpg::divinity": {
     "ok": true,
     "score": 8,
@@ -2200,6 +2218,12 @@
     "score": 9,
     "reason": "The image features an authentic, high-quality in-game screenshot from Power Rangers: Battle for the Grid, showing action and multiple characters clearly, making it perfectly releva",
     "checkedAt": "2026-12-05T20:01:49.143Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261121192159.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game screenshot featuring a quirky character on a mobility scooter in a sunny residential setting, perfectly matching the headline about 'Leonida Man",
+    "checkedAt": "2026-12-05T20:01:39.514Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-kiss.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
@@ -2842,17 +2866,5 @@
     "score": 3,
     "reason": "The image features generic characters holding assault rifles in front of a bank vault, which does not depict Grand Theft Auto 6 characters or its specific art style, making it irre",
     "checkedAt": "2026-12-01T22:01:43.628Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/shit-beast-1-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly showcases an in-game screenshot from Grand Theft Auto 6 featuring a billboard with a phone number and humorous details, perfectly matching the headline about hid",
-    "checkedAt": "2026-12-01T20:01:54.485Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/30/gta6-steamdeck-blogroll2-1796077467685.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image perfectly fits the headline about streaming GTA 6 on the Steam Deck, showing the game playing on the handheld device against a themed background. It is visually clean, sh",
-    "checkedAt": "2026-12-01T20:01:45.002Z"
   }
 }
