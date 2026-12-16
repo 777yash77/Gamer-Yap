@@ -1,5 +1,55 @@
 [
   {
+    "id": "54a86c65981fc03d",
+    "title": "Squadron 42 Sets June 30, 2027 Release Date on PC",
+    "summary": "Cloud Imperium Games has announced that Squadron 42, the cinematic single-player campaign set in the Star Citizen universe, will officially launch on PC via Steam and the RSI launcher on June 30, 2027. The long-awaited title will feature a star-studded A-list cast and full VR support at launch, giving fans a definitive release window after years of waiting.",
+    "content": [
+      "Star Citizen’s cinematic single-player campaign, Squadron 42, has officially been given a release date of June 30, 2027. The announcement establishes a concrete target for a project that has been heavily anticipated by the community for many years.",
+      "The game is scheduled to launch exclusively for PC, with distribution planned through both Steam and the Roberts Space Industries (RSI) platform. This broadens the accessibility of the campaign compared to previous standalone launcher exclusivity models.",
+      "Cloud Imperium Games confirmed that the title will boast an A-list Hollywood cast to bring its cinematic story to life. In addition to the narrative focus, developers verified that the game will include full virtual reality (VR) support right out of the box.",
+      "While the 2027 release window provides long-term clarity for backers and prospective players alike, it also highlights the extended development timeline required for the ambitious sci-fi epic. Community reactions are expected to focus heavily on the lengthy wait paired with the inclusion of VR support."
+    ],
+    "highlights": [
+      "Squadron 42 launches on June 30, 2027 for PC.",
+      "Releasing via Steam and the RSI launcher.",
+      "Features an A-list cast and full VR support."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers and Star Citizen backers are heavily discussing the newly announced 2027 release date with a mix of cautious excitement and fatigue over the lengthy development cycle. While the confirmation of full VR support and an A-list cast is being praised by enthusiasts, others remain skeptical given the history of delays associated with the project.",
+      "viewpoints": [
+        {
+          "stance": "Excited for VR and Scale",
+          "detail": "Supporters are thrilled to see a firm release target locked in alongside high-end features like full VR support and Hollywood talent. Many believe the extended development time will ultimately yield an unmatched sci-fi cinematic experience."
+        },
+        {
+          "stance": "Frustrated by Long Wait",
+          "detail": "Skeptics and weary backers point out that a 2027 launch date means years of additional waiting for a campaign originally promised much earlier. The lengthy timeline continues to fuel debate over the management and scope of the project."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Squadron 42",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "June 30, 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 9,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/squadron-42-june-30-2027-release-date-pc",
+    "image": "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-16T18:20:39.000Z"
+  },
+  {
     "id": "18568b79086d424a",
     "title": "The Witcher 4 Brings Back Fan-Favorite Iorveth Because He Fits the Story's Moment",
     "summary": "CD Projekt Red has confirmed that the iconic elven rebel Iorveth will return in The Witcher 4 after being notably absent from The Witcher 3: Wild Hunt. Game director Sebastian Kalemba explained that the character's inclusion goes beyond mere fan service, perfectly fitting the narrative needs of the upcoming sequel.",
@@ -153,6 +203,56 @@
     "publishedAt": "2026-12-16T14:49:38.000Z"
   },
   {
+    "id": "4836b6d7aeeaa8ef",
+    "title": "Pearl Abyss Announces 2028 Release Date for DokeV Alongside New Gameplay Details",
+    "summary": "Pearl Abyss has provided a fresh development update for the long-awaited creature-collection game DokeV, showcasing new gameplay elements and confirming a targeted 2028 release date. Fans have been eagerly awaiting news on the title since its initial high-profile reveals years ago.",
+    "content": [
+      "Developer Pearl Abyss has finally given gamers a clearer timeline for the highly anticipated title DokeV, confirming during a recent development update that the game is now targeting a 2028 release date. The announcement arrived alongside a brief look at new gameplay aspects, giving fans a glimpse into the ongoing progress of the open-world action-adventure title.",
+      "Initially capturing massive attention with its vibrant visuals, fluid movement mechanics, and distinct K-pop inspired aesthetic, DokeV has seen relatively scarce updates in recent years. This latest confirmation of a 2028 window provides a concrete, albeit distant, horizon for players tracking its development journey.",
+      "Pearl Abyss has indicated that more updates regarding the game's mechanics, features, and overall scope will be coming down the line as development continues to ramp up. The studio remains committed to delivering a rich and visually striking creature-collection experience.",
+      "As the community processes the lengthy wait ahead until 2028, attention has turned back to Pearl Abyss to see how the title will evolve over the coming years. Further showcases are expected to reveal more depth about how players will interact with the game's open world and its distinct companions."
+    ],
+    "highlights": [
+      "Pearl Abyss confirms a targeted 2028 release date for DokeV",
+      "New development update showcases fresh gameplay elements and aspects",
+      "Further updates regarding the game are promised to arrive over time"
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "The community is experiencing a mixture of excitement for seeing new gameplay and disappointment over the exceptionally long wait until 2028. Many players are thrilled that the game is still actively in development after a quiet period, while others express frustration at the years remaining before launch.",
+      "viewpoints": [
+        {
+          "stance": "Cautiously Hopeful",
+          "detail": "Many fans are simply relieved to receive official confirmation that the project is alive and progressing well with new gameplay in sight. They believe the extended development time will ultimately result in a more polished and visually stunning final product."
+        },
+        {
+          "stance": "Frustrated by the Wait",
+          "detail": "Some community members feel disheartened by a 2028 release window, noting that the initial reveals set high expectations years ago. Waiting several more years dampens the immediate excitement generated by the fresh gameplay snippets."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "DokeV",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2028",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/dokev-gets-2028-release-date-with-more-updates-to-come",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/DokeV_2026_12-16-26_002.jpg",
+    "publishedAt": "2026-12-16T16:05:14.000Z"
+  },
+  {
     "id": "76c7192939190445",
     "title": "Path of Exile 2 Dev Details Post-Launch Fixes After Player Backlash Over Brutal Endgame",
     "summary": "Grinding Gear Games has detailed a host of post-launch updates and balance changes for Path of Exile 2 following player complaints that its ambitious endgame mode is far too hard. The developer is slashing unit costs, nerfing punishing enemy types, and introducing delayed maps alongside buffs to the Shadow and Duelist classes.",
@@ -201,58 +301,6 @@
     "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch",
     "image": "https://cdn.mos.cms.futurecdn.net/PhVjZbGy2wt3kcRcFUPNc7-1920-80.jpg",
     "publishedAt": "2026-12-16T14:06:53.000Z"
-  },
-  {
-    "id": "cc503a142f32ee23",
-    "title": "Tainted Grail: A King Foretold Announced as Skyrim-Esque RPG Sequel with Major Verticality",
-    "summary": "Developer Questline has announced Tainted Grail: A King Foretold, a sequel to Tainted Grail: The Fall of Avalon that evolved from planned DLC. Set in a vertical realm of immortals called Wyrdness, the game introduces new traversal tools like grappling hooks and wings.",
-    "content": [
-      "A year and a half after the release of Tainted Grail: The Fall of Avalon, developer Questline has revealed a sequel titled Tainted Grail: A King Foretold. The follow-up shifts its focus to the heart of Wyrdness, described as a realm of immortals fascinated by mortal life. Unlike its predecessor, this new entry features a much more vertical open world, dominated by a massive hanging city-structure looming overhead.",
-      "The primary design focus of the sequel is verticality, offering players traversal mechanics such as a grappling hook to scale platforms or close in on distant enemies, alongside wings for gliding across chasms. Questline encourages exploration on the game's Steam page, noting that players who spot drifting sky islands can find ways to reach them.",
-      "The game is designed to be substantial yet approachable, featuring around 50 dungeons while taking approximately 20 to 25 hours to complete. Additionally, it introduces new crafting systems focused on spellcrafting, a revamped progression system, and mysterious Fore-Dweller powers.",
-      "Internally, Questline refers to A King Foretold as Tainted Grail 1.5 because the project originally began as a piece of downloadable content for The Fall of Avalon before expanding into a full sequel due to the team's growing ambitions.",
-      "There is currently no exact release date attached to the game, though Questline has established a release window of Spring 2027. In the meantime, players can wishlist the title on Steam."
-    ],
-    "highlights": [
-      "Tainted Grail: A King Foretold evolved from planned DLC into a full standalone sequel.",
-      "The open world heavily emphasizes verticality, featuring a massive hanging city and floating sky islands.",
-      "Players gain access to new traversal tools including a grappling hook and gliding wings.",
-      "The game will include 50 dungeons and an estimated completion time of 20 to 25 hours."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Fans are expressing strong enthusiasm for the sequel announcement, particularly praising the decision to make the game more focused in length rather than an endless timesink. Players are also intrigued by the new vertical exploration mechanics, though some are curious about how the scope expanded so drastically from initial DLC plans.",
-      "viewpoints": [
-        {
-          "stance": "Appreciation for Shorter Runtime",
-          "detail": "Many players on social media are thrilled that the game targets a 20 to 25-hour completion time instead of demanding hundreds of hours. This concise scope makes a sprawling RPG feel much more manageable for busy adults."
-        },
-        {
-          "stance": "Excitement for Vertical Traversal",
-          "detail": "Community discussions highlight enthusiasm for the addition of grappling hooks and gliding wings in a Skyrim-style RPG. Exploring a vertical world with floating islands is seen as a refreshing twist for the genre."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Tainted Grail: A King Foretold",
-    "gameScale": "AA",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Spring 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/tainted-grail-a-king-foretold-is-the-final-entry-in-the-skyrim-esque-rpg-series-upping-the-wyrdness-by-making-its-open-world-a-more-vertical-climbing-challenge",
-    "image": "https://assetsio.gnwcdn.com/tainted-grail-a-king-foretold.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-16T13:30:00.000Z"
   },
   {
     "id": "87bd8e49f4bcd6c2",
@@ -355,6 +403,58 @@
     "url": "https://www.videogameschronicle.com/guide/gta-6-sell-audacity-coin-profit",
     "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/rdr2-steam-gta-6.jpg",
     "publishedAt": "2026-12-16T11:00:22.000Z"
+  },
+  {
+    "id": "cc503a142f32ee23",
+    "title": "Tainted Grail: A King Foretold Announced as Skyrim-Esque RPG Sequel with Major Verticality",
+    "summary": "Developer Questline has announced Tainted Grail: A King Foretold, a sequel to Tainted Grail: The Fall of Avalon that evolved from planned DLC. Set in a vertical realm of immortals called Wyrdness, the game introduces new traversal tools like grappling hooks and wings.",
+    "content": [
+      "A year and a half after the release of Tainted Grail: The Fall of Avalon, developer Questline has revealed a sequel titled Tainted Grail: A King Foretold. The follow-up shifts its focus to the heart of Wyrdness, described as a realm of immortals fascinated by mortal life. Unlike its predecessor, this new entry features a much more vertical open world, dominated by a massive hanging city-structure looming overhead.",
+      "The primary design focus of the sequel is verticality, offering players traversal mechanics such as a grappling hook to scale platforms or close in on distant enemies, alongside wings for gliding across chasms. Questline encourages exploration on the game's Steam page, noting that players who spot drifting sky islands can find ways to reach them.",
+      "The game is designed to be substantial yet approachable, featuring around 50 dungeons while taking approximately 20 to 25 hours to complete. Additionally, it introduces new crafting systems focused on spellcrafting, a revamped progression system, and mysterious Fore-Dweller powers.",
+      "Internally, Questline refers to A King Foretold as Tainted Grail 1.5 because the project originally began as a piece of downloadable content for The Fall of Avalon before expanding into a full sequel due to the team's growing ambitions.",
+      "There is currently no exact release date attached to the game, though Questline has established a release window of Spring 2027. In the meantime, players can wishlist the title on Steam."
+    ],
+    "highlights": [
+      "Tainted Grail: A King Foretold evolved from planned DLC into a full standalone sequel.",
+      "The open world heavily emphasizes verticality, featuring a massive hanging city and floating sky islands.",
+      "Players gain access to new traversal tools including a grappling hook and gliding wings.",
+      "The game will include 50 dungeons and an estimated completion time of 20 to 25 hours."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Fans are expressing strong enthusiasm for the sequel announcement, particularly praising the decision to make the game more focused in length rather than an endless timesink. Players are also intrigued by the new vertical exploration mechanics, though some are curious about how the scope expanded so drastically from initial DLC plans.",
+      "viewpoints": [
+        {
+          "stance": "Appreciation for Shorter Runtime",
+          "detail": "Many players on social media are thrilled that the game targets a 20 to 25-hour completion time instead of demanding hundreds of hours. This concise scope makes a sprawling RPG feel much more manageable for busy adults."
+        },
+        {
+          "stance": "Excitement for Vertical Traversal",
+          "detail": "Community discussions highlight enthusiasm for the addition of grappling hooks and gliding wings in a Skyrim-style RPG. Exploring a vertical world with floating islands is seen as a refreshing twist for the genre."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Tainted Grail: A King Foretold",
+    "gameScale": "AA",
+    "fanbaseScore": 6,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Spring 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/tainted-grail-a-king-foretold-is-the-final-entry-in-the-skyrim-esque-rpg-series-upping-the-wyrdness-by-making-its-open-world-a-more-vertical-climbing-challenge",
+    "image": "https://assetsio.gnwcdn.com/tainted-grail-a-king-foretold.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-16T13:30:00.000Z"
   },
   {
     "id": "c9812b0a07bd6718",
@@ -863,56 +963,6 @@
     "publishedAt": "2026-12-15T17:50:41.000Z"
   },
   {
-    "id": "331b6b1b4cf1c539",
-    "title": "How to Whistle in GTA 6: Master Stealth Lures and Silent Takeaways",
-    "summary": "Discover how to master the whistling mechanic in Grand Theft Auto 6 to lure unsuspecting guards and NPCs into traps. This guide covers the precise cover requirements, button inputs, and stealth strategies needed to pull off silent takedowns.",
-    "content": [
-      "It is entirely possible to play Grand Theft Auto 6 for dozens of hours without ever discovering or using the whistling mechanic. Because most chaotic situations in Vice City can be resolved with a silenced pistol or a swift punch to the head, whistling easily becomes an overlooked feature.",
-      "However, mastering this mechanic provides a major tactical advantage for stealth infiltrations. To successfully whistle, players must first utilize cover by pressing R1 when near a wall or box to lean against it and peek around safely.",
-      "While maintaining stealth behind cover, players must highlight an enemy or NPC using L2 to make the specific whistle command become available. This action is restricted to situations where the player remains hidden, utilizes proper cover, and successfully highlights a target.",
-      "Once executed, whistling serves as an ideal tool to lure guards directly to your hidden location for silent takedowns without raising an alarm. Additionally, players can use the distraction to set up coordinated attacks, such as luring an NPC into position before switching to the second protagonist for a surprise strike."
-    ],
-    "highlights": [
-      "Whistling is an optional stealth mechanic that lets you lure enemies directly to your location.",
-      "You must be using cover (R1) and highlighting an NPC (L2) for the whistle command to appear.",
-      "Ideal for silent infiltrations and avoiding unnecessary gunfights in Vice City.",
-      "Can be paired with character-switching tactics to distract guards and set up flanking maneuvers."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players on social media have been heavily discussing various immersion features, radio station curation, and stealth gameplay mechanics following recent leaks and guides. While many fans appreciate the deep tactical options like environmental whistling, others debate specific creative decisions made regarding the in-game soundtrack and older musical eras.",
-      "viewpoints": [
-        {
-          "stance": "Appreciative of Tactical Depth",
-          "detail": "Many players love discovering niche mechanics like whistling, noting that it adds a rewarding layer of stealth and tactical planning to missions. It allows for a slower, more methodical playstyle compared to standard run-and-gun combat."
-        },
-        {
-          "stance": "Critical of Soundtrack Curation",
-          "detail": "Other community members have expressed frustration over certain radio host choices and track selections, arguing that some playlists skew too old-school. Fans feel these curation choices alienate players looking for newer musical styles on the in-game radio."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/gta-6-how-to-whistle-grand-theft-auto",
-    "image": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-15T17:24:05.000Z"
-  },
-  {
     "id": "c45cd1791b9872b4",
     "title": "Nintendo Announces Metroid Ravenous Direct for January 7, Showcasing Switch 2 Exclusive Gameplay",
     "summary": "Nintendo has officially scheduled a 15-minute Metroid Ravenous Direct for January 7, 2027, giving fans their first deep dive into the upcoming Switch 2 exclusive. The stream precedes the game's January 28 launch, which introduces a new \"eat or be eaten\" life-drain mechanic for Samus Aran.",
@@ -962,6 +1012,56 @@
     "url": "https://www.gamespot.com/articles/metroid-ravenous-direct-announced-for-early-january",
     "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Metroid-Rav-Direct-Ann_12-15-26.jpg",
     "publishedAt": "2026-12-15T13:56:02.000Z"
+  },
+  {
+    "id": "331b6b1b4cf1c539",
+    "title": "How to Whistle in GTA 6: Master Stealth Lures and Silent Takeaways",
+    "summary": "Discover how to master the whistling mechanic in Grand Theft Auto 6 to lure unsuspecting guards and NPCs into traps. This guide covers the precise cover requirements, button inputs, and stealth strategies needed to pull off silent takedowns.",
+    "content": [
+      "It is entirely possible to play Grand Theft Auto 6 for dozens of hours without ever discovering or using the whistling mechanic. Because most chaotic situations in Vice City can be resolved with a silenced pistol or a swift punch to the head, whistling easily becomes an overlooked feature.",
+      "However, mastering this mechanic provides a major tactical advantage for stealth infiltrations. To successfully whistle, players must first utilize cover by pressing R1 when near a wall or box to lean against it and peek around safely.",
+      "While maintaining stealth behind cover, players must highlight an enemy or NPC using L2 to make the specific whistle command become available. This action is restricted to situations where the player remains hidden, utilizes proper cover, and successfully highlights a target.",
+      "Once executed, whistling serves as an ideal tool to lure guards directly to your hidden location for silent takedowns without raising an alarm. Additionally, players can use the distraction to set up coordinated attacks, such as luring an NPC into position before switching to the second protagonist for a surprise strike."
+    ],
+    "highlights": [
+      "Whistling is an optional stealth mechanic that lets you lure enemies directly to your location.",
+      "You must be using cover (R1) and highlighting an NPC (L2) for the whistle command to appear.",
+      "Ideal for silent infiltrations and avoiding unnecessary gunfights in Vice City.",
+      "Can be paired with character-switching tactics to distract guards and set up flanking maneuvers."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players on social media have been heavily discussing various immersion features, radio station curation, and stealth gameplay mechanics following recent leaks and guides. While many fans appreciate the deep tactical options like environmental whistling, others debate specific creative decisions made regarding the in-game soundtrack and older musical eras.",
+      "viewpoints": [
+        {
+          "stance": "Appreciative of Tactical Depth",
+          "detail": "Many players love discovering niche mechanics like whistling, noting that it adds a rewarding layer of stealth and tactical planning to missions. It allows for a slower, more methodical playstyle compared to standard run-and-gun combat."
+        },
+        {
+          "stance": "Critical of Soundtrack Curation",
+          "detail": "Other community members have expressed frustration over certain radio host choices and track selections, arguing that some playlists skew too old-school. Fans feel these curation choices alienate players looking for newer musical styles on the in-game radio."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-how-to-whistle-grand-theft-auto",
+    "image": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-15T17:24:05.000Z"
   },
   {
     "id": "07ed3e9cd602b203",
@@ -1015,57 +1115,6 @@
     "publishedAt": "2026-12-15T13:08:37.000Z"
   },
   {
-    "id": "8c5dfb1c0cff2077",
-    "title": "Garry's Mod Successor s&box Goes Free-to-Play on Steam After Overhauling Its Unpopular 'Sausage' Mascots",
-    "summary": "Facepunch Studios has made its Garry's Mod successor, s&box, free-to-play on Steam much earlier than planned following a rough launch filled with negative reviews and backlash. Founder Garry Newman explained that the team has sped up the engine, replaced unpopular sausage-like player models, and turned recent user reviews around to positive.",
-    "content": [
-      "Garry's Mod successor s&box experienced a challenging launch back in April, plagued by negative reviews, player complaints regarding AI content, and heavy backlash over its unusual player characters that resembled off-putting sentient sausages. In response, Facepunch Studios founder Garry Newman worked to turn things around by addressing player feedback, enhancing the platform's engine speed, and removing the unpopular sausage models.",
-      "As part of this major turnaround, Facepunch has made s&box free-to-play on Steam. Newman noted that the platform's recent Steam reviews have completely inverted from totally negative to totally positive, while the engine has seen performance boosts of up to 10x faster. The developer expressed surprise at the sudden positive shift in community sentiment after a difficult initial period.",
-      "Discussing the evolution of the platform, Newman revealed that Facepunch has outgrown its licensing agreement with Valve's Source 2 engine, having already replaced every major system with custom implementations. The studio ultimately hopes to take the engine fully independent to lift current licensing restrictions, allowing creators total freedom, while continuing to iterate based on what the community views as a spiritual Garry's Mod 2.",
-      "Reflecting on the current landscape of game development, Newman acknowledged the disruptive rise of AI and rapid industry shifts, noting wryly that they built an easy-to-use engine at a very chaotic time. Moving forward, Facepunch plans to grow the player base through the free-to-play model and explore symbiotic monetization options, such as selling community-made cosmetics, much like they successfully did with Rust."
-    ],
-    "highlights": [
-      "s&box is now officially available for free on Steam after launching to heavy backlash back in April.",
-      "Facepunch deep-sixed the infamous 'sausage' player models that drew widespread community ridicule.",
-      "Recent Steam reviews have completely turned around from totally negative to totally positive.",
-      "Developer Facepunch plans to eventually take the engine fully independent from Valve's Source 2 licensing constraints."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Steam"
-      ],
-      "summary": "Community discussion around s&box has experienced a dramatic shift, transitioning from heavy mockery and backlash over its strange character models to praise for the developers actually listening. While players are thrilled that the sausage models have been sidelined and reviews on Steam have turned positive, many are still evaluating how the platform compares to the original Garry's Mod and how it will navigate modern game development trends.",
-      "viewpoints": [
-        {
-          "stance": "Praise for Listening",
-          "detail": "Many players on Steam and Reddit are commending Facepunch Studios for swiftly addressing community complaints and removing the widely hated sausage characters. Fans feel relieved that the developers actually took feedback to heart rather than doubling down on an unpopular design."
-        },
-        {
-          "stance": "Cautious Optimism",
-          "detail": "Some community members remain wary about the platform's long-term identity and monetization future now that it has gone free-to-play. While they appreciate the engine performance upgrades, they are waiting to see how s&box will fully capture the magic of Garry's Mod 2."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "s&box",
-    "gameScale": "AA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Character Design Backlash",
-    "isTrending": true,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play",
-    "image": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg",
-    "publishedAt": "2026-12-15T19:07:27.000Z"
-  },
-  {
     "id": "5a74ea1e3a8dad07",
     "title": "GTA 6: Full Leviathan Sea Monster Roar Easter Egg Walkthrough",
     "summary": "Discover how to unlock the hidden Leviathan sea monster roar easter egg in Grand Theft Auto 6. This comprehensive walkthrough guides you through locating six humanoid sea monster carcasses and finding the giant skeletal remains in Leonida's waters.",
@@ -1115,6 +1164,57 @@
     "url": "https://www.videogameschronicle.com/guide/gta-6-leviathan-sea-monster-roar-easter-egg-walkthrough",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-buckskin-swamp-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-15T14:29:30.000Z"
+  },
+  {
+    "id": "8c5dfb1c0cff2077",
+    "title": "Garry's Mod Successor s&box Goes Free-to-Play on Steam After Overhauling Its Unpopular 'Sausage' Mascots",
+    "summary": "Facepunch Studios has made its Garry's Mod successor, s&box, free-to-play on Steam much earlier than planned following a rough launch filled with negative reviews and backlash. Founder Garry Newman explained that the team has sped up the engine, replaced unpopular sausage-like player models, and turned recent user reviews around to positive.",
+    "content": [
+      "Garry's Mod successor s&box experienced a challenging launch back in April, plagued by negative reviews, player complaints regarding AI content, and heavy backlash over its unusual player characters that resembled off-putting sentient sausages. In response, Facepunch Studios founder Garry Newman worked to turn things around by addressing player feedback, enhancing the platform's engine speed, and removing the unpopular sausage models.",
+      "As part of this major turnaround, Facepunch has made s&box free-to-play on Steam. Newman noted that the platform's recent Steam reviews have completely inverted from totally negative to totally positive, while the engine has seen performance boosts of up to 10x faster. The developer expressed surprise at the sudden positive shift in community sentiment after a difficult initial period.",
+      "Discussing the evolution of the platform, Newman revealed that Facepunch has outgrown its licensing agreement with Valve's Source 2 engine, having already replaced every major system with custom implementations. The studio ultimately hopes to take the engine fully independent to lift current licensing restrictions, allowing creators total freedom, while continuing to iterate based on what the community views as a spiritual Garry's Mod 2.",
+      "Reflecting on the current landscape of game development, Newman acknowledged the disruptive rise of AI and rapid industry shifts, noting wryly that they built an easy-to-use engine at a very chaotic time. Moving forward, Facepunch plans to grow the player base through the free-to-play model and explore symbiotic monetization options, such as selling community-made cosmetics, much like they successfully did with Rust."
+    ],
+    "highlights": [
+      "s&box is now officially available for free on Steam after launching to heavy backlash back in April.",
+      "Facepunch deep-sixed the infamous 'sausage' player models that drew widespread community ridicule.",
+      "Recent Steam reviews have completely turned around from totally negative to totally positive.",
+      "Developer Facepunch plans to eventually take the engine fully independent from Valve's Source 2 licensing constraints."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Steam"
+      ],
+      "summary": "Community discussion around s&box has experienced a dramatic shift, transitioning from heavy mockery and backlash over its strange character models to praise for the developers actually listening. While players are thrilled that the sausage models have been sidelined and reviews on Steam have turned positive, many are still evaluating how the platform compares to the original Garry's Mod and how it will navigate modern game development trends.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Listening",
+          "detail": "Many players on Steam and Reddit are commending Facepunch Studios for swiftly addressing community complaints and removing the widely hated sausage characters. Fans feel relieved that the developers actually took feedback to heart rather than doubling down on an unpopular design."
+        },
+        {
+          "stance": "Cautious Optimism",
+          "detail": "Some community members remain wary about the platform's long-term identity and monetization future now that it has gone free-to-play. While they appreciate the engine performance upgrades, they are waiting to see how s&box will fully capture the magic of Garry's Mod 2."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "s&box",
+    "gameScale": "AA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Character Design Backlash",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play",
+    "image": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg",
+    "publishedAt": "2026-12-15T19:07:27.000Z"
   },
   {
     "id": "830785855fc4eec4",
@@ -1220,57 +1320,6 @@
     "publishedAt": "2026-12-15T11:07:40.000Z"
   },
   {
-    "id": "07f2b743987d28b8",
-    "title": "GTA 6 Nagasaki SFB 1000 Guide: How to Get the Fastest Bike Free",
-    "summary": "Looking for the fastest getaway ride in Grand Theft Auto 6? This comprehensive guide details where to find, steal, or earn the Nagasaki SFB 1000 motorcycle for free.",
-    "content": [
-      "If you want to escape a crime scene in Grand Theft Auto 6, there are few options better than the SFB 1000 motorcycle. The Nagasaki SFB 1000 is easily the fastest bike in GTA 6, especially when fully upgraded. It doesn’t exactly come with storage space, but its slim frame and high speeds make it useful for weaving between traffic while escaping from the cops. It makes for the ideal getaway vehicle after robbing a bank vault. The fastest car is the Truffade Thrax, but the fastest motorcycle is the SFB 1000.",
-      "In this guide, we’re breaking down two places where you can get the Nagasaki SFB 1000 motorcycle, and one of them is completely free to register. Motorcycles are not required for Randy’s Wish List. If you're playing Grand Theft Auto 6, make sure to check out our complete walkthrough hub, featuring full walkthroughs for secret missions like the President's Bunker and the Vice City retro easter egg, in addition to locations for all Snapmatic Animals, Kitty Litter labs, and more.",
-      "A Nagasaki SFB 1000 often spawns in the Ocean Beach district of Vice Beach. Directly opposite the Endzone - Ocean Beach clothing store, there’s a parking spot on the street that will spawn up to three motorcycles. It’s just North of Ocean Beach Liquor. The SFB 1000 is one of the motorcycles that can spawn here.",
-      "When you find the location, if there isn’t an SFB 1000 present, simply save the game, and then load the save you just made. This will spawn you in practically the same location, but the vehicles nearby will respawn. Do this until the SFB 1000 has spawned, and then drive it over to the nearest Pay ‘n’ Spray to register it.",
-      "If you don’t want to steal and pay a registration fee for the SFB 1000, you can get one for free from Tyrone. All you need to do is destroy all 20 Kitty Litter locations that Tyrone tells you about. Once that’s complete, the SFB 1000 will be gifted to you. This takes a lot longer than simply stealing and registering the SFB 1000, but is useful if you’re aiming to complete all missions anyway."
-    ],
-    "highlights": [
-      "The Nagasaki SFB 1000 is the fastest motorcycle in Grand Theft Auto 6.",
-      "Find and steal it in the Ocean Beach district by reloading saves at the parking spot near Ocean Beach Liquor.",
-      "Get it completely for free by destroying all 20 Kitty Litter locations for Tyrone.",
-      "Check out the complete walkthrough hub for secret missions, easter eggs, and collectible locations."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Community members have been discussing various details surrounding the game, including recent radio host controversies where a host reportedly rejected certain bands. Players are actively debating the music choices, with some disappointed by the older-school playlist while others voice their frustrations over specific song selections.",
-      "viewpoints": [
-        {
-          "stance": "Disappointed with Radio Choices",
-          "detail": "Some players feel the radio station's playlist is too old-school and fails to give new bands a proper spotlight. They argue that the music selection leaves a disconnect between the player base and the in-game radio."
-        },
-        {
-          "stance": "Indifferent to the Backlash",
-          "detail": "Other community members are unsurprised by the song rejections, viewing certain classic bands as outdated or out of touch. They believe players can simply enjoy the open world and ignore the stations that do not fit their personal tastes."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Upcoming",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-bike-nagasaki-sfb-1000-motorcycle-location",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-roger-craig-smith.jpg",
-    "publishedAt": "2026-12-15T15:11:05.000Z"
-  },
-  {
     "id": "d2ccd2725f4a0cb2",
     "title": "Armored Core Prisoner's Vigil Is A Massive Follow-Up To AC6, Not Just DLC",
     "summary": "FromSoftware has revealed that Armored Core Prisoner's Vigil is an extensive follow-up to Armored Core 6 rather than a traditional numbered sequel or simple DLC. The upcoming game features a complete story, a higher total number of missions with branching paths, and exciting new additions like co-op crossplay and vertical Assault Boosting.",
@@ -1320,6 +1369,57 @@
     "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-might-not-be-a-numbered-sequel-but-fromsoft-want-you-to-know-its-a-true-followup-to-ac6-with-more-to-it-than-just-its-new-co-op-crossplay",
     "image": "https://assetsio.gnwcdn.com/Prisoner's-Vigil.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-15T10:45:10.000Z"
+  },
+  {
+    "id": "07f2b743987d28b8",
+    "title": "GTA 6 Nagasaki SFB 1000 Guide: How to Get the Fastest Bike Free",
+    "summary": "Looking for the fastest getaway ride in Grand Theft Auto 6? This comprehensive guide details where to find, steal, or earn the Nagasaki SFB 1000 motorcycle for free.",
+    "content": [
+      "If you want to escape a crime scene in Grand Theft Auto 6, there are few options better than the SFB 1000 motorcycle. The Nagasaki SFB 1000 is easily the fastest bike in GTA 6, especially when fully upgraded. It doesn’t exactly come with storage space, but its slim frame and high speeds make it useful for weaving between traffic while escaping from the cops. It makes for the ideal getaway vehicle after robbing a bank vault. The fastest car is the Truffade Thrax, but the fastest motorcycle is the SFB 1000.",
+      "In this guide, we’re breaking down two places where you can get the Nagasaki SFB 1000 motorcycle, and one of them is completely free to register. Motorcycles are not required for Randy’s Wish List. If you're playing Grand Theft Auto 6, make sure to check out our complete walkthrough hub, featuring full walkthroughs for secret missions like the President's Bunker and the Vice City retro easter egg, in addition to locations for all Snapmatic Animals, Kitty Litter labs, and more.",
+      "A Nagasaki SFB 1000 often spawns in the Ocean Beach district of Vice Beach. Directly opposite the Endzone - Ocean Beach clothing store, there’s a parking spot on the street that will spawn up to three motorcycles. It’s just North of Ocean Beach Liquor. The SFB 1000 is one of the motorcycles that can spawn here.",
+      "When you find the location, if there isn’t an SFB 1000 present, simply save the game, and then load the save you just made. This will spawn you in practically the same location, but the vehicles nearby will respawn. Do this until the SFB 1000 has spawned, and then drive it over to the nearest Pay ‘n’ Spray to register it.",
+      "If you don’t want to steal and pay a registration fee for the SFB 1000, you can get one for free from Tyrone. All you need to do is destroy all 20 Kitty Litter locations that Tyrone tells you about. Once that’s complete, the SFB 1000 will be gifted to you. This takes a lot longer than simply stealing and registering the SFB 1000, but is useful if you’re aiming to complete all missions anyway."
+    ],
+    "highlights": [
+      "The Nagasaki SFB 1000 is the fastest motorcycle in Grand Theft Auto 6.",
+      "Find and steal it in the Ocean Beach district by reloading saves at the parking spot near Ocean Beach Liquor.",
+      "Get it completely for free by destroying all 20 Kitty Litter locations for Tyrone.",
+      "Check out the complete walkthrough hub for secret missions, easter eggs, and collectible locations."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Community members have been discussing various details surrounding the game, including recent radio host controversies where a host reportedly rejected certain bands. Players are actively debating the music choices, with some disappointed by the older-school playlist while others voice their frustrations over specific song selections.",
+      "viewpoints": [
+        {
+          "stance": "Disappointed with Radio Choices",
+          "detail": "Some players feel the radio station's playlist is too old-school and fails to give new bands a proper spotlight. They argue that the music selection leaves a disconnect between the player base and the in-game radio."
+        },
+        {
+          "stance": "Indifferent to the Backlash",
+          "detail": "Other community members are unsurprised by the song rejections, viewing certain classic bands as outdated or out of touch. They believe players can simply enjoy the open world and ignore the stations that do not fit their personal tastes."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Upcoming",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-bike-nagasaki-sfb-1000-motorcycle-location",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-roger-craig-smith.jpg",
+    "publishedAt": "2026-12-15T15:11:05.000Z"
   },
   {
     "id": "dcd6a6b2bd0a6280",
@@ -1424,6 +1524,56 @@
     "publishedAt": "2026-12-15T17:30:00.000Z"
   },
   {
+    "id": "1f4332dc41d491ef",
+    "title": "Epic Games COO Claims Grand Theft Auto 6 Features Are 'Not Out Of Reach Of AI'",
+    "summary": "Epic Games leadership has reignited industry debate surrounding artificial intelligence after suggesting that the complex features seen in upcoming blockbusters like Grand Theft Auto 6 are achievable through generative tech. The remarks have quickly drawn heavy scrutiny from players and developers alike across social media platforms.",
+    "content": [
+      "Epic Games leadership has once again sparked intense discussions across the video game industry regarding the future of artificial intelligence in development. Recent comments suggest that the advanced features showcased in highly anticipated titles like Grand Theft Auto 6 are fundamentally achievable through upcoming AI tools rather than traditional manual development alone.",
+      "The statements arrived amid an ongoing, highly polarized industry-wide conversation concerning the integration of generative AI within game studios. While corporate leadership figures often highlight the potential efficiencies of these technologies, developers and players have grown increasingly vocal about creative authenticity and job security.",
+      "Grand Theft Auto 6, developed by Rockstar Games, stands as one of the most anticipated AAA blockbusters in gaming history, known for its extreme attention to detail, intricate open-world physics, and massive scope. Attributing such complex design milestones to potential AI capabilities has naturally raised eyebrows across the global gaming community.",
+      "As tech companies and major game publishers continue to push forward with new AI initiatives, the friction between corporate vision and community sentiment remains palpable. Observers note that these ongoing remarks will likely fuel further debate as the industry navigates the boundaries of automation in creative spaces."
+    ],
+    "highlights": [
+      "Epic Games COO suggests Grand Theft Auto 6 features could be reached by AI.",
+      "Remarks spark fresh debate regarding generative technology in AAA development.",
+      "Community and industry observers express skepticism over AI capabilities in complex design."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers and industry professionals on social media have expressed strong skepticism and frustration over Epic leadership's comments regarding AI. Many users argue that equating handcrafted open-world mastery with generative automation minimizes the immense labor and artistic vision required by human developers.",
+      "viewpoints": [
+        {
+          "stance": "Skeptical of AI Claims",
+          "detail": "Community members argue that complex game mechanics, bespoke animations, and immersive storytelling cannot simply be replicated by automated tools without sacrificing quality. Critics emphasize that the unique charm of blockbuster games comes directly from human creativity."
+        },
+        {
+          "stance": "Corporate Disconnect",
+          "detail": "Many players noted a growing disconnect between tech executives pushing AI solutions and the actual desires of consumers who value human-made artistry. Observers feel that reducing massive projects like Grand Theft Auto 6 to algorithmic outputs disrespects the developers' craft."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": true,
+    "controversyAngle": "AI Mandate Backlash",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621",
+    "image": "https://kotaku.com/app/uploads/2026/11/gta-6-fps-1280x715.jpg",
+    "publishedAt": "2026-12-14T22:00:13.000Z"
+  },
+  {
     "id": "c56381313135062f",
     "title": "GTA 6 Guide: How to Find the Biker Hideout Safe Code",
     "summary": "Struggling to crack the Biker Hideout safe in Grand Theft Auto 6? This comprehensive guide reveals the exact location of the safe and how to deduce the code using environmental clues.",
@@ -1476,56 +1626,6 @@
     "publishedAt": "2026-12-15T17:27:33.000Z"
   },
   {
-    "id": "1f4332dc41d491ef",
-    "title": "Epic Games COO Claims Grand Theft Auto 6 Features Are 'Not Out Of Reach Of AI'",
-    "summary": "Epic Games leadership has reignited industry debate surrounding artificial intelligence after suggesting that the complex features seen in upcoming blockbusters like Grand Theft Auto 6 are achievable through generative tech. The remarks have quickly drawn heavy scrutiny from players and developers alike across social media platforms.",
-    "content": [
-      "Epic Games leadership has once again sparked intense discussions across the video game industry regarding the future of artificial intelligence in development. Recent comments suggest that the advanced features showcased in highly anticipated titles like Grand Theft Auto 6 are fundamentally achievable through upcoming AI tools rather than traditional manual development alone.",
-      "The statements arrived amid an ongoing, highly polarized industry-wide conversation concerning the integration of generative AI within game studios. While corporate leadership figures often highlight the potential efficiencies of these technologies, developers and players have grown increasingly vocal about creative authenticity and job security.",
-      "Grand Theft Auto 6, developed by Rockstar Games, stands as one of the most anticipated AAA blockbusters in gaming history, known for its extreme attention to detail, intricate open-world physics, and massive scope. Attributing such complex design milestones to potential AI capabilities has naturally raised eyebrows across the global gaming community.",
-      "As tech companies and major game publishers continue to push forward with new AI initiatives, the friction between corporate vision and community sentiment remains palpable. Observers note that these ongoing remarks will likely fuel further debate as the industry navigates the boundaries of automation in creative spaces."
-    ],
-    "highlights": [
-      "Epic Games COO suggests Grand Theft Auto 6 features could be reached by AI.",
-      "Remarks spark fresh debate regarding generative technology in AAA development.",
-      "Community and industry observers express skepticism over AI capabilities in complex design."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers and industry professionals on social media have expressed strong skepticism and frustration over Epic leadership's comments regarding AI. Many users argue that equating handcrafted open-world mastery with generative automation minimizes the immense labor and artistic vision required by human developers.",
-      "viewpoints": [
-        {
-          "stance": "Skeptical of AI Claims",
-          "detail": "Community members argue that complex game mechanics, bespoke animations, and immersive storytelling cannot simply be replicated by automated tools without sacrificing quality. Critics emphasize that the unique charm of blockbuster games comes directly from human creativity."
-        },
-        {
-          "stance": "Corporate Disconnect",
-          "detail": "Many players noted a growing disconnect between tech executives pushing AI solutions and the actual desires of consumers who value human-made artistry. Observers feel that reducing massive projects like Grand Theft Auto 6 to algorithmic outputs disrespects the developers' craft."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": true,
-    "controversyAngle": "AI Mandate Backlash",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621",
-    "image": "https://kotaku.com/app/uploads/2026/11/gta-6-fps-1280x715.jpg",
-    "publishedAt": "2026-12-14T22:00:13.000Z"
-  },
-  {
     "id": "995d0838d2e4caa8",
     "title": "Aliens: Fireteam Elite 2 for Switch 2 and Physical Editions Launch in March 2027",
     "summary": "Publisher Daybreak Game Company and developer Cold Iron Studios have announced that Aliens: Fireteam Elite 2 will launch for the Switch 2 alongside physical editions for PS5, Xbox Series, and Switch 2 on March 9, 2027. The upcoming releases will bundle new cosmetics, weapons, traits, and the early 2027 roadmap updates, including the new \"Escape Protocol\" game mode.",
@@ -1569,7 +1669,7 @@
     "releaseWindow": "March 9, 2027",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 6,
     "source": "Gematsu",
     "url": "https://www.gematsu.com/2026/12/aliens-fireteam-elite-2-for-switch-2-launches-march-9-2027-alongside-physical-editions",
@@ -2239,6 +2339,57 @@
     "publishedAt": "2026-12-14T15:50:59.000Z"
   },
   {
+    "id": "66e21fd7269119e6",
+    "title": "Xbox Confirms Players Incorrectly Suspended Over GTA 6 Achievement Profanity",
+    "summary": "Xbox has acknowledged and fixed an issue where players were receiving two-day suspensions due to an automated moderation trap triggered by a Grand Theft Auto 6 achievement title containing profanity. The problem occurred when automated activity feed shares of the achievement were reported by other users.",
+    "content": [
+      "Over the past week, several Xbox players reported receiving unexpected two-day suspensions for reasons that initially remained unclear. The automated notice from Xbox stated that the accounts violated Community Standards by being unable to communicate, join multiplayer games, or upload media to the Xbox network.",
+      "Investigation by the community eventually pointed toward a specific achievement in Grand Theft Auto 6 titled 'T**s Ass Drug Money', which players unlock upon completing Chapter 2. While countless players earned the achievement, only some faced suspensions, raising questions about why certain accounts were singled out.",
+      "The mystery was solved when the official Xbox Support account on X clarified the situation. When players earn achievements, they can automatically or manually post to their activity feeds, making them visible to others on the network.",
+      "According to Xbox Support, some community members were seeing the profanity-laden achievement title on their feeds and reporting it, which inadvertently triggered the platform's automated moderation systems to issue unjust penalties.",
+      "Xbox has since issued a fix and started reversing all incorrect suspensions handed out for this reason. Players still concerned about the issue can disable activity feed sharing by going into their profile preferences."
+    ],
+    "highlights": [
+      "Xbox players received two-day suspensions after unlocking a specific Grand Theft Auto 6 Chapter 2 achievement.",
+      "The automated bans were triggered when other users reported the achievement title for profanity on activity feeds.",
+      "Xbox has rolled out a fix and is actively removing the incorrect suspensions from affected accounts.",
+      "Players can turn off activity feed sharing in their settings to prevent automatic sharing of achievements."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Players expressed a mix of frustration over the automated moderation failures and amusement at the absurdity of getting banned for earning a standard game achievement. Many criticized the heavy-handed automated reporting system, while others pointed out that simple profile settings could mitigate the issue.",
+      "viewpoints": [
+        {
+          "stance": "Automated Moderation Flaw",
+          "detail": "Many users argued that platforms should not penalize players for automated game system integrations like achievement tracking. Punishing users for developer-chosen achievement text highlights a major disconnect in platform safety automation."
+        },
+        {
+          "stance": "User Reporting Abuse",
+          "detail": "Some community members noted that snitching on automated activity feed posts is an unnecessary overreaction. Players should be able to share their progress without fear of malicious or overly sensitive reports."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": true,
+    "controversyAngle": "Automated Suspension Ban",
+    "isTrending": false,
+    "importance": 8,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title",
+    "image": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-14T10:02:14.000Z"
+  },
+  {
     "id": "421b65a16abd610a",
     "title": "Genshin Impact Version 7.3 Release Time and Snezhnaya Update Schedule",
     "summary": "Genshin Impact version 7.3 is just around the corner, bringing the final archon, the Tsaritsa, to the game alongside a new Snezhnaya storyline. Players will soon be able to experience the upcoming patch after a standard five-hour maintenance window.",
@@ -2289,57 +2440,6 @@
     "url": "https://www.polygon.com/genshin-impact-version-7-3-release-times-maintenance-end",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/key-art-en.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-14T15:04:10.000Z"
-  },
-  {
-    "id": "66e21fd7269119e6",
-    "title": "Xbox Confirms Players Incorrectly Suspended Over GTA 6 Achievement Profanity",
-    "summary": "Xbox has acknowledged and fixed an issue where players were receiving two-day suspensions due to an automated moderation trap triggered by a Grand Theft Auto 6 achievement title containing profanity. The problem occurred when automated activity feed shares of the achievement were reported by other users.",
-    "content": [
-      "Over the past week, several Xbox players reported receiving unexpected two-day suspensions for reasons that initially remained unclear. The automated notice from Xbox stated that the accounts violated Community Standards by being unable to communicate, join multiplayer games, or upload media to the Xbox network.",
-      "Investigation by the community eventually pointed toward a specific achievement in Grand Theft Auto 6 titled 'T**s Ass Drug Money', which players unlock upon completing Chapter 2. While countless players earned the achievement, only some faced suspensions, raising questions about why certain accounts were singled out.",
-      "The mystery was solved when the official Xbox Support account on X clarified the situation. When players earn achievements, they can automatically or manually post to their activity feeds, making them visible to others on the network.",
-      "According to Xbox Support, some community members were seeing the profanity-laden achievement title on their feeds and reporting it, which inadvertently triggered the platform's automated moderation systems to issue unjust penalties.",
-      "Xbox has since issued a fix and started reversing all incorrect suspensions handed out for this reason. Players still concerned about the issue can disable activity feed sharing by going into their profile preferences."
-    ],
-    "highlights": [
-      "Xbox players received two-day suspensions after unlocking a specific Grand Theft Auto 6 Chapter 2 achievement.",
-      "The automated bans were triggered when other users reported the achievement title for profanity on activity feeds.",
-      "Xbox has rolled out a fix and is actively removing the incorrect suspensions from affected accounts.",
-      "Players can turn off activity feed sharing in their settings to prevent automatic sharing of achievements."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Players expressed a mix of frustration over the automated moderation failures and amusement at the absurdity of getting banned for earning a standard game achievement. Many criticized the heavy-handed automated reporting system, while others pointed out that simple profile settings could mitigate the issue.",
-      "viewpoints": [
-        {
-          "stance": "Automated Moderation Flaw",
-          "detail": "Many users argued that platforms should not penalize players for automated game system integrations like achievement tracking. Punishing users for developer-chosen achievement text highlights a major disconnect in platform safety automation."
-        },
-        {
-          "stance": "User Reporting Abuse",
-          "detail": "Some community members noted that snitching on automated activity feed posts is an unnecessary overreaction. Players should be able to share their progress without fear of malicious or overly sensitive reports."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": true,
-    "controversyAngle": "Automated Suspension Ban",
-    "isTrending": false,
-    "importance": 8,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title",
-    "image": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-14T10:02:14.000Z"
   },
   {
     "id": "f2059b297c848d6a",
@@ -2700,57 +2800,6 @@
     "publishedAt": "2026-12-14T11:38:50.000Z"
   },
   {
-    "id": "25f1aca364cd455e",
-    "title": "Hollow Knight: Silksong - Sea Of Sorrow DLC Review: A Beautiful, Free Voyage Worth Plundering",
-    "summary": "The Sea of Sorrow expansion for Hollow Knight: Silksong delivers an entirely free 5-6 hour nautical adventure featuring multiple distinct island maps, sublime music, and memorable boss fights. While enemy variety is somewhat limited, the DLC offers a wonderful change of pace for returning players.",
-    "content": [
-      "Coming back to Hollow Knight: Silksong for the Sea of Sorrow expansion offers a fresh nautical twist on Pharloom's familiar hostility, especially for players diving in with a 100% save file in Act 3. While the expansion leans slightly on the easier side for veteran players, it quickly shakes off any rust and provides another compelling challenge.",
-      "Unlike the main game's sprawling interconnected world, Sea of Sorrow consists of a series of smaller, distinct maps reminiscent of the first half of Castlevania: Order of Ecclesia. Players sail to individual islands, explore, and uncover new paths, creating an experience that feels initially disjointed before opening up into larger, more cohesive locations.",
-      "Pharloom Bay and its surrounding islands boast a beautifully melancholic atmosphere, accompanied by what might be Christopher Larkin's best musical work yet, featuring soft violins and serene pianos set against crashing waves. Alongside tranquil activities like fishing, the DLC ramps up into explosive setpieces, such as a frantic dash across a storm-ravaged fleet of boats.",
-      "Combat remains a highlight, featuring manageable difficulty alongside brutal flying enemies and brilliant boss encounters, including a standout secret boss and an emotional final battle. Although the expansion suffers from limited enemy variety with fewer than ten new types, it provides an exceptional, completely free 5 to 6 hours of additional gameplay."
-    ],
-    "highlights": [
-      "Completely free DLC offering 5 to 6 hours of new gameplay set across multiple smaller island maps.",
-      "Features sublime music by Christopher Larkin and a beautifully melancholic nautical atmosphere.",
-      "Includes thrilling setpieces like storm-tossed boat dashes and an emotional final boss encounter.",
-      "Minor criticisms include limited enemy variety with fewer than ten new enemy types."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Fans are overwhelmingly thrilled that Team Cherry delivered a substantial, completely free expansion for Silksong. Players are heavily discussing the atmospheric music, the surprising addition of fishing mechanics, and the emotional impact of the new boss fights.",
-      "viewpoints": [
-        {
-          "stance": "Praise for Content Quality",
-          "detail": "Many players are amazed that an expansion of this scale and emotional depth was released completely free of charge. Fans are particularly highlighting the brilliant secret boss and Christopher Larkin's incredible soundtrack."
-        },
-        {
-          "stance": "Critique on Enemy Variety",
-          "detail": "Some community members note that the limited enemy variety becomes noticeable during late-game gauntlets. However, most agree that the stunning island design and fun nautical mechanics easily outweigh this minor drawback."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Hollow Knight: Silksong",
-    "gameScale": "AA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/hollow-knight-silksong-sea-of-sorrow",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/hollow-knight-silksong-dlc-sea-of-sorrow-special-announcement.jpg",
-    "publishedAt": "2026-12-14T14:00:00.000Z"
-  },
-  {
     "id": "84c71a7df7499932",
     "title": "Star Wars Officially Bringing Back Ezra and Thrawn for New 2027 Release",
     "summary": "Lucasfilm has announced a new five-issue comic miniseries titled Star Wars: Ahsoka — Escape from Thrawn, filling in the gaps before Ahsoka season 2. Written by Rodney Barnes from a story by Dave Filoni, the comic will launch on January 20, 2027, alongside the premiere of the Disney+ show's second season.",
@@ -2801,6 +2850,57 @@
     "url": "https://www.polygon.com/star-wars-ahsoka-escape-from-thrawn-2027",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21852109/thrawn_treason_interview_tall.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-14T03:11:17.000Z"
+  },
+  {
+    "id": "25f1aca364cd455e",
+    "title": "Hollow Knight: Silksong - Sea Of Sorrow DLC Review: A Beautiful, Free Voyage Worth Plundering",
+    "summary": "The Sea of Sorrow expansion for Hollow Knight: Silksong delivers an entirely free 5-6 hour nautical adventure featuring multiple distinct island maps, sublime music, and memorable boss fights. While enemy variety is somewhat limited, the DLC offers a wonderful change of pace for returning players.",
+    "content": [
+      "Coming back to Hollow Knight: Silksong for the Sea of Sorrow expansion offers a fresh nautical twist on Pharloom's familiar hostility, especially for players diving in with a 100% save file in Act 3. While the expansion leans slightly on the easier side for veteran players, it quickly shakes off any rust and provides another compelling challenge.",
+      "Unlike the main game's sprawling interconnected world, Sea of Sorrow consists of a series of smaller, distinct maps reminiscent of the first half of Castlevania: Order of Ecclesia. Players sail to individual islands, explore, and uncover new paths, creating an experience that feels initially disjointed before opening up into larger, more cohesive locations.",
+      "Pharloom Bay and its surrounding islands boast a beautifully melancholic atmosphere, accompanied by what might be Christopher Larkin's best musical work yet, featuring soft violins and serene pianos set against crashing waves. Alongside tranquil activities like fishing, the DLC ramps up into explosive setpieces, such as a frantic dash across a storm-ravaged fleet of boats.",
+      "Combat remains a highlight, featuring manageable difficulty alongside brutal flying enemies and brilliant boss encounters, including a standout secret boss and an emotional final battle. Although the expansion suffers from limited enemy variety with fewer than ten new types, it provides an exceptional, completely free 5 to 6 hours of additional gameplay."
+    ],
+    "highlights": [
+      "Completely free DLC offering 5 to 6 hours of new gameplay set across multiple smaller island maps.",
+      "Features sublime music by Christopher Larkin and a beautifully melancholic nautical atmosphere.",
+      "Includes thrilling setpieces like storm-tossed boat dashes and an emotional final boss encounter.",
+      "Minor criticisms include limited enemy variety with fewer than ten new enemy types."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Fans are overwhelmingly thrilled that Team Cherry delivered a substantial, completely free expansion for Silksong. Players are heavily discussing the atmospheric music, the surprising addition of fishing mechanics, and the emotional impact of the new boss fights.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Content Quality",
+          "detail": "Many players are amazed that an expansion of this scale and emotional depth was released completely free of charge. Fans are particularly highlighting the brilliant secret boss and Christopher Larkin's incredible soundtrack."
+        },
+        {
+          "stance": "Critique on Enemy Variety",
+          "detail": "Some community members note that the limited enemy variety becomes noticeable during late-game gauntlets. However, most agree that the stunning island design and fun nautical mechanics easily outweigh this minor drawback."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Hollow Knight: Silksong",
+    "gameScale": "AA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Nintendo Life",
+    "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/hollow-knight-silksong-sea-of-sorrow",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/hollow-knight-silksong-dlc-sea-of-sorrow-special-announcement.jpg",
+    "publishedAt": "2026-12-14T14:00:00.000Z"
   },
   {
     "id": "42240e9565f4ed05",
@@ -2956,106 +3056,5 @@
     "url": "https://insider-gaming.com/path-of-exile-2-surpasses-682k-steam-players-with-1-0-launch",
     "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/path-of-exile-2-1-0-improvements-transforming-the-arpg-genre.jpg",
     "publishedAt": "2026-12-13T20:21:53.000Z"
-  },
-  {
-    "id": "f70f52793cfb101f",
-    "title": "GTA 6 Launch Sparks Massive Player Surges for Red Dead Redemption 2 and Classic GTA Titles on Steam",
-    "summary": "The monumental release of Grand Theft Auto 6 has caused an unprecedented resurgence across Rockstar's back catalog, pushing titles like Red Dead Redemption 2 and Grand Theft Auto 4 to new peak player counts on Steam. Fans have been flocking back to experience older classics or run through the entire series in the wake of the blockbuster's launch.",
-    "content": [
-      "In the days and weeks surrounding the release of Grand Theft Auto 6, massive ripples went out across the gaming space, hitting Rockstar's other titles with an unprecedented wave of renewed interest. From Red Dead Redemption 2, the company's last major release before GTA 6, to decades-old Grand Theft Auto games, new player peaks were witnessed across Steam.",
-      "Ten days after Grand Theft Auto 6 launched, Red Dead Redemption 2 hit a stunning new all-time high of 105,033 peak concurrent players on Steam on November 29. Similarly, just three days after GTA 6 came out, Grand Theft Auto 4 hit a new peak player count on Steam, holding 14,457 concurrent players.",
-      "The surge extended even further into the developer's historical catalog. GTA 5's Enhanced Edition pushed toward a six-month high, San Andreas hit its highest player count since 2022, Vice City reached a three-year high, and GTA 3 achieved a four-year high. Even the earliest titles saw spikes, with GTA 1 hitting a peak of nine concurrent players—its highest since 2018—and GTA 2 hitting a 13-year peak right before the market release.",
-      "Grand Theft Auto 6 stands as the most successful video game ever made, raking in billions of dollars and recently securing numerous accolades at The Game Awards, including Game of the Year. Analysts suggest the impressive player numbers for older games stem from fans revisiting the franchise's history or streamers running through the complete series to celebrate the new era of Rockstar open-world games."
-    ],
-    "highlights": [
-      "Red Dead Redemption 2 achieved a brand new all-time high of 105,033 peak concurrent players on Steam.",
-      "Grand Theft Auto 4 hit a new peak player count of 14,457 concurrent players just three days after GTA 6's release.",
-      "Older classics including San Andreas, Vice City, and GTA 3 all experienced multi-year high player counts as fans revisited the franchise."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Discord",
-        "Steam"
-      ],
-      "summary": "Players across social media are expressing amazement and joy at seeing older Rockstar games get a second wind. While most are thrilled to replay masterpieces like GTA 4 and Red Dead Redemption 2, some community discussions have also focused on niche debates, such as specific radio host casting choices and musical playlists within the games.",
-      "viewpoints": [
-        {
-          "stance": "Nostalgia Trip Celebration",
-          "detail": "Many players are excited to jump back into older titles, noting that revisiting GTA 4 and Red Dead 2 highlights the timeless quality of Rockstar's world design. Fans view the simultaneous player spikes as a wonderful community-driven celebration of the studio's legendary catalog."
-        },
-        {
-          "stance": "Radio and Soundtrack Debates",
-          "detail": "Some community discussions on forums have turned critical regarding specific in-game elements, such as radio hosts rejecting certain bands or older metal playlists. Fans debate whether these creative choices hold up well or if they alienate portions of the player base."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak",
-    "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-13T21:09:16.000Z"
-  },
-  {
-    "id": "a817d1b1ccf32628",
-    "title": "Ubisoft Announces It Is Shutting Down Rainbow Six Mobile in January 2027",
-    "summary": "Ubisoft has announced that Rainbow Six Mobile will be officially sunsetted in January 2027, just a few years after its rollout. The mobile spinoff, developed for Android and iOS devices, will still receive its upcoming season next week.",
-    "content": [
-      "Ubisoft is shutting down its latest Rainbow Six game, which it first launched four years ago, the publisher announced Thursday. A spinoff of the popular tactical shooter Rainbow Six Siege developed for Android and iOS devices, Ubisoft's Rainbow Six Mobile is being sunset in January 2027.",
-      "Rainbow Six Mobile's developers will move on to other long-term strategic projects, Ubisoft said. The game will remain available until January 15, 2027, and the next season will be released as planned next week.",
-      "Rainbow Six Mobile was released in beta in September 2022 and rolled out over time across multiple territories in the following years. Ubisoft launched the Android and iOS game internationally in February 2026 after originally announcing it in 2022.",
-      "The original Rainbow Six Siege was released in December 2015 and has since grown to more than 70 million registered players. Ubisoft previously released a spinoff, Rainbow Six Extraction, in January 2022, and has a new spinoff, Tom Clancy's Rainbow Six Tactics, slated for release in 2027."
-    ],
-    "highlights": [
-      "Rainbow Six Mobile will be sunsetted on January 15, 2027.",
-      "The game's next season will still launch as planned next week.",
-      "Developers are moving on to other long-term strategic projects."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players on social media are discussing the sudden shutdown of the mobile spinoff, with some expressing disappointment over the short lifespan of the project. Others note that mobile shooters face a tough market, while fans of the main PC and console versions continue focusing on Rainbow Six Siege.",
-      "viewpoints": [
-        {
-          "stance": "Disappointed by Short Lifespan",
-          "detail": "Some community members feel let down that a major tactical shooter port is shutting down so soon after its international launch. Players who invested time into the mobile version are frustrated to see their progress cut short."
-        },
-        {
-          "stance": "Focused on Core Siege",
-          "detail": "Other players argue that Ubisoft should focus entirely on supporting the main PC and console versions of Rainbow Six Siege. They believe diverting resources away from mobile projects is a sensible move for the franchise."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Rainbow Six Mobile",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-14T03:23:16.000Z"
   }
 ]

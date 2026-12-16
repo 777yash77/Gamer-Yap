@@ -1,4 +1,22 @@
 {
+  "https://www.gematsu.com/wp-content/uploads/2026/12/DokeV_2026_12-16-26_002.jpg::dokev": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image is official, high-quality promotional key art for DokeV, featuring vibrant colors, clear character models, and the game's logo against a bright sky, making it a perfect t",
+    "checkedAt": "2026-12-16T20:03:33.760Z"
+  },
+  "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=1200&quality=85&format=jpg&auto=webp::squadron 42": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a high-quality in-game cutscene screenshot from Squadron 42, showing a detailed character model in sci-fi armor. It is sharp, visually appealing, and highly rele",
+    "checkedAt": "2026-12-16T20:02:00.215Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/10/GTA-6-Nightclub.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official, vibrant, and high-quality screenshot from Grand Theft Auto 6 showing characters dancing in a club, making it very visually appealing for the article, even",
+    "checkedAt": "2026-12-16T20:01:51.240Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/haVaswfiLqmtHRQckYVFiA-1920-80.jpg::the witcher 4": {
     "ok": true,
     "score": 9,
@@ -436,12 +454,6 @@
     "score": 9,
     "reason": "The image features Homer Simpson and his pink car outside the iconic Simpsons house, perfectly matching the theme of The Simpsons: Hit & Run. It is sharp, vibrant, well-composed, a",
     "checkedAt": "2026-12-13T20:02:05.069Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an in-game screenshot of Grand Theft Auto 6, depicting Jason inside a store holding a sandwich, which is highly relevant to the article and visually clear and ap",
-    "checkedAt": "2026-12-13T20:01:50.431Z"
   },
   "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -965,12 +977,6 @@
     "reason": "The image is an official, highly detailed in-game screenshot/key art piece from Grand Theft Auto 6 showing a bank heist scene, perfectly matching the headline about sales and gamep",
     "checkedAt": "2026-12-10T18:02:21.948Z"
   },
-  "https://kotaku.com/app/uploads/2026/12/professorlaytonsteam-1280x720.jpg::professor layton and the new world of steam": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a clear, high-quality in-game cutscene screenshot from Professor Layton and the New World of Steam, featuring Luke Triton operating machinery which fits the steampunk ",
-    "checkedAt": "2026-12-10T18:02:01.404Z"
-  },
   "https://assetsio.gnwcdn.com/onimusha-sales.jpg?width=1200&quality=85&format=jpg&auto=webp::onimusha: way of the sword": {
     "ok": true,
     "score": 9,
@@ -1367,12 +1373,6 @@
     "reason": "The image directly relates to the touching news story about Bethesda inviting a sick fan to play The Elder Scrolls 6 early, showing the fan alongside Todd Howard at the studio. It ",
     "checkedAt": "2026-12-07T00:02:27.302Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/LYQ9euGgaqKzBnya6b3R4b-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features characters from Grand Theft Auto 6, which directly aligns with the primary game mentioned in the headline about Steam sales performance and GTA 6's market impact",
-    "checkedAt": "2026-12-06T20:01:42.130Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::the legend of zelda: ocarina of time": {
     "ok": false,
     "score": 3,
@@ -1415,11 +1415,11 @@
     "reason": "The image features official key art for Grand Theft Auto 6, perfectly matching the primary game of the article. It is visually stunning, vibrant, well-composed, and high resolution",
     "checkedAt": "2026-12-03T00:01:51.179Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/rdr2-steam-gta-6.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly features Arthur Morgan from Red Dead Redemption 2 photoshopped against a GTA 6 Vice City background, perfectly matching the headline discussing the crossover in p",
-    "checkedAt": "2026-12-02T20:01:44.555Z"
+  "https://assetsio.gnwcdn.com/gta-6-writer-on-politics-american-dream-satire-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is visually striking and high quality, it depicts a character that does not match the protagonist of Grand Theft Auto 6, making it irrelevant to the article topi",
+    "checkedAt": "2026-12-16T20:01:46.774Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ciri-the-witcher-4-eyes.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::the witcher 4": {
     "ok": false,
@@ -1594,6 +1594,12 @@
     "score": 1,
     "reason": "The image features an actor (Ian McKellen) from an unrelated franchise rather than anything related to Fortnite or Avengers: Doomsday gameplay/collaboration.",
     "checkedAt": "2026-12-14T04:02:40.747Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an in-game screenshot of Grand Theft Auto 6, depicting Jason inside a store holding a sandwich, which is highly relevant to the article and visually clear and ap",
+    "checkedAt": "2026-12-13T20:01:50.431Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lady-gaga-witcher-4.png?w=1200&h=675&fit=crop&fm=webp&q=85::the witcher 4": {
     "ok": false,
@@ -1894,6 +1900,12 @@
     "score": 8,
     "reason": "The image features Professor Layton and Luke celebrating with confetti and a 'Thank You 500,000' graphic, directly matching the franchise and offering a vibrant, appealing visual f",
     "checkedAt": "2026-12-10T18:02:08.262Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/professorlaytonsteam-1280x720.jpg::professor layton and the new world of steam": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a clear, high-quality in-game cutscene screenshot from Professor Layton and the New World of Steam, featuring Luke Triton operating machinery which fits the steampunk ",
+    "checkedAt": "2026-12-10T18:02:01.404Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/12/kotor-remake.jpg::star wars: knights of the old republic remake": {
     "ok": true,
@@ -2200,6 +2212,12 @@
     "score": 3,
     "reason": "The image shows physical game box art (PlayStation and Nintendo Switch cases) rather than widescreen in-game key art or screenshots, and features multiple unrelated titles instead ",
     "checkedAt": "2026-12-06T20:01:51.607Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/LYQ9euGgaqKzBnya6b3R4b-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features characters from Grand Theft Auto 6, which directly aligns with the primary game mentioned in the headline about Steam sales performance and GTA 6's market impact",
+    "checkedAt": "2026-12-06T20:01:42.130Z"
   },
   "https://assetsio.gnwcdn.com/halo-campaign-evolved-apprent-halo-studios-layoffs-01.jpg?width=1200&quality=85&format=jpg&auto=webp::halo": {
     "ok": true,
@@ -2818,11 +2836,5 @@
     "score": 8,
     "reason": "The image shows an in-game cinematic scene from Grand Theft Auto 6 featuring a character driving, which perfectly aligns with the article's headline about auto drive and cinematic ",
     "checkedAt": "2026-12-02T22:01:36.319Z"
-  },
-  "https://kotaku.com/app/uploads/2026/11/Grand-Theft-Auto-VI_20261026150619-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a high quality in-game screenshot from Grand Theft Auto 6 showing a character on a wooden dock at sunset, fitting the game and aesthetic well, though it does not expli",
-    "checkedAt": "2026-12-02T20:01:54.013Z"
   }
 }
