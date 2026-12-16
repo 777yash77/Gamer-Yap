@@ -1,5 +1,56 @@
 [
   {
+    "id": "b234b32786f9d82d",
+    "title": "Was Doom Really 3D? The Creators Discuss Their Bold 1993 Press Release Gambit",
+    "summary": "An excerpt from David L. Craddock's book Knee-Deep in the '90s explores how id Software famously issued an over-hyped press release for Doom before a single line of code was written. Co-creator John Romero reflects on the bold gamble to promise the biggest PC breakthrough ever, while John Carmack engineered the revolutionary engine technology.",
+    "content": [
+      "An excerpt from chapter five of Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade by David L. Craddock sheds light on the origins of id Software's legendary shooter. Published with permission from the author, the book covers the history of the FPS genre based on over 50 interviews conducted over the past decade.",
+      "Long before its release, hype surrounded Doom following an early 1993 press release filled with hyperbole. id Software declared that Doom would push the boundaries of 386sx computers, offering diminishing lighting, texture maps on every surface, movie-like cinematics, and an open, explorable world alongside groundbreaking multiplayer functionality.",
+      "However, the studio faced a massive problem when they announced Doom on January 1, 1993: they had not yet started programming the game. John Romero later reflected on the naive decision to broadcast lofty goals before writing any code, noting that they truly believed the hype and worked hard throughout the year to deliver.",
+      "Behind the scenes, the development team was hard at work shaping the game's vision. Tom Hall focused on delivering a rich storytelling experience through the Doom Bible, while John Carmack and John Romero built a revolutionary engine that moved beyond the block-based limitations of Wolfenstein 3D and ShadowCaster into a new era of line-segment geometry and technical capability."
+    ],
+    "highlights": [
+      "id Software released an ambitious press release for Doom on January 1, 1993, before writing any code.",
+      "Co-creator John Romero admitted the move was naive, though the team successfully delivered on their technological vision.",
+      "John Carmack developed advanced engine ideas utilizing line segments instead of simple 2D matrices.",
+      "Tom Hall spearheaded the creative narrative and worldbuilding elements detailed in the Doom Bible."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers and industry historians are actively discussing the fascinating development history of Doom and the sheer audacity of early 90s game marketing. While many praise the historic ingenuity of Romero and Carmack, others debate the technical definitions of what truly made Doom a 3D or '2.5D' game.",
+      "viewpoints": [
+        {
+          "stance": "Marketing Audacity",
+          "detail": "Fans marvel at how id Software successfully pulled off such an unprecedented gamble by marketing a blockbuster before building the engine. Modern gamers point out that issuing a hype-filled press release with zero code today would trigger immediate backlash."
+        },
+        {
+          "stance": "Engine History",
+          "detail": "Tech enthusiasts frequently debate the architectural brilliance of John Carmack's shift away from tile-based matrices to line-segment geometry. It remains a foundational topic for discussions regarding retro game development and raycasting limits."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Doom",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever",
+    "image": "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg",
+    "publishedAt": "2026-12-13T19:31:40.000Z"
+  },
+  {
     "id": "91e90a8c72dfffff",
     "title": "Subnautica 2 Creative Director Has 1,200 Hours in Rainbow Six Siege",
     "summary": "In a recent interview exploring his PC gaming habits, Subnautica 2 creative director Anthony Gallegos revealed his extensive library favorites, including 1,200 hours in Rainbow Six Siege and deep dives into titles like Hunt: Showdown. Despite making a peaceful survival game, Gallegos admits to a long-standing passion for tactical shooters and multiplayer titles.",
@@ -256,6 +307,59 @@
     "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
     "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-13T13:04:20.000Z"
+  },
+  {
+    "id": "08185ae8164efb75",
+    "title": "Phasmophobia Final 2026 Update Reworks Edgefield Road, Overhauls Character Customisation, and Brings Back Krampus",
+    "summary": "Phasmophobia's final update of 2026 introduces a complete visual overhaul for 42 Edgefield Road and the player character models, alongside the return of the festive Winter's Jest event. The update also brings split Double XP weekends, Twitch drops, and leverages the new Unity 6 engine.",
+    "content": [
+      "Phasmophobia's final update of 2026 is out now, giving 42 Edgefield Road a makeover, overhauling how player characters look, and bringing Krampus back for the game's annual festive event, Winter's Jest. Following 13 Willow Street, 42 Edgefield Road is the latest house map to get an overhaul, though Kinetic Games has kept its familiar layout while introducing unique in-game interactions and secrets.",
+      "The Player Character Visual Update adds 50 new cosmetics with colour and texture options, accompanied by a redesigned Customisation Shop featuring separate inner and outer layers for tops. Characters also receive new shaders for hair, faces, and eyes, which were made possible by Phasmophobia's recent transition to the Unity 6 engine.",
+      "As part of the festive Winter's Jest event running until 5th January, Krampus returns with his Naughty or Nice list for players to complete in order to earn community goal points and festive rewards like the Krampus Watch ID and Badge Set. His jack-in-the-box is also hidden across a rotation of event maps, and the newly reworked Edgefield map features a holiday makeover.",
+      "Double XP returns following community feedback, split across four individual stints instead of one continuous week, running from 11th to 14th December, 18th to 21st December, 25th to 28th December, and 1st to 4th January. A Twitch Drop campaign running until 15th December also rewards viewers with an in-game cosmetic for tuning into Phasmophobia streams for two hours.",
+      "The free update is available now on PC via Steam, PS5, PS VR2, and Xbox Series X/S, where the game remains in Early Access. Last month's Resonance update previously introduced dowsing rods, additional voice commands, and the initial migration to the Unity 6 engine."
+    ],
+    "highlights": [
+      "42 Edgefield Road receives a major map rework with unique new lore and interactions.",
+      "Player character models and customisation are overhauled using new Unity 6 shaders.",
+      "The Winter's Jest event brings back Krampus, festive rewards, and hidden jack-in-the-boxes until 5th January.",
+      "Double XP is split across four weekend-style stints based on community feedback."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Steam",
+        "Discord"
+      ],
+      "summary": "Players are expressing heavy excitement regarding the map rework of Edgefield and the return of Krampus for the holiday season. The community is particularly pleased with the listening approach to the Double XP split schedule and the expanded customisation options.",
+      "viewpoints": [
+        {
+          "stance": "Map Rework Praise",
+          "detail": "Fans love how the refreshed 42 Edgefield Road retains its classic layout while hiding fresh secrets and unique interactions. Many are eager to hunt down the holiday event items and explore the new lore added by the developers."
+        },
+        {
+          "stance": "Quality of Life Approval",
+          "detail": "Community members have praised the decision to split the Double XP event into four distinct weekend blocks instead of one continuous week. The new character customisation depth powered by Unity 6 has also drawn widespread positive reactions."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Phasmophobia",
+    "gameScale": "Indie",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
+    "image": "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-13T12:00:40.000Z"
   },
   {
     "id": "22417ab6829b1150",

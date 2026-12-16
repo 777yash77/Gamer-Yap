@@ -1,4 +1,16 @@
 {
+  "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=1200&quality=85&format=jpg&auto=webp::phasmophobia": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an in-game screenshot from Phasmophobia, specifically showing a detailed interior that fits the updated 42 Edgefield Road location mentioned in the headline. The light",
+    "checkedAt": "2026-12-16T08:03:39.540Z"
+  },
+  "https://assetsio.gnwcdn.com/vampire-survivors-final-update.jpg?width=1200&quality=85&format=jpg&auto=webp::vampire survivors": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features vibrant animated artwork representing Vampire Survivors characters, fitting the article about the upcoming DLC update.",
+    "checkedAt": "2026-12-16T08:02:32.820Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Midnight-Eclipse-Patch-Delayed.jpg?w=1200::world of warcraft": {
     "ok": true,
     "score": 9,
@@ -1397,6 +1409,42 @@
     "reason": "The image features high-quality cinematic in-game or promotional key art from Grand Theft Auto 6, showing a gritty scene with police lights, fitting the game and maintaining strong",
     "checkedAt": "2026-12-02T18:01:45.059Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/warhammer-vermintide-2-mod-tools-new-modding-realm-restrictions-progression-fatshark.jpg::total war: warhammer 40k": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image depicts a Dwarfen character from Total War: Warhammer (fantasy), whereas the article is about Total War: Warhammer 40k and features the Aeldari and Orks. It is topically ",
+    "checkedAt": "2026-12-16T08:03:18.017Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/total-war-medieval-3-diplomacy-systems-three-kingdoms-creative-assembly-strategy-game.jpg::total war: warhammer 40k": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image depicts a medieval king with a crown and armor, which belongs to a historical fantasy setting (likely Total War: Medieval or similar), completely unrelated to the sci-fi ",
+    "checkedAt": "2026-12-16T08:03:15.429Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/total-war-medieval-3-army-composition-preview-livestream-creative-assembly-historical-strategy-game.jpg::total war: warhammer 40k": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image depicts a medieval king from a historical strategy game like Crusader Kings or Total War: Medieval, which is completely unrelated to Total War: Warhammer 40k and the Aeld",
+    "checkedAt": "2026-12-16T08:03:09.845Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/HJhgXBuqECtJuSD2BVg6nU.jpg::total war: warhammer 40k": {
+    "ok": false,
+    "score": 4,
+    "reason": "Although the image is visually striking and features Warhammer 40k lore (specifically a Necron Cryptek/character), the article's headline specifically highlights the Aeldari and Or",
+    "checkedAt": "2026-12-16T08:03:04.070Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/jcxiw8RhbQknwYdeL4kyFh.jpg::total war: warhammer 40k": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the artwork is visually appealing and well-rendered, it depicts a white tiger warrior in an Asian-inspired setting (likely from a game like Smite or a Total War: Warhammer",
+    "checkedAt": "2026-12-16T08:02:56.187Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/c5aYZ6gm2oDV5Y6D5VAFrj.jpg::total war: warhammer 40k": {
+    "ok": false,
+    "score": 4,
+    "reason": "Although the image is a high-quality screenshot from the Warhammer 40k universe featuring Space Marines, the article specifically discusses Total War: Warhammer 40k highlighting th",
+    "checkedAt": "2026-12-16T08:02:42.372Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/gtadeer-1280x720.jpg::grand theft auto 6": {
     "ok": false,
     "score": 4,
@@ -2740,17 +2788,5 @@
     "score": 8,
     "reason": "The image features official GTA 6 key art combined with a meme format (Squidward looking out the window), making it both topically relevant to the article and visually engaging for",
     "checkedAt": "2026-12-02T10:01:58.117Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/W9ozoTDTAMCfESuFHc84bc-1920-80.jpg::the elder scrolls 4: oblivion": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game or cinematic screenshot featuring Goblins from The Elder Scrolls universe, which fits the Skyblivion (Oblivion mod) context. The visual composition is sharp",
-    "checkedAt": "2026-12-02T08:02:04.816Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-key-art.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image features official key art for Grand Theft Auto 6, showing the main characters with a car and palm trees under a sunset sky. It is extremely high quality, vibrant, and per",
-    "checkedAt": "2026-12-02T08:01:43.377Z"
   }
 }
