@@ -1,4 +1,16 @@
 {
+  "https://kotaku.com/app/uploads/2026/12/Brave-Exvius-1280x720.jpg::final fantasy brave exvius": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official Yoshitaka Amano key art associated with Final Fantasy Brave Exvius, making it topically relevant. The artwork is vibrant, highly detailed, visually stri",
+    "checkedAt": "2026-12-16T04:02:27.607Z"
+  },
+  "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly depicts the in-game character model featuring Lady Gaga in The Witcher 4 as described in the headline, with excellent lighting, high fidelity, and strong visual a",
+    "checkedAt": "2026-12-16T04:02:16.741Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/mGAbwHEYqU99h2xFrdszPL-1920-80.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1265,12 +1277,6 @@
     "reason": "The image is a high-quality, vibrant in-game screenshot/still from Grand Theft Auto 6, perfectly matching the article's focus on the game and its missions while featuring stunning ",
     "checkedAt": "2026-12-07T10:01:56.973Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/bfKvMQgk5kkiG7Y9AHw7VY-1920-80.jpg::stardew valley": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly shows the interior of Pierre's General Store (or a shop setting) in Stardew Valley, perfectly fitting the article topic discussing the JojaMart route and in-game ",
-    "checkedAt": "2026-12-07T08:02:11.494Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/55-sylveon.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::pokemon trading card game": {
     "ok": true,
     "score": 9,
@@ -2015,6 +2021,12 @@
     "reason": "The image is a direct in-game screenshot or cutscene from Dispatch, featuring a character, a choice prompt fitting the narrative, and clean animation art style that works well for ",
     "checkedAt": "2026-12-07T10:02:11.521Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/bfKvMQgk5kkiG7Y9AHw7VY-1920-80.jpg::stardew valley": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly shows the interior of Pierre's General Store (or a shop setting) in Stardew Valley, perfectly fitting the article topic discussing the JojaMart route and in-game ",
+    "checkedAt": "2026-12-07T08:02:11.494Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/65bx2jmZHJ6ibaxNKfwxFX-1920-80.png::dispatch": {
     "ok": true,
     "score": 9,
@@ -2740,77 +2752,5 @@
     "score": 9,
     "reason": "The image features a high-quality, cinematic screenshot of a male character who strongly fits the appearance of Jason from Grand Theft Auto 6, complete with a distressed expression",
     "checkedAt": "2026-12-02T06:01:49.434Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-28-2.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6 featuring a character with a rifle leaning out of a car window amidst action, making it ext",
-    "checkedAt": "2026-12-02T04:01:51.086Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_and_Lucia_02_66b42e.jpg?w=1200::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features two generic characters holding assault rifles in front of a vault, which does not depict Grand Theft Auto 6 characters like Lucia or Jason, making it irrelevant ",
-    "checkedAt": "2026-12-02T04:01:46.527Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/11/gta6-image-1.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image shows a vibrant aerial screenshot of a coastal setting resembling Grand Theft Auto 6's Vice City environment, featuring a seaplane, islands, and a bridge. It is visually ",
-    "checkedAt": "2026-12-02T02:03:10.155Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-4.jpg?w=1200::grand theft auto 6": {
-    "ok": false,
-    "score": 4,
-    "reason": "While the image is visually striking and high quality, it depicts a generic action scene with a character on a motorcycle and a police car, which does not match the protagonist sty",
-    "checkedAt": "2026-12-02T02:03:05.223Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-23.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an authentic, high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6 showing a character on a custom car, perfectly matching the game and stor",
-    "checkedAt": "2026-12-02T02:02:56.599Z"
-  },
-  "https://assetsio.gnwcdn.com/GTA-6-vignette.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official-style promotional artwork for Grand Theft Auto 6, depicting a character in a vibrant setting that matches the game's aesthetic. It is sharp, visually st",
-    "checkedAt": "2026-12-02T02:02:52.318Z"
-  },
-  "https://assetsio.gnwcdn.com/GTA6_5nov-(14).jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image depicts characters holding guns in an indoor or warehouse setting, which looks like a completely different franchise (such as a generic shooter or open-world game, but de",
-    "checkedAt": "2026-12-02T02:02:47.223Z"
-  },
-  "https://assetsio.gnwcdn.com/grand-theft-auto-6-nightclub-scene.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly shows an in-game scene from Grand Theft Auto 6 featuring Lucia in a nightclub setting. It is visually striking, high quality, and perfectly fits the article about",
-    "checkedAt": "2026-12-02T02:02:41.444Z"
-  },
-  "https://assetsio.gnwcdn.com/jason-lucia-gta-6.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "This is an official in-game or cutscene screenshot from Grand Theft Auto 6 showing the protagonists in a bar setting. It is highly relevant to an article about GTA 6 missions and s",
-    "checkedAt": "2026-12-02T02:02:37.308Z"
-  },
-  "https://assetsio.gnwcdn.com/grand-theft-auto-6-lucia-jason-masks.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6 showing characters wearing bandanas inside a store, which fits the theme of a robbery or exploit sto",
-    "checkedAt": "2026-12-02T02:02:32.369Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-hackers.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": false,
-    "score": 1,
-    "reason": "The image features unrelated characters and a cartoon pink alligator, which has nothing to do with Grand Theft Auto 6 or a money duplication glitch.",
-    "checkedAt": "2026-12-02T02:02:27.481Z"
-  },
-  "https://assetsio.gnwcdn.com/GTA-6-review-25.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "This is an authentic, high-quality in-game screenshot from Grand Theft Auto 6 depicting a character on a boat in a sunny environment, fitting the headline guide about vehicles and ",
-    "checkedAt": "2026-12-02T02:02:23.667Z"
   }
 }

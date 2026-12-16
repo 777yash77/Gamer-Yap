@@ -1,5 +1,54 @@
 [
   {
+    "id": "3d0167bbff2c8ad5",
+    "title": "Final Fantasy Brave Exvius Dev Returns to Gaming After $85M Crypto Loss",
+    "summary": "Following a staggering $85 million loss in cryptocurrency investments, the developer behind Final Fantasy Brave Exvius is pivoting back to traditional game development. Meanwhile, community discussions have erupted over rumors and concerns surrounding the massive storage requirements for upcoming Final Fantasy titles.",
+    "content": [
+      "The gaming industry has witnessed another wild financial pivot as the developer behind Final Fantasy Brave Exvius returns to traditional game development. This strategic shift comes directly on the heels of a disastrous $85 million loss incurred through cryptocurrency investments.",
+      "While the studio looks to rebuild its core business through game creation, players online have seized on other massive Final Fantasy talking points. A prominent live community thread has sparked intense debate regarding storage demands, with discussions highlighting how massive modern triple-A scopes require unprecedented hardware space.",
+      "Community members weighed heavily on the practicalities of modern storage footprints, balancing technical scale against rising hardware costs. Some users pointed out that sprawling modern content and cinematic sequences naturally demand significantly more gigabytes than retro releases from decades past.",
+      "As developers navigate financial missteps and players debate storage footprints, the overarching sentiment reflects both caution and anticipation. The studio's return to game development signals a renewed focus on core strengths after costly speculative ventures."
+    ],
+    "highlights": [
+      "Final Fantasy Brave Exvius developer returns to gaming after losing $85 million in crypto.",
+      "Community discussions spark over massive SSD storage requirements for modern gaming.",
+      "Gamers debate the trade-offs between expansive game scope and hardware costs."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players are actively debating the financial missteps of traditional developers entering volatile markets like crypto while simultaneously arguing over modern game file sizes. Some community members express frustration over ballooning storage demands, while others defend the massive scope and ambition of modern releases.",
+      "viewpoints": [
+        {
+          "stance": "Storage Concern",
+          "detail": "Many players argue that ballooning game file sizes pose a genuine financial and logistical challenge for modern hardware. They believe developers need to optimize their assets better to respect player storage limits."
+        },
+        {
+          "stance": "Scope Justification",
+          "detail": "Other fans contend that the massive scale, high-fidelity assets, and cinematic scope of modern games naturally demand far more space than 90s classics. They view the storage trade-off as a worthwhile price for modern gaming ambition."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Final Fantasy Brave Exvius",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Crypto Financial Loss",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/final-fantasy-brave-exvius-developer-comes-crawling-back-to-game-development-after-85-million-in-crypto-investing-losses-2001009392",
+    "image": "https://kotaku.com/app/uploads/2026/12/Brave-Exvius-1280x720.jpg",
+    "publishedAt": "2026-12-15T20:30:34.000Z"
+  },
+  {
     "id": "ae216aa9f8f163a5",
     "title": "GTA 6 Gets Its First Ever Discount With $10 Off On PS5",
     "summary": "Rockstar's massive blockbuster Grand Theft Auto 6 has received its very first discount, with Amazon's Woot offering the PS5 edition for $70 instead of its standard $80 price point. The deal requires buyers to accept a digital code delivered via tracking number rather than a traditional physical disc.",
@@ -149,57 +198,6 @@
     "publishedAt": "2026-12-15T15:50:54.000Z"
   },
   {
-    "id": "8c5dfb1c0cff2077",
-    "title": "Garry's Mod Successor s&box Goes Free-to-Play on Steam After Overhauling Its Unpopular 'Sausage' Mascots",
-    "summary": "Facepunch Studios has made its Garry's Mod successor, s&box, free-to-play on Steam much earlier than planned following a rough launch filled with negative reviews and backlash. Founder Garry Newman explained that the team has sped up the engine, replaced unpopular sausage-like player models, and turned recent user reviews around to positive.",
-    "content": [
-      "Garry's Mod successor s&box experienced a challenging launch back in April, plagued by negative reviews, player complaints regarding AI content, and heavy backlash over its unusual player characters that resembled off-putting sentient sausages. In response, Facepunch Studios founder Garry Newman worked to turn things around by addressing player feedback, enhancing the platform's engine speed, and removing the unpopular sausage models.",
-      "As part of this major turnaround, Facepunch has made s&box free-to-play on Steam. Newman noted that the platform's recent Steam reviews have completely inverted from totally negative to totally positive, while the engine has seen performance boosts of up to 10x faster. The developer expressed surprise at the sudden positive shift in community sentiment after a difficult initial period.",
-      "Discussing the evolution of the platform, Newman revealed that Facepunch has outgrown its licensing agreement with Valve's Source 2 engine, having already replaced every major system with custom implementations. The studio ultimately hopes to take the engine fully independent to lift current licensing restrictions, allowing creators total freedom, while continuing to iterate based on what the community views as a spiritual Garry's Mod 2.",
-      "Reflecting on the current landscape of game development, Newman acknowledged the disruptive rise of AI and rapid industry shifts, noting wryly that they built an easy-to-use engine at a very chaotic time. Moving forward, Facepunch plans to grow the player base through the free-to-play model and explore symbiotic monetization options, such as selling community-made cosmetics, much like they successfully did with Rust."
-    ],
-    "highlights": [
-      "s&box is now officially available for free on Steam after launching to heavy backlash back in April.",
-      "Facepunch deep-sixed the infamous 'sausage' player models that drew widespread community ridicule.",
-      "Recent Steam reviews have completely turned around from totally negative to totally positive.",
-      "Developer Facepunch plans to eventually take the engine fully independent from Valve's Source 2 licensing constraints."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Steam"
-      ],
-      "summary": "Community discussion around s&box has experienced a dramatic shift, transitioning from heavy mockery and backlash over its strange character models to praise for the developers actually listening. While players are thrilled that the sausage models have been sidelined and reviews on Steam have turned positive, many are still evaluating how the platform compares to the original Garry's Mod and how it will navigate modern game development trends.",
-      "viewpoints": [
-        {
-          "stance": "Praise for Listening",
-          "detail": "Many players on Steam and Reddit are commending Facepunch Studios for swiftly addressing community complaints and removing the widely hated sausage characters. Fans feel relieved that the developers actually took feedback to heart rather than doubling down on an unpopular design."
-        },
-        {
-          "stance": "Cautious Optimism",
-          "detail": "Some community members remain wary about the platform's long-term identity and monetization future now that it has gone free-to-play. While they appreciate the engine performance upgrades, they are waiting to see how s&box will fully capture the magic of Garry's Mod 2."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "s&box",
-    "gameScale": "AA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Character Design Backlash",
-    "isTrending": true,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play",
-    "image": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg",
-    "publishedAt": "2026-12-15T19:07:27.000Z"
-  },
-  {
     "id": "5b11be8259a08028",
     "title": "Subnautica 2 Devs Had Emergency Story Plans Amid Pre-Release Studio Drama",
     "summary": "Subnautica 2 creative director Anthony Gallegos revealed that the team kept emergency contingency story plans ready just in case its early access launch went wrong. Despite a successful debut and 5 million copies sold, the game weathered intense pre-release drama involving its publisher, Krafton.",
@@ -250,6 +248,57 @@
     "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do",
     "image": "https://cdn.mos.cms.futurecdn.net/5b3tAQ7Y2TBiUrXt2shrnJ-1920-80.jpg",
     "publishedAt": "2026-12-15T17:50:41.000Z"
+  },
+  {
+    "id": "8c5dfb1c0cff2077",
+    "title": "Garry's Mod Successor s&box Goes Free-to-Play on Steam After Overhauling Its Unpopular 'Sausage' Mascots",
+    "summary": "Facepunch Studios has made its Garry's Mod successor, s&box, free-to-play on Steam much earlier than planned following a rough launch filled with negative reviews and backlash. Founder Garry Newman explained that the team has sped up the engine, replaced unpopular sausage-like player models, and turned recent user reviews around to positive.",
+    "content": [
+      "Garry's Mod successor s&box experienced a challenging launch back in April, plagued by negative reviews, player complaints regarding AI content, and heavy backlash over its unusual player characters that resembled off-putting sentient sausages. In response, Facepunch Studios founder Garry Newman worked to turn things around by addressing player feedback, enhancing the platform's engine speed, and removing the unpopular sausage models.",
+      "As part of this major turnaround, Facepunch has made s&box free-to-play on Steam. Newman noted that the platform's recent Steam reviews have completely inverted from totally negative to totally positive, while the engine has seen performance boosts of up to 10x faster. The developer expressed surprise at the sudden positive shift in community sentiment after a difficult initial period.",
+      "Discussing the evolution of the platform, Newman revealed that Facepunch has outgrown its licensing agreement with Valve's Source 2 engine, having already replaced every major system with custom implementations. The studio ultimately hopes to take the engine fully independent to lift current licensing restrictions, allowing creators total freedom, while continuing to iterate based on what the community views as a spiritual Garry's Mod 2.",
+      "Reflecting on the current landscape of game development, Newman acknowledged the disruptive rise of AI and rapid industry shifts, noting wryly that they built an easy-to-use engine at a very chaotic time. Moving forward, Facepunch plans to grow the player base through the free-to-play model and explore symbiotic monetization options, such as selling community-made cosmetics, much like they successfully did with Rust."
+    ],
+    "highlights": [
+      "s&box is now officially available for free on Steam after launching to heavy backlash back in April.",
+      "Facepunch deep-sixed the infamous 'sausage' player models that drew widespread community ridicule.",
+      "Recent Steam reviews have completely turned around from totally negative to totally positive.",
+      "Developer Facepunch plans to eventually take the engine fully independent from Valve's Source 2 licensing constraints."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Steam"
+      ],
+      "summary": "Community discussion around s&box has experienced a dramatic shift, transitioning from heavy mockery and backlash over its strange character models to praise for the developers actually listening. While players are thrilled that the sausage models have been sidelined and reviews on Steam have turned positive, many are still evaluating how the platform compares to the original Garry's Mod and how it will navigate modern game development trends.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Listening",
+          "detail": "Many players on Steam and Reddit are commending Facepunch Studios for swiftly addressing community complaints and removing the widely hated sausage characters. Fans feel relieved that the developers actually took feedback to heart rather than doubling down on an unpopular design."
+        },
+        {
+          "stance": "Cautious Optimism",
+          "detail": "Some community members remain wary about the platform's long-term identity and monetization future now that it has gone free-to-play. While they appreciate the engine performance upgrades, they are waiting to see how s&box will fully capture the magic of Garry's Mod 2."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "s&box",
+    "gameScale": "AA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Character Design Backlash",
+    "isTrending": true,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play",
+    "image": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg",
+    "publishedAt": "2026-12-15T19:07:27.000Z"
   },
   {
     "id": "4114d48c2ead8758",
@@ -405,57 +454,6 @@
     "publishedAt": "2026-12-15T13:56:02.000Z"
   },
   {
-    "id": "5a74ea1e3a8dad07",
-    "title": "GTA 6: Full Leviathan Sea Monster Roar Easter Egg Walkthrough",
-    "summary": "Discover how to unlock the hidden Leviathan sea monster roar easter egg in Grand Theft Auto 6. This comprehensive walkthrough guides you through locating six humanoid sea monster carcasses and finding the giant skeletal remains in Leonida's waters.",
-    "content": [
-      "The waters around Grand Theft Auto 6's fictional region of Leonida are home to deep secrets, including the skeletal remains of humanoid sea monsters and a massive Leviathan. Players can uncover a massive mystery by locating and scanning six specific monster carcasses scattered across beaches and seabeds. Once all six are found, visiting the secret Leviathan skeleton triggers a mysterious and eerie underwater roar.",
-      "Finding the six carcasses requires exploring both terrestrial and underwater locations across Leonida. Three of the carcasses are located on beaches and can be scanned using the WAiNK App, while the other three rest underwater near meteorites, making a metal detector useful for tracking them down. The beach locations include Wetman Bay, Abismo Key, and Goose Key, each hidden along specific southern and northeastern shores.",
-      "The remaining three underwater carcasses are situated in Leonida Bay, near Belpoint Island, and around Bobcat Key. Players must dive down to swim close to these remains, often utilizing nearby meteorites as a landmark since they always spawn close to one. Once all six carcasses have been accounted for, players can proceed to the next phase of the secret easter egg.",
-      "The giant skeletal remains of the Leviathan rest on the seabed almost directly west of the Bobcat Key Carcass. Players looking for the site at night will notice underwater plants glowing with an orange hue, which serve as eggs surrounding the massive skeleton. Swimming inside its mouth and through the creature after collecting all six carcasses triggers the abnormal sea monster roar, marking the current end of this mysterious puzzle."
-    ],
-    "highlights": [
-      "Locate and scan three humanoid sea monster carcasses on the beaches of Leonida using the WAiNK App.",
-      "Dive underwater to find three additional sea monster carcasses near meteorites using a metal detector.",
-      "Travel to the Leviathan skeleton west of Bobcat Key at night while looking for glowing orange plants.",
-      "Swim inside the giant skeletal mouth to trigger the mysterious sea monster roar easter egg."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players are thoroughly fascinated by the depth of the open-world secrets and complex easter eggs hidden in Leonida. While many in the community praise the return of elaborate, GTA San Andreas-style conspiracy hunting, others express frustration over specific radio station track choices and old-school playlist curations.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Deep Secrets",
-          "detail": "Fans love the return of classic Rockstar mystery hunting, pointing out that underwater exploration and cryptic clues make the game world feel truly alive. Discovering bizarre lore elements like sea monster skeletons gives players a compelling reason to comb every inch of the map."
-        },
-        {
-          "stance": "Frustrated with Radio Curations",
-          "detail": "Some community members have voiced annoyance regarding certain creative decisions behind in-game radio stations and rejected track lists. Critics argue that overly dated playlists alienate younger fans who wanted a broader mix of modern and classic genres."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 8,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/gta-6-leviathan-sea-monster-roar-easter-egg-walkthrough",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-buckskin-swamp-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-15T14:29:30.000Z"
-  },
-  {
     "id": "07ed3e9cd602b203",
     "title": "CD Projekt Red Confirms The Witcher 4 Won't Chase Mainstream Appeal To Keep Its Edge",
     "summary": "The developers behind The Witcher 4 have revealed that the upcoming RPG will not compromise its mature tone or pander to a wider mainstream audience. Speaking at The Game Awards alongside a new trailer revealing Lady Gaga as a villain, studio leads emphasized that they are building the game for hardcore fans and treating Andrzej Sapkowski's books as their bible.",
@@ -505,6 +503,57 @@
     "url": "https://www.gamespot.com/articles/the-witcher-4-developer-isnt-worried-about-appealing-to-everyone",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/The-Witcher-4_8aa558.jpg?w=1200",
     "publishedAt": "2026-12-15T13:08:37.000Z"
+  },
+  {
+    "id": "5a74ea1e3a8dad07",
+    "title": "GTA 6: Full Leviathan Sea Monster Roar Easter Egg Walkthrough",
+    "summary": "Discover how to unlock the hidden Leviathan sea monster roar easter egg in Grand Theft Auto 6. This comprehensive walkthrough guides you through locating six humanoid sea monster carcasses and finding the giant skeletal remains in Leonida's waters.",
+    "content": [
+      "The waters around Grand Theft Auto 6's fictional region of Leonida are home to deep secrets, including the skeletal remains of humanoid sea monsters and a massive Leviathan. Players can uncover a massive mystery by locating and scanning six specific monster carcasses scattered across beaches and seabeds. Once all six are found, visiting the secret Leviathan skeleton triggers a mysterious and eerie underwater roar.",
+      "Finding the six carcasses requires exploring both terrestrial and underwater locations across Leonida. Three of the carcasses are located on beaches and can be scanned using the WAiNK App, while the other three rest underwater near meteorites, making a metal detector useful for tracking them down. The beach locations include Wetman Bay, Abismo Key, and Goose Key, each hidden along specific southern and northeastern shores.",
+      "The remaining three underwater carcasses are situated in Leonida Bay, near Belpoint Island, and around Bobcat Key. Players must dive down to swim close to these remains, often utilizing nearby meteorites as a landmark since they always spawn close to one. Once all six carcasses have been accounted for, players can proceed to the next phase of the secret easter egg.",
+      "The giant skeletal remains of the Leviathan rest on the seabed almost directly west of the Bobcat Key Carcass. Players looking for the site at night will notice underwater plants glowing with an orange hue, which serve as eggs surrounding the massive skeleton. Swimming inside its mouth and through the creature after collecting all six carcasses triggers the abnormal sea monster roar, marking the current end of this mysterious puzzle."
+    ],
+    "highlights": [
+      "Locate and scan three humanoid sea monster carcasses on the beaches of Leonida using the WAiNK App.",
+      "Dive underwater to find three additional sea monster carcasses near meteorites using a metal detector.",
+      "Travel to the Leviathan skeleton west of Bobcat Key at night while looking for glowing orange plants.",
+      "Swim inside the giant skeletal mouth to trigger the mysterious sea monster roar easter egg."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players are thoroughly fascinated by the depth of the open-world secrets and complex easter eggs hidden in Leonida. While many in the community praise the return of elaborate, GTA San Andreas-style conspiracy hunting, others express frustration over specific radio station track choices and old-school playlist curations.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Deep Secrets",
+          "detail": "Fans love the return of classic Rockstar mystery hunting, pointing out that underwater exploration and cryptic clues make the game world feel truly alive. Discovering bizarre lore elements like sea monster skeletons gives players a compelling reason to comb every inch of the map."
+        },
+        {
+          "stance": "Frustrated with Radio Curations",
+          "detail": "Some community members have voiced annoyance regarding certain creative decisions behind in-game radio stations and rejected track lists. Critics argue that overly dated playlists alienate younger fans who wanted a broader mix of modern and classic genres."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 8,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-leviathan-sea-monster-roar-easter-egg-walkthrough",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-buckskin-swamp-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-15T14:29:30.000Z"
   },
   {
     "id": "830785855fc4eec4",
@@ -610,58 +659,6 @@
     "publishedAt": "2026-12-15T15:11:05.000Z"
   },
   {
-    "id": "c56381313135062f",
-    "title": "GTA 6 Guide: How to Find the Biker Hideout Safe Code",
-    "summary": "Struggling to crack the Biker Hideout safe in Grand Theft Auto 6? This comprehensive guide reveals the exact location of the safe and how to deduce the code using environmental clues.",
-    "content": [
-      "Looking for a specific safe code in Grand Theft Auto 6? Don't worry, we've all been there. Specifically, the Biker Hideout safe code is tricky to find because it's not written down on a note or document anywhere in the area. However, that doesn't mean it's not written down. There are a few clues you can use to guess the answer for yourself.",
-      "The Biker Hideout is located to the South of Lake Leonida, within Belville's borders, to the East of Ambrosia. This is the territory of The Final Chapter biker gang, and they use a local bar as their hideout. Appropriately, this will be marked on your map at the Biker Hideout.",
-      "Enter the bar through the front exit, and you'll find a normal bar. Head around the back, however, and it's exclusively for members of The Final Chapter, and they move narcotics through this location, in addition to wads of cash.",
-      "Much of that cash is located in a safe in the back room. If you want to do things quietly, you'll need the safe code, but it's not written down on any document or note in the building. The hint, of course, is the fact that this is a biker gang. The walls in this room are lined with biker memorabilia, and a poster on the wall reveals the crucial year, providing the answer.",
-      "Unlike some jewelry store codes, this safe code is consistent across playthroughs of Grand Theft Auto 6, making it a reliable target for players looking to score some extra cash during their playthroughs."
-    ],
-    "highlights": [
-      "Locate the Biker Hideout south of Lake Leonida in Belville.",
-      "The safe is hidden in the back room of the biker gang's bar.",
-      "Inspect the room's memorabilia and posters to deduce the code.",
-      "The code remains consistent across multiple playthroughs."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players are actively discussing various aspects of Grand Theft Auto 6, ranging from helpful gameplay guides to community debates over incidental in-game details like radio station hosts and song selections. While some fans appreciate finding hidden locations and safe codes, others engage in heated discussions regarding specific creative choices made by the developers.",
-      "viewpoints": [
-        {
-          "stance": "Guide Appreciation",
-          "detail": "Many players find location and safe code guides extremely helpful for navigating complex side areas without wasting time. These walkthroughs make exploring the massive open world much more rewarding."
-        },
-        {
-          "stance": "Radio Station Debate",
-          "detail": "Some community members are divided over in-game radio song curation and host choices, with various opinions on classic rock and metal tracks. Players enjoy debating how these musical selections fit the overall atmosphere of the game."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/gta-6-biker-hideout-safe-code-location",
-    "image": "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-15T17:27:33.000Z"
-  },
-  {
     "id": "b1ebc721a405b628",
     "title": "Final Fantasy 7 Revelation requires a massive 250GB plus SSD space",
     "summary": "Square Enix has revealed the official PC system requirements for Final Fantasy 7 Revelation, confirming the final entry in the trilogy will demand over 250GB of SSD storage. This massive file size outpaces Grand Theft Auto 6 and means downloading the entire trilogy will consume nearly half a terabyte of space.",
@@ -711,6 +708,57 @@
     "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
     "image": "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-15T11:07:40.000Z"
+  },
+  {
+    "id": "d2ccd2725f4a0cb2",
+    "title": "Armored Core Prisoner's Vigil Is A Massive Follow-Up To AC6, Not Just DLC",
+    "summary": "FromSoftware has revealed that Armored Core Prisoner's Vigil is an extensive follow-up to Armored Core 6 rather than a traditional numbered sequel or simple DLC. The upcoming game features a complete story, a higher total number of missions with branching paths, and exciting new additions like co-op crossplay and vertical Assault Boosting.",
+    "content": [
+      "First announced at The Game Awards, Armored Core Prisoner's Vigil serves as a direct follow-up to Armored Core 6, following a structural tradition similar to past expansions like For Answer and Verdict Day. According to a recent Famitsu interview translated by Automaton with director Masaru Yamamura and producer Yasunori Ogura, the project grew too large to remain mere DLC while staying too closely tied to AC6 to justify a brand-new numbered entry.",
+      "Producer Yasunori Ogura explained that while the team initially considered DLC, the complete nature of AC6's story meant they wanted to avoid simply tacking on extra chapters. Expanding the scope into a standalone game allowed the developers to broaden mechanical possibilities while building directly upon the successful foundation established in their previous release.",
+      "Director Masaru Yamamura detailed that the time required to clear a single playthrough will match AC6, but the total number of missions has significantly increased to offer a wider array of choices and branching paths. New additions to the mech-building arsenal include a physical steel gun machete, vertical Assault Boosting for blistering upward speeds, and a refined combat focus that scales back the dominance of the stagger mechanic.",
+      "One of the most notable features arriving with Prisoner's Vigil is a co-op system complete with crossplay support. The multiplayer introduces an asymmetric power dynamic of a leader and a wingman working as independent mercenaries for credits, perfectly complementing the single-player narrative where the protagonist remains a lone prisoner fighting for freedom."
+    ],
+    "highlights": [
+      "Prisoner's Vigil is an expansive follow-up to AC6 with more content than a standard DLC.",
+      "Includes a higher total number of missions, branching paths, and a playthrough length matching AC6.",
+      "Introduces co-op crossplay featuring an asymmetric leader and wingman dynamic.",
+      "New mechanical updates include vertical Assault Boosting, physical steel melee weapons, and tweaked stagger combat."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "The mecha gaming community is expressing intense excitement over the reveal of Armored Core Prisoner's Vigil, especially regarding the inclusion of co-op crossplay and expanded mission variety. Fans are enthusiastically discussing the implications of the new asymmetric co-op structure and praising FromSoftware for delivering a substantial follow-up instead of a smaller expansion.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Co-op and Crossplay",
+          "detail": "Fans are thrilled that multiplayer crossplay is finally coming to the franchise, letting friends team up as mercenary leaders and wingmen. Many believe the asymmetric credit-based dynamic fits the lore perfectly while offering fresh gameplay loops."
+        },
+        {
+          "stance": "Praising Combat Tweaks",
+          "detail": "Veterans are particularly pleased to hear that combat will be less heavily reliant on the single dominant stagger mechanic seen in AC6. The addition of vertical Assault Boosting and physical steel weapons like the gun machete has generated widespread optimism for build diversity."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Armored Core Prisoner's Vigil",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 9,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-might-not-be-a-numbered-sequel-but-fromsoft-want-you-to-know-its-a-true-followup-to-ac6-with-more-to-it-than-just-its-new-co-op-crossplay",
+    "image": "https://assetsio.gnwcdn.com/Prisoner's-Vigil.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-15T10:45:10.000Z"
   },
   {
     "id": "dcd6a6b2bd0a6280",
@@ -764,55 +812,56 @@
     "publishedAt": "2026-12-15T12:00:17.000Z"
   },
   {
-    "id": "d2ccd2725f4a0cb2",
-    "title": "Armored Core Prisoner's Vigil Is A Massive Follow-Up To AC6, Not Just DLC",
-    "summary": "FromSoftware has revealed that Armored Core Prisoner's Vigil is an extensive follow-up to Armored Core 6 rather than a traditional numbered sequel or simple DLC. The upcoming game features a complete story, a higher total number of missions with branching paths, and exciting new additions like co-op crossplay and vertical Assault Boosting.",
+    "id": "c56381313135062f",
+    "title": "GTA 6 Guide: How to Find the Biker Hideout Safe Code",
+    "summary": "Struggling to crack the Biker Hideout safe in Grand Theft Auto 6? This comprehensive guide reveals the exact location of the safe and how to deduce the code using environmental clues.",
     "content": [
-      "First announced at The Game Awards, Armored Core Prisoner's Vigil serves as a direct follow-up to Armored Core 6, following a structural tradition similar to past expansions like For Answer and Verdict Day. According to a recent Famitsu interview translated by Automaton with director Masaru Yamamura and producer Yasunori Ogura, the project grew too large to remain mere DLC while staying too closely tied to AC6 to justify a brand-new numbered entry.",
-      "Producer Yasunori Ogura explained that while the team initially considered DLC, the complete nature of AC6's story meant they wanted to avoid simply tacking on extra chapters. Expanding the scope into a standalone game allowed the developers to broaden mechanical possibilities while building directly upon the successful foundation established in their previous release.",
-      "Director Masaru Yamamura detailed that the time required to clear a single playthrough will match AC6, but the total number of missions has significantly increased to offer a wider array of choices and branching paths. New additions to the mech-building arsenal include a physical steel gun machete, vertical Assault Boosting for blistering upward speeds, and a refined combat focus that scales back the dominance of the stagger mechanic.",
-      "One of the most notable features arriving with Prisoner's Vigil is a co-op system complete with crossplay support. The multiplayer introduces an asymmetric power dynamic of a leader and a wingman working as independent mercenaries for credits, perfectly complementing the single-player narrative where the protagonist remains a lone prisoner fighting for freedom."
+      "Looking for a specific safe code in Grand Theft Auto 6? Don't worry, we've all been there. Specifically, the Biker Hideout safe code is tricky to find because it's not written down on a note or document anywhere in the area. However, that doesn't mean it's not written down. There are a few clues you can use to guess the answer for yourself.",
+      "The Biker Hideout is located to the South of Lake Leonida, within Belville's borders, to the East of Ambrosia. This is the territory of The Final Chapter biker gang, and they use a local bar as their hideout. Appropriately, this will be marked on your map at the Biker Hideout.",
+      "Enter the bar through the front exit, and you'll find a normal bar. Head around the back, however, and it's exclusively for members of The Final Chapter, and they move narcotics through this location, in addition to wads of cash.",
+      "Much of that cash is located in a safe in the back room. If you want to do things quietly, you'll need the safe code, but it's not written down on any document or note in the building. The hint, of course, is the fact that this is a biker gang. The walls in this room are lined with biker memorabilia, and a poster on the wall reveals the crucial year, providing the answer.",
+      "Unlike some jewelry store codes, this safe code is consistent across playthroughs of Grand Theft Auto 6, making it a reliable target for players looking to score some extra cash during their playthroughs."
     ],
     "highlights": [
-      "Prisoner's Vigil is an expansive follow-up to AC6 with more content than a standard DLC.",
-      "Includes a higher total number of missions, branching paths, and a playthrough length matching AC6.",
-      "Introduces co-op crossplay featuring an asymmetric leader and wingman dynamic.",
-      "New mechanical updates include vertical Assault Boosting, physical steel melee weapons, and tweaked stagger combat."
+      "Locate the Biker Hideout south of Lake Leonida in Belville.",
+      "The safe is hidden in the back room of the biker gang's bar.",
+      "Inspect the room's memorabilia and posters to deduce the code.",
+      "The code remains consistent across multiple playthroughs."
     ],
     "socialPulse": {
-      "sentiment": "Hyped",
+      "sentiment": "Mixed",
       "viralPlatforms": [
-        "X / Twitter",
         "Reddit",
+        "X / Twitter",
         "YouTube"
       ],
-      "summary": "The mecha gaming community is expressing intense excitement over the reveal of Armored Core Prisoner's Vigil, especially regarding the inclusion of co-op crossplay and expanded mission variety. Fans are enthusiastically discussing the implications of the new asymmetric co-op structure and praising FromSoftware for delivering a substantial follow-up instead of a smaller expansion.",
+      "summary": "Players are actively discussing various aspects of Grand Theft Auto 6, ranging from helpful gameplay guides to community debates over incidental in-game details like radio station hosts and song selections. While some fans appreciate finding hidden locations and safe codes, others engage in heated discussions regarding specific creative choices made by the developers.",
       "viewpoints": [
         {
-          "stance": "Excited for Co-op and Crossplay",
-          "detail": "Fans are thrilled that multiplayer crossplay is finally coming to the franchise, letting friends team up as mercenary leaders and wingmen. Many believe the asymmetric credit-based dynamic fits the lore perfectly while offering fresh gameplay loops."
+          "stance": "Guide Appreciation",
+          "detail": "Many players find location and safe code guides extremely helpful for navigating complex side areas without wasting time. These walkthroughs make exploring the massive open world much more rewarding."
         },
         {
-          "stance": "Praising Combat Tweaks",
-          "detail": "Veterans are particularly pleased to hear that combat will be less heavily reliant on the single dominant stagger mechanic seen in AC6. The addition of vertical Assault Boosting and physical steel weapons like the gun machete has generated widespread optimism for build diversity."
+          "stance": "Radio Station Debate",
+          "detail": "Some community members are divided over in-game radio song curation and host choices, with various opinions on classic rock and metal tracks. Players enjoy debating how these musical selections fit the overall atmosphere of the game."
         }
       ]
     },
-    "category": "Console",
-    "gameTitle": "Armored Core Prisoner's Vigil",
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
+    "fanbaseScore": 10,
+    "isUpcoming": false,
     "isRumor": false,
-    "releaseWindow": "TBA",
+    "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": true,
-    "importance": 9,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-might-not-be-a-numbered-sequel-but-fromsoft-want-you-to-know-its-a-true-followup-to-ac6-with-more-to-it-than-just-its-new-co-op-crossplay",
-    "image": "https://assetsio.gnwcdn.com/Prisoner's-Vigil.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-15T10:45:10.000Z"
+    "importance": 5,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-biker-hideout-safe-code-location",
+    "image": "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-15T17:27:33.000Z"
   },
   {
     "id": "1f4332dc41d491ef",
@@ -1323,109 +1372,6 @@
     "publishedAt": "2026-12-14T18:42:09.000Z"
   },
   {
-    "id": "8cd3cc4a43601a9b",
-    "title": "BioShock Community Reflects on Franchise Future After 13 Years and New Trailer Hints",
-    "summary": "Fans are discussing the future of the BioShock franchise following a new trailer and years of waiting, comparing it to Ken Levine's upcoming Judas and past entries. Community members are debating thematic ambitions, moral choices, and the lack of concrete gameplay footage so far.",
-    "content": [
-      "A live community thread has sparked lively discussions about what comes next for the BioShock franchise after 13 years, capturing the attention of fans across multiple forums. The thread, titled 'It will force players to confront life, death, and human ambition: after 13 years, what’s next for BioShock?', highlights both excitement and fatigue regarding the long-awaited continuation of the beloved series.",
-      "Among the community chatter, players recalled old speculations about setting an entry in the arctic, noting that seeing similar elements surface in recent trailers was a thrilling callback. Fans also expressed a strong desire for meaningful moral choices reminiscent of earlier games, particularly emphasizing impactful early-game decisions that shape the narrative experience.",
-      "However, not all reactions are purely optimistic, as some gamers voiced frustration over heavy promotional buildup lacking substantial gameplay reveals. Pointing to the sheer volume of posts surrounding the franchise lately, skeptics argue that players are seeing a lot of PR talk without much tangible gameplay to evaluate.",
-      "The conversation naturally extended to how the franchise stacks up against spiritual successors and creator departures. Gamers drew comparisons between the new BioShock studio's reboot efforts and Ken Levine's new studio project, Judas, pondering which approach will ultimately capture the original series' iconic form."
-    ],
-    "highlights": [
-      "Fans discuss the 13-year gap since the last entry and analyze new trailer hints.",
-      "Community members emphasize the importance of meaningful moral choices in gameplay.",
-      "Skepticism remains regarding heavy PR and the lack of concrete gameplay footage.",
-      "Players compare the franchise reboot with Ken Levine's spiritual successor, Judas."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Social media discussion around BioShock is a mixture of nostalgic excitement and cynical fatigue. While longtime fans are thrilled to analyze trailer hints and discuss potential arctic settings or moral choices, others are tired of promotional hype cycles that offer little to no actual gameplay.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Lore and Moral Choices",
-          "detail": "Optimistic fans are thrilled to see callbacks to old franchise speculations, such as arctic settings. They hope the new entry delivers deep moral choices that genuinely impact the narrative."
-        },
-        {
-          "stance": "Frustrated by Marketing Without Gameplay",
-          "detail": "Skeptical community members feel overwhelmed by the constant PR chatter and speculative posts. They argue that until developers show actual gameplay, the excitement is premature."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "BioShock",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/human-curated-discovery-days-event-wants-to-fill-the-void-left-by-the-february-2027-steam-next-fest-canceled-due-to-ai-2001008620",
-    "image": "https://kotaku.com/app/uploads/2026/12/discovery-days.jpg",
-    "publishedAt": "2026-12-14T21:15:52.000Z"
-  },
-  {
-    "id": "f2059b297c848d6a",
-    "title": "My Hour With Wuthering Waves' Massive 4.0 Update: Mechsuits, Wild West Maps, and Gacha Mechanics",
-    "summary": "Wuthering Waves is gearing up for its massive 4.0 update, titled Embers of the Everbright, which launches on December 22. A recent hands-on preview highlights the expansion's massive new Wild West-themed map, an Anthem-style flight mechsuit called the Strider, underwater exploration, and story-dense quests.",
-    "content": [
-      "Developer Kuro Games is preparing to launch Wuthering Waves' biggest update yet, version 4.0, titled Embers of the Everbright. Set to drop on December 22, the free expansion introduces a brand new map region, two new playable resonators, new story quests, and underwater exploration to the action RPG gacha game.",
-      "During a recent preview event in Los Angeles, players got a first-hand look at Sierra Buffalo, a vast Wild West-themed region stretching over 20 kilometers. To traverse this massive landscape, players are given a kickass mechsuit called the Strider. Serving as a major upgrade over the game's previous motorcycle vehicle, the Strider offers full flight controls reminiscent of Bioware's Anthem, backed by a rechargeable fuel system.",
-      "The mechsuit is fully combat-capable, allowing players to fire lock-on missiles, unleash machine gun fire, punch like Iron Man, and initiate fights with a devastating dive bomb. The expansion also leans heavily into narrative content, featuring fully-voiced, story-dense quests. One standout demo quest involved the playable character Calcharo attempting to dismantle a drug smuggling ring within his former mercenary group.",
-      "Despite its appealing painterly style, impressive draw distance, and varied activities—which range from mech combat to underwater match-three puzzles—the game can be overwhelming for newcomers. The UI is packed with numerous meters, currencies, and pop-ups, while the underlying gacha monetization model adds the usual pressure to pull for high-powered characters and weapons.",
-      "Wuthering Waves' 4.0 update functions essentially as a World of Warcraft-sized expansion delivered free to all players. Whether returning veterans or curious newcomers can navigate the intimidating number of intersecting systems and events when it drops on December 22 remains to be seen."
-    ],
-    "highlights": [
-      "Wuthering Waves 4.0 update, Embers of the Everbright, launches on December 22 as a free expansion.",
-      "Introduces Sierra Buffalo, a 20-kilometer Wild West-themed map featuring underwater exploration.",
-      "Adds the Strider, an Anthem-style flight mechsuit with full combat capabilities including lock-on missiles and machine guns.",
-      "Features story-dense quests, fully-voiced cutscenes, and characters like Calcharo tackling a mercenary drug smuggling ring."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players on social media are expressing a mix of genuine excitement for the sheer scale of the new 4.0 map and mechsuit mechanics alongside familiar fatigue regarding the game's intimidating gacha systems and interface clutter. Veterans are eager for fresh story content and underwater zones, while newcomers warn about the steep learning curve and monetization pressure.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Content Scale",
-          "detail": "Fans are thrilled by the sheer ambition of the Embers of the Everbright update, praising the addition of a massive 20-kilometer Wild West region and the Anthem-style flight mechsuit. Many consider the scale of this free expansion to be a huge win for the community."
-        },
-        {
-          "stance": "Intimidated by Systems",
-          "detail": "On the other hand, newer players and critics point out that the game suffers from extreme UI clutter, an overwhelming number of currencies, and a punishing gacha monetization model. They argue that jumping into deep late-game content can feel excessively confusing and pressuring."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Wuthering Waves",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "December 22",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/rpg/my-hour-with-wuthering-waves-big-4-0-update",
-    "image": "https://cdn.mos.cms.futurecdn.net/43CqhJmRfEZevLuLQu7JKA-1920-80.jpg",
-    "publishedAt": "2026-12-14T20:21:23.000Z"
-  },
-  {
     "id": "89fe3e97169dee66",
     "title": "The Witcher 4 Actor Channels Real Imposter Syndrome Into Ciri's Journey",
     "summary": "Ciara Berkeley, the actor playing Ciri in The Witcher 4, reveals how battling her own imposter syndrome mirrors the character's path. CD Projekt Red narrative director Philipp Weber also shared details on how Ciri's strong moral compass and political choices will shape the upcoming RPG.",
@@ -1475,6 +1421,57 @@
     "url": "https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher",
     "image": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
     "publishedAt": "2026-12-14T14:21:26.000Z"
+  },
+  {
+    "id": "8cd3cc4a43601a9b",
+    "title": "BioShock Community Reflects on Franchise Future After 13 Years and New Trailer Hints",
+    "summary": "Fans are discussing the future of the BioShock franchise following a new trailer and years of waiting, comparing it to Ken Levine's upcoming Judas and past entries. Community members are debating thematic ambitions, moral choices, and the lack of concrete gameplay footage so far.",
+    "content": [
+      "A live community thread has sparked lively discussions about what comes next for the BioShock franchise after 13 years, capturing the attention of fans across multiple forums. The thread, titled 'It will force players to confront life, death, and human ambition: after 13 years, what’s next for BioShock?', highlights both excitement and fatigue regarding the long-awaited continuation of the beloved series.",
+      "Among the community chatter, players recalled old speculations about setting an entry in the arctic, noting that seeing similar elements surface in recent trailers was a thrilling callback. Fans also expressed a strong desire for meaningful moral choices reminiscent of earlier games, particularly emphasizing impactful early-game decisions that shape the narrative experience.",
+      "However, not all reactions are purely optimistic, as some gamers voiced frustration over heavy promotional buildup lacking substantial gameplay reveals. Pointing to the sheer volume of posts surrounding the franchise lately, skeptics argue that players are seeing a lot of PR talk without much tangible gameplay to evaluate.",
+      "The conversation naturally extended to how the franchise stacks up against spiritual successors and creator departures. Gamers drew comparisons between the new BioShock studio's reboot efforts and Ken Levine's new studio project, Judas, pondering which approach will ultimately capture the original series' iconic form."
+    ],
+    "highlights": [
+      "Fans discuss the 13-year gap since the last entry and analyze new trailer hints.",
+      "Community members emphasize the importance of meaningful moral choices in gameplay.",
+      "Skepticism remains regarding heavy PR and the lack of concrete gameplay footage.",
+      "Players compare the franchise reboot with Ken Levine's spiritual successor, Judas."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Social media discussion around BioShock is a mixture of nostalgic excitement and cynical fatigue. While longtime fans are thrilled to analyze trailer hints and discuss potential arctic settings or moral choices, others are tired of promotional hype cycles that offer little to no actual gameplay.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Lore and Moral Choices",
+          "detail": "Optimistic fans are thrilled to see callbacks to old franchise speculations, such as arctic settings. They hope the new entry delivers deep moral choices that genuinely impact the narrative."
+        },
+        {
+          "stance": "Frustrated by Marketing Without Gameplay",
+          "detail": "Skeptical community members feel overwhelmed by the constant PR chatter and speculative posts. They argue that until developers show actual gameplay, the excitement is premature."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "BioShock",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/human-curated-discovery-days-event-wants-to-fill-the-void-left-by-the-february-2027-steam-next-fest-canceled-due-to-ai-2001008620",
+    "image": "https://kotaku.com/app/uploads/2026/12/discovery-days.jpg",
+    "publishedAt": "2026-12-14T21:15:52.000Z"
   },
   {
     "id": "b4a282c66b1cb3d7",
@@ -1578,6 +1575,58 @@
     "url": "https://insider-gaming.com/the-witcher-4-welcomes-back-geralt-but-he-isnt-playable",
     "image": "https://assetsio.gnwcdn.com/Ciri_qamtuHi.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-14T14:58:19.000Z"
+  },
+  {
+    "id": "f2059b297c848d6a",
+    "title": "My Hour With Wuthering Waves' Massive 4.0 Update: Mechsuits, Wild West Maps, and Gacha Mechanics",
+    "summary": "Wuthering Waves is gearing up for its massive 4.0 update, titled Embers of the Everbright, which launches on December 22. A recent hands-on preview highlights the expansion's massive new Wild West-themed map, an Anthem-style flight mechsuit called the Strider, underwater exploration, and story-dense quests.",
+    "content": [
+      "Developer Kuro Games is preparing to launch Wuthering Waves' biggest update yet, version 4.0, titled Embers of the Everbright. Set to drop on December 22, the free expansion introduces a brand new map region, two new playable resonators, new story quests, and underwater exploration to the action RPG gacha game.",
+      "During a recent preview event in Los Angeles, players got a first-hand look at Sierra Buffalo, a vast Wild West-themed region stretching over 20 kilometers. To traverse this massive landscape, players are given a kickass mechsuit called the Strider. Serving as a major upgrade over the game's previous motorcycle vehicle, the Strider offers full flight controls reminiscent of Bioware's Anthem, backed by a rechargeable fuel system.",
+      "The mechsuit is fully combat-capable, allowing players to fire lock-on missiles, unleash machine gun fire, punch like Iron Man, and initiate fights with a devastating dive bomb. The expansion also leans heavily into narrative content, featuring fully-voiced, story-dense quests. One standout demo quest involved the playable character Calcharo attempting to dismantle a drug smuggling ring within his former mercenary group.",
+      "Despite its appealing painterly style, impressive draw distance, and varied activities—which range from mech combat to underwater match-three puzzles—the game can be overwhelming for newcomers. The UI is packed with numerous meters, currencies, and pop-ups, while the underlying gacha monetization model adds the usual pressure to pull for high-powered characters and weapons.",
+      "Wuthering Waves' 4.0 update functions essentially as a World of Warcraft-sized expansion delivered free to all players. Whether returning veterans or curious newcomers can navigate the intimidating number of intersecting systems and events when it drops on December 22 remains to be seen."
+    ],
+    "highlights": [
+      "Wuthering Waves 4.0 update, Embers of the Everbright, launches on December 22 as a free expansion.",
+      "Introduces Sierra Buffalo, a 20-kilometer Wild West-themed map featuring underwater exploration.",
+      "Adds the Strider, an Anthem-style flight mechsuit with full combat capabilities including lock-on missiles and machine guns.",
+      "Features story-dense quests, fully-voiced cutscenes, and characters like Calcharo tackling a mercenary drug smuggling ring."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players on social media are expressing a mix of genuine excitement for the sheer scale of the new 4.0 map and mechsuit mechanics alongside familiar fatigue regarding the game's intimidating gacha systems and interface clutter. Veterans are eager for fresh story content and underwater zones, while newcomers warn about the steep learning curve and monetization pressure.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Content Scale",
+          "detail": "Fans are thrilled by the sheer ambition of the Embers of the Everbright update, praising the addition of a massive 20-kilometer Wild West region and the Anthem-style flight mechsuit. Many consider the scale of this free expansion to be a huge win for the community."
+        },
+        {
+          "stance": "Intimidated by Systems",
+          "detail": "On the other hand, newer players and critics point out that the game suffers from extreme UI clutter, an overwhelming number of currencies, and a punishing gacha monetization model. They argue that jumping into deep late-game content can feel excessively confusing and pressuring."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Wuthering Waves",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "December 22",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/rpg/my-hour-with-wuthering-waves-big-4-0-update",
+    "image": "https://cdn.mos.cms.futurecdn.net/43CqhJmRfEZevLuLQu7JKA-1920-80.jpg",
+    "publishedAt": "2026-12-14T20:21:23.000Z"
   },
   {
     "id": "c1e47b258171f894",
@@ -1834,57 +1883,6 @@
     "publishedAt": "2026-12-14T16:30:00.000Z"
   },
   {
-    "id": "42240e9565f4ed05",
-    "title": "How to Find and Hunt the Snapmatic Black Bear in GTA 6 for $12,000",
-    "summary": "This walkthrough details the exact location of the Snapmatic Black Bear in GTA 6 and provides tips on how to hunt it in pristine condition. Players can earn a $12,000 payout by tracking down the bear in South Vice Dale County using the correct weapon and strategy.",
-    "content": [
-      "GTA 6 offers an incredible range of experiences in the world Rockstar Games created, allowing players to take a break from crime and enjoy hunting in the northern regions. This seemingly legal work pays well and lets you track down legendary animals for great cash rewards.",
-      "The Snapmatic Black Bear can be found in the southern region of the Hamlet district, located in South Vice Dale County. Players should avoid the marshlands, starting instead from the greenery underneath Boone Speedway and searching areas with dense groupings of trees.",
-      "Approaching the bear requires caution because multiple hunters have previously failed to catch it, leaving traps around its neck and tranquilizer darts stuck on its body. Taking a shot from a distance using any variant of the SM-69 rifle is essential, as any other weapon will ruin the score.",
-      "Before making the kill, players should buff their focus with drinks or coffee to ensure a clean shot. Successfully hunting the Snapmatic Black Bear in pristine condition will reward players with a lucrative $12,000 cash payout."
-    ],
-    "highlights": [
-      "Find the Snapmatic Black Bear in the southern region of the Hamlet district in South Vice Dale County.",
-      "Start your search in the greenery underneath Boone Speedway near dense tree groupings.",
-      "Use any variant of the SM-69 rifle; any other weapon will ruin the pristine condition score.",
-      "Buff your focus with drinks or coffee before taking a distance shot to earn a $12,000 cash payout."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Discord"
-      ],
-      "summary": "Players are discussing various gameplay aspects of GTA 6, including wildlife hunting payouts and separate community debates surrounding radio host song choices and band selections. While some appreciate the immersive side activities like hunting, others express frustration over music curation choices on the in-game radio stations.",
-      "viewpoints": [
-        {
-          "stance": "Appreciative of Side Activities",
-          "detail": "Many players enjoy taking a break from high-stakes criminal activities to engage in relaxing and rewarding side tasks like hunting legendary animals. Earning a solid $12,000 payout makes these wildlife tracking excursions feel worthwhile and engaging."
-        },
-        {
-          "stance": "Critical of Radio Curation",
-          "detail": "Some community members have voiced disappointment regarding in-game radio hosts rejecting certain bands or featuring overly old-school playlists. This leaves parts of the player base feeling disconnected from the curated music choices."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-snapmatic-black-bear-location",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200",
-    "publishedAt": "2026-12-15T00:46:27.000Z"
-  },
-  {
     "id": "bc0c387a95e33ff1",
     "title": "Halo Campaign Evolved Is Getting A Free Co-Op PvE Firefight Update This Week",
     "summary": "Halo: Campaign Evolved is receiving a major free update this week that introduces the fan-favorite PvE wave defense mode, Firefight, along with crossplay matchmaking, 10 new maps, and local split-screen support. The update also brings Theater mode, campaign scoring, par times, and numerous unlockable cosmetic options for players across Xbox, PS5, and PC.",
@@ -1934,6 +1932,57 @@
     "url": "https://www.videogameschronicle.com/news/halo-campaign-evolved-is-getting-a-free-co-op-pve-firefight-update-this-week",
     "image": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-14T11:17:49.000Z"
+  },
+  {
+    "id": "42240e9565f4ed05",
+    "title": "How to Find and Hunt the Snapmatic Black Bear in GTA 6 for $12,000",
+    "summary": "This walkthrough details the exact location of the Snapmatic Black Bear in GTA 6 and provides tips on how to hunt it in pristine condition. Players can earn a $12,000 payout by tracking down the bear in South Vice Dale County using the correct weapon and strategy.",
+    "content": [
+      "GTA 6 offers an incredible range of experiences in the world Rockstar Games created, allowing players to take a break from crime and enjoy hunting in the northern regions. This seemingly legal work pays well and lets you track down legendary animals for great cash rewards.",
+      "The Snapmatic Black Bear can be found in the southern region of the Hamlet district, located in South Vice Dale County. Players should avoid the marshlands, starting instead from the greenery underneath Boone Speedway and searching areas with dense groupings of trees.",
+      "Approaching the bear requires caution because multiple hunters have previously failed to catch it, leaving traps around its neck and tranquilizer darts stuck on its body. Taking a shot from a distance using any variant of the SM-69 rifle is essential, as any other weapon will ruin the score.",
+      "Before making the kill, players should buff their focus with drinks or coffee to ensure a clean shot. Successfully hunting the Snapmatic Black Bear in pristine condition will reward players with a lucrative $12,000 cash payout."
+    ],
+    "highlights": [
+      "Find the Snapmatic Black Bear in the southern region of the Hamlet district in South Vice Dale County.",
+      "Start your search in the greenery underneath Boone Speedway near dense tree groupings.",
+      "Use any variant of the SM-69 rifle; any other weapon will ruin the pristine condition score.",
+      "Buff your focus with drinks or coffee before taking a distance shot to earn a $12,000 cash payout."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "Discord"
+      ],
+      "summary": "Players are discussing various gameplay aspects of GTA 6, including wildlife hunting payouts and separate community debates surrounding radio host song choices and band selections. While some appreciate the immersive side activities like hunting, others express frustration over music curation choices on the in-game radio stations.",
+      "viewpoints": [
+        {
+          "stance": "Appreciative of Side Activities",
+          "detail": "Many players enjoy taking a break from high-stakes criminal activities to engage in relaxing and rewarding side tasks like hunting legendary animals. Earning a solid $12,000 payout makes these wildlife tracking excursions feel worthwhile and engaging."
+        },
+        {
+          "stance": "Critical of Radio Curation",
+          "detail": "Some community members have voiced disappointment regarding in-game radio hosts rejecting certain bands or featuring overly old-school playlists. This leaves parts of the player base feeling disconnected from the curated music choices."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/gta-6-snapmatic-black-bear-location",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200",
+    "publishedAt": "2026-12-15T00:46:27.000Z"
   },
   {
     "id": "0ce8e69662fef8cd",
@@ -2398,6 +2447,55 @@
     "publishedAt": "2026-12-13T21:09:16.000Z"
   },
   {
+    "id": "d31f85bf1ca5865a",
+    "title": "GTA 6 Spin On This Walkthrough: How To Complete Tyrone's Final Kitty Litter Mission",
+    "summary": "Master the final mission in Tyrone's Kitty Litter side story with this complete guide for GTA 6. Learn how to locate the lab entrance, find the key, and successfully escape the underground facility.",
+    "content": [
+      "Spin On This is the final mission in Tyrone's Kitty Litter side mission storyline in Grand Theft Auto 6. Having destroyed most of the Kitty Litter labs in Vice City, Jason finally gets the opportunity to take the operation down at its source. Before you can start the mission, you must complete Here, Kitty Kitty and destroy at least 15 of the 20 synthetic drug laboratories around Vice City.",
+      "Once the requirements have been met, meet Tyrone and Dook at the marked diner outside Grayson in Lummox County, then head to the motel where the main laboratory operates. Head to the left-hand staircase to the lower level and find the dark green double doors where a guard stands outside. You can take him out quietly with a melee attack or alert him, which triggers a massive firefight without failing the mission.",
+      "Inside the room, you will find a locked wooden trapdoor leading to the underground lab. Return to the reception area by traveling through the kitchen to retrieve the key from the clerk's body. Once you unlock the trapdoor and head down, clear the immediate area of armed enemies before placing explosives on the two large vats located on the upper level.",
+      "After planting the explosives, eliminate the incoming reinforcement wave and follow Tyrone to a large pipe hatch to begin your escape. Run through the tunnel while chasing Rocky Chavez without wasting time shooting, letting the laboratory explode behind you. Finally, pursue Rocky outside and use Focus Mode to take him down before returning to Tyrone to complete the mission and claim your rewards."
+    ],
+    "highlights": [
+      "Complete at least 15 Kitty Litter labs to unlock Spin On This.",
+      "Sneak past or take out the motel guard to choose your approach.",
+      "Retrieve the key from the reception clerk to open the lab trapdoor.",
+      "Use Focus Mode on Rocky Chavez to end the final combat section."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "Reddit"
+      ],
+      "summary": "Players on Reddit are discussing various aspects of the game, including recent debates over radio station song choices and hosts rejecting specific bands. While some appreciate the classic rock and metal additions, others feel the playlists cater too strictly to older generations and miss out on newer artists.",
+      "viewpoints": [
+        {
+          "stance": "Too Old School",
+          "detail": "Some fans argue that the metal and rock selections feel outdated and miss the mark for younger players. They believe the playlist leans too heavily on legacy acts rather than giving a spotlight to modern bands."
+        },
+        {
+          "stance": "Fitting the Era",
+          "detail": "Other players feel the classic track lists match the game's setting and tone perfectly. They enjoy hearing older tracks while cruising around the open world."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-spin-on-this-walkthrough-tyrones-final-kitty-litter-mission",
+    "image": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-14T01:06:28.000Z"
+  },
+  {
     "id": "ef3c6641fa221607",
     "title": "Hollow Knight: Silksong DLC Impressions and First Boss Challenge",
     "summary": "Players returning to Hollow Knight: Silksong are finding its initial downloadable content underwhelming in some aspects, though the first boss serves as an immediate and challenging wake-up call.",
@@ -2447,55 +2545,6 @@
     "url": "https://kotaku.com/silksongs-dlc-feels-thin-but-its-first-boss-is-a-welcome-punch-in-the-face-2001008536",
     "image": "https://kotaku.com/app/uploads/2026/12/sea-of-sorrow-1280x720.jpg",
     "publishedAt": "2026-12-14T19:00:30.000Z"
-  },
-  {
-    "id": "d31f85bf1ca5865a",
-    "title": "GTA 6 Spin On This Walkthrough: How To Complete Tyrone's Final Kitty Litter Mission",
-    "summary": "Master the final mission in Tyrone's Kitty Litter side story with this complete guide for GTA 6. Learn how to locate the lab entrance, find the key, and successfully escape the underground facility.",
-    "content": [
-      "Spin On This is the final mission in Tyrone's Kitty Litter side mission storyline in Grand Theft Auto 6. Having destroyed most of the Kitty Litter labs in Vice City, Jason finally gets the opportunity to take the operation down at its source. Before you can start the mission, you must complete Here, Kitty Kitty and destroy at least 15 of the 20 synthetic drug laboratories around Vice City.",
-      "Once the requirements have been met, meet Tyrone and Dook at the marked diner outside Grayson in Lummox County, then head to the motel where the main laboratory operates. Head to the left-hand staircase to the lower level and find the dark green double doors where a guard stands outside. You can take him out quietly with a melee attack or alert him, which triggers a massive firefight without failing the mission.",
-      "Inside the room, you will find a locked wooden trapdoor leading to the underground lab. Return to the reception area by traveling through the kitchen to retrieve the key from the clerk's body. Once you unlock the trapdoor and head down, clear the immediate area of armed enemies before placing explosives on the two large vats located on the upper level.",
-      "After planting the explosives, eliminate the incoming reinforcement wave and follow Tyrone to a large pipe hatch to begin your escape. Run through the tunnel while chasing Rocky Chavez without wasting time shooting, letting the laboratory explode behind you. Finally, pursue Rocky outside and use Focus Mode to take him down before returning to Tyrone to complete the mission and claim your rewards."
-    ],
-    "highlights": [
-      "Complete at least 15 Kitty Litter labs to unlock Spin On This.",
-      "Sneak past or take out the motel guard to choose your approach.",
-      "Retrieve the key from the reception clerk to open the lab trapdoor.",
-      "Use Focus Mode on Rocky Chavez to end the final combat section."
-    ],
-    "socialPulse": {
-      "sentiment": "Divided",
-      "viralPlatforms": [
-        "Reddit"
-      ],
-      "summary": "Players on Reddit are discussing various aspects of the game, including recent debates over radio station song choices and hosts rejecting specific bands. While some appreciate the classic rock and metal additions, others feel the playlists cater too strictly to older generations and miss out on newer artists.",
-      "viewpoints": [
-        {
-          "stance": "Too Old School",
-          "detail": "Some fans argue that the metal and rock selections feel outdated and miss the mark for younger players. They believe the playlist leans too heavily on legacy acts rather than giving a spotlight to modern bands."
-        },
-        {
-          "stance": "Fitting the Era",
-          "detail": "Other players feel the classic track lists match the game's setting and tone perfectly. They enjoy hearing older tracks while cruising around the open world."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/gta-6-spin-on-this-walkthrough-tyrones-final-kitty-litter-mission",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-14T01:06:28.000Z"
   },
   {
     "id": "f99498b52d3cc30d",
@@ -2549,6 +2598,57 @@
     "publishedAt": "2026-12-13T20:58:59.000Z"
   },
   {
+    "id": "092be8491a189cf4",
+    "title": "GTA 6 Paranormal and Hidden Mission Guide: UFOs, Cryptids, and Easter Eggs",
+    "summary": "Grand Theft Auto 6 features a massive collection of hidden side missions, paranormal encounters, and secret Easter eggs scattered across Leonida. This comprehensive guide hub covers how to track down UFOs, investigate the Skunk Ape, solve presidential bunker mysteries, and survive supernatural trips.",
+    "content": [
+      "While the main campaign of Grand Theft Auto 6 focuses on high-stakes bank robberies and criminal escapades, the game world is packed with hidden secrets and complex paranormal side missions. Players can explore the creepiest mysteries across Leonida, hunting for aliens, government conspiracies, and swamp-dwelling cryptids.",
+      "One of the standout hidden encounters involves a UFO sighting that begins with an abandoned car on a deserted road at night. Following a trail of clothing leads to a mysterious woman suspended in a beam of light, triggering a series of strange dreams, puzzles, and a secret underground facility where players can encounter an extraterrestrial.",
+      "Players can also team up with a local cryptid hunter named Kirk to track down the Skunk Ape, Leonida's version of Bigfoot, across a three-part questline. Other atmospheric secrets include a Silent Hill-inspired hotel Easter egg, ghostly figures arguing atop a remote lighthouse on Little Hardin Island, and a bizarre Mushroom Trip psychedelic obstacle course.",
+      "More elaborate conspiracies involve a secret presidential bunker and a government brainwashing investigation linked to President Joe Russo. Additional missable activities include a supernatural journey to Hell featuring a boss fight against Satan, a survival-focused Manhunt mission on Hyde Island, and a murder mystery investigation in the Lake Bonner neighborhood."
+    ],
+    "highlights": [
+      "Explore paranormal side missions including UFO abductions, swamp cryptids, and ghostly lighthouse encounters.",
+      "Complete the presidential bunker questline and brainwashing investigation to uncover government secrets.",
+      "Survive supernatural journeys including a trip to Hell and a psychedelic mushroom obstacle course.",
+      "Earn unique rewards such as permanent stat boosts, a tranquilizer sniper rifle, and exclusive weapons."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players are actively discussing the sprawling nature of GTA 6's hidden side content, with many praising the depth of the paranormal and horror-themed Easter eggs. At the same time, some community members debate the availability and placement of certain missions, while others express mixed feelings about specific in-game radio station playlists and host choices.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Atmospheric Secrets",
+          "detail": "Fans love the inclusion of deep-cut horror references like the Silent Hill hotel and the eerie lighthouse ghost encounters. These details make the open world feel far more rewarding to explore at night."
+        },
+        {
+          "stance": "Frustration with Content Availability",
+          "detail": "Some players find certain hidden bunkers and multi-stage quests too easy to miss during a normal playthrough. A few community members also debate the pacing and design choices behind specific optional side activities."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6",
+    "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-13T20:00:06.000Z"
+  },
+  {
     "id": "f15b34848c9ca34b",
     "title": "Lords of the Fallen 2 Expansion Set for 2028 as Pre-Orders Surge Past Predecessor",
     "summary": "CI Games has confirmed a 2028 post-launch expansion for Lords of the Fallen 2 following a strong opening two days of pre-orders. The sequel, scheduled for April 29, 2027, is seeing high demand with 83% of early buyers opting for the Ultimate Edition.",
@@ -2600,55 +2700,56 @@
     "publishedAt": "2026-12-14T11:25:15.000Z"
   },
   {
-    "id": "092be8491a189cf4",
-    "title": "GTA 6 Paranormal and Hidden Mission Guide: UFOs, Cryptids, and Easter Eggs",
-    "summary": "Grand Theft Auto 6 features a massive collection of hidden side missions, paranormal encounters, and secret Easter eggs scattered across Leonida. This comprehensive guide hub covers how to track down UFOs, investigate the Skunk Ape, solve presidential bunker mysteries, and survive supernatural trips.",
+    "id": "19abe2a12328028b",
+    "title": "The Witcher 4 Racks Up 1 Million Wishlists in Under a Day Following Shock Lady Gaga Reveal",
+    "summary": "CD Projekt Red has announced that The Witcher 4 crossed 1 million wishlists in less than 24 hours following a major trailer debut at The Game Awards. The reveal shocked fans by featuring pop icon Lady Gaga as a Nilfgaardian governor alongside a confirmation of full Ukrainian voice acting.",
     "content": [
-      "While the main campaign of Grand Theft Auto 6 focuses on high-stakes bank robberies and criminal escapades, the game world is packed with hidden secrets and complex paranormal side missions. Players can explore the creepiest mysteries across Leonida, hunting for aliens, government conspiracies, and swamp-dwelling cryptids.",
-      "One of the standout hidden encounters involves a UFO sighting that begins with an abandoned car on a deserted road at night. Following a trail of clothing leads to a mysterious woman suspended in a beam of light, triggering a series of strange dreams, puzzles, and a secret underground facility where players can encounter an extraterrestrial.",
-      "Players can also team up with a local cryptid hunter named Kirk to track down the Skunk Ape, Leonida's version of Bigfoot, across a three-part questline. Other atmospheric secrets include a Silent Hill-inspired hotel Easter egg, ghostly figures arguing atop a remote lighthouse on Little Hardin Island, and a bizarre Mushroom Trip psychedelic obstacle course.",
-      "More elaborate conspiracies involve a secret presidential bunker and a government brainwashing investigation linked to President Joe Russo. Additional missable activities include a supernatural journey to Hell featuring a boss fight against Satan, a survival-focused Manhunt mission on Hyde Island, and a murder mystery investigation in the Lake Bonner neighborhood."
+      "The Witcher 4 has officially crossed 1 million wishlists in less than 24 hours following the debut of its new trailer, titled World on the Brink, at The Game Awards. CD Projekt Red announced the milestone on Twitter/X late on 11th December, expressing gratitude to the community for their trust and support.",
+      "The trailer concluded with an unexpected reveal, confirming that Lady Gaga will appear in the game as Aurelia Vanderhoff, the Nilfgaardian governor of Cintra. Gaga appeared live on stage at The Game Awards to confirm the news, telling the audience that a dark monster lurks beneath the surface of her character.",
+      "The Witcher 4 is currently targeting a 2028 release across PlayStation 5, Xbox Series X/S, and PC. Additionally, CD Projekt Red has recast the role of Ciri, transitioning from Jo Wyatt who portrayed the character in The Witcher 3 to Ciara Berkeley, who is taking over the role for the new installment.",
+      "In parallel development news, CD Projekt Red recently rolled out a new patch for The Witcher 3: Wild Hunt Remastered on all platforms, squashing dozens of bugs and integrating 40 cross-platform mods. The studio also confirmed that The Witcher 4 will receive full Ukrainian voice acting, featuring Mykhailo Kryshtal as the voice of Geralt.",
+      "CD Projekt Red has also addressed other studio developments, including the implementation of internal AI-based tools to improve efficiency while emphasizing that human-made creations remain the core focus. Meanwhile, 18 members of the Cyberpunk 2077 modding community have recently had their names added to the credits in recognition of their foundational modding tools."
     ],
     "highlights": [
-      "Explore paranormal side missions including UFO abductions, swamp cryptids, and ghostly lighthouse encounters.",
-      "Complete the presidential bunker questline and brainwashing investigation to uncover government secrets.",
-      "Survive supernatural journeys including a trip to Hell and a psychedelic mushroom obstacle course.",
-      "Earn unique rewards such as permanent stat boosts, a tranquilizer sniper rifle, and exclusive weapons."
+      "The Witcher 4 surpassed 1 million wishlists in under 24 hours after its Game Awards trailer debut.",
+      "Lady Gaga was revealed to be playing Aurelia Vanderhoff, a Nilfgaardian governor in the upcoming game.",
+      "The title is slated for a 2028 release on PlayStation 5, Xbox Series X/S, and PC.",
+      "CD Projekt Red confirmed that the game will feature full Ukrainian voice acting."
     ],
     "socialPulse": {
-      "sentiment": "Mixed",
+      "sentiment": "Hyped",
       "viralPlatforms": [
-        "Reddit",
         "X / Twitter",
+        "Reddit",
         "YouTube"
       ],
-      "summary": "Players are actively discussing the sprawling nature of GTA 6's hidden side content, with many praising the depth of the paranormal and horror-themed Easter eggs. At the same time, some community members debate the availability and placement of certain missions, while others express mixed feelings about specific in-game radio station playlists and host choices.",
+      "summary": "Fans on social media are expressing high excitement over the massive wishlist milestone and the unexpected trailer reveal. Much of the community discussion centers around the bizarre yet thrilling inclusion of Lady Gaga, alongside positive responses to the confirmation of full Ukrainian voice acting.",
       "viewpoints": [
         {
-          "stance": "Praise for Atmospheric Secrets",
-          "detail": "Fans love the inclusion of deep-cut horror references like the Silent Hill hotel and the eerie lighthouse ghost encounters. These details make the open world feel far more rewarding to explore at night."
+          "stance": "Excited for the scale and surprises",
+          "detail": "Many players are thrilled by the rapid milestone and the unexpected star power brought to the franchise. The reveal of Lady Gaga's character has generated significant positive momentum and internet chatter."
         },
         {
-          "stance": "Frustration with Content Availability",
-          "detail": "Some players find certain hidden bunkers and multi-stage quests too easy to miss during a normal playthrough. A few community members also debate the pacing and design choices behind specific optional side activities."
+          "stance": "Praise for localized voice acting",
+          "detail": "Community members have expressed happiness regarding the inclusion of full Ukrainian voice acting in a major AAA release. Fans view this as a great step forward for language support within major studio releases."
         }
       ]
     },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
+    "category": "Social Opinions",
+    "gameTitle": "The Witcher 4",
     "gameScale": "AAA",
     "fanbaseScore": 10,
-    "isUpcoming": false,
+    "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "",
+    "releaseWindow": "2028",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 8,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6",
-    "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-13T20:00:06.000Z"
+    "importance": 10,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+    "image": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+    "publishedAt": "2026-12-13T11:29:50.000Z"
   },
   {
     "id": "c3bc14cbc841a866",
@@ -2957,109 +3058,5 @@
     "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
     "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-13T13:04:20.000Z"
-  },
-  {
-    "id": "0bc5aeefd18799d2",
-    "title": "Bungie Unveils Marathon Roadmap: PvE Cryo Archive Incoming and New Alien Map Set for March 2027",
-    "summary": "Bungie is keeping up the momentum for its extraction shooter Marathon following the successful Symbiosis update. The studio announced that the Cryo Archive will hit the Expeditions mode on December 15, followed by a brand-new alien-themed map and progression system revamp in March 2027.",
-    "content": [
-      "Marathon's recent Symbiosis update has proven to be a much-needed success for developer Bungie, bringing in the largest influx of players since the extraction shooter launched in March. Capitalizing on this renewed momentum, Bungie published a Steam blog detailing its upcoming content plans through the end of 2026 and into early 2027.",
-      "The roadmap kicks off with the arrival of the Cryo Archive in Marathon's Expeditions mode on December 15. This endgame map has been significantly retooled for pure PvE gameplay, offering players new challenges, obstacles, and opportunities within the generation ship's icy data vault.",
-      "Looking further ahead into 2027, Bungie confirmed that a brand-new map will arrive on Tau Ceti IV in March. Although unnamed, the developer describes the environment as leaning heavily into an 'alien and weird' aesthetic, complete with strange blue and black wall growths, fresh events, new crew objectives, and a brand-new challenge run.",
-      "Alongside the March 2027 map drop, Bungie plans to overhaul player progression by introducing dedicated upgrade trees. These systems aim to let players truly customize their Cybernetic Mercenary shells toward specific playstyles in a way the current Cradle system does not.",
-      "Beyond the March update, Bungie intends to reintroduce its Daytime Marsh map variant, provide more social interaction options, and expand endgame activities. While still working to reach the heights of Destiny 2, Bungie's structured plans signal a promising future for the stylish FPS."
-    ],
-    "highlights": [
-      "Cryo Archive arrives in Expeditions mode on December 15 as a pure PvE experience.",
-      "A brand-new, alien-themed Tau Ceti IV map is scheduled to launch in March 2027.",
-      "March 2027 will also bring dedicated upgrade trees and a progression overhaul for Cybernetic Mercenary shells.",
-      "Future plans include the return of the Daytime Marsh map variant and expanded social features."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players are expressing renewed enthusiasm for Marathon following the Symbiosis update and the newly announced content roadmap. Many gamers are praising Bungie for leaning into dedicated PvE content and weirder sci-fi art directions, though some remain cautiously optimistic given the game's initial launch struggles.",
-      "viewpoints": [
-        {
-          "stance": "PvE Fan Support",
-          "detail": "Many players are thrilled that Bungie is expanding pure PvE modes like the Cryo Archive, making the extraction shooter much more accessible and enjoyable for solo or cooperative fans."
-        },
-        {
-          "stance": "Cautious Optimism",
-          "detail": "Some community members acknowledge the positive momentum from recent updates but want to see how substantive the March 2027 map and progression overhauls turn out before fully committing to the long-term journey."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Marathon",
-    "gameScale": "AAA",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "December 2026 and March 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird",
-    "image": "https://cdn.mos.cms.futurecdn.net/oSkZFntjoJSp2WERSC49od-1920-80.jpg",
-    "publishedAt": "2026-12-13T15:50:27.000Z"
-  },
-  {
-    "id": "14c92210b890ce9b",
-    "title": "Streamer Finally Frees Herself After Trashing Armored Core 6 Boss For 799 Consecutive Days",
-    "summary": "YouTuber and streamer Lilie has finally brought her legendary 799-day daily streak of defeating Balteus in Armored Core 6 to an end following the announcement of Armored Core Prisoner's Vigil. Fans across social media have flooded her final video with congratulations and praise for her incredible dedication to the long-running bit.",
-    "content": [
-      "How dedicated are you to a bit? YouTuber and streamer Lilie recently destroyed Balteus for the 799th consecutive day, finally ending her incredible daily streak now that a new franchise entry has been announced.",
-      "Announced at this year's Game Awards, Armored Core Prisoner's Vigil is set to be the largest entry in the Armored Core franchise, prompting Lilie to finally lay her daily Balteus beatdowns to rest. For over two entire years, she took down Balteus—widely considered the game's proper first major wall—every single day without fail.",
-      "Throughout her marathon run, Lilie changed up her mech build constantly. She frequently rocked user-submitted builds like the \"LIE TO GOD\" mech, and even defeated Balteus using \"MAD STOMP,\" the iconic character who screams his own name upon defeat.",
-      "In a touching piece of symmetry, the very first mech Lilie used to defeat Balteus was also the exact final mech she used to close out the series. Fans flooded her final upload with all-caps messages of congratulations, praising the streamer for pushing her metaphorical boulder up the mountain and finally earning her rest."
-    ],
-    "highlights": [
-      "Streamer Lilie defeated Armored Core 6 boss Balteus for 799 consecutive days.",
-      "The daily streak finally ended following the Game Awards announcement of Armored Core Prisoner's Vigil.",
-      "Lilie used a wide variety of mech builds throughout the streak, including user-submitted designs.",
-      "Her final video was met with widespread community celebration and congratulatory messages."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "YouTube",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Community members and viewers are overwhelmingly amazed and amused by Lilie's staggering dedication to her daily Armored Core 6 challenge. Commenters are celebrating the conclusion of her long-running routine, drawing playful comparisons to other famous community dedication bits.",
-      "viewpoints": [
-        {
-          "stance": "Absolute Dedication",
-          "detail": "Fans are in awe of the sheer mental fortitude required to play and beat the exact same boss every single day for over two years. Many view her daily feat as legendary community performance art."
-        },
-        {
-          "stance": "Well-Deserved Rest",
-          "detail": "Commenters are relieved and happy that the streamer can finally rest now that a new game has been announced. The general consensus is that she more than earned her retirement from the daily grind."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Armored Core VI: Fires of Rubicon",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss",
-    "image": "https://cdn.mos.cms.futurecdn.net/W5734Y9sbGgVqVEejKtj9a-1920-80.jpg",
-    "publishedAt": "2026-12-13T16:00:00.000Z"
   }
 ]
