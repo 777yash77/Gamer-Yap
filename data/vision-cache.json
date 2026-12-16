@@ -1,4 +1,10 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg::s&box": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game screenshot showcasing the physics sandbox and chaotic physics-based vehicle building characteristic of s&box and Garry's Mod, making it",
+    "checkedAt": "2026-12-16T00:02:15.781Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_17.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1319,12 +1325,6 @@
     "reason": "This is official, high-quality promotional key art for Fortnite Infinite Season 1, directly matching the article headline about battle pass skins and featuring vibrant characters.",
     "checkedAt": "2026-12-06T04:01:56.901Z"
   },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-soundtrack-falls-short-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image depicts a vibrant, detailed in-game nightlife/club scene fitting for Grand Theft Auto 6. It is visually striking with great lighting, though slightly busy, making it a so",
-    "checkedAt": "2026-12-06T00:01:44.491Z"
-  },
   "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2201,6 +2201,12 @@
     "reason": "The image features an in-game screenshot showing dramatic weather conditions, fitting the Grand Theft Auto 6 theme, though it depicts a stormy sky rather than snow weather specific",
     "checkedAt": "2026-12-06T02:01:53.724Z"
   },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-soundtrack-falls-short-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image depicts a vibrant, detailed in-game nightlife/club scene fitting for Grand Theft Auto 6. It is visually striking with great lighting, though slightly busy, making it a so",
+    "checkedAt": "2026-12-06T00:01:44.491Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/man-with-mini-gold-club-grand-theft-auto-6.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -2836,17 +2842,5 @@
     "score": 9,
     "reason": "The image features high-quality in-game or promotional media depicting a helicopter scene fitting for a Grand Theft Auto heist article. It is sharp, visually striking, and relevant",
     "checkedAt": "2026-12-02T02:01:43.473Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/rappers-real-dimez-club-party-1796157272854.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly depicts in-game character models resembling rappers recording in a studio, fitting the headline about GTA 6's Real Dimez characters. It is vibrant, sharp, and vis",
-    "checkedAt": "2026-12-02T00:01:51.679Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/1a233c0f9dc77-screenshotUrl-scaled.jpeg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clear, high-quality in-game screenshot from Grand Theft Auto 6, depicting a character standing in front of holiday decorations. It is visually appealing, well-lit, a",
-    "checkedAt": "2026-12-02T00:01:43.324Z"
   }
 }
