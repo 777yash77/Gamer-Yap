@@ -1,4 +1,34 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/haVaswfiLqmtHRQckYVFiA-1920-80.jpg::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-quality cinematic screenshot clearly depicting the character Iorveth from The Witcher series, perfectly matching the headline about his return in The Witc",
+    "checkedAt": "2026-12-16T18:03:48.287Z"
+  },
+  "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-remake.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art from Star Wars: Knights of the Old Republic, displaying a character with a double-bladed yellow lightsaber in a sharp, vibrant, and well-com",
+    "checkedAt": "2026-12-16T18:03:39.004Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant Grand Theft Auto 6 screenshot showing Vice City at dusk with police lights and a yacht, perfectly matching the headline topic.",
+    "checkedAt": "2026-12-16T18:02:15.477Z"
+  },
+  "https://assetsio.gnwcdn.com/tainted-grail-a-king-foretold.jpg?width=1200&quality=85&format=jpg&auto=webp::tainted grail: a king foretold": {
+    "ok": true,
+    "score": 9,
+    "reason": "The screenshot shows in-game first-person action that directly matches the Skyrim-esque and verticality themes mentioned in the headline for Tainted Grail: A King Foretold. The com",
+    "checkedAt": "2026-12-16T18:02:03.638Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/o9tP4wjvnzfaShCeWxMMZH-1920-80.jpg::topic:merge-saudi-arabi-savvy": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an EA executive speaking in front of a prominent EA logo, perfectly matching an industry news article about EA merging with Savvy Games Group. It is sharp, clean",
+    "checkedAt": "2026-12-16T18:01:58.290Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/o9tP4wjvnzfaShCeWxMMZH-1920-80.jpg::topic:mergi-saudi-arabi-savvy": {
     "ok": true,
     "score": 8,
@@ -472,12 +502,6 @@
     "score": 8,
     "reason": "The image shows an awards ceremony setting fitting for The Game Awards 2026, featuring a person holding a trophy. While it does not show direct Grand Theft Auto 6 gameplay, it dire",
     "checkedAt": "2026-12-13T10:01:55.331Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-vice-city-characters-gold-ak-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, sharp in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the primary game and article context. It is visually compelling with grea",
-    "checkedAt": "2026-12-13T10:01:42.496Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg::grand theft auto 6": {
     "ok": true,
@@ -1349,18 +1373,6 @@
     "reason": "The image features characters from Grand Theft Auto 6, which directly aligns with the primary game mentioned in the headline about Steam sales performance and GTA 6's market impact",
     "checkedAt": "2026-12-06T20:01:42.130Z"
   },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-lori.webp?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6 featuring prominent characters, perfectly fitting the headline and providing a vibrant, clear visual",
-    "checkedAt": "2026-12-06T18:02:11.216Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/06/power-rangers-battle-for-the-grid-1796576566182.png?width=1280&format=jpg&auto=webp&quality=80::power rangers: battle for the grid": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features the Red Ranger from Power Rangers: Battle for the Grid in a dynamic, high-quality, and visually striking in-game screenshot with vibrant lighting and effects, ma",
-    "checkedAt": "2026-12-06T18:01:43.379Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::the legend of zelda: ocarina of time": {
     "ok": false,
     "score": 3,
@@ -1408,12 +1420,6 @@
     "score": 8,
     "reason": "The image clearly features Arthur Morgan from Red Dead Redemption 2 photoshopped against a GTA 6 Vice City background, perfectly matching the headline discussing the crossover in p",
     "checkedAt": "2026-12-02T20:01:44.555Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-writer-on-politics-american-dream-satire-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features high-quality cinematic in-game or promotional key art from Grand Theft Auto 6, showing a gritty scene with police lights, fitting the game and maintaining strong",
-    "checkedAt": "2026-12-02T18:01:45.059Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ciri-the-witcher-4-eyes.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::the witcher 4": {
     "ok": false,
@@ -1612,6 +1618,12 @@
     "score": 3,
     "reason": "The image shows a person holding an award at what appears to be an awards ceremony, but it does not feature Grand Theft Auto 6 or clearly represent the game dominating The Game Awa",
     "checkedAt": "2026-12-13T10:01:50.859Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-vice-city-characters-gold-ak-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, sharp in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the primary game and article context. It is visually compelling with grea",
+    "checkedAt": "2026-12-13T10:01:42.496Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.1920x1080.jpg?t=1796909401::control resonant": {
     "ok": false,
@@ -2201,6 +2213,12 @@
     "reason": "The image features official key art for Doom Breaker, displaying the main character with a glowing sword and the game title clearly visible. It is vibrant, sharp, and perfectly sui",
     "checkedAt": "2026-12-06T18:02:20.831Z"
   },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-lori.webp?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6 featuring prominent characters, perfectly fitting the headline and providing a vibrant, clear visual",
+    "checkedAt": "2026-12-06T18:02:11.216Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-shark-hunt.webp?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
     "ok": false,
     "score": 2,
@@ -2218,6 +2236,12 @@
     "score": 3,
     "reason": "The image features Ichiban Kasuga from the Yakuza/Like a Dragon series, which is completely unrelated to Grand Theft Auto 6.",
     "checkedAt": "2026-12-06T18:01:57.511Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/06/power-rangers-battle-for-the-grid-1796576566182.png?width=1280&format=jpg&auto=webp&quality=80::power rangers: battle for the grid": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features the Red Ranger from Power Rangers: Battle for the Grid in a dynamic, high-quality, and visually striking in-game screenshot with vibrant lighting and effects, ma",
+    "checkedAt": "2026-12-06T18:01:43.379Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::the legend of zelda: ocarina of time": {
     "ok": true,
@@ -2800,11 +2824,5 @@
     "score": 8,
     "reason": "The image is a high quality in-game screenshot from Grand Theft Auto 6 showing a character on a wooden dock at sunset, fitting the game and aesthetic well, though it does not expli",
     "checkedAt": "2026-12-02T20:01:54.013Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-image.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality characters and art style directly matching Grand Theft Auto 6, perfectly fitting the article's topic about physical and digital sales milestones wit",
-    "checkedAt": "2026-12-02T18:01:54.268Z"
   }
 }
