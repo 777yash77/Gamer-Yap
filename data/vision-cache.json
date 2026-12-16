@@ -1,4 +1,16 @@
 {
+  "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Midnight-Eclipse-Patch-Delayed.jpg?w=1200::world of warcraft": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality cinematic key art from World of Warcraft, depicting a prominent character (Alleria Windrunner) which perfectly matches the subject matter of a Blizz",
+    "checkedAt": "2026-12-16T06:02:43.248Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Aliens-Fireteam-Elite-2_12-15-26.jpg::aliens: fireteam elite 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image directly relates to the headline discussing physical editions for Aliens: Fireteam Elite 2 across multiple consoles, prominently showcasing the Switch 2 physical box alon",
+    "checkedAt": "2026-12-16T06:02:30.442Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/Brave-Exvius-1280x720.jpg::final fantasy brave exvius": {
     "ok": true,
     "score": 9,
@@ -2740,17 +2752,5 @@
     "score": 10,
     "reason": "The image features official key art for Grand Theft Auto 6, showing the main characters with a car and palm trees under a sunset sky. It is extremely high quality, vibrant, and per",
     "checkedAt": "2026-12-02T08:01:43.377Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_c792894199193adc8b04cf16b2fec45c5701b0f2-1920x1080.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::schedule i": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from the crime simulator game Schedule I, showing an illegal lab setup that clearly fits the Breaking Bad-meets-GTA theme. It is sharp, well-comp",
-    "checkedAt": "2026-12-02T06:02:02.836Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_Duval_07.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality, cinematic screenshot of a male character who strongly fits the appearance of Jason from Grand Theft Auto 6, complete with a distressed expression",
-    "checkedAt": "2026-12-02T06:01:49.434Z"
   }
 }
