@@ -1349,23 +1349,11 @@
     "reason": "The image features the Red Ranger from Power Rangers: Battle for the Grid in a dynamic, high-quality, and visually striking in-game screenshot with vibrant lighting and effects, ma",
     "checkedAt": "2026-12-06T18:01:43.379Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::the legend of zelda: ocarina of time": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features King Dodongo from The Legend of Zelda: Ocarina of Time, which directly ties into the article about video game remakes and nostalgia. The visual is clear, vibrant",
-    "checkedAt": "2026-12-06T16:02:25.532Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::the legend of zelda: ocarina of time": {
     "ok": false,
     "score": 3,
     "reason": "The image features Rayman and unrelated characters, which does not match the article's primary game, The Legend of Zelda: Ocarina of Time, making it topically irrelevant despite be",
     "checkedAt": "2026-12-06T16:02:04.072Z"
-  },
-  "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a high-quality in-game screenshot fitting Grand Theft Auto 6, depicting a character overlooking a misty body of water from a balcony. It matches the atmospheric and st",
-    "checkedAt": "2026-12-06T14:01:40.681Z"
   },
   "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1378,12 +1366,6 @@
     "score": 9,
     "reason": "The image features Jason from Grand Theft Auto 6 aiming a rifle from inside a car with bullet holes, directly connecting to the headline about Jason's car and vehicle-related gamep",
     "checkedAt": "2026-12-04T16:03:01.685Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::world of warcraft": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an in-game World of Warcraft dragon, fitting the raid and update theme of the article well, and is vibrant and well-composed despite slightly dated character mod",
-    "checkedAt": "2026-12-04T14:02:52.308Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1420,6 +1402,12 @@
     "score": 8,
     "reason": "The image features high-quality cinematic in-game or promotional key art from Grand Theft Auto 6, showing a gritty scene with police lights, fitting the game and maintaining strong",
     "checkedAt": "2026-12-02T18:01:45.059Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-leonida-1.jpeg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image depicts a character interacting with a decorated cow in a field, which does not relate to Grand Theft Auto 6 or the specific cryptocurrency headline about AudaCity's Daci",
+    "checkedAt": "2026-12-16T14:03:25.249Z"
   },
   "https://assetsio.gnwcdn.com/until-dawn-2-screen-chicken-1.jpeg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::until dawn 2": {
     "ok": false,
@@ -2213,6 +2201,12 @@
     "reason": "The image features Ichiban Kasuga from the Yakuza/Like a Dragon series, which is completely unrelated to Grand Theft Auto 6.",
     "checkedAt": "2026-12-06T18:01:57.511Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::the legend of zelda: ocarina of time": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features King Dodongo from The Legend of Zelda: Ocarina of Time, which directly ties into the article about video game remakes and nostalgia. The visual is clear, vibrant",
+    "checkedAt": "2026-12-06T16:02:25.532Z"
+  },
   "https://assetsio.gnwcdn.com/Rayman-Legends-Retold-header.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: ocarina of time": {
     "ok": false,
     "score": 3,
@@ -2242,6 +2236,12 @@
     "score": 9,
     "reason": "The image features Ciri from The Witcher franchise, perfectly fitting The Witcher 4 article context. It is sharp, visually striking, and well-composed as a widescreen thumbnail.",
     "checkedAt": "2026-12-06T14:01:59.456Z"
+  },
+  "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a high-quality in-game screenshot fitting Grand Theft Auto 6, depicting a character overlooking a misty body of water from a balcony. It matches the atmospheric and st",
+    "checkedAt": "2026-12-06T14:01:40.681Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/victoria-3-dlc-century-of-strife-release-date-paradox-grand-strategy-game.jpg::victoria 3": {
     "ok": true,
@@ -2519,6 +2519,12 @@
     "reason": "While the image is visually well-composed and sharp, it depicts characters from Grand Theft Auto Online or another unrelated franchise/content rather than GTA 6 or the specific sub",
     "checkedAt": "2026-12-04T16:02:16.334Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::world of warcraft": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an in-game World of Warcraft dragon, fitting the raid and update theme of the article well, and is vibrant and well-composed despite slightly dated character mod",
+    "checkedAt": "2026-12-04T14:02:52.308Z"
+  },
   "https://assets-prd.ignimgs.com/2026/12/04/gtavi-16-1796387738542.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2794,17 +2800,5 @@
     "score": 9,
     "reason": "The image features a high-quality, detailed render of a zombie creature from State of Decay 3, making it topically relevant and visually striking with great lighting and texture wo",
     "checkedAt": "2026-12-02T16:02:12.185Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/02/rayman-legends-retold-blogroll-1796193102841.jpg?width=1280&format=jpg&auto=webp&quality=80::rayman legends retold": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image is vibrant, high-quality promotional key art featuring Rayman and characters from Rayman Legends, making it exceptionally relevant and visually appealing for the review a",
-    "checkedAt": "2026-12-02T14:02:28.484Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-7-4.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, high-quality promotional screenshot from Grand Theft Auto 6 featuring the protagonists Jason and Lucia, perfectly fitting the game topic and article style",
-    "checkedAt": "2026-12-02T14:01:59.789Z"
   }
 }
