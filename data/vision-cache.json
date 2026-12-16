@@ -1,4 +1,16 @@
 {
+  "https://assetsio.gnwcdn.com/armored-core-prisoner-vigil.jpg?width=1200&quality=85&format=jpg&auto=webp::armored core 6 fires of rubicon": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an authentic, high-quality in-game screenshot/render from Armored Core 6 showcasing a mecha firing a weapon, making it exceptionally relevant to the article and ",
+    "checkedAt": "2026-12-16T10:03:08.843Z"
+  },
+  "https://assetsio.gnwcdn.com/fire-emblem-dlc-2.jpg?width=1200&quality=85&format=jpg&auto=webp::fire emblem: fortune's weave": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official-style character artwork for Fire Emblem: Fortune's Weave, perfectly matching the headline about the expansion pass and divine entities. The composition ",
+    "checkedAt": "2026-12-16T10:02:37.816Z"
+  },
   "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=1200&quality=85&format=jpg&auto=webp::phasmophobia": {
     "ok": true,
     "score": 9,
@@ -2776,17 +2788,5 @@
     "score": 9,
     "reason": "The image features high-quality key art from the Rayman series displaying main characters, making it highly relevant and visually vibrant for a review article.",
     "checkedAt": "2026-12-02T12:01:49.070Z"
-  },
-  "https://assetsio.gnwcdn.com/dawn-of-war-4-lion.jpg?width=1200&quality=85&format=jpg&auto=webp::warhammer 40,000: dawn of war 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality, striking close-up of a Space Marine from Warhammer 40,000, perfectly fitting the article about Dawn of War 4 with strong visual appeal and themat",
-    "checkedAt": "2026-12-02T10:02:06.965Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-Squidward.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features official GTA 6 key art combined with a meme format (Squidward looking out the window), making it both topically relevant to the article and visually engaging for",
-    "checkedAt": "2026-12-02T10:01:58.117Z"
   }
 }
