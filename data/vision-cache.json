@@ -1421,6 +1421,36 @@
     "reason": "The image features high-quality cinematic in-game or promotional key art from Grand Theft Auto 6, showing a gritty scene with police lights, fitting the game and maintaining strong",
     "checkedAt": "2026-12-02T18:01:45.059Z"
   },
+  "https://assetsio.gnwcdn.com/until-dawn-2-screen-chicken-1.jpeg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::until dawn 2": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features characters holding a chicken and a knife, which appears to be from a completely different game or franchise rather than Until Dawn 2, making it topically irrelev",
+    "checkedAt": "2026-12-16T12:03:32.154Z"
+  },
+  "https://assetsio.gnwcdn.com/until-dawn-2-screen-chicken-1.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::until dawn 2": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a cutscene screenshot from a completely different game (likely Far Cry 6 or similar), completely unrelated to Until Dawn 2.",
+    "checkedAt": "2026-12-16T12:03:25.755Z"
+  },
+  "https://assetsio.gnwcdn.com/until-dawn-2-screen-chicken-1.jpeg?width=1200&quality=85&format=jpg&auto=webp::until dawn 2": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features characters holding a chicken and a knife, which appears to be from a completely different game (such as Far Cry 6 or similar) rather than Until Dawn 2. It is nei",
+    "checkedAt": "2026-12-16T12:03:18.773Z"
+  },
+  "https://assetsio.gnwcdn.com/Witcher-4-Kapuscinski.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a person on the right alongside a close-up of The Witcher, but the headline is specifically about The Game Awards 2026. This layout looks like a personal video t",
+    "checkedAt": "2026-12-16T12:02:05.391Z"
+  },
+  "https://assetsio.gnwcdn.com/Witcher-4-Ma%C5%82gorzata.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
+    "ok": false,
+    "score": 3,
+    "reason": "The article is about The Game Awards 2026, but the image features a person in front of a Witcher-themed background, which does not match the headline topic of a general voting poll",
+    "checkedAt": "2026-12-16T12:01:56.734Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/warhammer-vermintide-2-mod-tools-new-modding-realm-restrictions-progression-fatshark.jpg::total war: warhammer 40k": {
     "ok": false,
     "score": 4,
@@ -2776,17 +2806,5 @@
     "score": 9,
     "reason": "The image is an official, high-quality promotional screenshot from Grand Theft Auto 6 featuring the protagonists Jason and Lucia, perfectly fitting the game topic and article style",
     "checkedAt": "2026-12-02T14:01:59.789Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-23.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "This is an official, vibrant, and highly detailed in-game screenshot from Grand Theft Auto 6 depicting a lively bar scene, perfectly fitting the article context about missions and ",
-    "checkedAt": "2026-12-02T12:01:59.802Z"
-  },
-  "https://assetsio.gnwcdn.com/Rayman-Legends-Retold-header.jpg?width=1200&quality=85&format=jpg&auto=webp::rayman legends retold": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art from the Rayman series displaying main characters, making it highly relevant and visually vibrant for a review article.",
-    "checkedAt": "2026-12-02T12:01:49.070Z"
   }
 }

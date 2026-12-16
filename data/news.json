@@ -1,53 +1,54 @@
 [
   {
-    "id": "03e91806a79e3338",
-    "title": "Fire Emblem: Fortune's Weave Wave 2 DLC Adds Powerful Gods, But There's a Catch",
-    "summary": "Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass is now live as part of update 1.2.0, allowing players to recruit deities Aurora, Smyrnos, and Jurah. However, these divine units come with strict limitations, as they cannot level up, change classes, or engage in support conversations.",
+    "id": "87bd8e49f4bcd6c2",
+    "title": "Until Dawn 2 Locked at 30FPS on Both PS5 and PS5 Pro, Official Store Page Confirms",
+    "summary": "The upcoming horror sequel Until Dawn 2 will run at 30fps on both the base PlayStation 5 and the PS5 Pro with no graphical mode options. While lacking a higher frame rate, the PS5 Pro version will feature advanced ray tracing and PlayStation Spectral Super Resolution image upscaling.",
     "content": [
-      "As Nintendo teased previously, Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass is officially live. Arriving alongside update 1.2.0, this downloadable content lets players recruit Aurora, Smyrnos, and Jurah into their teams for battle. However, this addition comes with a major catch regarding character customization and progression.",
-      "Unlike standard units in Fortune's Weave, the newly added gods are entirely locked to their respective classes, cannot level up, and lack support conversations with any other characters, including the leaders of the four paths. According to Nintendo, while they cannot use the facilities in Dagsion, they possess immense power befitting their divine status and serve as reliable fighters in Part 3: Salvation.",
-      "Alongside the paid gods, a free update introduces franchise mascot Anna to the roster for Part 3. While Anna also faces certain facility restrictions, she offers significantly more customization than the divine characters. Meanwhile, the third and largest wave of the Expansion Pass is scheduled for 2027, promising new stories featuring Bertrand, Talimun, Orchel, and Anatolia alongside new allies and classes.",
-      "The $34.99 / £29.99 Expansion Pass consists of three parts, beginning with new weapons in Wave 1. Fortune's Weave has received critical acclaim and strong early sales figures, with critics praising the title as a synergy of everything that has made the long-running tactical RPG series great."
+      "Until Dawn 2, the sequel to 2015's Until Dawn, is only going to run at 30fps on both PlayStation 5 and PS5 Pro. The game's PlayStation Store page confirmed the technical limitation, noting that it does not offer graphic mode options on either console.",
+      "The technical details were tucked away in an FAQ section at the end of the Store page. It confirms that the PS5 Pro version of Until Dawn 2 features a number of enhancements, among them PlayStation Spectral Super Resolution (PSSR) image upscaling as well as advanced ray tracing.",
+      "Beyond that, the FAQ does not mention anything more about the game's technical features. It remains unconfirmed whether the base PS5 version will support QSSR image upscaling, though as a first-party PlayStation game, there is a strong chance it will arrive either at launch or afterward.",
+      "Until Dawn 2 showed up briefly at The Game Awards 2026 with a new trailer to point players to a live presentation. Developed by Firesprite with narrative help from AdHoc Studio, the game is scheduled to arrive on January 28th on PS5."
     ],
     "highlights": [
-      "Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass is live via update 1.2.0.",
-      "New divine characters Aurora, Smyrnos, and Jurah cannot level up, change classes, or build supports.",
-      "Series mascot Anna is also added via a free update for Part 3 of the game.",
-      "Wave 3 of the Expansion Pass is planned for 2027, featuring brand new story content."
+      "Until Dawn 2 will run at 30fps on both PS5 and PS5 Pro.",
+      "The PlayStation Store page confirms no graphical mode options are available.",
+      "PS5 Pro version includes advanced ray tracing and PSSR upscaling.",
+      "The game launches on January 28th on PS5."
     ],
     "socialPulse": {
       "sentiment": "Mixed",
       "viralPlatforms": [
         "X / Twitter",
-        "Reddit"
+        "Reddit",
+        "YouTube"
       ],
-      "summary": "Fans are sharing mixed feelings about the Wave 2 DLC, praising the sheer power of the newly added gods for tackling difficult encounters while criticizing their complete lack of leveling, class changes, and support conversations. Some players attempt to justify these restrictions narratively, pointing out that immortal deities shouldn't be easily ordered around by a ragtag army, while others feel restricted by the lack of traditional Fire Emblem progression.",
+      "summary": "Gamers on social media are divided over the confirmation of a 30fps lock for the sequel, especially given that the game is launching on enhanced hardware like the PS5 Pro. While some players express disappointment over the lack of a 60fps performance mode, others argue that the cinematic, interactive movie nature of the franchise makes lower frame rates less impactful.",
       "viewpoints": [
         {
-          "stance": "Disappointed by Restrictions",
-          "detail": "Many players feel let down that the gods lack support conversations and cannot be leveled up, missing out on the core progression loop of the series."
+          "stance": "Disappointed by 30FPS",
+          "detail": "Many players feel that locking a modern game to 30fps on current-gen hardware, particularly the high-end PS5 Pro, is a major step backward. They argue that higher frame rates should be an industry standard by now for smooth gameplay."
         },
         {
-          "stance": "Narrative Justification",
-          "detail": "Some fans argue that treating immortal deities as static, unchangeable powerhouses makes sense from a story perspective since they wouldn't bow to mere mortals."
+          "stance": "Defending Cinematic Style",
+          "detail": "Other fans point out that Until Dawn functions primarily as a narrative-driven interactive horror movie rather than a fast-paced action game. From this perspective, visual enhancements like ray tracing and upscaling are far more important than hitting 60fps."
         }
       ]
     },
     "category": "Console",
-    "gameTitle": "Fire Emblem: Fortune's Weave",
+    "gameTitle": "Until Dawn 2",
     "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
+    "fanbaseScore": 8,
+    "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "",
+    "releaseWindow": "28th January 2027",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": true,
-    "importance": 6,
+    "importance": 7,
     "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
-    "image": "https://assetsio.gnwcdn.com/fire-emblem-dlc-2.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-16T09:39:40.000Z"
+    "url": "https://www.eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro",
+    "image": "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-16T11:23:40.000Z"
   },
   {
     "id": "c9812b0a07bd6718",
@@ -99,6 +100,107 @@
     "url": "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
     "image": "https://assetsio.gnwcdn.com/armored-core-prisoner-vigil.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-16T09:08:20.000Z"
+  },
+  {
+    "id": "03e91806a79e3338",
+    "title": "Fire Emblem: Fortune's Weave Wave 2 DLC Adds Powerful Gods, But There's a Catch",
+    "summary": "Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass is now live as part of update 1.2.0, allowing players to recruit deities Aurora, Smyrnos, and Jurah. However, these divine units come with strict limitations, as they cannot level up, change classes, or engage in support conversations.",
+    "content": [
+      "As Nintendo teased previously, Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass is officially live. Arriving alongside update 1.2.0, this downloadable content lets players recruit Aurora, Smyrnos, and Jurah into their teams for battle. However, this addition comes with a major catch regarding character customization and progression.",
+      "Unlike standard units in Fortune's Weave, the newly added gods are entirely locked to their respective classes, cannot level up, and lack support conversations with any other characters, including the leaders of the four paths. According to Nintendo, while they cannot use the facilities in Dagsion, they possess immense power befitting their divine status and serve as reliable fighters in Part 3: Salvation.",
+      "Alongside the paid gods, a free update introduces franchise mascot Anna to the roster for Part 3. While Anna also faces certain facility restrictions, she offers significantly more customization than the divine characters. Meanwhile, the third and largest wave of the Expansion Pass is scheduled for 2027, promising new stories featuring Bertrand, Talimun, Orchel, and Anatolia alongside new allies and classes.",
+      "The $34.99 / £29.99 Expansion Pass consists of three parts, beginning with new weapons in Wave 1. Fortune's Weave has received critical acclaim and strong early sales figures, with critics praising the title as a synergy of everything that has made the long-running tactical RPG series great."
+    ],
+    "highlights": [
+      "Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass is live via update 1.2.0.",
+      "New divine characters Aurora, Smyrnos, and Jurah cannot level up, change classes, or build supports.",
+      "Series mascot Anna is also added via a free update for Part 3 of the game.",
+      "Wave 3 of the Expansion Pass is planned for 2027, featuring brand new story content."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans are sharing mixed feelings about the Wave 2 DLC, praising the sheer power of the newly added gods for tackling difficult encounters while criticizing their complete lack of leveling, class changes, and support conversations. Some players attempt to justify these restrictions narratively, pointing out that immortal deities shouldn't be easily ordered around by a ragtag army, while others feel restricted by the lack of traditional Fire Emblem progression.",
+      "viewpoints": [
+        {
+          "stance": "Disappointed by Restrictions",
+          "detail": "Many players feel let down that the gods lack support conversations and cannot be leveled up, missing out on the core progression loop of the series."
+        },
+        {
+          "stance": "Narrative Justification",
+          "detail": "Some fans argue that treating immortal deities as static, unchangeable powerhouses makes sense from a story perspective since they wouldn't bow to mere mortals."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Fire Emblem: Fortune's Weave",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
+    "image": "https://assetsio.gnwcdn.com/fire-emblem-dlc-2.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-16T09:39:40.000Z"
+  },
+  {
+    "id": "71bae8491831326c",
+    "title": "GTA 6 Chapter 5 Mission List: Every Mission in Order and Point of No Return",
+    "summary": "This walkthrough guide covers the final chapter of Grand Theft Auto 6, titled Top of the World, Ma, detailing all seven main story missions in order. It highlights the major points of no return and essential manual save locations for Jason and Lucia's conclusion.",
+    "content": [
+      "Grand Theft Auto 6 Chapter 5, titled Top of the World, Ma, serves as the final chapter of the game's main story. Featuring seven main missions, this chapter brings Jason and Lucia's journey toward its conclusion as the narrative builds to its final outcome.",
+      "This guide covers every mission in the final chapter in order, alongside details about the chapter's point of no return and important activities players should complete before finishing the main story. Additionally, a separate guide is available to help players navigate every game ending.",
+      "The chapter features seven main story missions, culminating in The End of the Road, which is the final mission and the primary point of no return. This mission brings the central storyline to its conclusion with major decisions that influence the ending, making a manual save strongly recommended beforehand.",
+      "Another critical mission in this chapter is Protective Custody, which introduces another significant ending-related decision. Players are advised to utilize a separate manual save slot before undertaking this mission to ensure they can explore different choices.",
+      "The complete walkthrough hub for Grand Theft Auto 6 also features guides for secret missions like the President's Bunker and the Vice City retro easter egg, alongside locations for all Snapmatic Animals and Kitty Litter labs."
+    ],
+    "highlights": [
+      "Chapter 5 is titled Top of the World, Ma and contains seven main story missions.",
+      "The End of the Road serves as the main point of no return for the story.",
+      "Protective Custody introduces a significant decision affecting the game ending.",
+      "Players are advised to create manual saves before starting critical final missions."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Community discussions recently shifted toward broader industry remarks regarding artificial intelligence in game development. While executives claim GTA 6-scale games are within reach of AI, gamers heavily criticized the feasibility of such statements, mocking the reliance on automated tools over human creativity.",
+      "viewpoints": [
+        {
+          "stance": "Skeptical of AI Claims",
+          "detail": "Gamers point out that if games of this scale could be easily generated by AI, major studios would be releasing them constantly. They argue that dismissive comments ignore the massive human effort required to build detailed open-world titles."
+        },
+        {
+          "stance": "Frustration with Tech Buzzwords",
+          "detail": "Many players expressed fatigue over executive commentary attempting to minimize creative labor. Commenters challenged industry figures to produce a comparable open-world title using their own AI methods to prove their claims."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return",
+    "image": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-16T10:00:38.000Z"
   },
   {
     "id": "3d0167bbff2c8ad5",
@@ -855,7 +957,7 @@
     "releaseWindow": "April 8, 2027",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
@@ -906,7 +1008,7 @@
     "releaseWindow": "TBA",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "Rock Paper Shotgun",
     "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-might-not-be-a-numbered-sequel-but-fromsoft-want-you-to-know-its-a-true-followup-to-ac6-with-more-to-it-than-just-its-new-co-op-crossplay",
@@ -957,7 +1059,7 @@
     "releaseWindow": "TBA",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 8,
     "source": "Polygon",
     "url": "https://www.polygon.com/ace-attorney-trilogy-next-chapter",
@@ -1627,6 +1729,56 @@
     "publishedAt": "2026-12-14T18:42:09.000Z"
   },
   {
+    "id": "c1e47b258171f894",
+    "title": "GTA 6 Radio Host Rejected Songs Out of Dislike as Trolls Exploit Xbox AI Moderation",
+    "summary": "Players on Reddit are buzzing over revelations that a GTA 6 radio host intentionally rejected bands they dislike, while a separate wave of Xbox account suspensions hit users due to trolls exploiting automated AI moderation with the achievement name 'Tits Ass Drug Money'.",
+    "content": [
+      "Recent discussions within the gaming community have brought light to behind-the-scenes details regarding GTA 6's in-game radio stations. Fans discovered that a radio host actively rejected songs for his station because he personally dislikes the bands involved, leaving players disappointed by the narrow and overly old-school playlist.",
+      "Community reactions on Reddit highlighted widespread frustration over this curatorial choice. Many users argued that the decision prevents newer bands from getting a spotlight and creates an unnecessary gap between the player base and the radio station's target audience.",
+      "Meanwhile, Xbox users faced a completely separate headache involving platform safety systems. Trolls looking to cause trouble took full advantage of Microsoft's automated AI moderation tools by reporting player profiles referencing the Achievement phrase 'Tits Ass Drug Money'.",
+      "This exploit led directly to multiple unwarranted Xbox account suspensions across the platform. Players criticized the effectiveness of these automated systems, pointing out how easily bad actors can weaponize god-awful AI moderation tools against innocent gamers."
+    ],
+    "highlights": [
+      "A GTA 6 radio host allegedly rejected bands for his in-game station purely out of personal dislike.",
+      "Fans expressed disappointment that the radio playlist leans too heavily into old-school tracks.",
+      "Trolls weaponized Microsoft's AI moderation tools to trigger wrongful Xbox account suspensions.",
+      "Profiles were targeted using the achievement name 'Tits Ass Drug Money' to trick automated systems."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Gamers on social media are heavily criticizing both the curator decisions behind GTA 6's radio stations and Microsoft's flawed automated moderation. Players feel alienated by the narrow music selection and outraged that trolls can easily manipulate Xbox safety systems to issue unfair account bans.",
+      "viewpoints": [
+        {
+          "stance": "Frustrated with Radio Curation",
+          "detail": "Fans feel the radio host's personal bias ruined the soundtrack's potential by excluding newer bands and locking out broader fan appeal. Many believe the playlist ended up too outdated for the majority of the player base."
+        },
+        {
+          "stance": "Outraged by AI Moderation",
+          "detail": "Community members are slamming Microsoft for relying on automated tools that easily fall prey to malicious trolling. The wrongful suspensions have sparked renewed debate over the safety and reliability of current console reporting systems."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": true,
+    "controversyAngle": "AI Moderation Backlash",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-achievement-ai-xbox-profile-ban-2001008472",
+    "image": "https://kotaku.com/app/uploads/2026/12/titsass-1280x720.jpg",
+    "publishedAt": "2026-12-14T10:00:52.000Z"
+  },
+  {
     "id": "89fe3e97169dee66",
     "title": "The Witcher 4 Actor Channels Real Imposter Syndrome Into Ciri's Journey",
     "summary": "Ciara Berkeley, the actor playing Ciri in The Witcher 4, reveals how battling her own imposter syndrome mirrors the character's path. CD Projekt Red narrative director Philipp Weber also shared details on how Ciri's strong moral compass and political choices will shape the upcoming RPG.",
@@ -1676,56 +1828,6 @@
     "url": "https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher",
     "image": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
     "publishedAt": "2026-12-14T14:21:26.000Z"
-  },
-  {
-    "id": "c1e47b258171f894",
-    "title": "GTA 6 Radio Host Rejected Songs Out of Dislike as Trolls Exploit Xbox AI Moderation",
-    "summary": "Players on Reddit are buzzing over revelations that a GTA 6 radio host intentionally rejected bands they dislike, while a separate wave of Xbox account suspensions hit users due to trolls exploiting automated AI moderation with the achievement name 'Tits Ass Drug Money'.",
-    "content": [
-      "Recent discussions within the gaming community have brought light to behind-the-scenes details regarding GTA 6's in-game radio stations. Fans discovered that a radio host actively rejected songs for his station because he personally dislikes the bands involved, leaving players disappointed by the narrow and overly old-school playlist.",
-      "Community reactions on Reddit highlighted widespread frustration over this curatorial choice. Many users argued that the decision prevents newer bands from getting a spotlight and creates an unnecessary gap between the player base and the radio station's target audience.",
-      "Meanwhile, Xbox users faced a completely separate headache involving platform safety systems. Trolls looking to cause trouble took full advantage of Microsoft's automated AI moderation tools by reporting player profiles referencing the Achievement phrase 'Tits Ass Drug Money'.",
-      "This exploit led directly to multiple unwarranted Xbox account suspensions across the platform. Players criticized the effectiveness of these automated systems, pointing out how easily bad actors can weaponize god-awful AI moderation tools against innocent gamers."
-    ],
-    "highlights": [
-      "A GTA 6 radio host allegedly rejected bands for his in-game station purely out of personal dislike.",
-      "Fans expressed disappointment that the radio playlist leans too heavily into old-school tracks.",
-      "Trolls weaponized Microsoft's AI moderation tools to trigger wrongful Xbox account suspensions.",
-      "Profiles were targeted using the achievement name 'Tits Ass Drug Money' to trick automated systems."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Gamers on social media are heavily criticizing both the curator decisions behind GTA 6's radio stations and Microsoft's flawed automated moderation. Players feel alienated by the narrow music selection and outraged that trolls can easily manipulate Xbox safety systems to issue unfair account bans.",
-      "viewpoints": [
-        {
-          "stance": "Frustrated with Radio Curation",
-          "detail": "Fans feel the radio host's personal bias ruined the soundtrack's potential by excluding newer bands and locking out broader fan appeal. Many believe the playlist ended up too outdated for the majority of the player base."
-        },
-        {
-          "stance": "Outraged by AI Moderation",
-          "detail": "Community members are slamming Microsoft for relying on automated tools that easily fall prey to malicious trolling. The wrongful suspensions have sparked renewed debate over the safety and reliability of current console reporting systems."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": true,
-    "controversyAngle": "AI Moderation Backlash",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-achievement-ai-xbox-profile-ban-2001008472",
-    "image": "https://kotaku.com/app/uploads/2026/12/titsass-1280x720.jpg",
-    "publishedAt": "2026-12-14T10:00:52.000Z"
   },
   {
     "id": "27883521352fd9ba",
@@ -2240,57 +2342,6 @@
     "publishedAt": "2026-12-14T13:06:30.000Z"
   },
   {
-    "id": "42240e9565f4ed05",
-    "title": "How to Find and Hunt the Snapmatic Black Bear in GTA 6 for $12,000",
-    "summary": "This walkthrough details the exact location of the Snapmatic Black Bear in GTA 6 and provides tips on how to hunt it in pristine condition. Players can earn a $12,000 payout by tracking down the bear in South Vice Dale County using the correct weapon and strategy.",
-    "content": [
-      "GTA 6 offers an incredible range of experiences in the world Rockstar Games created, allowing players to take a break from crime and enjoy hunting in the northern regions. This seemingly legal work pays well and lets you track down legendary animals for great cash rewards.",
-      "The Snapmatic Black Bear can be found in the southern region of the Hamlet district, located in South Vice Dale County. Players should avoid the marshlands, starting instead from the greenery underneath Boone Speedway and searching areas with dense groupings of trees.",
-      "Approaching the bear requires caution because multiple hunters have previously failed to catch it, leaving traps around its neck and tranquilizer darts stuck on its body. Taking a shot from a distance using any variant of the SM-69 rifle is essential, as any other weapon will ruin the score.",
-      "Before making the kill, players should buff their focus with drinks or coffee to ensure a clean shot. Successfully hunting the Snapmatic Black Bear in pristine condition will reward players with a lucrative $12,000 cash payout."
-    ],
-    "highlights": [
-      "Find the Snapmatic Black Bear in the southern region of the Hamlet district in South Vice Dale County.",
-      "Start your search in the greenery underneath Boone Speedway near dense tree groupings.",
-      "Use any variant of the SM-69 rifle; any other weapon will ruin the pristine condition score.",
-      "Buff your focus with drinks or coffee before taking a distance shot to earn a $12,000 cash payout."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Discord"
-      ],
-      "summary": "Players are discussing various gameplay aspects of GTA 6, including wildlife hunting payouts and separate community debates surrounding radio host song choices and band selections. While some appreciate the immersive side activities like hunting, others express frustration over music curation choices on the in-game radio stations.",
-      "viewpoints": [
-        {
-          "stance": "Appreciative of Side Activities",
-          "detail": "Many players enjoy taking a break from high-stakes criminal activities to engage in relaxing and rewarding side tasks like hunting legendary animals. Earning a solid $12,000 payout makes these wildlife tracking excursions feel worthwhile and engaging."
-        },
-        {
-          "stance": "Critical of Radio Curation",
-          "detail": "Some community members have voiced disappointment regarding in-game radio hosts rejecting certain bands or featuring overly old-school playlists. This leaves parts of the player base feeling disconnected from the curated music choices."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-snapmatic-black-bear-location",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200",
-    "publishedAt": "2026-12-15T00:46:27.000Z"
-  },
-  {
     "id": "5875a0702174bac2",
     "title": "Capcom Dev Reveals Brutal Early Pragmata Feedback Caused Years of Delays",
     "summary": "Pragmata producer Naoto Oyama revealed that early playtests and internal QA feedback warned the game simply wasn't fun, leading to a six-year development cycle and multiple delays. Capcom carefully analyzed player critiques regarding difficulty and mechanics to rework the title into the critically acclaimed hit it is today.",
@@ -2341,6 +2392,57 @@
     "url": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
     "image": "https://assetsio.gnwcdn.com/diana-header-pragmata.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-14T11:38:50.000Z"
+  },
+  {
+    "id": "42240e9565f4ed05",
+    "title": "How to Find and Hunt the Snapmatic Black Bear in GTA 6 for $12,000",
+    "summary": "This walkthrough details the exact location of the Snapmatic Black Bear in GTA 6 and provides tips on how to hunt it in pristine condition. Players can earn a $12,000 payout by tracking down the bear in South Vice Dale County using the correct weapon and strategy.",
+    "content": [
+      "GTA 6 offers an incredible range of experiences in the world Rockstar Games created, allowing players to take a break from crime and enjoy hunting in the northern regions. This seemingly legal work pays well and lets you track down legendary animals for great cash rewards.",
+      "The Snapmatic Black Bear can be found in the southern region of the Hamlet district, located in South Vice Dale County. Players should avoid the marshlands, starting instead from the greenery underneath Boone Speedway and searching areas with dense groupings of trees.",
+      "Approaching the bear requires caution because multiple hunters have previously failed to catch it, leaving traps around its neck and tranquilizer darts stuck on its body. Taking a shot from a distance using any variant of the SM-69 rifle is essential, as any other weapon will ruin the score.",
+      "Before making the kill, players should buff their focus with drinks or coffee to ensure a clean shot. Successfully hunting the Snapmatic Black Bear in pristine condition will reward players with a lucrative $12,000 cash payout."
+    ],
+    "highlights": [
+      "Find the Snapmatic Black Bear in the southern region of the Hamlet district in South Vice Dale County.",
+      "Start your search in the greenery underneath Boone Speedway near dense tree groupings.",
+      "Use any variant of the SM-69 rifle; any other weapon will ruin the pristine condition score.",
+      "Buff your focus with drinks or coffee before taking a distance shot to earn a $12,000 cash payout."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "Discord"
+      ],
+      "summary": "Players are discussing various gameplay aspects of GTA 6, including wildlife hunting payouts and separate community debates surrounding radio host song choices and band selections. While some appreciate the immersive side activities like hunting, others express frustration over music curation choices on the in-game radio stations.",
+      "viewpoints": [
+        {
+          "stance": "Appreciative of Side Activities",
+          "detail": "Many players enjoy taking a break from high-stakes criminal activities to engage in relaxing and rewarding side tasks like hunting legendary animals. Earning a solid $12,000 payout makes these wildlife tracking excursions feel worthwhile and engaging."
+        },
+        {
+          "stance": "Critical of Radio Curation",
+          "detail": "Some community members have voiced disappointment regarding in-game radio hosts rejecting certain bands or featuring overly old-school playlists. This leaves parts of the player base feeling disconnected from the curated music choices."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/gta-6-snapmatic-black-bear-location",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200",
+    "publishedAt": "2026-12-15T00:46:27.000Z"
   },
   {
     "id": "25f1aca364cd455e",
@@ -2498,56 +2600,6 @@
     "publishedAt": "2026-12-13T22:07:36.000Z"
   },
   {
-    "id": "a817d1b1ccf32628",
-    "title": "Ubisoft Announces It Is Shutting Down Rainbow Six Mobile in January 2027",
-    "summary": "Ubisoft has announced that Rainbow Six Mobile will be officially sunsetted in January 2027, just a few years after its rollout. The mobile spinoff, developed for Android and iOS devices, will still receive its upcoming season next week.",
-    "content": [
-      "Ubisoft is shutting down its latest Rainbow Six game, which it first launched four years ago, the publisher announced Thursday. A spinoff of the popular tactical shooter Rainbow Six Siege developed for Android and iOS devices, Ubisoft's Rainbow Six Mobile is being sunset in January 2027.",
-      "Rainbow Six Mobile's developers will move on to other long-term strategic projects, Ubisoft said. The game will remain available until January 15, 2027, and the next season will be released as planned next week.",
-      "Rainbow Six Mobile was released in beta in September 2022 and rolled out over time across multiple territories in the following years. Ubisoft launched the Android and iOS game internationally in February 2026 after originally announcing it in 2022.",
-      "The original Rainbow Six Siege was released in December 2015 and has since grown to more than 70 million registered players. Ubisoft previously released a spinoff, Rainbow Six Extraction, in January 2022, and has a new spinoff, Tom Clancy's Rainbow Six Tactics, slated for release in 2027."
-    ],
-    "highlights": [
-      "Rainbow Six Mobile will be sunsetted on January 15, 2027.",
-      "The game's next season will still launch as planned next week.",
-      "Developers are moving on to other long-term strategic projects."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players on social media are discussing the sudden shutdown of the mobile spinoff, with some expressing disappointment over the short lifespan of the project. Others note that mobile shooters face a tough market, while fans of the main PC and console versions continue focusing on Rainbow Six Siege.",
-      "viewpoints": [
-        {
-          "stance": "Disappointed by Short Lifespan",
-          "detail": "Some community members feel let down that a major tactical shooter port is shutting down so soon after its international launch. Players who invested time into the mobile version are frustrated to see their progress cut short."
-        },
-        {
-          "stance": "Focused on Core Siege",
-          "detail": "Other players argue that Ubisoft should focus entirely on supporting the main PC and console versions of Rainbow Six Siege. They believe diverting resources away from mobile projects is a sensible move for the franchise."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Rainbow Six Mobile",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-14T03:23:16.000Z"
-  },
-  {
     "id": "cf217f3c6f264861",
     "title": "Path of Exile 2 Smashes Steam Records With Over 682,000 Concurrent Players at 1.0 Launch",
     "summary": "Grinding Gear Games' Path of Exile 2 has achieved a massive milestone by surpassing 682,000 concurrent players on Steam following its official 1.0 release. The blockbuster ARPG's full launch introduced extensive content updates, including Acts 5 and 6, new character classes, and over 120 new item types.",
@@ -2598,6 +2650,56 @@
     "url": "https://insider-gaming.com/path-of-exile-2-surpasses-682k-steam-players-with-1-0-launch",
     "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/path-of-exile-2-1-0-improvements-transforming-the-arpg-genre.jpg",
     "publishedAt": "2026-12-13T20:21:53.000Z"
+  },
+  {
+    "id": "a817d1b1ccf32628",
+    "title": "Ubisoft Announces It Is Shutting Down Rainbow Six Mobile in January 2027",
+    "summary": "Ubisoft has announced that Rainbow Six Mobile will be officially sunsetted in January 2027, just a few years after its rollout. The mobile spinoff, developed for Android and iOS devices, will still receive its upcoming season next week.",
+    "content": [
+      "Ubisoft is shutting down its latest Rainbow Six game, which it first launched four years ago, the publisher announced Thursday. A spinoff of the popular tactical shooter Rainbow Six Siege developed for Android and iOS devices, Ubisoft's Rainbow Six Mobile is being sunset in January 2027.",
+      "Rainbow Six Mobile's developers will move on to other long-term strategic projects, Ubisoft said. The game will remain available until January 15, 2027, and the next season will be released as planned next week.",
+      "Rainbow Six Mobile was released in beta in September 2022 and rolled out over time across multiple territories in the following years. Ubisoft launched the Android and iOS game internationally in February 2026 after originally announcing it in 2022.",
+      "The original Rainbow Six Siege was released in December 2015 and has since grown to more than 70 million registered players. Ubisoft previously released a spinoff, Rainbow Six Extraction, in January 2022, and has a new spinoff, Tom Clancy's Rainbow Six Tactics, slated for release in 2027."
+    ],
+    "highlights": [
+      "Rainbow Six Mobile will be sunsetted on January 15, 2027.",
+      "The game's next season will still launch as planned next week.",
+      "Developers are moving on to other long-term strategic projects."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players on social media are discussing the sudden shutdown of the mobile spinoff, with some expressing disappointment over the short lifespan of the project. Others note that mobile shooters face a tough market, while fans of the main PC and console versions continue focusing on Rainbow Six Siege.",
+      "viewpoints": [
+        {
+          "stance": "Disappointed by Short Lifespan",
+          "detail": "Some community members feel let down that a major tactical shooter port is shutting down so soon after its international launch. Players who invested time into the mobile version are frustrated to see their progress cut short."
+        },
+        {
+          "stance": "Focused on Core Siege",
+          "detail": "Other players argue that Ubisoft should focus entirely on supporting the main PC and console versions of Rainbow Six Siege. They believe diverting resources away from mobile projects is a sensible move for the franchise."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Rainbow Six Mobile",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-14T03:23:16.000Z"
   },
   {
     "id": "f70f52793cfb101f",
@@ -2853,58 +2955,6 @@
     "publishedAt": "2026-12-13T20:00:06.000Z"
   },
   {
-    "id": "19abe2a12328028b",
-    "title": "The Witcher 4 Racks Up 1 Million Wishlists in Under a Day Following Shock Lady Gaga Reveal",
-    "summary": "CD Projekt Red has announced that The Witcher 4 crossed 1 million wishlists in less than 24 hours following a major trailer debut at The Game Awards. The reveal shocked fans by featuring pop icon Lady Gaga as a Nilfgaardian governor alongside a confirmation of full Ukrainian voice acting.",
-    "content": [
-      "The Witcher 4 has officially crossed 1 million wishlists in less than 24 hours following the debut of its new trailer, titled World on the Brink, at The Game Awards. CD Projekt Red announced the milestone on Twitter/X late on 11th December, expressing gratitude to the community for their trust and support.",
-      "The trailer concluded with an unexpected reveal, confirming that Lady Gaga will appear in the game as Aurelia Vanderhoff, the Nilfgaardian governor of Cintra. Gaga appeared live on stage at The Game Awards to confirm the news, telling the audience that a dark monster lurks beneath the surface of her character.",
-      "The Witcher 4 is currently targeting a 2028 release across PlayStation 5, Xbox Series X/S, and PC. Additionally, CD Projekt Red has recast the role of Ciri, transitioning from Jo Wyatt who portrayed the character in The Witcher 3 to Ciara Berkeley, who is taking over the role for the new installment.",
-      "In parallel development news, CD Projekt Red recently rolled out a new patch for The Witcher 3: Wild Hunt Remastered on all platforms, squashing dozens of bugs and integrating 40 cross-platform mods. The studio also confirmed that The Witcher 4 will receive full Ukrainian voice acting, featuring Mykhailo Kryshtal as the voice of Geralt.",
-      "CD Projekt Red has also addressed other studio developments, including the implementation of internal AI-based tools to improve efficiency while emphasizing that human-made creations remain the core focus. Meanwhile, 18 members of the Cyberpunk 2077 modding community have recently had their names added to the credits in recognition of their foundational modding tools."
-    ],
-    "highlights": [
-      "The Witcher 4 surpassed 1 million wishlists in under 24 hours after its Game Awards trailer debut.",
-      "Lady Gaga was revealed to be playing Aurelia Vanderhoff, a Nilfgaardian governor in the upcoming game.",
-      "The title is slated for a 2028 release on PlayStation 5, Xbox Series X/S, and PC.",
-      "CD Projekt Red confirmed that the game will feature full Ukrainian voice acting."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing high excitement over the massive wishlist milestone and the unexpected trailer reveal. Much of the community discussion centers around the bizarre yet thrilling inclusion of Lady Gaga, alongside positive responses to the confirmation of full Ukrainian voice acting.",
-      "viewpoints": [
-        {
-          "stance": "Excited for the scale and surprises",
-          "detail": "Many players are thrilled by the rapid milestone and the unexpected star power brought to the franchise. The reveal of Lady Gaga's character has generated significant positive momentum and internet chatter."
-        },
-        {
-          "stance": "Praise for localized voice acting",
-          "detail": "Community members have expressed happiness regarding the inclusion of full Ukrainian voice acting in a major AAA release. Fans view this as a great step forward for language support within major studio releases."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "The Witcher 4",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2028",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 10,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
-    "image": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "publishedAt": "2026-12-13T11:29:50.000Z"
-  },
-  {
     "id": "c3bc14cbc841a866",
     "title": "Simpsons: Hit & Run Remaster Gameplay Set for World Simpsons Day 2027",
     "summary": "Activision and developer Beenox have announced that a gameplay reveal for The Simpsons: Hit & Run remaster will drop on April 19, 2027. The project aims to modernize the 2003 open-world classic for modern consoles and PC with a tentative Summer 2027 launch window.",
@@ -3006,56 +3056,5 @@
     "url": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise",
     "image": "https://cdn.mos.cms.futurecdn.net/tLSMqadpch44gnK34XX8MG-1920-80.jpg",
     "publishedAt": "2026-12-13T18:00:00.000Z"
-  },
-  {
-    "id": "ef3c6641fa221607",
-    "title": "Hollow Knight: Silksong DLC Impressions and First Boss Challenge",
-    "summary": "Players returning to Hollow Knight: Silksong are finding its initial downloadable content underwhelming in some aspects, though the first boss serves as an immediate and challenging wake-up call.",
-    "content": [
-      "Hollow Knight: Silksong has captured the attention of the gaming community once again with the rollout of its newest downloadable content.",
-      "Initial player impressions suggest that parts of the new content feel a bit underwhelming compared to the soaring expectations set by the base game.",
-      "However, the experience quickly shifts gears when players encounter the first major boss of the expansion.",
-      "Serving as a brutal and welcome reminder of the series' signature difficulty, this initial boss fight delivers the intense challenge that fans have come to expect."
-    ],
-    "highlights": [
-      "New Hollow Knight: Silksong DLC sparks community discussion",
-      "Initial areas and content feel somewhat underwhelming to some players",
-      "First boss acts as a challenging wake-up call and difficulty reminder",
-      "Brings back the classic intense gameplay loop of the franchise"
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Social media discussions are divided over the new Hollow Knight: Silksong DLC, with some fans feeling underwhelmed by the overall pacing while others praise the intense difficulty of the opening boss encounter.",
-      "viewpoints": [
-        {
-          "stance": "Underwhelmed by Content",
-          "detail": "Some community members feel that the early sections of the DLC lack the punch and expansive feel of the main game. They hope subsequent areas will offer more depth."
-        },
-        {
-          "stance": "Praising the Challenge",
-          "detail": "Other players are thrilled with the first boss, noting it provides the exact kind of skill check and brutal combat the franchise is known for."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Hollow Knight: Silksong",
-    "gameScale": "Indie",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/silksongs-dlc-feels-thin-but-its-first-boss-is-a-welcome-punch-in-the-face-2001008536",
-    "image": "https://kotaku.com/app/uploads/2026/12/sea-of-sorrow-1280x720.jpg",
-    "publishedAt": "2026-12-14T19:00:30.000Z"
   }
 ]
