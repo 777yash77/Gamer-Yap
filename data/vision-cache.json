@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/mGAbwHEYqU99h2xFrdszPL-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game screenshot from Grand Theft Auto 6 depicting a chaotic mud party scene that perfectly fits the game's Florida-inspired atmosphere and s",
+    "checkedAt": "2026-12-16T02:02:22.991Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415230/ss_c3fa6e7d08106603981d0b8e19f1e2d8ac6774e0.1920x1080.jpg?t=1796958692::for the stars": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-quality, vibrant in-game space scene depicting a futuristic structure and a planet, perfectly fitting the open-universe survival theme of For the Stars.",
+    "checkedAt": "2026-12-16T02:01:57.992Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg::s&box": {
     "ok": true,
     "score": 9,
@@ -556,12 +568,6 @@
     "score": 8,
     "reason": "The image clearly depicts an in-game cutscene or key art moment from Resident Evil Requiem matching the story DLC theme, featuring a recognizable character in a tense situation. Wh",
     "checkedAt": "2026-12-12T04:03:05.646Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/For-the-Stars_2026_12-10-26_004.jpg::for the stars": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clean, high-quality in-game screenshot from For the Stars, featuring the game's logo in the corner and matching the sci-fi setting of the article perfectly.",
-    "checkedAt": "2026-12-12T04:02:38.481Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1796963379::final fantasy vii": {
     "ok": true,
@@ -1319,12 +1325,6 @@
     "reason": "The image is a high-quality in-game screenshot fitting Grand Theft Auto 6, depicting a character overlooking a misty body of water from a balcony. It matches the atmospheric and st",
     "checkedAt": "2026-12-06T14:01:40.681Z"
   },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzwtqpakaapxw_.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::fortnite": {
-    "ok": true,
-    "score": 10,
-    "reason": "This is official, high-quality promotional key art for Fortnite Infinite Season 1, directly matching the article headline about battle pass skins and featuring vibrant characters.",
-    "checkedAt": "2026-12-06T04:01:56.901Z"
-  },
   "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1594,6 +1594,12 @@
     "score": 3,
     "reason": "The image is actually from Injustice: Gods Among Us, featuring Superman and Solomon Grundy, making it inaccurate for an Injustice 3 article. Additionally, the graphical fidelity lo",
     "checkedAt": "2026-12-12T08:02:13.953Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/For-the-Stars_2026_12-10-26_004.jpg::for the stars": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clean, high-quality in-game screenshot from For the Stars, featuring the game's logo in the corner and matching the sci-fi setting of the article perfectly.",
+    "checkedAt": "2026-12-12T04:02:38.481Z"
   },
   "https://kotaku.com/app/uploads/2026/12/SSD-cloud-ff7-1280x720.jpg::final fantasy vii": {
     "ok": false,
@@ -2188,6 +2194,12 @@
     "score": 3,
     "reason": "The image depicts a scene from a live-action or different media franchise (specifically Baldur's Gate 3 live-action cinematic or similar fantasy media), but it does not represent D",
     "checkedAt": "2026-12-06T06:01:38.563Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzwtqpakaapxw_.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::fortnite": {
+    "ok": true,
+    "score": 10,
+    "reason": "This is official, high-quality promotional key art for Fortnite Infinite Season 1, directly matching the article headline about battle pass skins and featuring vibrant characters.",
+    "checkedAt": "2026-12-06T04:01:56.901Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/12/fortnite-infinite.jpg::fortnite": {
     "ok": true,
@@ -2800,47 +2812,5 @@
     "score": 9,
     "reason": "This is an authentic, high-quality in-game screenshot from Grand Theft Auto 6 depicting a character on a boat in a sunny environment, fitting the headline guide about vehicles and ",
     "checkedAt": "2026-12-02T02:02:23.667Z"
-  },
-  "https://assetsio.gnwcdn.com/boobie-gta-6.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official Grand Theft Auto artwork set against a map background, making it highly relevant and visually striking for a GTA 6 article.",
-    "checkedAt": "2026-12-02T02:02:17.107Z"
-  },
-  "https://assetsio.gnwcdn.com/not-gta-header-resize.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": false,
-    "score": 1,
-    "reason": "The image is a collage of completely unrelated characters, indie games, and memes, and has nothing to do with Grand Theft Auto 6.",
-    "checkedAt": "2026-12-02T02:02:12.919Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/ee1c702df9e455152172d1db35947628c4f41dcf/ss_ee1c702df9e455152172d1db35947628c4f41dcf.1920x1080.jpg?t=1796112012::marvel rivals": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an official in-game screenshot/promotional graphic from Marvel Rivals depicting a special event ('Rivals' Day 2026'), which strongly aligns with the game update headli",
-    "checkedAt": "2026-12-02T02:02:07.683Z"
-  },
-  "https://assetsio.gnwcdn.com/GTA6_5nov-(21).jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image is visually well-composed and high quality, but it depicts a character from Far Cry 6 rather than Grand Theft Auto 6, making it topically irrelevant to the article.",
-    "checkedAt": "2026-12-02T02:01:57.436Z"
-  },
-  "https://assetsio.gnwcdn.com/GTA6_5nov-(1).jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features a character with a rifle and a military dog, which appears to be from Call of Duty or a similar military shooter, rather than Grand Theft Auto 6. Therefore, it i",
-    "checkedAt": "2026-12-02T02:01:53.061Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/gta-6-escape-cops-header-1796156536904.webp?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly shows Grand Theft Auto 6 in-game characters dressed as police officers outside a store, fitting the game and general context of an in-game activity guide. The com",
-    "checkedAt": "2026-12-02T02:01:48.476Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/gta-6-experts-astounded-detail-1796161578668.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality in-game or promotional media depicting a helicopter scene fitting for a Grand Theft Auto heist article. It is sharp, visually striking, and relevant",
-    "checkedAt": "2026-12-02T02:01:43.473Z"
   }
 }
