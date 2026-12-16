@@ -1,4 +1,16 @@
 {
+  "https://www.gamespot.com/wp-content/uploads/2026/12/HaloGame.png?w=1200::halo": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features iconic characters from the Halo franchise in a dynamic, high-quality action pose that fits the article about the franchise's development news perfectly.",
+    "checkedAt": "2026-12-16T22:02:13.647Z"
+  },
+  "https://kotaku.com/app/uploads/2026/08/GTa-6-artwork-jason-lucia-1-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image features official key art for Grand Theft Auto 6, perfectly matching the headline and primary game. It is vibrant, sharp, well-composed, and visually striking without any",
+    "checkedAt": "2026-12-16T22:02:00.903Z"
+  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/DokeV_2026_12-16-26_002.jpg::dokev": {
     "ok": true,
     "score": 10,
@@ -1415,6 +1427,12 @@
     "reason": "The image features official key art for Grand Theft Auto 6, perfectly matching the primary game of the article. It is visually stunning, vibrant, well-composed, and high resolution",
     "checkedAt": "2026-12-03T00:01:51.179Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/rdr2-steam-gta-6.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features Arthur Morgan from Red Dead Redemption, which is an unrelated franchise, superimposed over a Grand Theft Auto 6 background. This makes it topically irrelevant fo",
+    "checkedAt": "2026-12-16T22:01:51.793Z"
+  },
   "https://assetsio.gnwcdn.com/gta-6-writer-on-politics-american-dream-satire-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": false,
     "score": 3,
@@ -2818,23 +2836,5 @@
     "score": 8,
     "reason": "The image features Dan Houser, the exact subject of the headline discussing his new game announcement, making it directly relevant. It is a clear, professional portrait shot suitab",
     "checkedAt": "2026-12-03T02:02:12.276Z"
-  },
-  "https://kotaku.com/app/uploads/2026/11/GTA-6-city-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a stunning, high-quality city skyline screenshot that fits the Grand Theft Auto 6 theme perfectly, making it extremely relevant and visually appealing for the article.",
-    "checkedAt": "2026-12-02T22:02:08.543Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/02/gta-6-jason-bags-1796244934007.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an in-game screenshot likely from Grand Theft Auto 6 depicting a character at night, fitting the game and general tone well, though the lighting is somewhat dark",
-    "checkedAt": "2026-12-02T22:01:59.409Z"
-  },
-  "https://assetsio.gnwcdn.com/Lucia-drive.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows an in-game cinematic scene from Grand Theft Auto 6 featuring a character driving, which perfectly aligns with the article's headline about auto drive and cinematic ",
-    "checkedAt": "2026-12-02T22:01:36.319Z"
   }
 }
