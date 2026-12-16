@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/o9tP4wjvnzfaShCeWxMMZH-1920-80.jpg::topic:mergi-saudi-arabi-savvy": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a prominent EA logo and a corporate presentation setting, which directly fits an industry business news article about EA merging with Savvy Games Group. The comp",
+    "checkedAt": "2026-12-16T16:04:20.866Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/PhVjZbGy2wt3kcRcFUPNc7-1920-80.jpg::path of exile 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is official key art from Path of Exile 2, depicting a menacing character with glowing elements and a dark magical atmosphere that fits the tone of the game and the articl",
+    "checkedAt": "2026-12-16T16:04:11.842Z"
+  },
   "https://assetsio.gnwcdn.com/armored-core-prisoner-vigil.jpg?width=1200&quality=85&format=jpg&auto=webp::armored core 6 fires of rubicon": {
     "ok": true,
     "score": 9,
@@ -1403,6 +1415,12 @@
     "reason": "The image features high-quality cinematic in-game or promotional key art from Grand Theft Auto 6, showing a gritty scene with police lights, fitting the game and maintaining strong",
     "checkedAt": "2026-12-02T18:01:45.059Z"
   },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ciri-the-witcher-4-eyes.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::the witcher 4": {
+    "ok": false,
+    "score": 4,
+    "reason": "Although the image is visually striking and features The Witcher 4, the headline of the article is about rating The Game Awards 2026 and voting on its verdict, making this specific",
+    "checkedAt": "2026-12-16T16:03:57.803Z"
+  },
   "https://assetsio.gnwcdn.com/gta-6-leonida-1.jpeg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": false,
     "score": 3,
@@ -2788,17 +2806,5 @@
     "score": 9,
     "reason": "The image features high-quality characters and art style directly matching Grand Theft Auto 6, perfectly fitting the article's topic about physical and digital sales milestones wit",
     "checkedAt": "2026-12-02T18:01:54.268Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-north-vice-city-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from Grand Theft Auto 6 showcasing vehicles in a parking lot, perfectly matching the article headline about standout vehicles in north Vice City.",
-    "checkedAt": "2026-12-02T16:02:32.768Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/frRKLmybicYbybUmvx64fb.jpg::state of decay 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality, detailed render of a zombie creature from State of Decay 3, making it topically relevant and visually striking with great lighting and texture wo",
-    "checkedAt": "2026-12-02T16:02:12.185Z"
   }
 }
