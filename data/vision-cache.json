@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/5uNkwGqXjukZ7npdorkcVS-1920-80.jpg::exodus": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-quality, sharp character close-up from the sci-fi RPG Exodus, perfectly aligning with the article's topic and maintaining strong visual appeal.",
+    "checkedAt": "2026-12-17T04:02:07.047Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/path-of-exile-2-post-release-patch-notes-shadow-duelist-changes-conquerors-league.jpg::path of exile 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art from Path of Exile 2, perfectly matching the article topic with great composition and visual appeal.",
+    "checkedAt": "2026-12-17T04:01:53.445Z"
+  },
   "https://assetsio.gnwcdn.com/Ion-WoW.jpg?width=1200&quality=85&format=jpg&auto=webp::world of warcraft": {
     "ok": true,
     "score": 8,
@@ -455,12 +467,6 @@
     "reason": "The image features Vincent Valentine as he appears in Kingdom Hearts 4, perfectly matching the headline and the primary game. It is a sharp, high-quality, and visually striking cut",
     "checkedAt": "2026-12-14T02:02:15.557Z"
   },
-  "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, official-looking in-game screenshot or cutscene from Grand Theft Auto 6 showing characters inside a car with firearms, which fits the crime and gamepla",
-    "checkedAt": "2026-12-14T02:01:53.510Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/oSkZFntjoJSp2WERSC49od-1920-80.jpg::marathon": {
     "ok": true,
     "score": 9,
@@ -550,12 +556,6 @@
     "score": 8,
     "reason": "The image shows the narrative director of The Witcher 4 and a colleague during an interview, featuring The Witcher IV logo in the background, making it both topically relevant and ",
     "checkedAt": "2026-12-13T08:02:46.623Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-art.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is official, high-quality key art for Grand Theft Auto 6, perfectly fitting the article headline. It is sharp, vibrant, and visually compelling.",
-    "checkedAt": "2026-12-13T08:01:52.961Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-mods.jpg::grand theft auto 6": {
     "ok": true,
@@ -1373,12 +1373,6 @@
     "reason": "The image is a high-quality, vibrant in-game screenshot/still from Grand Theft Auto 6, perfectly matching the article's focus on the game and its missions while featuring stunning ",
     "checkedAt": "2026-12-07T10:01:56.973Z"
   },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/55-sylveon.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::pokemon trading card game": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Sylveon, a popular Pokémon known for affection and bonds, perfectly fitting a Valentine's Day themed Pokémon TCG article. The visual composition is clean, vibran",
-    "checkedAt": "2026-12-07T04:02:27.269Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::the legend of zelda: ocarina of time": {
     "ok": false,
     "score": 3,
@@ -1402,12 +1396,6 @@
     "score": 9,
     "reason": "The image features high-quality, official Grand Theft Auto 6 cutscene art showing the main character Lucia aiming a gun from a vehicle, making it extremely relevant and visually st",
     "checkedAt": "2026-12-04T10:02:47.452Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-nicole-cartel-heist-outcome-1.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 7,
-    "reason": "The image features an in-game character screenshot from Grand Theft Auto 6, which directly aligns with the article subject. The visual quality is clean and sharp, making it suitabl",
-    "checkedAt": "2026-12-03T16:02:03.835Z"
   },
   "https://assetsio.gnwcdn.com/GTA-6-First-Impressions---Header.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1601,6 +1589,12 @@
     "reason": "The image features an actor (Ian McKellen) from an unrelated franchise rather than anything related to Fortnite or Avengers: Doomsday gameplay/collaboration.",
     "checkedAt": "2026-12-14T04:02:40.747Z"
   },
+  "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, official-looking in-game screenshot or cutscene from Grand Theft Auto 6 showing characters inside a car with firearms, which fits the crime and gamepla",
+    "checkedAt": "2026-12-14T02:01:53.510Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1642,6 +1636,12 @@
     "score": 8,
     "reason": "The image is a clear, high-quality in-game cutscene screenshot featuring the protagonist from Grand Theft Auto 6, perfectly matching the article's topic and maintaining high visual",
     "checkedAt": "2026-12-13T10:01:37.770Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-art.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is official, high-quality key art for Grand Theft Auto 6, perfectly fitting the article headline. It is sharp, vibrant, and visually compelling.",
+    "checkedAt": "2026-12-13T08:01:52.961Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.1920x1080.jpg?t=1796909401::control resonant": {
     "ok": false,
@@ -2182,6 +2182,12 @@
     "score": 9,
     "reason": "The image features high-quality animated art directly related to the game Dispatch, depicting a scene from the title, making it both topically relevant and visually appealing for a",
     "checkedAt": "2026-12-07T08:01:50.114Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/55-sylveon.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::pokemon trading card game": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Sylveon, a popular Pokémon known for affection and bonds, perfectly fitting a Valentine's Day themed Pokémon TCG article. The visual composition is clean, vibran",
+    "checkedAt": "2026-12-07T04:02:27.269Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
@@ -2729,6 +2735,12 @@
     "reason": "The image features official-looking GTA 6 characters combined with a funny overlay referencing AI chatbot coding prompts, perfectly fitting the satirical and topical headline about",
     "checkedAt": "2026-12-03T16:02:15.428Z"
   },
+  "https://assetsio.gnwcdn.com/gta-6-nicole-cartel-heist-outcome-1.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 7,
+    "reason": "The image features an in-game character screenshot from Grand Theft Auto 6, which directly aligns with the article subject. The visual quality is clean and sharp, making it suitabl",
+    "checkedAt": "2026-12-03T16:02:03.835Z"
+  },
   "https://assetsio.gnwcdn.com/GTA-frame-rate.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": false,
     "score": 3,
@@ -2806,47 +2818,5 @@
     "score": 1,
     "reason": "The image shows real-world architecture side-by-side, which has nothing to do with Grand Theft Auto 6 or its physical launch.",
     "checkedAt": "2026-12-03T06:01:40.279Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/03/hybgs05wyaaefo7-1796257537251.jpeg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image depicts a hooded character with a weapon in front of a fiery background, fitting the Grand Theft Auto theme regarding a third protagonist discussion, and features vibrant",
-    "checkedAt": "2026-12-03T04:02:04.186Z"
-  },
-  "https://assetsio.gnwcdn.com/State-of-decay-3-jugg.png?width=1200&quality=85&format=jpg&auto=webp::state of decay 3": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game cinematic screenshot from State of Decay 3 featuring a survivor silhouetted against a terrifying mutated zombie creature. It is highly relevant to the game ",
-    "checkedAt": "2026-12-03T04:01:54.939Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/State-of-Decay-3.jpg?w=1200::state of decay 3": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features an older bearded character holding a rifle, which appears to be from Far Cry 6 (Antón Castillo's uncle or a similar character) rather than State of Decay 3. Ther",
-    "checkedAt": "2026-12-03T04:01:50.488Z"
-  },
-  "https://assetsio.gnwcdn.com/sam-houser-rockstar-absurd-ventures.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:dan-house-absur-ventu": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features Dan Houser, directly relevant to the article about his studio Absurd Ventures announcing a new game. The photo is clean, professional, and well-lit, making it a ",
-    "checkedAt": "2026-12-03T04:01:41.193Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/gta-6-lucia-martini-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, official-looking screenshot from Grand Theft Auto 6, depicting a character at a rooftop party. It is highly relevant to the game and visually striking ",
-    "checkedAt": "2026-12-03T02:02:26.714Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-jason_9MumaLo.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "While visually striking and well-rendered, this image depicts a generic cinematic scene that does not match the characters or specific setting of Grand Theft Auto 6, making it irre",
-    "checkedAt": "2026-12-03T02:02:21.375Z"
-  },
-  "https://assetsio.gnwcdn.com/sam-houser-rockstar-absurd-ventures.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:rocks-found-forme-gta": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features Dan Houser, the exact subject of the headline discussing his new game announcement, making it directly relevant. It is a clear, professional portrait shot suitab",
-    "checkedAt": "2026-12-03T02:02:12.276Z"
   }
 }
