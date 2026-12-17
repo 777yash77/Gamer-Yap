@@ -1,4 +1,16 @@
 {
+  "https://assetsio.gnwcdn.com/Witcher-4-Kapuscinski.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::the witcher 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a character from The Witcher 4 alongside a developer or talent representative, directly fitting the article topic about casting and writing talent for the game.",
+    "checkedAt": "2026-12-17T10:02:06.415Z"
+  },
+  "https://assetsio.gnwcdn.com/demi-and-the-fractured-dream_7SfTAnR.jpg?width=1200&quality=85&format=jpg&auto=webp::demi and the fractured dream": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an in-game screenshot from Demi and the Fractured Dream, featuring the main character in a vibrant, sunlit environment with ruins and a waterfall, perfectly matching t",
+    "checkedAt": "2026-12-17T10:01:56.741Z"
+  },
   "https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
     "ok": true,
     "score": 9,
@@ -82,12 +94,6 @@
     "score": 9,
     "reason": "The image features high-quality key art from Star Wars: Knights of the Old Republic, displaying a character with a double-bladed yellow lightsaber in a sharp, vibrant, and well-com",
     "checkedAt": "2026-12-16T18:03:39.004Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, vibrant Grand Theft Auto 6 screenshot showing Vice City at dusk with police lights and a yacht, perfectly matching the headline topic.",
-    "checkedAt": "2026-12-16T18:02:15.477Z"
   },
   "https://assetsio.gnwcdn.com/tainted-grail-a-king-foretold.jpg?width=1200&quality=85&format=jpg&auto=webp::tainted grail: a king foretold": {
     "ok": true,
@@ -1457,6 +1463,12 @@
     "reason": "Although the image is visually striking and high quality, it depicts a character that does not match the protagonist of Grand Theft Auto 6, making it irrelevant to the article topi",
     "checkedAt": "2026-12-16T20:01:46.774Z"
   },
+  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant Grand Theft Auto 6 screenshot showing Vice City at dusk with police lights and a yacht, perfectly matching the headline topic.",
+    "checkedAt": "2026-12-16T18:02:15.477Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ciri-the-witcher-4-eyes.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::the witcher 4": {
     "ok": false,
     "score": 4,
@@ -2818,11 +2830,5 @@
     "score": 9,
     "reason": "The image is an official, high-quality in-game screenshot from The Ascent showcasing its signature isometric cyberpunk action and combat, making it highly relevant and visually str",
     "checkedAt": "2026-12-03T10:02:26.832Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/spider-man-brand-new-day.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:spide-man-brand-day": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Spider-Man in action within a detailed cityscape, perfectly matching the headline about a Spider-Man game post-credits leak. It is sharp, well-composed, and visu",
-    "checkedAt": "2026-12-03T10:01:51.011Z"
   }
 }

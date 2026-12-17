@@ -254,56 +254,6 @@
     "publishedAt": "2026-12-16T18:00:26.000Z"
   },
   {
-    "id": "54a86c65981fc03d",
-    "title": "Squadron 42 Sets June 30, 2027 Release Date on PC",
-    "summary": "Cloud Imperium Games has announced that Squadron 42, the cinematic single-player campaign set in the Star Citizen universe, will officially launch on PC via Steam and the RSI launcher on June 30, 2027. The long-awaited title will feature a star-studded A-list cast and full VR support at launch, giving fans a definitive release window after years of waiting.",
-    "content": [
-      "Star Citizen’s cinematic single-player campaign, Squadron 42, has officially been given a release date of June 30, 2027. The announcement establishes a concrete target for a project that has been heavily anticipated by the community for many years.",
-      "The game is scheduled to launch exclusively for PC, with distribution planned through both Steam and the Roberts Space Industries (RSI) platform. This broadens the accessibility of the campaign compared to previous standalone launcher exclusivity models.",
-      "Cloud Imperium Games confirmed that the title will boast an A-list Hollywood cast to bring its cinematic story to life. In addition to the narrative focus, developers verified that the game will include full virtual reality (VR) support right out of the box.",
-      "While the 2027 release window provides long-term clarity for backers and prospective players alike, it also highlights the extended development timeline required for the ambitious sci-fi epic. Community reactions are expected to focus heavily on the lengthy wait paired with the inclusion of VR support."
-    ],
-    "highlights": [
-      "Squadron 42 launches on June 30, 2027 for PC.",
-      "Releasing via Steam and the RSI launcher.",
-      "Features an A-list cast and full VR support."
-    ],
-    "socialPulse": {
-      "sentiment": "Divided",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers and Star Citizen backers are heavily discussing the newly announced 2027 release date with a mix of cautious excitement and fatigue over the lengthy development cycle. While the confirmation of full VR support and an A-list cast is being praised by enthusiasts, others remain skeptical given the history of delays associated with the project.",
-      "viewpoints": [
-        {
-          "stance": "Excited for VR and Scale",
-          "detail": "Supporters are thrilled to see a firm release target locked in alongside high-end features like full VR support and Hollywood talent. Many believe the extended development time will ultimately yield an unmatched sci-fi cinematic experience."
-        },
-        {
-          "stance": "Frustrated by Long Wait",
-          "detail": "Skeptics and weary backers point out that a 2027 launch date means years of additional waiting for a campaign originally promised much earlier. The lengthy timeline continues to fuel debate over the management and scope of the project."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Squadron 42",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "June 30, 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 9,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/squadron-42-june-30-2027-release-date-pc",
-    "image": "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-16T18:20:39.000Z"
-  },
-  {
     "id": "356f41c644a5d9bd",
     "title": "EA Merges With Saudi Arabia's Savvy Games Group to Form New Gaming Giant",
     "summary": "Electronic Arts is merging with Savvy Games Group to form Savvy Entertainment, a new organization combining the Public Investment Fund's gaming assets. Led by current EA CEO Andrew Wilson, the massive corporate restructuring follows the PIF's $55 billion buyout of EA.",
@@ -353,6 +303,56 @@
     "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment",
     "image": "https://cdn.mos.cms.futurecdn.net/o9tP4wjvnzfaShCeWxMMZH-1920-80.jpg",
     "publishedAt": "2026-12-16T15:30:34.000Z"
+  },
+  {
+    "id": "54a86c65981fc03d",
+    "title": "Squadron 42 Sets June 30, 2027 Release Date on PC",
+    "summary": "Cloud Imperium Games has announced that Squadron 42, the cinematic single-player campaign set in the Star Citizen universe, will officially launch on PC via Steam and the RSI launcher on June 30, 2027. The long-awaited title will feature a star-studded A-list cast and full VR support at launch, giving fans a definitive release window after years of waiting.",
+    "content": [
+      "Star Citizen’s cinematic single-player campaign, Squadron 42, has officially been given a release date of June 30, 2027. The announcement establishes a concrete target for a project that has been heavily anticipated by the community for many years.",
+      "The game is scheduled to launch exclusively for PC, with distribution planned through both Steam and the Roberts Space Industries (RSI) platform. This broadens the accessibility of the campaign compared to previous standalone launcher exclusivity models.",
+      "Cloud Imperium Games confirmed that the title will boast an A-list Hollywood cast to bring its cinematic story to life. In addition to the narrative focus, developers verified that the game will include full virtual reality (VR) support right out of the box.",
+      "While the 2027 release window provides long-term clarity for backers and prospective players alike, it also highlights the extended development timeline required for the ambitious sci-fi epic. Community reactions are expected to focus heavily on the lengthy wait paired with the inclusion of VR support."
+    ],
+    "highlights": [
+      "Squadron 42 launches on June 30, 2027 for PC.",
+      "Releasing via Steam and the RSI launcher.",
+      "Features an A-list cast and full VR support."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers and Star Citizen backers are heavily discussing the newly announced 2027 release date with a mix of cautious excitement and fatigue over the lengthy development cycle. While the confirmation of full VR support and an A-list cast is being praised by enthusiasts, others remain skeptical given the history of delays associated with the project.",
+      "viewpoints": [
+        {
+          "stance": "Excited for VR and Scale",
+          "detail": "Supporters are thrilled to see a firm release target locked in alongside high-end features like full VR support and Hollywood talent. Many believe the extended development time will ultimately yield an unmatched sci-fi cinematic experience."
+        },
+        {
+          "stance": "Frustrated by Long Wait",
+          "detail": "Skeptics and weary backers point out that a 2027 launch date means years of additional waiting for a campaign originally promised much earlier. The lengthy timeline continues to fuel debate over the management and scope of the project."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Squadron 42",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "June 30, 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 9,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/squadron-42-june-30-2027-release-date-pc",
+    "image": "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-16T18:20:39.000Z"
   },
   {
     "id": "4eee6fbd3eb613f8",
@@ -659,6 +659,57 @@
     "publishedAt": "2026-12-16T16:14:06.000Z"
   },
   {
+    "id": "7f109c617eee8cf0",
+    "title": "Why CDPR Chose Lady Gaga and Travis Fimmel for The Witcher 4",
+    "summary": "CD Projekt Red recently unveiled a cinematic trailer for The Witcher 4, showcasing a star-studded cast featuring Lady Gaga and Travis Fimmel. Developers revealed that these celebrity castings were chosen strictly to elevate pre-written characters rather than leading the creative process.",
+    "content": [
+      "The Game Awards proved to be a significant event for CD Projekt Red, highlighted by the debut of a new cinematic trailer for The Witcher 4, targeting a tentative 2028 release. Fans quickly noticed high-profile figures attached to the project, including musician Lady Gaga and actor Travis Fimmel, who are set to play major roles in the start of a brand-new Witcher saga.",
+      "Speaking to Eurogamer, production director Małgorzata Mitręga and cinematic director Kajetan Kapuscinski explained that the studio deliberately avoided casting celebrities just for the sake of it. Characters and their deep narratives were fully developed first, and the team only later sought out ideal actors capable of elevating those roles even further.",
+      "Each cast member brought distinct qualities to their respective parts. Matthew Lewis, portraying King Tankred Thyssen, leveraged his pre-existing franchise knowledge to challenge the team on lore. Meanwhile, Lady Gaga contributed stage presence and complexity for the monstrous character Aurelia Vanderhoff, and Travis Fimmel offered a wild spark and humor to portray Zayin, a School of the Griffin witcher based in Kovir.",
+      "Fimmel's character will act as a companion to Ciri, who takes the front seat in this new narrative while Geralt steps into a background role. Kapuscinski noted that Fimmel's natural chemistry with Ciri's actor, Ciara Berkley, helps anchor a dynamic where both characters learn from one another, creating an entirely fresh experience compared to previous entries in the series."
+    ],
+    "highlights": [
+      "The Witcher 4 features a tentative release window of 2028.",
+      "Celebrities like Lady Gaga and Travis Fimmel were cast only after characters were written.",
+      "Ciri takes the lead role in the story while Geralt steps into the background.",
+      "Travis Fimmel plays Zayin, a rebellious School of the Griffin witcher and companion to Ciri."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing intense excitement and curiosity regarding the star-studded cast announcements from The Game Awards. While some users are humorously reacting to unexpected additions like Lady Gaga, others are deeply analyzing the lore implications of the School of the Griffin and Zayin's rebellious nature.",
+      "viewpoints": [
+        {
+          "stance": "Cautious Optimism for Star Power",
+          "detail": "Some fans initially worried about celebrity casting gimmicks, but are relieved to hear CDPR prioritized writing first. They believe actors like Travis Fimmel and Lady Gaga could genuinely elevate the narrative if integrated properly."
+        },
+        {
+          "stance": "Lore and Character Intrigue",
+          "detail": "Lore enthusiasts are actively debating Zayin's role as a Griffin school witcher in Kovir and how his dynamic with Ciri will shape the game. Players are excited to see a fresh protagonist pairing while Geralt takes a back seat."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "The Witcher 4",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2028",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 9,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters",
+    "image": "https://assetsio.gnwcdn.com/Witcher-4-Kapuscinski.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+    "publishedAt": "2026-12-16T11:40:20.000Z"
+  },
+  {
     "id": "4836b6d7aeeaa8ef",
     "title": "Pearl Abyss Announces 2028 Release Date for DokeV Alongside New Gameplay Details",
     "summary": "Pearl Abyss has provided a fresh development update for the long-awaited creature-collection game DokeV, showcasing new gameplay elements and confirming a targeted 2028 release date. Fans have been eagerly awaiting news on the title since its initial high-profile reveals years ago.",
@@ -804,7 +855,7 @@
     "releaseWindow": "2027",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 8,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
@@ -956,7 +1007,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 6,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
@@ -1065,57 +1116,6 @@
     "publishedAt": "2026-12-15T20:30:34.000Z"
   },
   {
-    "id": "71bae8491831326c",
-    "title": "GTA 6 Chapter 5 Mission List: Every Mission in Order and Point of No Return",
-    "summary": "This walkthrough guide covers the final chapter of Grand Theft Auto 6, titled Top of the World, Ma, detailing all seven main story missions in order. It highlights the major points of no return and essential manual save locations for Jason and Lucia's conclusion.",
-    "content": [
-      "Grand Theft Auto 6 Chapter 5, titled Top of the World, Ma, serves as the final chapter of the game's main story. Featuring seven main missions, this chapter brings Jason and Lucia's journey toward its conclusion as the narrative builds to its final outcome.",
-      "This guide covers every mission in the final chapter in order, alongside details about the chapter's point of no return and important activities players should complete before finishing the main story. Additionally, a separate guide is available to help players navigate every game ending.",
-      "The chapter features seven main story missions, culminating in The End of the Road, which is the final mission and the primary point of no return. This mission brings the central storyline to its conclusion with major decisions that influence the ending, making a manual save strongly recommended beforehand.",
-      "Another critical mission in this chapter is Protective Custody, which introduces another significant ending-related decision. Players are advised to utilize a separate manual save slot before undertaking this mission to ensure they can explore different choices.",
-      "The complete walkthrough hub for Grand Theft Auto 6 also features guides for secret missions like the President's Bunker and the Vice City retro easter egg, alongside locations for all Snapmatic Animals and Kitty Litter labs."
-    ],
-    "highlights": [
-      "Chapter 5 is titled Top of the World, Ma and contains seven main story missions.",
-      "The End of the Road serves as the main point of no return for the story.",
-      "Protective Custody introduces a significant decision affecting the game ending.",
-      "Players are advised to create manual saves before starting critical final missions."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Community discussions recently shifted toward broader industry remarks regarding artificial intelligence in game development. While executives claim GTA 6-scale games are within reach of AI, gamers heavily criticized the feasibility of such statements, mocking the reliance on automated tools over human creativity.",
-      "viewpoints": [
-        {
-          "stance": "Skeptical of AI Claims",
-          "detail": "Gamers point out that if games of this scale could be easily generated by AI, major studios would be releasing them constantly. They argue that dismissive comments ignore the massive human effort required to build detailed open-world titles."
-        },
-        {
-          "stance": "Frustration with Tech Buzzwords",
-          "detail": "Many players expressed fatigue over executive commentary attempting to minimize creative labor. Commenters challenged industry figures to produce a comparable open-world title using their own AI methods to prove their claims."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-16T10:00:38.000Z"
-  },
-  {
     "id": "8e0530b5b0f8d8f9",
     "title": "GTA 6 Achievement Triggers Unintended Xbox Bans Due to Flawed Moderation",
     "summary": "Grand Theft Auto 6 players on Xbox faced temporary account bans after unlocking a specific Chapter 2 achievement due to automated moderation systems flagging profanity. The issue arose because the achievement name was automatically shared online, leaving users vulnerable to malicious reports from bad actors.",
@@ -1164,6 +1164,57 @@
     "url": "https://www.gamespot.com/articles/gta-6s-crudest-achievement-is-getting-xbox-players-in-trouble",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Boobie.jpg?w=1200",
     "publishedAt": "2026-12-15T15:50:54.000Z"
+  },
+  {
+    "id": "71bae8491831326c",
+    "title": "GTA 6 Chapter 5 Mission List: Every Mission in Order and Point of No Return",
+    "summary": "This walkthrough guide covers the final chapter of Grand Theft Auto 6, titled Top of the World, Ma, detailing all seven main story missions in order. It highlights the major points of no return and essential manual save locations for Jason and Lucia's conclusion.",
+    "content": [
+      "Grand Theft Auto 6 Chapter 5, titled Top of the World, Ma, serves as the final chapter of the game's main story. Featuring seven main missions, this chapter brings Jason and Lucia's journey toward its conclusion as the narrative builds to its final outcome.",
+      "This guide covers every mission in the final chapter in order, alongside details about the chapter's point of no return and important activities players should complete before finishing the main story. Additionally, a separate guide is available to help players navigate every game ending.",
+      "The chapter features seven main story missions, culminating in The End of the Road, which is the final mission and the primary point of no return. This mission brings the central storyline to its conclusion with major decisions that influence the ending, making a manual save strongly recommended beforehand.",
+      "Another critical mission in this chapter is Protective Custody, which introduces another significant ending-related decision. Players are advised to utilize a separate manual save slot before undertaking this mission to ensure they can explore different choices.",
+      "The complete walkthrough hub for Grand Theft Auto 6 also features guides for secret missions like the President's Bunker and the Vice City retro easter egg, alongside locations for all Snapmatic Animals and Kitty Litter labs."
+    ],
+    "highlights": [
+      "Chapter 5 is titled Top of the World, Ma and contains seven main story missions.",
+      "The End of the Road serves as the main point of no return for the story.",
+      "Protective Custody introduces a significant decision affecting the game ending.",
+      "Players are advised to create manual saves before starting critical final missions."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Community discussions recently shifted toward broader industry remarks regarding artificial intelligence in game development. While executives claim GTA 6-scale games are within reach of AI, gamers heavily criticized the feasibility of such statements, mocking the reliance on automated tools over human creativity.",
+      "viewpoints": [
+        {
+          "stance": "Skeptical of AI Claims",
+          "detail": "Gamers point out that if games of this scale could be easily generated by AI, major studios would be releasing them constantly. They argue that dismissive comments ignore the massive human effort required to build detailed open-world titles."
+        },
+        {
+          "stance": "Frustration with Tech Buzzwords",
+          "detail": "Many players expressed fatigue over executive commentary attempting to minimize creative labor. Commenters challenged industry figures to produce a comparable open-world title using their own AI methods to prove their claims."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return",
+    "image": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-16T10:00:38.000Z"
   },
   {
     "id": "580461ec3559dcc2",
@@ -1573,6 +1624,56 @@
     "url": "https://www.gamespot.com/articles/metroid-ravenous-direct-announced-for-early-january",
     "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Metroid-Rav-Direct-Ann_12-15-26.jpg",
     "publishedAt": "2026-12-15T13:56:02.000Z"
+  },
+  {
+    "id": "3bfa4738263333b8",
+    "title": "Demi and the Fractured Dream Blends Zelda and Jak and Daxter Ahead of February Release",
+    "summary": "Demi and the Fractured Dream offers a nostalgic, medium-poly adventure combining elements of classic 3D Zelda and Jak and Daxter. With a playable demo currently available on Steam, players don't have to wait long before the full game launches on February 11th.",
+    "content": [
+      "While many indie titles draw inspiration from 2D Zelda entries, fewer games attempt to capture the feel of 3D adventures. Announced last year, Demi and the Fractured Dream aims to fill that gap with a striking medium-poly aesthetic reminiscent of the PS2 and GameCube eras. A newly announced release date of February 11th means players will soon be able to dive into the full experience.",
+      "Structurally and mechanically, the game channels classic action-platformers like Jak and Daxter. Players can utilize double jumps, swinging poles, and precise platforming movements that capture a distinct Naughty Dog flavor from the early 2000s. The platforming challenges require careful precision without feeling overly punishing or unfair during the demo's short runtime.",
+      "Combat leans heavily into traditional PS2-era action mechanics while incorporating modern flourishes. Early-game action features four-hit combos, air attacks, and a rewarding dodge mechanic that triggers powerful counterattacks when timed correctly. Players can equip two active abilities at a time, mixing sword strikes with offensive magic spells like a knockback fire attack.",
+      "The game also incorporates minor Soulslike influences through bonfire equivalents that serve as checkpoints and rest stations. At these points, players can swap out their active abilities and replenish their limited heals. Eschewing slow pacing or opening towns, the adventure cuts straight to the action, leaving the upcoming dungeons to be explored when the game launches on Steam next February."
+    ],
+    "highlights": [
+      "Releases on February 11th with a playable demo currently available on Steam.",
+      "Blends 3D Zelda structure with PS2-era platforming inspired by Jak and Daxter.",
+      "Features precise platforming, four-hit combat combos, and dodge-counter mechanics.",
+      "Includes light Soulslike elements where healing items and abilities are managed at bonfire checkpoints."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit"
+      ],
+      "summary": "Players on Steam and community forums are expressing strong enthusiasm for the game's nostalgic PS2-era aesthetic and hybrid platforming style. Many are eager to try out the newly released demo to see how well the blend of Zelda exploration and Jak and Daxter movement translates to modern PCs.",
+      "viewpoints": [
+        {
+          "stance": "Nostalgia Appeal",
+          "detail": "Many fans are praising the choice of a medium-poly art style that honors the classic PlayStation 2 and GameCube era of adventure games. The commitment to retro-inspired platforming and combat has resonated deeply with older gamers looking for familiar experiences."
+        },
+        {
+          "stance": "Pacing and Action",
+          "detail": "Some players appreciate the rapid pacing that skips slow opening towns to get straight into the action and dungeons. Others are curious to see how the limited two-ability loadout and Soulslike bonfire checkpoints will hold up over the course of the full game."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Demi and the Fractured Dream",
+    "gameScale": "Indie",
+    "fanbaseScore": 5,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "February 11th",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
+    "image": "https://assetsio.gnwcdn.com/demi-and-the-fractured-dream_7SfTAnR.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-16T16:04:10.000Z"
   },
   {
     "id": "5b11be8259a08028",
@@ -2289,55 +2390,55 @@
     "publishedAt": "2026-12-14T20:45:50.000Z"
   },
   {
-    "id": "162ad10b7e55a2fe",
-    "title": "Vampire Survivors Announces Terraria Crossover DLC Titled 'Final Update' Arriving in 2027",
-    "summary": "Vampire Survivors is celebrating its fifth anniversary by announcing a cheekily named Terraria crossover DLC titled 'Final Update' set for February 2027. Despite the ironic name, developer poncle has confirmed a packed roadmap extending through the end of 2027 alongside a surprise mod support update available immediately.",
+    "id": "53def78aca3bd657",
+    "title": "Larian To Reveal First Divinity Gameplay In 2027, Promising It Will 'Dwarf Baldur's Gate 3'",
+    "summary": "Larian Studios has announced that the first gameplay for its upcoming project, Divinity, will be shown during a 90-minute live panel at PAX East on April 22, 2027. Game director Swen Vincke stated that the new title will dwarf Baldur's Gate 3 on all fronts, featuring unprecedented levels of choice and consequence.",
     "content": [
-      "Progenitor of the bullet heaven genre Vampire Survivors is marking its fifth anniversary since launching into early access. While the game has received countless updates and DLC packs over the years, developer poncle has revealed that a massive crossover expansion titled 'Final Update' will launch in February 2027. The DLC playfully references Terraria's running joke of receiving multiple final updates.",
-      "The upcoming Terraria crossover will be a hefty expansion featuring over 30 new playable characters, such as Nurse Lisa who can heal nearby allies and scale her max health using gold. Players will also gain access to more than 80 new weapons inspired by items found in Terraria, alongside collecting Biome Souls to unlock unique weapon evolutions.",
-      "One of the standout additions in the DLC is a feature described as '1+ everchanging stages,' where biomes shift positions and terrain reshuffles between runs. Alongside this announcement, poncle has released the 'Biggus Discus' update, introducing official mod support for custom characters, a new stage, and additional characters, relics, and weapons.",
-      "To clarify that the 'Final Update' expansion is not actually the end of the game, poncle outlined a final roadmap extending through the end of 2027. This schedule includes the February expansion, an update called Pyroclasm, a fourth poncle expansion, and a final update named Final Flight, which will complete the Recycled and Darkanas cycles."
+      "Larian Studios has officially announced that the first gameplay footage of its next major title, Divinity, will be revealed to the public during the first half of 2027. Specifically, attendees at PAX East in Boston will witness a live 90-minute gameplay presentation led by game director Swen Vincke on Thursday, April 22, 2027.",
+      "Rather than a brief teaser trailer, the studio is opting for a substantial, unedited deep dive. Fans who cannot make it to Boston in person will be able to tune into the panel via a live stream, while Larian's physical booth at the convention will host additional gameplay reveals.",
+      "Accompanying a community update, Vincke shared enthusiastic details regarding the game's development progress and ambitions. He asserted that the team has been hard at work making Divinity a game that will \"dwarf Baldur's Gate 3 on pretty much all fronts,\" utilizing new tools, ideas, and capabilities that were previously out of reach.",
+      "Vincke specifically highlighted the game's reactive design, boasting that the sheer quantity of choice and consequence will make Baldur's Gate 3 look linear by comparison. Divinity was initially unveiled to the public a year prior at The Game Awards in 2025, and fans now have a firm date marked on their calendars for its upcoming showcase."
     ],
     "highlights": [
-      "Vampire Survivors is getting a Terraria crossover DLC titled 'Final Update' slated for February 2027.",
-      "The expansion brings over 30 new characters, 80-plus new weapons, and everchanging stages.",
-      "A surprise 'Biggus Discus' update rolls out official mod support for custom characters today.",
-      "Poncle's final roadmap outlines additional updates including Pyroclasm and Final Flight stretching through late 2027."
+      "First live gameplay reveal of Divinity scheduled for PAX East on April 22, 2027.",
+      "Presentation will feature 90 minutes of unedited live gameplay hosted by Swen Vincke.",
+      "Larian claims Divinity will surpass Baldur's Gate 3 on all fronts with vastly expanded choice and consequence.",
+      "Divinity was originally announced at The Game Awards in 2025."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
         "X / Twitter",
         "Reddit",
-        "Steam"
+        "YouTube"
       ],
-      "summary": "Fans are reacting with a mix of amusement at the cheeky Terraria-style naming convention and genuine excitement over the massive content drop. Many players are praising developer poncle for continuing to support the game with ambitious expansions and official mod tools even after five years.",
+      "summary": "The gaming community is overwhelmingly excited and electrified by Larian's bold promises for Divinity. Fans are expressing massive enthusiasm on Reddit and X/Twitter over the prospect of a 90-minute unedited live gameplay walkthrough rather than a cinematic teaser. Many are eagerly discussing what expanded choice and consequence could mean coming off the heels of Baldur's Gate 3.",
       "viewpoints": [
         {
-          "stance": "Amused by the naming joke",
-          "detail": "Community members love the self-aware humor of naming a DLC 'Final Update' in a direct nod to Terraria's famous recurring final updates. Players appreciate that the developers lean into gaming community jokes while delivering substantial new content."
+          "stance": "Excited for Full Transparency",
+          "detail": "Many players are praising Larian for choosing to show 90 minutes of pure, unedited live gameplay instead of a heavily edited cinematic trailer. Fans feel this transparent approach builds immense trust and accurately sets expectations for the game's technical state."
         },
         {
-          "stance": "Excited for official mod support",
-          "detail": "PC players are expressing huge enthusiasm for the newly launched Biggus Discus update and its introduction of official mod support. Fans believe custom characters and community creations will extend the game's lifespan infinitely."
+          "stance": "Astonished by the Ambition",
+          "detail": "Community members are buzzing over Swen Vincke's claim that Divinity will make Baldur's Gate 3 look linear. Longtime RPG fans are finding it hard to fathom how Larian can push reactive storytelling even further, and they are thrilled to see how the studio delivers on such a high bar."
         }
       ]
     },
-    "category": "PC",
-    "gameTitle": "Vampire Survivors",
-    "gameScale": "Indie",
-    "fanbaseScore": 9,
+    "category": "Industry",
+    "gameTitle": "Divinity",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
     "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "February 2027",
+    "releaseWindow": "First half of 2027",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 8,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/vampire-survivors-is-getting-its-final-update-in-february-2027-a-cheekily-named-terraria-collab-dlc-that-im-angry-at-for-lying-to-me",
-    "image": "https://assetsio.gnwcdn.com/vampire-survivors-final-update.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-15T17:30:00.000Z"
+    "importance": 10,
+    "source": "PCGamesN",
+    "url": "https://www.pcgamesn.com/divinity/gameplay-pax-2027",
+    "image": "https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-14T17:05:27.000Z"
   },
   {
     "id": "a41fd42b690a1d3c",
@@ -2390,55 +2491,55 @@
     "publishedAt": "2026-12-14T22:30:48.000Z"
   },
   {
-    "id": "53def78aca3bd657",
-    "title": "Larian To Reveal First Divinity Gameplay In 2027, Promising It Will 'Dwarf Baldur's Gate 3'",
-    "summary": "Larian Studios has announced that the first gameplay for its upcoming project, Divinity, will be shown during a 90-minute live panel at PAX East on April 22, 2027. Game director Swen Vincke stated that the new title will dwarf Baldur's Gate 3 on all fronts, featuring unprecedented levels of choice and consequence.",
+    "id": "162ad10b7e55a2fe",
+    "title": "Vampire Survivors Announces Terraria Crossover DLC Titled 'Final Update' Arriving in 2027",
+    "summary": "Vampire Survivors is celebrating its fifth anniversary by announcing a cheekily named Terraria crossover DLC titled 'Final Update' set for February 2027. Despite the ironic name, developer poncle has confirmed a packed roadmap extending through the end of 2027 alongside a surprise mod support update available immediately.",
     "content": [
-      "Larian Studios has officially announced that the first gameplay footage of its next major title, Divinity, will be revealed to the public during the first half of 2027. Specifically, attendees at PAX East in Boston will witness a live 90-minute gameplay presentation led by game director Swen Vincke on Thursday, April 22, 2027.",
-      "Rather than a brief teaser trailer, the studio is opting for a substantial, unedited deep dive. Fans who cannot make it to Boston in person will be able to tune into the panel via a live stream, while Larian's physical booth at the convention will host additional gameplay reveals.",
-      "Accompanying a community update, Vincke shared enthusiastic details regarding the game's development progress and ambitions. He asserted that the team has been hard at work making Divinity a game that will \"dwarf Baldur's Gate 3 on pretty much all fronts,\" utilizing new tools, ideas, and capabilities that were previously out of reach.",
-      "Vincke specifically highlighted the game's reactive design, boasting that the sheer quantity of choice and consequence will make Baldur's Gate 3 look linear by comparison. Divinity was initially unveiled to the public a year prior at The Game Awards in 2025, and fans now have a firm date marked on their calendars for its upcoming showcase."
+      "Progenitor of the bullet heaven genre Vampire Survivors is marking its fifth anniversary since launching into early access. While the game has received countless updates and DLC packs over the years, developer poncle has revealed that a massive crossover expansion titled 'Final Update' will launch in February 2027. The DLC playfully references Terraria's running joke of receiving multiple final updates.",
+      "The upcoming Terraria crossover will be a hefty expansion featuring over 30 new playable characters, such as Nurse Lisa who can heal nearby allies and scale her max health using gold. Players will also gain access to more than 80 new weapons inspired by items found in Terraria, alongside collecting Biome Souls to unlock unique weapon evolutions.",
+      "One of the standout additions in the DLC is a feature described as '1+ everchanging stages,' where biomes shift positions and terrain reshuffles between runs. Alongside this announcement, poncle has released the 'Biggus Discus' update, introducing official mod support for custom characters, a new stage, and additional characters, relics, and weapons.",
+      "To clarify that the 'Final Update' expansion is not actually the end of the game, poncle outlined a final roadmap extending through the end of 2027. This schedule includes the February expansion, an update called Pyroclasm, a fourth poncle expansion, and a final update named Final Flight, which will complete the Recycled and Darkanas cycles."
     ],
     "highlights": [
-      "First live gameplay reveal of Divinity scheduled for PAX East on April 22, 2027.",
-      "Presentation will feature 90 minutes of unedited live gameplay hosted by Swen Vincke.",
-      "Larian claims Divinity will surpass Baldur's Gate 3 on all fronts with vastly expanded choice and consequence.",
-      "Divinity was originally announced at The Game Awards in 2025."
+      "Vampire Survivors is getting a Terraria crossover DLC titled 'Final Update' slated for February 2027.",
+      "The expansion brings over 30 new characters, 80-plus new weapons, and everchanging stages.",
+      "A surprise 'Biggus Discus' update rolls out official mod support for custom characters today.",
+      "Poncle's final roadmap outlines additional updates including Pyroclasm and Final Flight stretching through late 2027."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
         "X / Twitter",
         "Reddit",
-        "YouTube"
+        "Steam"
       ],
-      "summary": "The gaming community is overwhelmingly excited and electrified by Larian's bold promises for Divinity. Fans are expressing massive enthusiasm on Reddit and X/Twitter over the prospect of a 90-minute unedited live gameplay walkthrough rather than a cinematic teaser. Many are eagerly discussing what expanded choice and consequence could mean coming off the heels of Baldur's Gate 3.",
+      "summary": "Fans are reacting with a mix of amusement at the cheeky Terraria-style naming convention and genuine excitement over the massive content drop. Many players are praising developer poncle for continuing to support the game with ambitious expansions and official mod tools even after five years.",
       "viewpoints": [
         {
-          "stance": "Excited for Full Transparency",
-          "detail": "Many players are praising Larian for choosing to show 90 minutes of pure, unedited live gameplay instead of a heavily edited cinematic trailer. Fans feel this transparent approach builds immense trust and accurately sets expectations for the game's technical state."
+          "stance": "Amused by the naming joke",
+          "detail": "Community members love the self-aware humor of naming a DLC 'Final Update' in a direct nod to Terraria's famous recurring final updates. Players appreciate that the developers lean into gaming community jokes while delivering substantial new content."
         },
         {
-          "stance": "Astonished by the Ambition",
-          "detail": "Community members are buzzing over Swen Vincke's claim that Divinity will make Baldur's Gate 3 look linear. Longtime RPG fans are finding it hard to fathom how Larian can push reactive storytelling even further, and they are thrilled to see how the studio delivers on such a high bar."
+          "stance": "Excited for official mod support",
+          "detail": "PC players are expressing huge enthusiasm for the newly launched Biggus Discus update and its introduction of official mod support. Fans believe custom characters and community creations will extend the game's lifespan infinitely."
         }
       ]
     },
-    "category": "Industry",
-    "gameTitle": "Divinity",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
+    "category": "PC",
+    "gameTitle": "Vampire Survivors",
+    "gameScale": "Indie",
+    "fanbaseScore": 9,
     "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "First half of 2027",
+    "releaseWindow": "February 2027",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 10,
-    "source": "PCGamesN",
-    "url": "https://www.pcgamesn.com/divinity/gameplay-pax-2027",
-    "image": "https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-14T17:05:27.000Z"
+    "importance": 8,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/vampire-survivors-is-getting-its-final-update-in-february-2027-a-cheekily-named-terraria-collab-dlc-that-im-angry-at-for-lying-to-me",
+    "image": "https://assetsio.gnwcdn.com/vampire-survivors-final-update.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-15T17:30:00.000Z"
   },
   {
     "id": "c56381313135062f",
@@ -2491,57 +2592,6 @@
     "url": "https://www.videogameschronicle.com/guide/gta-6-biker-hideout-safe-code-location",
     "image": "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-15T17:27:33.000Z"
-  },
-  {
-    "id": "995d0838d2e4caa8",
-    "title": "Aliens: Fireteam Elite 2 for Switch 2 and Physical Editions Launch in March 2027",
-    "summary": "Publisher Daybreak Game Company and developer Cold Iron Studios have announced that Aliens: Fireteam Elite 2 will launch for the Switch 2 alongside physical editions for PS5, Xbox Series, and Switch 2 on March 9, 2027. The upcoming releases will bundle new cosmetics, weapons, traits, and the early 2027 roadmap updates, including the new \"Escape Protocol\" game mode.",
-    "content": [
-      "The Switch 2 version of the cooperative third-person shooter sequel Aliens: Fireteam Elite 2 is officially scheduled to launch on March 9, 2027, according to an announcement from publisher Daybreak Game Company and developer Cold Iron Studios. Along with the digital Switch 2 release, physical editions of the game will also become available on the exact same day for PlayStation 5, Xbox Series X/S, and the Switch 2, though the Nintendo version will utilize a game-key card format.",
-      "Aliens: Fireteam Elite 2 originally made its debut for PlayStation 5, Xbox Series X/S, and PC via Steam and the Epic Games Store on August 25. The upcoming Switch 2 and physical editions will ship with additional content built-in, including new cosmetics, weapons, and traits for players to utilize in combat.",
-      "Furthermore, these new releases will incorporate the early 2027 game and quality-of-life updates outlined in the official 2027 roadmap. This includes the highly anticipated new \"Escape Protocol\" game mode, which is scheduled to roll out during the first half of the year across supported platforms.",
-      "Providing a definitive cooperative Aliens experience, the game drops up to four players into the boots of Colonial Marines facing off against overwhelming hordes of Xenomorphs. Featuring deeper squad mechanics, smarter enemies, and a fully customizable Specialist class, players must coordinate their abilities to survive hostile corners of the universe where every room could be their last."
-    ],
-    "highlights": [
-      "Aliens: Fireteam Elite 2 launches for Switch 2 on March 9, 2027.",
-      "Physical editions for PS5, Xbox Series, and Switch 2 arrive on the same day.",
-      "Switch 2 physical version will be distributed via a game-key card.",
-      "Releases will include new cosmetics, weapons, traits, and the \"Escape Protocol\" mode."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans are buzzing with excitement over the upcoming physical releases and the confirmation of the Switch 2 port date. Many players on social media are discussing the inclusion of the new \"Escape Protocol\" mode and appreciating the availability of physical game discs and cards. Some debate centers around the use of game-key cards for the Nintendo platform, but overall enthusiasm for more cooperative xenomorph action remains high.",
-      "viewpoints": [
-        {
-          "stance": "Physical Media Enthusiasts",
-          "detail": "Many collectors are thrilled to see physical editions arriving for both consoles and the Switch 2, ensuring permanent shelf presence for the sequel. However, a few players have noted mixed feelings regarding the use of game-key cards for Nintendo's hardware."
-        },
-        {
-          "stance": "Co-op Gamers",
-          "detail": "Fans of the franchise are eagerly looking forward to the roadmap updates and the \"Escape Protocol\" game mode arriving in early 2027. They praise the team-based mechanics and are excited to see the community expand to the Switch 2 platform."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Aliens: Fireteam Elite 2",
-    "gameScale": "AA",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "March 9, 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Gematsu",
-    "url": "https://www.gematsu.com/2026/12/aliens-fireteam-elite-2-for-switch-2-launches-march-9-2027-alongside-physical-editions",
-    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Aliens-Fireteam-Elite-2_12-15-26.jpg",
-    "publishedAt": "2026-12-15T18:13:10.000Z"
   },
   {
     "id": "0671da8b5d26a005",
@@ -2648,54 +2698,55 @@
     "publishedAt": "2026-12-14T18:56:46.000Z"
   },
   {
-    "id": "c1e47b258171f894",
-    "title": "GTA 6 Radio Host Rejected Songs Out of Dislike as Trolls Exploit Xbox AI Moderation",
-    "summary": "Players on Reddit are buzzing over revelations that a GTA 6 radio host intentionally rejected bands they dislike, while a separate wave of Xbox account suspensions hit users due to trolls exploiting automated AI moderation with the achievement name 'Tits Ass Drug Money'.",
+    "id": "995d0838d2e4caa8",
+    "title": "Aliens: Fireteam Elite 2 for Switch 2 and Physical Editions Launch in March 2027",
+    "summary": "Publisher Daybreak Game Company and developer Cold Iron Studios have announced that Aliens: Fireteam Elite 2 will launch for the Switch 2 alongside physical editions for PS5, Xbox Series, and Switch 2 on March 9, 2027. The upcoming releases will bundle new cosmetics, weapons, traits, and the early 2027 roadmap updates, including the new \"Escape Protocol\" game mode.",
     "content": [
-      "Recent discussions within the gaming community have brought light to behind-the-scenes details regarding GTA 6's in-game radio stations. Fans discovered that a radio host actively rejected songs for his station because he personally dislikes the bands involved, leaving players disappointed by the narrow and overly old-school playlist.",
-      "Community reactions on Reddit highlighted widespread frustration over this curatorial choice. Many users argued that the decision prevents newer bands from getting a spotlight and creates an unnecessary gap between the player base and the radio station's target audience.",
-      "Meanwhile, Xbox users faced a completely separate headache involving platform safety systems. Trolls looking to cause trouble took full advantage of Microsoft's automated AI moderation tools by reporting player profiles referencing the Achievement phrase 'Tits Ass Drug Money'.",
-      "This exploit led directly to multiple unwarranted Xbox account suspensions across the platform. Players criticized the effectiveness of these automated systems, pointing out how easily bad actors can weaponize god-awful AI moderation tools against innocent gamers."
+      "The Switch 2 version of the cooperative third-person shooter sequel Aliens: Fireteam Elite 2 is officially scheduled to launch on March 9, 2027, according to an announcement from publisher Daybreak Game Company and developer Cold Iron Studios. Along with the digital Switch 2 release, physical editions of the game will also become available on the exact same day for PlayStation 5, Xbox Series X/S, and the Switch 2, though the Nintendo version will utilize a game-key card format.",
+      "Aliens: Fireteam Elite 2 originally made its debut for PlayStation 5, Xbox Series X/S, and PC via Steam and the Epic Games Store on August 25. The upcoming Switch 2 and physical editions will ship with additional content built-in, including new cosmetics, weapons, and traits for players to utilize in combat.",
+      "Furthermore, these new releases will incorporate the early 2027 game and quality-of-life updates outlined in the official 2027 roadmap. This includes the highly anticipated new \"Escape Protocol\" game mode, which is scheduled to roll out during the first half of the year across supported platforms.",
+      "Providing a definitive cooperative Aliens experience, the game drops up to four players into the boots of Colonial Marines facing off against overwhelming hordes of Xenomorphs. Featuring deeper squad mechanics, smarter enemies, and a fully customizable Specialist class, players must coordinate their abilities to survive hostile corners of the universe where every room could be their last."
     ],
     "highlights": [
-      "A GTA 6 radio host allegedly rejected bands for his in-game station purely out of personal dislike.",
-      "Fans expressed disappointment that the radio playlist leans too heavily into old-school tracks.",
-      "Trolls weaponized Microsoft's AI moderation tools to trigger wrongful Xbox account suspensions.",
-      "Profiles were targeted using the achievement name 'Tits Ass Drug Money' to trick automated systems."
+      "Aliens: Fireteam Elite 2 launches for Switch 2 on March 9, 2027.",
+      "Physical editions for PS5, Xbox Series, and Switch 2 arrive on the same day.",
+      "Switch 2 physical version will be distributed via a game-key card.",
+      "Releases will include new cosmetics, weapons, traits, and the \"Escape Protocol\" mode."
     ],
     "socialPulse": {
-      "sentiment": "Backlash",
+      "sentiment": "Hyped",
       "viralPlatforms": [
+        "X / Twitter",
         "Reddit",
-        "X / Twitter"
+        "YouTube"
       ],
-      "summary": "Gamers on social media are heavily criticizing both the curator decisions behind GTA 6's radio stations and Microsoft's flawed automated moderation. Players feel alienated by the narrow music selection and outraged that trolls can easily manipulate Xbox safety systems to issue unfair account bans.",
+      "summary": "Fans are buzzing with excitement over the upcoming physical releases and the confirmation of the Switch 2 port date. Many players on social media are discussing the inclusion of the new \"Escape Protocol\" mode and appreciating the availability of physical game discs and cards. Some debate centers around the use of game-key cards for the Nintendo platform, but overall enthusiasm for more cooperative xenomorph action remains high.",
       "viewpoints": [
         {
-          "stance": "Frustrated with Radio Curation",
-          "detail": "Fans feel the radio host's personal bias ruined the soundtrack's potential by excluding newer bands and locking out broader fan appeal. Many believe the playlist ended up too outdated for the majority of the player base."
+          "stance": "Physical Media Enthusiasts",
+          "detail": "Many collectors are thrilled to see physical editions arriving for both consoles and the Switch 2, ensuring permanent shelf presence for the sequel. However, a few players have noted mixed feelings regarding the use of game-key cards for Nintendo's hardware."
         },
         {
-          "stance": "Outraged by AI Moderation",
-          "detail": "Community members are slamming Microsoft for relying on automated tools that easily fall prey to malicious trolling. The wrongful suspensions have sparked renewed debate over the safety and reliability of current console reporting systems."
+          "stance": "Co-op Gamers",
+          "detail": "Fans of the franchise are eagerly looking forward to the roadmap updates and the \"Escape Protocol\" game mode arriving in early 2027. They praise the team-based mechanics and are excited to see the community expand to the Switch 2 platform."
         }
       ]
     },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
+    "category": "Console",
+    "gameTitle": "Aliens: Fireteam Elite 2",
+    "gameScale": "AA",
+    "fanbaseScore": 6,
     "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": true,
-    "controversyAngle": "AI Moderation Backlash",
+    "releaseWindow": "March 9, 2027",
+    "isControversy": false,
+    "controversyAngle": "",
     "isTrending": false,
-    "importance": 8,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-achievement-ai-xbox-profile-ban-2001008472",
-    "image": "https://kotaku.com/app/uploads/2026/12/titsass-1280x720.jpg",
-    "publishedAt": "2026-12-14T10:00:52.000Z"
+    "importance": 6,
+    "source": "Gematsu",
+    "url": "https://www.gematsu.com/2026/12/aliens-fireteam-elite-2-for-switch-2-launches-march-9-2027-alongside-physical-editions",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Aliens-Fireteam-Elite-2_12-15-26.jpg",
+    "publishedAt": "2026-12-15T18:13:10.000Z"
   },
   {
     "id": "47cf104cb9f21bf8",
@@ -2850,6 +2901,57 @@
     "publishedAt": "2026-12-14T14:21:26.000Z"
   },
   {
+    "id": "66e21fd7269119e6",
+    "title": "Xbox Confirms Players Incorrectly Suspended Over GTA 6 Achievement Profanity",
+    "summary": "Xbox has acknowledged and fixed an issue where players were receiving two-day suspensions due to an automated moderation trap triggered by a Grand Theft Auto 6 achievement title containing profanity. The problem occurred when automated activity feed shares of the achievement were reported by other users.",
+    "content": [
+      "Over the past week, several Xbox players reported receiving unexpected two-day suspensions for reasons that initially remained unclear. The automated notice from Xbox stated that the accounts violated Community Standards by being unable to communicate, join multiplayer games, or upload media to the Xbox network.",
+      "Investigation by the community eventually pointed toward a specific achievement in Grand Theft Auto 6 titled 'T**s Ass Drug Money', which players unlock upon completing Chapter 2. While countless players earned the achievement, only some faced suspensions, raising questions about why certain accounts were singled out.",
+      "The mystery was solved when the official Xbox Support account on X clarified the situation. When players earn achievements, they can automatically or manually post to their activity feeds, making them visible to others on the network.",
+      "According to Xbox Support, some community members were seeing the profanity-laden achievement title on their feeds and reporting it, which inadvertently triggered the platform's automated moderation systems to issue unjust penalties.",
+      "Xbox has since issued a fix and started reversing all incorrect suspensions handed out for this reason. Players still concerned about the issue can disable activity feed sharing by going into their profile preferences."
+    ],
+    "highlights": [
+      "Xbox players received two-day suspensions after unlocking a specific Grand Theft Auto 6 Chapter 2 achievement.",
+      "The automated bans were triggered when other users reported the achievement title for profanity on activity feeds.",
+      "Xbox has rolled out a fix and is actively removing the incorrect suspensions from affected accounts.",
+      "Players can turn off activity feed sharing in their settings to prevent automatic sharing of achievements."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Players expressed a mix of frustration over the automated moderation failures and amusement at the absurdity of getting banned for earning a standard game achievement. Many criticized the heavy-handed automated reporting system, while others pointed out that simple profile settings could mitigate the issue.",
+      "viewpoints": [
+        {
+          "stance": "Automated Moderation Flaw",
+          "detail": "Many users argued that platforms should not penalize players for automated game system integrations like achievement tracking. Punishing users for developer-chosen achievement text highlights a major disconnect in platform safety automation."
+        },
+        {
+          "stance": "User Reporting Abuse",
+          "detail": "Some community members noted that snitching on automated activity feed posts is an unnecessary overreaction. Players should be able to share their progress without fear of malicious or overly sensitive reports."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": true,
+    "controversyAngle": "Automated Suspension Ban",
+    "isTrending": false,
+    "importance": 8,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title",
+    "image": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-14T10:02:14.000Z"
+  },
+  {
     "id": "27883521352fd9ba",
     "title": "The Witcher 4 Welcomes Back Geralt of Rivia, But He Won't Be Playable",
     "summary": "CD Projekt Red revealed a stunning new cinematic trailer for The Witcher 4 at The Game Awards 2026, confirming the return of fan-favorite Geralt of Rivia. However, developers clarified that Geralt will only have a limited, non-playable role as the spotlight shifts entirely to Ciri for this new trilogy.",
@@ -2902,57 +3004,6 @@
     "publishedAt": "2026-12-14T14:58:19.000Z"
   },
   {
-    "id": "66e21fd7269119e6",
-    "title": "Xbox Confirms Players Incorrectly Suspended Over GTA 6 Achievement Profanity",
-    "summary": "Xbox has acknowledged and fixed an issue where players were receiving two-day suspensions due to an automated moderation trap triggered by a Grand Theft Auto 6 achievement title containing profanity. The problem occurred when automated activity feed shares of the achievement were reported by other users.",
-    "content": [
-      "Over the past week, several Xbox players reported receiving unexpected two-day suspensions for reasons that initially remained unclear. The automated notice from Xbox stated that the accounts violated Community Standards by being unable to communicate, join multiplayer games, or upload media to the Xbox network.",
-      "Investigation by the community eventually pointed toward a specific achievement in Grand Theft Auto 6 titled 'T**s Ass Drug Money', which players unlock upon completing Chapter 2. While countless players earned the achievement, only some faced suspensions, raising questions about why certain accounts were singled out.",
-      "The mystery was solved when the official Xbox Support account on X clarified the situation. When players earn achievements, they can automatically or manually post to their activity feeds, making them visible to others on the network.",
-      "According to Xbox Support, some community members were seeing the profanity-laden achievement title on their feeds and reporting it, which inadvertently triggered the platform's automated moderation systems to issue unjust penalties.",
-      "Xbox has since issued a fix and started reversing all incorrect suspensions handed out for this reason. Players still concerned about the issue can disable activity feed sharing by going into their profile preferences."
-    ],
-    "highlights": [
-      "Xbox players received two-day suspensions after unlocking a specific Grand Theft Auto 6 Chapter 2 achievement.",
-      "The automated bans were triggered when other users reported the achievement title for profanity on activity feeds.",
-      "Xbox has rolled out a fix and is actively removing the incorrect suspensions from affected accounts.",
-      "Players can turn off activity feed sharing in their settings to prevent automatic sharing of achievements."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Players expressed a mix of frustration over the automated moderation failures and amusement at the absurdity of getting banned for earning a standard game achievement. Many criticized the heavy-handed automated reporting system, while others pointed out that simple profile settings could mitigate the issue.",
-      "viewpoints": [
-        {
-          "stance": "Automated Moderation Flaw",
-          "detail": "Many users argued that platforms should not penalize players for automated game system integrations like achievement tracking. Punishing users for developer-chosen achievement text highlights a major disconnect in platform safety automation."
-        },
-        {
-          "stance": "User Reporting Abuse",
-          "detail": "Some community members noted that snitching on automated activity feed posts is an unnecessary overreaction. Players should be able to share their progress without fear of malicious or overly sensitive reports."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": true,
-    "controversyAngle": "Automated Suspension Ban",
-    "isTrending": false,
-    "importance": 8,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title",
-    "image": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-14T10:02:14.000Z"
-  },
-  {
     "id": "b4a282c66b1cb3d7",
     "title": "GTA 6 Players Discover Disgusting Manure-Spraying Exploit to Rob Jewelry Stores Risk-Free",
     "summary": "Grand Theft Auto 6 players have found a hilarious and foul new life-hack that allows them to rob jewelry stores without triggering police alerts by using a tractor filled with fresh manure. By spraying the foul-smelling cargo, players can force guards and employees to evacuate the store instantly, leaving the shop wide open for a clean smash-and-grab.",
@@ -3002,57 +3053,5 @@
     "url": "https://www.gamespot.com/articles/gta-6-players-have-found-a-pretty-crappy-way-to-rob-jewelry-stores",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200",
     "publishedAt": "2026-12-14T15:50:59.000Z"
-  },
-  {
-    "id": "421b65a16abd610a",
-    "title": "Genshin Impact Version 7.3 Release Time and Snezhnaya Update Schedule",
-    "summary": "Genshin Impact version 7.3 is just around the corner, bringing the final archon, the Tsaritsa, to the game alongside a new Snezhnaya storyline. Players will soon be able to experience the upcoming patch after a standard five-hour maintenance window.",
-    "content": [
-      "Genshin Impact's 7.3 patch is coming soon, finally adding the Tsaritsa, the last archon, Anastasya, as a playable character. The story continues in Snezhnaya, as things start to hit a fever pitch, delivering a massive update for the popular action RPG.",
-      "Genshin Impact will go down for maintenance on Tuesday, Dec. 15 or Wednesday, Dec. 16, depending on your local time zone. The servers will be unavailable for approximately five hours while HoYoverse deploys the new update.",
-      "Players are advised to burn their resin before maintenance starts if they wish, while keeping in mind that a new battle pass will launch as soon as the update goes live. Saving some resources to farm new materials or contribute to the new pass is also recommended.",
-      "The servers usually come back online on schedule, and sometimes even early, though minor fluctuations can occur depending on how the deployment goes. HoYoverse generally adheres closely to their scheduled maintenance windows.",
-      "This patch is a major milestone, introducing the Cryo bow-user Anastasya and the Electro claymore-user Danica in separate banners. Additionally, a slew of new events will let players earn a free four-star claymore and a plethora of enhancement items."
-    ],
-    "highlights": [
-      "Version 7.3 introduces the final archon, the Tsaritsa named Anastasya, as a playable Cryo bow-user.",
-      "Maintenance begins on Dec. 15 or Dec. 16 depending on your time zone and lasts for about five hours.",
-      "Danica, an Electro claymore-user, will also arrive in her own banner during the update.",
-      "New events will offer players a free four-star claymore and plenty of enhancement items."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "The community is overwhelmingly excited about the arrival of the Tsaritsa and the continuation of the Snezhnaya storyline. Fans are discussing team compositions for Anastasya and planning out their Primogem savings for the upcoming banner drops.",
-      "viewpoints": [
-        {
-          "stance": "Archon Collector Excitement",
-          "detail": "Players are thrilled to finally complete the collection of all seven archons after years of waiting. The reveal of Anastasya's kit has sparked heavy theorycrafting across the community."
-        },
-        {
-          "stance": "Resource Preparation",
-          "detail": "Community members are actively sharing tips on how to efficiently manage resin and pre-farm materials ahead of the five-hour maintenance window. Everyone wants to be ready the second the servers go live."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Genshin Impact",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "December 2023",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/genshin-impact-version-7-3-release-times-maintenance-end",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/key-art-en.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-14T15:04:10.000Z"
   }
 ]
