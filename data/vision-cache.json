@@ -1,4 +1,28 @@
 {
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Toxic-Crusaders-Date_12-16-26.jpg::toxic crusaders": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is official, vibrant key art for Toxic Crusaders, featuring the main characters and game logo, making it visually appealing and topically perfect for the article headline",
+    "checkedAt": "2026-12-17T16:04:05.809Z"
+  },
+  "https://kotaku.com/app/uploads/2026/11/Grand-Theft-Auto-VI_20261109212016-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game screenshot featuring GTA 6's protagonist overlooking a detailed city skyline, making it perfectly relevant and visually striking for th",
+    "checkedAt": "2026-12-17T16:02:41.099Z"
+  },
+  "https://assetsio.gnwcdn.com/GTA-6-First-Impressions---Header.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game cutscene screenshot from Grand Theft Auto 6, perfectly matching the mission guide article topic and displaying sharp, vibrant visuals.",
+    "checkedAt": "2026-12-17T16:02:03.122Z"
+  },
+  "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=1200&quality=85&format=jpg&auto=webp::world of warcraft": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly depicts World of Warcraft gameplay featuring a dwarf shaman casting lightning, directly matching the franchise of the article. It is sharp, well-composed, and vis",
+    "checkedAt": "2026-12-17T16:01:55.781Z"
+  },
   "https://kotaku.com/app/uploads/2026/06/Halo-Campaign-Evolved-official-artwork-Xbox.jpg::halo": {
     "ok": true,
     "score": 9,
@@ -2794,17 +2818,5 @@
     "score": 9,
     "reason": "The image features high-quality key art of Master Chief from Halo against a vibrant backdrop, perfectly fitting the article headline about a new Halo game.",
     "checkedAt": "2026-12-03T18:02:33.520Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/vibe-codes-1-1280x732.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features official-looking GTA 6 characters combined with a funny overlay referencing AI chatbot coding prompts, perfectly fitting the satirical and topical headline about",
-    "checkedAt": "2026-12-03T16:02:15.428Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-nicole-cartel-heist-outcome-1.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 7,
-    "reason": "The image features an in-game character screenshot from Grand Theft Auto 6, which directly aligns with the article subject. The visual quality is clean and sharp, making it suitabl",
-    "checkedAt": "2026-12-03T16:02:03.835Z"
   }
 }
