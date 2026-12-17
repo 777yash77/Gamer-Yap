@@ -1,4 +1,16 @@
 {
+  "https://assetsio.gnwcdn.com/Ion-WoW.jpg?width=1200&quality=85&format=jpg&auto=webp::world of warcraft": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a portrait of a developer combined with World of Warcraft artwork, which directly fits an article about a new executive producer and update changes. It is visual",
+    "checkedAt": "2026-12-17T02:02:02.177Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image features official key art from Grand Theft Auto 6 depicting the main protagonists, making it highly relevant to the article and visually striking with vibrant colors and ",
+    "checkedAt": "2026-12-17T02:01:47.099Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-tattoos.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -533,12 +545,6 @@
     "reason": "The image shows an awards ceremony setting fitting for The Game Awards 2026, featuring a person holding a trophy. While it does not show direct Grand Theft Auto 6 gameplay, it dire",
     "checkedAt": "2026-12-13T10:01:55.331Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clear, high-quality in-game cutscene screenshot featuring the protagonist from Grand Theft Auto 6, perfectly matching the article's topic and maintaining high visual",
-    "checkedAt": "2026-12-13T10:01:37.770Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/i4bJsyGY7yuSfNnvpyTxQj-1920-80.jpg::the witcher 4": {
     "ok": true,
     "score": 8,
@@ -616,12 +622,6 @@
     "score": 8,
     "reason": "The image features striking black-and-white game art that fits a general gaming news article about upcoming Steam reveals well, offering strong composition and contrast.",
     "checkedAt": "2026-12-12T20:02:14.604Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/valorant-short-film-january-2027-fade.jpg::valorant": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features high-quality cinematic art relevant to Valorant and its universe, offering an engaging and sharp close-up shot that works well as a thumbnail.",
-    "checkedAt": "2026-12-12T18:04:31.918Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/resident-evil-taz-screenshot.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85::resident evil fragments": {
     "ok": true,
@@ -1379,12 +1379,6 @@
     "reason": "The image features Sylveon, a popular Pokémon known for affection and bonds, perfectly fitting a Valentine's Day themed Pokémon TCG article. The visual composition is clean, vibran",
     "checkedAt": "2026-12-07T04:02:27.269Z"
   },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an authentic in-game cutscene from Grand Theft Auto 6 depicting characters relaxing on a couch with a controller, making it highly relevant to an article about G",
-    "checkedAt": "2026-12-07T02:02:04.581Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::the legend of zelda: ocarina of time": {
     "ok": false,
     "score": 3,
@@ -1643,6 +1637,12 @@
     "reason": "The image is a high-quality, sharp in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the primary game and article context. It is visually compelling with grea",
     "checkedAt": "2026-12-13T10:01:42.496Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clear, high-quality in-game cutscene screenshot featuring the protagonist from Grand Theft Auto 6, perfectly matching the article's topic and maintaining high visual",
+    "checkedAt": "2026-12-13T10:01:37.770Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.1920x1080.jpg?t=1796909401::control resonant": {
     "ok": false,
     "score": 2,
@@ -1678,6 +1678,12 @@
     "score": 4,
     "reason": "The image shows an anime-style character which does not fit the Resident Evil franchise aesthetic or the specific Resident Evil Fragments anthology topic, making it irrelevant desp",
     "checkedAt": "2026-12-12T20:02:36.983Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/valorant-short-film-january-2027-fade.jpg::valorant": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features high-quality cinematic art relevant to Valorant and its universe, offering an engaging and sharp close-up shot that works well as a thumbnail.",
+    "checkedAt": "2026-12-12T18:04:31.918Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/12881931/Veevee_Volley.png?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
     "ok": false,
@@ -2176,6 +2182,12 @@
     "score": 9,
     "reason": "The image features high-quality animated art directly related to the game Dispatch, depicting a scene from the title, making it both topically relevant and visually appealing for a",
     "checkedAt": "2026-12-07T08:01:50.114Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an authentic in-game cutscene from Grand Theft Auto 6 depicting characters relaxing on a couch with a controller, making it highly relevant to an article about G",
+    "checkedAt": "2026-12-07T02:02:04.581Z"
   },
   "https://kotaku.com/app/uploads/2026/12/gtacocacola.jpg::grand theft auto 6": {
     "ok": false,
