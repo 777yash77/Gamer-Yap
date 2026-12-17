@@ -1,4 +1,10 @@
 {
+  "https://assetsio.gnwcdn.com/Jason_and_Lucia_10.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality promotional or in-game artwork from Grand Theft Auto 6, perfectly matching the headline about the game's music and themes. It is visually striking, ",
+    "checkedAt": "2026-12-17T12:02:13.730Z"
+  },
   "https://assetsio.gnwcdn.com/Witcher-4-Kapuscinski.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::the witcher 4": {
     "ok": true,
     "score": 8,
@@ -569,6 +575,12 @@
     "reason": "The image shows an awards ceremony setting fitting for The Game Awards 2026, featuring a person holding a trophy. While it does not show direct Grand Theft Auto 6 gameplay, it dire",
     "checkedAt": "2026-12-13T10:01:55.331Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clear, high-quality in-game cutscene screenshot featuring the protagonist from Grand Theft Auto 6, perfectly matching the article's topic and maintaining high visual",
+    "checkedAt": "2026-12-13T10:01:37.770Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/i4bJsyGY7yuSfNnvpyTxQj-1920-80.jpg::the witcher 4": {
     "ok": true,
     "score": 8,
@@ -712,12 +724,6 @@
     "score": 8,
     "reason": "The image features a stop-motion style puppet resembling Lord Salazar from Resident Evil 4, perfectly fitting the article's news about a wild animated anthology series and DLC for ",
     "checkedAt": "2026-12-12T02:03:41.263Z"
-  },
-  "https://assetsio.gnwcdn.com/Marvel-Rivals-Dracula.png?width=1200&quality=85&format=jpg&auto=webp::marvel rivals": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a sharp, vibrant, and well-composed close-up of Dracula from Marvel Rivals, perfectly aligning with the article headline about the new Vanguard hero.",
-    "checkedAt": "2026-12-12T02:02:59.152Z"
   },
   "https://assetsio.gnwcdn.com/marvel-iron-man-steam-genai-disclosure-briefly-gone-01.jpg?width=1200&quality=85&format=jpg&auto=webp::marvel's iron man": {
     "ok": true,
@@ -1247,12 +1253,6 @@
     "reason": "The image features a detailed, high-resolution in-game character model fitting the zombie survival horror theme of Back 4 Blood 2. It is visually striking, well-composed, and serve",
     "checkedAt": "2026-12-08T12:01:56.934Z"
   },
-  "https://assetsio.gnwcdn.com/FE-FW-Anna.jpg?width=1200&quality=85&format=jpg&auto=webp::fire emblem: fortune's weave": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a sharp, vibrant in-game character portrait from Fire Emblem, perfectly matching the article about an update and expansion pass content for the game.",
-    "checkedAt": "2026-12-08T12:01:44.138Z"
-  },
   "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=1200&quality=85&format=jpg&auto=webp::portal 2": {
     "ok": true,
     "score": 9,
@@ -1361,29 +1361,11 @@
     "reason": "The image features high-quality key art of Fortnite characters against a vibrant sky backdrop, making it visually appealing and directly relevant to an article about Fortnite.",
     "checkedAt": "2026-12-07T18:02:28.875Z"
   },
-  "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::star wars galactic racer": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly shows a character from Star Wars podracing in front of a podracer, directly corresponding to the update featuring characters from Episode One. While the lighting ",
-    "checkedAt": "2026-12-07T14:02:47.965Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/M468cwcQutVSyhiQd5AcBA-1920-80.png::world of warcraft": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an in-game screenshot from World of Warcraft showing a glitchy or malformed model, which fits the humorous tone of the article discussing removed and bugged tale",
-    "checkedAt": "2026-12-07T14:02:20.266Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::rayman legends retold": {
     "ok": true,
     "score": 9,
     "reason": "The image features vibrant and official-looking key art/gameplay artwork depicting Rayman and other characters from Rayman Legends, making it highly relevant and visually appealing",
     "checkedAt": "2026-12-07T14:01:47.065Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/miles-morales-flees-from-many-other-version-of-spider-man-in-beyond-the-spider-verse.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:spide-man-faces-his": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image is highly relevant to the headline about Beyond the Spider-Verse, featuring Spider-Man in a dynamic, highly vibrant, and visually striking scene that matches the movie's ",
-    "checkedAt": "2026-12-07T12:02:23.532Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1685,12 +1667,6 @@
     "reason": "The image is a high-quality, sharp in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the primary game and article context. It is visually compelling with grea",
     "checkedAt": "2026-12-13T10:01:42.496Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clear, high-quality in-game cutscene screenshot featuring the protagonist from Grand Theft Auto 6, perfectly matching the article's topic and maintaining high visual",
-    "checkedAt": "2026-12-13T10:01:37.770Z"
-  },
   "https://assetsio.gnwcdn.com/gta-6-art.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1816,6 +1792,12 @@
     "score": 9,
     "reason": "The image features high-quality key art or render assets featuring characters likely associated with Fortnite, fitting the leaked trailer and update theme well. It is visually stri",
     "checkedAt": "2026-12-12T02:03:06.268Z"
+  },
+  "https://assetsio.gnwcdn.com/Marvel-Rivals-Dracula.png?width=1200&quality=85&format=jpg&auto=webp::marvel rivals": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a sharp, vibrant, and well-composed close-up of Dracula from Marvel Rivals, perfectly aligning with the article headline about the new Vanguard hero.",
+    "checkedAt": "2026-12-12T02:02:59.152Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/witchergaga.png?w=1200::the witcher 4": {
     "ok": false,
@@ -2147,6 +2129,12 @@
     "reason": "The image is an authentic, high-quality cutscene screenshot from Grand Theft Auto 6 depicting characters Lucia and Jason with their hands up, which is a perfect visual fit for an a",
     "checkedAt": "2026-12-08T14:02:54.961Z"
   },
+  "https://assetsio.gnwcdn.com/FE-FW-Anna.jpg?width=1200&quality=85&format=jpg&auto=webp::fire emblem: fortune's weave": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a sharp, vibrant in-game character portrait from Fire Emblem, perfectly matching the article about an update and expansion pass content for the game.",
+    "checkedAt": "2026-12-08T12:01:44.138Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/CarlyRaeJepsen.jpg?w=1200::grand theft auto 6": {
     "ok": false,
     "score": 1,
@@ -2189,6 +2177,12 @@
     "reason": "The image features a live-action actor from a movie/television context, which violates the rule against using live-action TV show or actor photos for general gaming industry news a",
     "checkedAt": "2026-12-07T16:06:47.353Z"
   },
+  "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::star wars galactic racer": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly shows a character from Star Wars podracing in front of a podracer, directly corresponding to the update featuring characters from Episode One. While the lighting ",
+    "checkedAt": "2026-12-07T14:02:47.965Z"
+  },
   "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::star wars galactic racer": {
     "ok": false,
     "score": 4,
@@ -2200,6 +2194,12 @@
     "score": 4,
     "reason": "The image clearly shows a character resembling Sebulba alongside a podracer from Star Wars Galactic Racer, making it topically relevant. However, the lighting is extremely dark, mu",
     "checkedAt": "2026-12-07T14:02:38.797Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/M468cwcQutVSyhiQd5AcBA-1920-80.png::world of warcraft": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an in-game screenshot from World of Warcraft showing a glitchy or malformed model, which fits the humorous tone of the article discussing removed and bugged tale",
+    "checkedAt": "2026-12-07T14:02:20.266Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/11/Marvel-Rivals-Nightcrawler-.jpg::marvel rivals": {
     "ok": true,
@@ -2218,6 +2218,12 @@
     "score": 2,
     "reason": "The image features a live-action actor (Brad Pitt) from a film context, which violates the rule against using live-action TV show or actor photos for gaming industry news articles.",
     "checkedAt": "2026-12-07T12:05:21.305Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/miles-morales-flees-from-many-other-version-of-spider-man-in-beyond-the-spider-verse.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:spide-man-faces-his": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image is highly relevant to the headline about Beyond the Spider-Verse, featuring Spider-Man in a dynamic, highly vibrant, and visually striking scene that matches the movie's ",
+    "checkedAt": "2026-12-07T12:02:23.532Z"
   },
   "https://assetsio.gnwcdn.com/dispatch-invisigal-will-remember-that.jpg?width=1200&quality=85&format=jpg&auto=webp::dispatch": {
     "ok": true,
@@ -2818,17 +2824,5 @@
     "score": 8,
     "reason": "The image features an authentic in-game screenshot from Grand Theft Auto 6 depicting the main characters, making it highly relevant to the article. It is visually clear, well-compo",
     "checkedAt": "2026-12-03T12:02:22.923Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/27/vintage-vice-city-pack-vapid-stanier-02-1795782728767.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art from Grand Theft Auto 6, showing the main protagonists in a classic car scene that is vibrant, visually appealing, and highly relevant to th",
-    "checkedAt": "2026-12-03T12:02:05.196Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979690/ss_8632397359039045fc6c638f843272bf775b7efa.1920x1080.jpg?t=1795056640::the ascent": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, high-quality in-game screenshot from The Ascent showcasing its signature isometric cyberpunk action and combat, making it highly relevant and visually str",
-    "checkedAt": "2026-12-03T10:02:26.832Z"
   }
 }
