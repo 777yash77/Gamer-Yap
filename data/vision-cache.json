@@ -1,4 +1,28 @@
 {
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Conscript-DC_12-17-26.jpg::conscript": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art for CONSCRIPT Director's Cut, perfectly matching the headline and game with clear, high-quality visuals and good composition.",
+    "checkedAt": "2026-12-17T20:03:01.674Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/zBXjPfrsDijbDn8itHz9CE.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a high-quality in-game character model and scene from Grand Theft Auto 6, perfectly matching the article's subject with sharp visual fidelity and engaging compos",
+    "checkedAt": "2026-12-17T20:02:54.612Z"
+  },
+  "https://assetsio.gnwcdn.com/Clutch-header-preview.jpg?width=1200&quality=85&format=jpg&auto=webp::clutch": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features two characters inside a sports car matching the racing theme of 'Clutch', with a stylized, cinematic look suitable for a gaming article preview thumbnail.",
+    "checkedAt": "2026-12-17T20:02:19.533Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/eEB2SePjUz5osfXraU5HwA-1920-80.jpg::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a sharp, high-quality close-up from The Witcher series (specifically highlighting a character resembling Ciri), which is directly relevant to an article discussi",
+    "checkedAt": "2026-12-17T20:02:10.552Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/1a284d0865d55-screenshotUrl.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -767,6 +791,12 @@
     "reason": "The image features a stop-motion style puppet resembling Lord Salazar from Resident Evil 4, perfectly fitting the article's news about a wild animated anthology series and DLC for ",
     "checkedAt": "2026-12-12T02:03:41.263Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/fortnite-infinite-ai-backlash.jpg::fortnite": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art or render assets featuring characters likely associated with Fortnite, fitting the leaked trailer and update theme well. It is visually stri",
+    "checkedAt": "2026-12-12T02:03:06.268Z"
+  },
   "https://assetsio.gnwcdn.com/marvel-iron-man-steam-genai-disclosure-briefly-gone-01.jpg?width=1200&quality=85&format=jpg&auto=webp::marvel's iron man": {
     "ok": true,
     "score": 9,
@@ -1379,6 +1409,24 @@
     "reason": "The image features high-quality, official Grand Theft Auto 6 cutscene art showing the main character Lucia aiming a gun from a vehicle, making it extremely relevant and visually st",
     "checkedAt": "2026-12-04T10:02:47.452Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/GiHMgpjWfcavDaW57cSuHF.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is of high visual quality, it depicts a character lifting weights from an entirely different game or franchise, making it completely irrelevant to an article abo",
+    "checkedAt": "2026-12-17T20:02:39.172Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/GiHMgpjWfcavDaW57cSuHF-2560-80.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image depicts a character lifting weights which appears to be from Grand Theft Auto 6 or a similar modern game, but it does not fit the article topic about PC mods, and the cha",
+    "checkedAt": "2026-12-17T20:02:36.025Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/GiHMgpjWfcavDaW57cSuHF-1920-80.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is visually sharp and well-rendered, the character shown does not match Grand Theft Auto 6 protagonists like Jason or Lucia, and appears to be from a different f",
+    "checkedAt": "2026-12-17T20:02:28.209Z"
+  },
   "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
     "ok": false,
     "score": 3,
@@ -1768,12 +1816,6 @@
     "score": 3,
     "reason": "The image directly combines Final Fantasy VII with an SSD to match the headline, making it relevant, but it features crude hand-drawn black markings that ruin the visual quality an",
     "checkedAt": "2026-12-12T02:03:58.307Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/fortnite-infinite-ai-backlash.jpg::fortnite": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art or render assets featuring characters likely associated with Fortnite, fitting the leaked trailer and update theme well. It is visually stri",
-    "checkedAt": "2026-12-12T02:03:06.268Z"
   },
   "https://assetsio.gnwcdn.com/Marvel-Rivals-Dracula.png?width=1200&quality=85&format=jpg&auto=webp::marvel rivals": {
     "ok": true,
@@ -2806,17 +2848,5 @@
     "score": 9,
     "reason": "The image features official key art for Grand Theft Auto 6, making it topically relevant to the article about the game. Visually, it is vibrant, high-quality, and well-composed as ",
     "checkedAt": "2026-12-03T22:02:16.031Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-16.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, official-looking in-game screenshot or promotional art featuring characters on motorcycles inside a building, directly fitting the Grand Theft Auto the",
-    "checkedAt": "2026-12-03T20:02:09.041Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/03/mixcollage-03-dec-2026-02-10-pm-2961-1796325108563.jpg?width=1280&format=jpg&auto=webp&quality=80::marvel's iron man": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly features characters from EA's Marvel's Iron Man reveal trailer, fitting the headline perfectly. It is a sharp, well-composed collage showcasing multiple heroes a",
-    "checkedAt": "2026-12-03T20:01:58.651Z"
   }
 }
