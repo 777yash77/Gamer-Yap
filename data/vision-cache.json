@@ -1,4 +1,10 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-lucia-holds-gun.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official, high-quality promotional screenshot from Grand Theft Auto 6 featuring the protagonist Lucia holding a gun, making it extremely relevant and visually compe",
+    "checkedAt": "2026-12-18T00:02:08.320Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-take-steroids-decline-decision-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1331,12 +1337,6 @@
     "reason": "The image features official Portal 2 key art depicting Chell with the Aperture Science Handheld Portal Device, perfectly matching the game and story update context. It is sharp, we",
     "checkedAt": "2026-12-08T10:02:53.017Z"
   },
-  "https://kotaku.com/app/uploads/2026/12/to-do-list-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official-looking Grand Theft Auto 6 characters in a nightclub setting, cleverly overlaid with a custom chore app notification matching the headline's theme. It i",
-    "checkedAt": "2026-12-08T10:02:00.530Z"
-  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/ANANTA-PS5-Pre-Order_12-07-26.jpg::ananta": {
     "ok": true,
     "score": 9,
@@ -1354,24 +1354,6 @@
     "score": 8,
     "reason": "The image features an in-game screenshot from Grand Theft Auto 6 depicting a character in a sunny, upscale enclave setting that fits the article's theme about parodying snooty boom",
     "checkedAt": "2026-12-08T04:01:58.121Z"
-  },
-  "https://kotaku.com/app/uploads/2026/11/GTa-666-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is sharp, vibrant, and visually compelling, featuring high-quality promotional artwork or a cinematic cutscene from Grand Theft Auto 6, perfectly matching the article top",
-    "checkedAt": "2026-12-08T02:02:53.263Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/rhuWMCZiWhUCDEv3HKeu7a-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly shows the vehicle mentioned in the headline within a game environment matching Grand Theft Auto 6, and it is sharp, well-composed, and visually appealing.",
-    "checkedAt": "2026-12-08T00:02:01.382Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/07/gta-6-jason-field-1796683395829.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows a character screenshot from Grand Theft Auto 6, making it topically relevant to the article about GTA 6. The visual composition, lighting, and clarity are solid, ma",
-    "checkedAt": "2026-12-08T00:01:51.951Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1396,6 +1378,18 @@
     "score": 9,
     "reason": "The image features high-quality, official Grand Theft Auto 6 cutscene art showing the main character Lucia aiming a gun from a vehicle, making it extremely relevant and visually st",
     "checkedAt": "2026-12-04T10:02:47.452Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason2.JPG?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 4,
+    "reason": "Although the image is visually dynamic with an explosion and city background, it appears to be from a different game (resembling Call of Duty or another military shooter) rather th",
+    "checkedAt": "2026-12-18T00:02:03.173Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason2.JPG?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 4,
+    "reason": "Although the image has decent visual fidelity featuring an explosion on a rooftop, the person pictured does not match Grand Theft Auto 6 characters or official media, making it irr",
+    "checkedAt": "2026-12-18T00:01:58.937Z"
   },
   "https://kotaku.com/app/uploads/2026/12/gtaending-1280x720.jpg::grand theft auto 6": {
     "ok": false,
@@ -2171,6 +2165,12 @@
     "reason": "The image features a sharp, vibrant in-game character portrait from Fire Emblem, perfectly matching the article about an update and expansion pass content for the game.",
     "checkedAt": "2026-12-08T12:01:44.138Z"
   },
+  "https://kotaku.com/app/uploads/2026/12/to-do-list-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official-looking Grand Theft Auto 6 characters in a nightclub setting, cleverly overlaid with a custom chore app notification matching the headline's theme. It i",
+    "checkedAt": "2026-12-08T10:02:00.530Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/CarlyRaeJepsen.jpg?w=1200::grand theft auto 6": {
     "ok": false,
     "score": 1,
@@ -2182,6 +2182,24 @@
     "score": 9,
     "reason": "The image features a high-quality, professional rendering of Iron Man with the Stark logo in the background, making it directly relevant to the article about Marvel's Iron Man game",
     "checkedAt": "2026-12-08T06:02:20.886Z"
+  },
+  "https://kotaku.com/app/uploads/2026/11/GTa-666-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is sharp, vibrant, and visually compelling, featuring high-quality promotional artwork or a cinematic cutscene from Grand Theft Auto 6, perfectly matching the article top",
+    "checkedAt": "2026-12-08T02:02:53.263Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/rhuWMCZiWhUCDEv3HKeu7a-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly shows the vehicle mentioned in the headline within a game environment matching Grand Theft Auto 6, and it is sharp, well-composed, and visually appealing.",
+    "checkedAt": "2026-12-08T00:02:01.382Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/07/gta-6-jason-field-1796683395829.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows a character screenshot from Grand Theft Auto 6, making it topically relevant to the article about GTA 6. The visual composition, lighting, and clarity are solid, ma",
+    "checkedAt": "2026-12-08T00:01:51.951Z"
   },
   "https://assets-prd.ignimgs.com/2026/09/12/blizzcon2026-blogroll-1789240267075.jpg?width=1280&format=jpg&auto=webp&quality=80::topic:blizz-skips-2027-perso": {
     "ok": true,
