@@ -1,4 +1,16 @@
 {
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Metacritic-Best-RPGs-2026.jpg?w=1200::the witcher 3: wild hunt": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a well-composed collage featuring various RPG characters and key art, perfectly fitting an article discussing the best RPGs of 2026. It is visually vibrant and engagin",
+    "checkedAt": "2026-12-18T14:05:36.831Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-pool.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "This is an official, vibrant promotional screenshot from Grand Theft Auto 6 showing a character in a pool floatie, perfectly matching the game and story context while being visuall",
+    "checkedAt": "2026-12-18T14:03:21.947Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/iuRU99tBoHCUomy9rvZHw8.jpg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -863,12 +875,6 @@
     "reason": "The image features high-quality key art or render assets featuring characters likely associated with Fortnite, fitting the leaked trailer and update theme well. It is visually stri",
     "checkedAt": "2026-12-12T02:03:06.268Z"
   },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-dslr-camera-zoom.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from Grand Theft Auto 6 featuring the in-game camera UI, fitting the game's setting and the article topic well.",
-    "checkedAt": "2026-12-12T02:02:48.143Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-roger-craig-smith.jpg::grand theft auto 6": {
     "ok": true,
     "score": 10,
@@ -1307,12 +1313,6 @@
     "reason": "The image is a clear in-game cutscene screenshot from Grand Theft Auto 6 showing characters in a setting relevant to the game's tone and visuals, making it a great thumbnail for a ",
     "checkedAt": "2026-12-09T02:02:05.319Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/1a2103393ff9f370ba9c95affa6713a8436f9f29/ss_1a2103393ff9f370ba9c95affa6713a8436f9f29.1920x1080.jpg?t=1796722255::persona 4 revival": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly depicts an in-game screenshot from Persona 4 Revival showing the main characters in a classroom setting, making it highly relevant to the article. It is sharp, vi",
-    "checkedAt": "2026-12-09T00:02:03.752Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22179902/Back_4_Blood___Stinger.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85::back 4 blood 2": {
     "ok": true,
     "score": 9,
@@ -1354,12 +1354,6 @@
     "score": 8,
     "reason": "The image features dynamic concept or storyboard art related to Rayman, fitting the article headline about Rayman and Daft Punk. The visual composition is vibrant and clear, making",
     "checkedAt": "2026-12-08T16:02:33.159Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-27.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality, official-looking key art/screenshot from Grand Theft Auto 6 showing the protagonist Lucia with a firearm and police lights in the background, makin",
-    "checkedAt": "2026-12-08T14:01:51.498Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-swamp-love-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1859,6 +1853,12 @@
     "reason": "The image features high-quality, vibrant in-game key art of Marvel's Iron Man hovering above a detailed cityscape at sunset, which is perfectly relevant to the article and visually",
     "checkedAt": "2026-12-12T02:02:53.145Z"
   },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-dslr-camera-zoom.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from Grand Theft Auto 6 featuring the in-game camera UI, fitting the game's setting and the article topic well.",
+    "checkedAt": "2026-12-12T02:02:48.143Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/witchergaga.png?w=1200::the witcher 4": {
     "ok": false,
     "score": 2,
@@ -2111,6 +2111,12 @@
     "reason": "The image is a stunning, high-resolution aerial screenshot featuring the open-world tropical environment typical of Grand Theft Auto 6's Leonida/Vice City setting, complete with a ",
     "checkedAt": "2026-12-09T02:01:53.691Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/1a2103393ff9f370ba9c95affa6713a8436f9f29/ss_1a2103393ff9f370ba9c95affa6713a8436f9f29.1920x1080.jpg?t=1796722255::persona 4 revival": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly depicts an in-game screenshot from Persona 4 Revival showing the main characters in a classroom setting, making it highly relevant to the article. It is sharp, vi",
+    "checkedAt": "2026-12-09T00:02:03.752Z"
+  },
   "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::persona 4 revival": {
     "ok": false,
     "score": 4,
@@ -2206,6 +2212,12 @@
     "score": 9,
     "reason": "The image is an authentic, high-quality cutscene screenshot from Grand Theft Auto 6 depicting characters Lucia and Jason with their hands up, which is a perfect visual fit for an a",
     "checkedAt": "2026-12-08T14:02:54.961Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-27.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality, official-looking key art/screenshot from Grand Theft Auto 6 showing the protagonist Lucia with a firearm and police lights in the background, makin",
+    "checkedAt": "2026-12-08T14:01:51.498Z"
   },
   "https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=1200&quality=85&format=jpg&auto=webp::back 4 blood 2": {
     "ok": true,
@@ -2872,17 +2884,5 @@
     "score": 3,
     "reason": "While the image is visually well-composed and sharp, it depicts characters from Grand Theft Auto Online or another unrelated franchise/content rather than GTA 6 or the specific sub",
     "checkedAt": "2026-12-04T16:02:16.334Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::world of warcraft": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an in-game World of Warcraft dragon, fitting the raid and update theme of the article well, and is vibrant and well-composed despite slightly dated character mod",
-    "checkedAt": "2026-12-04T14:02:52.308Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/04/gtavi-16-1796387738542.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, highly detailed screenshot from Grand Theft Auto 6 depicting the main characters relaxing on inner tubes, perfectly matching the game and maintaining exce",
-    "checkedAt": "2026-12-04T14:02:16.301Z"
   }
 }
