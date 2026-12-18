@@ -1337,23 +1337,11 @@
     "reason": "The image features official Portal 2 key art depicting Chell with the Aperture Science Handheld Portal Device, perfectly matching the game and story update context. It is sharp, we",
     "checkedAt": "2026-12-08T10:02:53.017Z"
   },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/ANANTA-PS5-Pre-Order_12-07-26.jpg::ananta": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art for ANANTA showing the main characters and the game's logo, making it perfectly relevant and visually attractive as a widescreen thumbnail.",
-    "checkedAt": "2026-12-08T08:02:45.425Z"
-  },
   "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-swamp-love-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
     "reason": "The image is an official, high-quality in-game screenshot from Grand Theft Auto 6 featuring the protagonists Lucia and Jason in a cinematic sunset scene. It is visually striking, v",
     "checkedAt": "2026-12-08T08:02:17.136Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5737a600-a42c-4ebf-9a2f-e3b4a9ab4d61.png?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an in-game screenshot from Grand Theft Auto 6 depicting a character in a sunny, upscale enclave setting that fits the article's theme about parodying snooty boom",
-    "checkedAt": "2026-12-08T04:01:58.121Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1378,6 +1366,12 @@
     "score": 9,
     "reason": "The image features high-quality, official Grand Theft Auto 6 cutscene art showing the main character Lucia aiming a gun from a vehicle, making it extremely relevant and visually st",
     "checkedAt": "2026-12-04T10:02:47.452Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/steam26-wintsale-1280x720.jpg::topic:steam-big-holid-winte": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image relates to the Steam Winter Sale, making it topically relevant, but it features loud YouTube-style green dollar sign overlays that make it look cluttered and cheap, viola",
+    "checkedAt": "2026-12-18T02:02:33.458Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason2.JPG?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
     "ok": false,
@@ -2171,6 +2165,12 @@
     "reason": "The image features official-looking Grand Theft Auto 6 characters in a nightclub setting, cleverly overlaid with a custom chore app notification matching the headline's theme. It i",
     "checkedAt": "2026-12-08T10:02:00.530Z"
   },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/ANANTA-PS5-Pre-Order_12-07-26.jpg::ananta": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art for ANANTA showing the main characters and the game's logo, making it perfectly relevant and visually attractive as a widescreen thumbnail.",
+    "checkedAt": "2026-12-08T08:02:45.425Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/CarlyRaeJepsen.jpg?w=1200::grand theft auto 6": {
     "ok": false,
     "score": 1,
@@ -2182,6 +2182,12 @@
     "score": 9,
     "reason": "The image features a high-quality, professional rendering of Iron Man with the Stark logo in the background, making it directly relevant to the article about Marvel's Iron Man game",
     "checkedAt": "2026-12-08T06:02:20.886Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5737a600-a42c-4ebf-9a2f-e3b4a9ab4d61.png?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an in-game screenshot from Grand Theft Auto 6 depicting a character in a sunny, upscale enclave setting that fits the article's theme about parodying snooty boom",
+    "checkedAt": "2026-12-08T04:01:58.121Z"
   },
   "https://kotaku.com/app/uploads/2026/11/GTa-666-1280x720.jpg::grand theft auto 6": {
     "ok": true,
@@ -2878,11 +2884,5 @@
     "score": 9,
     "reason": "The image is a gorgeous in-game screenshot matching the iconic visual style, environments, and architectural motifs of The Talos Principle series, perfectly fitting the announcemen",
     "checkedAt": "2026-12-04T02:02:47.367Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/01/blogroll-gta-6-merch-final-1796153289452.png?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly aligns with the article headline about GTA 6 merchandise drops, featuring branded sneakers, a custom controller, and promotional art. It is sharp, colorful, and ",
-    "checkedAt": "2026-12-04T02:02:06.711Z"
   }
 }
