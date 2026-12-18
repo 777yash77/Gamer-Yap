@@ -1,4 +1,28 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/iuRU99tBoHCUomy9rvZHw8.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features in-game characters from Grand Theft Auto 6 sitting on a couch playing a game with a controller, making it relevant to a story about early access to GTA 6, and it",
+    "checkedAt": "2026-12-18T12:02:41.836Z"
+  },
+  "https://assetsio.gnwcdn.com/Dave-the-Diver-(Godzilla).png?width=1200&quality=85&format=jpg&auto=webp::dave the diver": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image directly depicts the Godzilla DLC content for Dave the Diver mentioned in the headline, featuring vibrant in-game art, clear composition, and strong visual appeal.",
+    "checkedAt": "2026-12-18T12:02:15.041Z"
+  },
+  "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, professional in-game cutscene screenshot from Grand Theft Auto 6, showing the protagonists Jason and Lucia in an emotional embrace at night. It is topi",
+    "checkedAt": "2026-12-18T12:01:52.125Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the headline about the GTA 6 launch. The composition is sharp, dy",
+    "checkedAt": "2026-12-18T12:01:46.672Z"
+  },
   "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=1200&quality=85&format=jpg&auto=webp::guild wars 3": {
     "ok": true,
     "score": 8,
@@ -1241,12 +1265,6 @@
     "reason": "The image perfectly depicts the Teardown Rally mode update mentioned in the headline, showcasing voxel-style rally cars racing and kicking up dust on a destructible track with grea",
     "checkedAt": "2026-12-09T12:03:10.403Z"
   },
-  "https://assetsio.gnwcdn.com/Arkheron.png?width=1200&quality=85&format=jpg&auto=webp::arkheron": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is high-quality promotional key art depicting characters from Arkheron, making it visually striking and directly relevant to the article's topic.",
-    "checkedAt": "2026-12-09T12:01:48.425Z"
-  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/witcher4-Large.jpeg?w=1200::the witcher 4": {
     "ok": true,
     "score": 9,
@@ -1313,12 +1331,6 @@
     "reason": "The image is an in-game screenshot directly matching the headline topic featuring the Black Eagle warehouse location in Grand Theft Auto 6. It is sharp, visually engaging, well-com",
     "checkedAt": "2026-12-08T20:03:00.475Z"
   },
-  "https://kotaku.com/app/uploads/2026/12/gta-patch-3-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clear, high-quality in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the article's topic about missions and patches. It is visually engaging a",
-    "checkedAt": "2026-12-08T18:02:18.687Z"
-  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/ef25b2bdf9760eb145c5fd5160b0d2c9b478d3d8/ss_ef25b2bdf9760eb145c5fd5160b0d2c9b478d3d8.1920x1080.jpg?t=1796654875::hela": {
     "ok": true,
     "score": 9,
@@ -1349,12 +1361,6 @@
     "reason": "The image features high-quality, official-looking key art/screenshot from Grand Theft Auto 6 showing the protagonist Lucia with a firearm and police lights in the background, makin",
     "checkedAt": "2026-12-08T14:01:51.498Z"
   },
-  "https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=1200&quality=85&format=jpg&auto=webp::back 4 blood 2": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a detailed, high-resolution in-game character model fitting the zombie survival horror theme of Back 4 Blood 2. It is visually striking, well-composed, and serve",
-    "checkedAt": "2026-12-08T12:01:56.934Z"
-  },
   "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-swamp-love-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1378,6 +1384,24 @@
     "score": 9,
     "reason": "The image features Jason from Grand Theft Auto 6 aiming a rifle from inside a car with bullet holes, directly connecting to the headline about Jason's car and vehicle-related gamep",
     "checkedAt": "2026-12-04T16:03:01.685Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/bvQL82yRZZPWDccAo5xwMT.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image shows Anthony Mackie, who is mentioned in the headline, but the rules strictly state to reject live-action actor photos for game-related articles, especially when the pri",
+    "checkedAt": "2026-12-18T12:02:36.459Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/bvQL82yRZZPWDccAo5xwMT-1452-80.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows actor Anthony Mackie at an event, but the rules state to reject live-action TV show/actor photos for game articles. Therefore, it is not relevant as a thumbnail for",
+    "checkedAt": "2026-12-18T12:02:29.059Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/bvQL82yRZZPWDccAo5xwMT-1920-80.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows actor Anthony Mackie, but the rules explicitly state to reject live-action TV show or actor photos even if the headline mentions them, as we want game-related visua",
+    "checkedAt": "2026-12-18T12:02:26.815Z"
   },
   "https://kotaku.com/app/uploads/2026/12/steam26-wintsale-1280x720.jpg::topic:steam-big-holid-winte": {
     "ok": false,
@@ -2069,6 +2093,12 @@
     "reason": "The image is an in-game screenshot from Professor Layton and the New World of Steam showing a puzzle interface, making it highly relevant to the article about spoiler rules. The vi",
     "checkedAt": "2026-12-09T18:01:39.492Z"
   },
+  "https://assetsio.gnwcdn.com/Arkheron.png?width=1200&quality=85&format=jpg&auto=webp::arkheron": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is high-quality promotional key art depicting characters from Arkheron, making it visually striking and directly relevant to the article's topic.",
+    "checkedAt": "2026-12-09T12:01:48.425Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-bulletproof-cars.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2110,6 +2140,12 @@
     "score": 10,
     "reason": "The image features crisp, high-quality key art from Grand Theft Auto 6, showing the main characters in an action-packed scene which directly fits the article headline about the gam",
     "checkedAt": "2026-12-08T18:02:32.716Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/gta-patch-3-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clear, high-quality in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the article's topic about missions and patches. It is visually engaging a",
+    "checkedAt": "2026-12-08T18:02:18.687Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pain-and-gain-2.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
     "ok": false,
@@ -2170,6 +2206,12 @@
     "score": 9,
     "reason": "The image is an authentic, high-quality cutscene screenshot from Grand Theft Auto 6 depicting characters Lucia and Jason with their hands up, which is a perfect visual fit for an a",
     "checkedAt": "2026-12-08T14:02:54.961Z"
+  },
+  "https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=1200&quality=85&format=jpg&auto=webp::back 4 blood 2": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a detailed, high-resolution in-game character model fitting the zombie survival horror theme of Back 4 Blood 2. It is visually striking, well-composed, and serve",
+    "checkedAt": "2026-12-08T12:01:56.934Z"
   },
   "https://assetsio.gnwcdn.com/FE-FW-Anna.jpg?width=1200&quality=85&format=jpg&auto=webp::fire emblem: fortune's weave": {
     "ok": true,
@@ -2842,17 +2884,5 @@
     "score": 9,
     "reason": "The image is an official, highly detailed screenshot from Grand Theft Auto 6 depicting the main characters relaxing on inner tubes, perfectly matching the game and maintaining exce",
     "checkedAt": "2026-12-04T14:02:16.301Z"
-  },
-  "https://assetsio.gnwcdn.com/disaptch-season-2.jpg?width=1200&quality=85&format=jpg&auto=webp::dispatch": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly shows the official title script for Dispatch Season 2 by AdHoc Studio, matching the article's confirmation headline. It is sharp, clean, and serves as great promo",
-    "checkedAt": "2026-12-04T12:02:17.877Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, high-quality in-game screenshot/still from Grand Theft Auto 6 showing a bank robbery scene, fitting the game title perfectly. While it doesn't explicitly ",
-    "checkedAt": "2026-12-04T12:01:59.477Z"
   }
 }
