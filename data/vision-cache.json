@@ -1,4 +1,10 @@
 {
+  "https://kotaku.com/app/uploads/2026/12/injustice3.jpg::injustice 3": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Superman and Batman in a dynamic stance that strongly aligns with the Injustice franchise themes (Regime Superman with glowing red eyes standing behind Batman), ",
+    "checkedAt": "2026-12-18T06:02:12.718Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/trails-3.jpg::trails": {
     "ok": true,
     "score": 9,
@@ -2866,11 +2872,5 @@
     "score": 3,
     "reason": "While the image depicts a dark secret ending scene potentially from the game, it is extremely dark, muddy, and visually unappealing as a widescreen thumbnail, featuring mostly pitc",
     "checkedAt": "2026-12-04T08:01:55.723Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/bYRfUDJE9tRGznkn69AG8G-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly shows the Gallivanter Baller ST-D vehicle from Grand Theft Auto 6, perfectly matching the article headline. It is a sharp, vibrant, well-composed in-game screensh",
-    "checkedAt": "2026-12-04T06:01:44.991Z"
   }
 }
