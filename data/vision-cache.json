@@ -1,4 +1,16 @@
 {
+  "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=1200&quality=85&format=jpg&auto=webp::guild wars 3": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features concept art of a fantasy humanoid creature with distinct features, which fits the headline about a newly revealed playable species in Guild Wars 3. The artwork i",
+    "checkedAt": "2026-12-18T10:03:21.374Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/DxMSRZdDDPki4VkVe8oL3f-1920-80.jpg::pragmata": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly depicts characters from Capcom's Pragmata, featuring high-quality in-game or cutscene visuals that are visually striking and perfectly fit the article's subject.",
+    "checkedAt": "2026-12-18T10:02:10.566Z"
+  },
   "https://assetsio.gnwcdn.com/Screenshot-2026-12-17-114459.png?width=1200&quality=85&format=jpg&auto=webp::blackfrost: the long dark 2": {
     "ok": true,
     "score": 8,
@@ -1115,12 +1127,6 @@
     "reason": "The image is an official, highly detailed in-game screenshot/key art piece from Grand Theft Auto 6 showing a bank heist scene, perfectly matching the headline about sales and gamep",
     "checkedAt": "2026-12-10T18:02:21.948Z"
   },
-  "https://assetsio.gnwcdn.com/onimusha-sales.jpg?width=1200&quality=85&format=jpg&auto=webp::onimusha: way of the sword": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly depicts official promotional artwork and character renders for Onimusha: Way of the Sword, perfectly matching the sales milestone headline with vibrant, high-qual",
-    "checkedAt": "2026-12-10T16:06:52.581Z"
-  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_12_e674c4.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1349,12 +1355,6 @@
     "reason": "The image features a detailed, high-resolution in-game character model fitting the zombie survival horror theme of Back 4 Blood 2. It is visually striking, well-composed, and serve",
     "checkedAt": "2026-12-08T12:01:56.934Z"
   },
-  "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=1200&quality=85&format=jpg&auto=webp::portal 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official Portal 2 key art depicting Chell with the Aperture Science Handheld Portal Device, perfectly matching the game and story update context. It is sharp, we",
-    "checkedAt": "2026-12-08T10:02:53.017Z"
-  },
   "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-swamp-love-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1378,12 +1378,6 @@
     "score": 9,
     "reason": "The image features Jason from Grand Theft Auto 6 aiming a rifle from inside a car with bullet holes, directly connecting to the headline about Jason's car and vehicle-related gamep",
     "checkedAt": "2026-12-04T16:03:01.685Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality, official Grand Theft Auto 6 cutscene art showing the main character Lucia aiming a gun from a vehicle, making it extremely relevant and visually st",
-    "checkedAt": "2026-12-04T10:02:47.452Z"
   },
   "https://kotaku.com/app/uploads/2026/12/steam26-wintsale-1280x720.jpg::topic:steam-big-holid-winte": {
     "ok": false,
@@ -2003,6 +1997,12 @@
     "reason": "The image is a clear, high-quality in-game cutscene screenshot from Professor Layton and the New World of Steam, featuring Luke Triton operating machinery which fits the steampunk ",
     "checkedAt": "2026-12-10T18:02:01.404Z"
   },
+  "https://assetsio.gnwcdn.com/onimusha-sales.jpg?width=1200&quality=85&format=jpg&auto=webp::onimusha: way of the sword": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly depicts official promotional artwork and character renders for Onimusha: Way of the Sword, perfectly matching the sales milestone headline with vibrant, high-qual",
+    "checkedAt": "2026-12-10T16:06:52.581Z"
+  },
   "https://insider-gaming.com/wp-content/uploads/2026/12/kotor-remake.jpg::star wars: knights of the old republic remake": {
     "ok": true,
     "score": 9,
@@ -2176,6 +2176,12 @@
     "score": 9,
     "reason": "The image features a sharp, vibrant in-game character portrait from Fire Emblem, perfectly matching the article about an update and expansion pass content for the game.",
     "checkedAt": "2026-12-08T12:01:44.138Z"
+  },
+  "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=1200&quality=85&format=jpg&auto=webp::portal 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official Portal 2 key art depicting Chell with the Aperture Science Handheld Portal Device, perfectly matching the game and story update context. It is sharp, we",
+    "checkedAt": "2026-12-08T10:02:53.017Z"
   },
   "https://kotaku.com/app/uploads/2026/12/to-do-list-1280x720.jpg::grand theft auto 6": {
     "ok": true,
@@ -2848,11 +2854,5 @@
     "score": 9,
     "reason": "The image is an official, high-quality in-game screenshot/still from Grand Theft Auto 6 showing a bank robbery scene, fitting the game title perfectly. While it doesn't explicitly ",
     "checkedAt": "2026-12-04T12:01:59.477Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/11/25/gtavi-10-1795610461067.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, official in-game screenshot/cutscene from Grand Theft Auto 6, showing Lucia holding a hostage, which fits the article topic about GTA 6 gameplay and mi",
-    "checkedAt": "2026-12-04T10:01:44.778Z"
   }
 }

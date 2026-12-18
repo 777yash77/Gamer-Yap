@@ -1,5 +1,57 @@
 [
   {
+    "id": "fd45acec26b1478b",
+    "title": "Guild Wars 3 Unveils Its Fourth And Final Launch Species: The Magic-Sprung Vahti",
+    "summary": "ArenaNet has revealed the Vahti as the fourth and final playable species coming to Guild Wars 3 at launch. Descended from the magic spirits of Orr, the Vahti join humans, Asura, and Kodan as players prepare for the upcoming MMO.",
+    "content": [
+      "The fourth and final playable species coming to Guild Wars 3 at launch has been officially revealed by developer ArenaNet through a YouTube video overnight, adding an entirely new addition to the franchise. This new species is called the Vahti, who are descended from the magic spirits that populate Orr where the game takes place. With the human gods arriving and disrupting the region, the Vahti have returned in order to help protect and preserve these spirits.",
+      "While the Vahti will be the final playable species available at launch, ArenaNet previously stated that additional species may be introduced beyond the game's initial release. Alongside the Vahti, human, Asura, and Kodan species round out the lineup, ensuring a diverse mix of options for players.",
+      "This latest species reveal arrived shortly after Guild Wars 2 received its Hall of Monuments update, which features game-wide challenges that can be completed to earn Guild Wars 3 cosmetics. Currently, three general categories are present for account fundamentals, PvP, and World vs World PvP, with more expansion-focused categories arriving in the coming months as a call-to-action to play the older MMO.",
+      "Guild Wars 3 is being developed with the goal of tackling many of the MMORPG genre's common problems. During its initial reveal at Summer Game Fest, studio head Collin Johanson confirmed that the game will feature neither a battle pass nor a traditional subscription model, aiming to prevent players from feeling held hostage by recurring fees."
+    ],
+    "highlights": [
+      "ArenaNet revealed the Vahti as the fourth and final playable species for Guild Wars 3 at launch.",
+      "The Vahti are a brand-new species descended from the magic spirits of Orr.",
+      "Guild Wars 2 received a Hall of Monuments update offering cross-game cosmetic rewards.",
+      "Guild Wars 3 will launch without a battle pass or subscription model."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "YouTube",
+        "Reddit",
+        "X / Twitter",
+        "Discord"
+      ],
+      "summary": "Fans on social media are expressing high levels of excitement regarding the reveal of the brand-new Vahti species and ArenaNet's business model choices. Players are praising the decision to avoid battle passes and subscriptions, viewing it as a refreshing consumer-friendly approach for a modern MMO. Additionally, the cross-game incentives linking Guild Wars 2 achievements to Guild Wars 3 cosmetics have successfully sparked active community engagement across older titles.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Fresh Lore",
+          "detail": "Many players love seeing ArenaNet introduce an entirely new species rooted in the lore of Orr instead of relying solely on legacy races. The connection to the magic spirits provides a fascinating angle for the upcoming game's story."
+        },
+        {
+          "stance": "Praising No Subscriptions",
+          "detail": "A large portion of the community is heavily commending studio head Collin Johanson's promise to skip battle passes and subscription fees. Gamers feel this removes financial pressure and lets them enjoy the MMO at their own pace."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Guild Wars 3",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Coming soon",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 8,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
+    "image": "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-18T09:17:10.000Z"
+  },
+  {
     "id": "40bf5258b2e39790",
     "title": "Injustice 3 Teased by NetherRealm Studios with January 2027 Reveal Date",
     "summary": "NetherRealm Studios has officially sparked excitement among fighting game fans by sharing a Brother Eye teaser for Injustice 3. The announcement confirms that the next transmission and full game details will arrive in January 2027.",
@@ -253,57 +305,6 @@
     "publishedAt": "2026-12-17T19:24:14.000Z"
   },
   {
-    "id": "612e546568db6e66",
-    "title": "GTA 6 Homestead Mod Adds Major Fan-Requested Property Features Not Found in Base Game",
-    "summary": "A newly created GTA 6 mod dubbed the Homestead mod introduces purchasable properties, custom furniture, and pets, directly addressing fan complaints about limited spending options. However, because it runs on unauthorized PC ports and jailbroken consoles, most players cannot access it.",
-    "content": [
-      "Even though Grand Theft Auto 6 features hundreds of hours of content, some players who have beaten or progressed deep into the game have complained that there are not enough places to spend their accumulated wealth. Drawing comparisons to previous titles in the franchise, these fans suspect the lack of high-end real estate might be the result of cut content from development.",
-      "To solve this, a new modification called the Homestead mod has emerged. It introduces 13 properties ranging from cheap apartments to lavish mansions, which can be furnished using over 400 items found throughout the game world. The mod also features custom parking, garages, and even the ability to adopt, name, and customize cats or dogs.",
-      "Despite its appealing features, the mod comes with major restrictions. It requires an unauthorized PC port of the game—stemming from a notorious early leak of the GTA 6 executable—or a jailbroken PlayStation 5 console. Rockstar is currently expected to release an official PC port sometime in 2027, which could eventually open the door for sanctioned mods.",
-      "The absence of property ownership in the base game may be an intentional narrative choice rather than cut content. The story follows Jason and Lucia as fugitives staying in temporary housing while trying to avoid the law, making high-end property purchases unrealistic within the plot's constraints. While some players argue GTA is about criminal fantasy rather than strict realism, others must wait for official updates, future GTA Online integrations, or an official PC version to see if similar features arrive."
-    ],
-    "highlights": [
-      "The Homestead mod adds 13 purchasable properties and over 400 customizable items to GTA 6.",
-      "Players can also adopt, name, and customize the coats of cats and dogs using the mod.",
-      "The modification is limited to unauthorized PC ports and jailbroken PlayStation 5 consoles.",
-      "Rockstar has not officially included property ownership in the base game, reflecting the story's fugitive narrative."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Fans are heavily discussing the limitations of the base game's economy and luxury spending options compared to older Grand Theft Auto entries. While some admire the creativity of the Homestead mod creators, others caution against using unauthorized game builds and point out that the narrative justification for not buying mansions makes sense for Jason and Lucia's fugitive lifestyle.",
-      "viewpoints": [
-        {
-          "stance": "Desire for Sandbox Freedom",
-          "detail": "Many players feel that the core appeal of Grand Theft Auto is indulging in criminal excess and purchasing high-end properties, making the lack of spending options a notable disappointment. They argue that strict narrative realism should not get in the way of sandbox fun and luxury customization."
-        },
-        {
-          "stance": "Narrative Justification",
-          "detail": "Other fans point out that Jason and Lucia are running from the law and constantly trying to lie low, meaning buying grand mansions contradicts the story's survival stakes. They believe the current economic structure serves the plot well, even if it leaves players with fewer luxury outlets."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-homestead-mod-buy-apartment-houses-properties-adopt-pet-pc",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-lucia-holds-gun.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp",
-    "publishedAt": "2026-12-17T18:46:49.000Z"
-  },
-  {
     "id": "28e27534143f1065",
     "title": "The Witcher 4 Director Teases a Clever Solution for The Witcher 3's Multiple Endings",
     "summary": "CD Projekt Red has confirmed that The Witcher 4 will not simply ignore the branching conclusions of The Witcher 3 when following Ciri's new journey. Game director Sebastian Kalemba hinted that the studio has devised a mysterious solution linked to the cataclysmic conjunction of the spheres.",
@@ -354,6 +355,57 @@
     "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that",
     "image": "https://cdn.mos.cms.futurecdn.net/eEB2SePjUz5osfXraU5HwA-1920-80.jpg",
     "publishedAt": "2026-12-17T16:40:06.000Z"
+  },
+  {
+    "id": "612e546568db6e66",
+    "title": "GTA 6 Homestead Mod Adds Major Fan-Requested Property Features Not Found in Base Game",
+    "summary": "A newly created GTA 6 mod dubbed the Homestead mod introduces purchasable properties, custom furniture, and pets, directly addressing fan complaints about limited spending options. However, because it runs on unauthorized PC ports and jailbroken consoles, most players cannot access it.",
+    "content": [
+      "Even though Grand Theft Auto 6 features hundreds of hours of content, some players who have beaten or progressed deep into the game have complained that there are not enough places to spend their accumulated wealth. Drawing comparisons to previous titles in the franchise, these fans suspect the lack of high-end real estate might be the result of cut content from development.",
+      "To solve this, a new modification called the Homestead mod has emerged. It introduces 13 properties ranging from cheap apartments to lavish mansions, which can be furnished using over 400 items found throughout the game world. The mod also features custom parking, garages, and even the ability to adopt, name, and customize cats or dogs.",
+      "Despite its appealing features, the mod comes with major restrictions. It requires an unauthorized PC port of the game—stemming from a notorious early leak of the GTA 6 executable—or a jailbroken PlayStation 5 console. Rockstar is currently expected to release an official PC port sometime in 2027, which could eventually open the door for sanctioned mods.",
+      "The absence of property ownership in the base game may be an intentional narrative choice rather than cut content. The story follows Jason and Lucia as fugitives staying in temporary housing while trying to avoid the law, making high-end property purchases unrealistic within the plot's constraints. While some players argue GTA is about criminal fantasy rather than strict realism, others must wait for official updates, future GTA Online integrations, or an official PC version to see if similar features arrive."
+    ],
+    "highlights": [
+      "The Homestead mod adds 13 purchasable properties and over 400 customizable items to GTA 6.",
+      "Players can also adopt, name, and customize the coats of cats and dogs using the mod.",
+      "The modification is limited to unauthorized PC ports and jailbroken PlayStation 5 consoles.",
+      "Rockstar has not officially included property ownership in the base game, reflecting the story's fugitive narrative."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Fans are heavily discussing the limitations of the base game's economy and luxury spending options compared to older Grand Theft Auto entries. While some admire the creativity of the Homestead mod creators, others caution against using unauthorized game builds and point out that the narrative justification for not buying mansions makes sense for Jason and Lucia's fugitive lifestyle.",
+      "viewpoints": [
+        {
+          "stance": "Desire for Sandbox Freedom",
+          "detail": "Many players feel that the core appeal of Grand Theft Auto is indulging in criminal excess and purchasing high-end properties, making the lack of spending options a notable disappointment. They argue that strict narrative realism should not get in the way of sandbox fun and luxury customization."
+        },
+        {
+          "stance": "Narrative Justification",
+          "detail": "Other fans point out that Jason and Lucia are running from the law and constantly trying to lie low, meaning buying grand mansions contradicts the story's survival stakes. They believe the current economic structure serves the plot well, even if it leaves players with fewer luxury outlets."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/gta-6-homestead-mod-buy-apartment-houses-properties-adopt-pet-pc",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-lucia-holds-gun.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp",
+    "publishedAt": "2026-12-17T18:46:49.000Z"
   },
   {
     "id": "3a5c04d23e846f2c",
@@ -561,58 +613,6 @@
     "publishedAt": "2026-12-17T14:00:00.000Z"
   },
   {
-    "id": "04f6f653d2915f17",
-    "title": "Preview: Open World Racer Clutch Brings Fresh Story Stakes and Gadgets to PS5",
-    "summary": "Publisher Focus Entertainment recently invited press to London for an extensive hands-on preview of Clutch, an open world racing game developed by former Forza Horizon talent at Maverick Games. Set in a slightly enlarged, vertical representation of Monaco and the French Riviera, the game sets itself apart through a full narrative focus, slightly heavier handling physics, and arcade-style gadgets called ClutchTech.",
-    "content": [
-      "Earlier this month, publisher Focus Entertainment hosted a hands-on preview event in London for Clutch, an open world racing game developed by Maverick Games, a studio featuring talent formerly known for the Forza Horizon series. Spending several hours with the game, journalists explored its Monaco-based open world and tested its unique features, coming away impressed by how it attempts to differentiate itself from traditional open world racers.",
-      "Unlike contemporaries such as Forza Horizon or The Crew Motorfest, which typically favor loose festival setups over deep plots, Clutch doubles down on a full-blown narrative. The story centers on siblings Theo and Cass, who were adopted by a former pro racing driver after growing up in the UK's social care system. Now professional racers in the prestigious Riviera 1000 (R1K) competition in Monaco, their lives are upended when a competitor dies in a crash, leading to new controversial safety measures, a stolen car incident, and a web of illicit street racing and underground jobs.",
-      "The open world itself is set in a fictionalized, slightly enlarged version of Monaco and the surrounding French Riviera, designed with verticality, hills, and mountains to provide picturesque and challenging drives. Because real Monaco streets are extremely tight, developers widened some roads slightly for a better gameplay experience while preserving the opulent and luxurious vibe. Players will encounter sweeping turns and tight technical roads populated by high-end vehicles like Porsches and Aston Martins.",
-      "In terms of gameplay, Clutch occupies the middle ground between arcade and simulation physics, bearing similarities to Forza Horizon while introducing heavier car weight modeling and more demanding cornering and drifting mechanics. Art director Ben Penrose noted that the studio aimed for a driving model that is accessible yet offers rewarding depth for players who master its slightly less forgiving handling. Additionally, the game introduces larger-than-life gadgets called ClutchTech, such as a front-mounted harpoon used for swinging around hairpin bends, escaping tight spots, or interacting with the environment during missions.",
-      "While the jury is still out on whether the ambitious narrative will maintain momentum throughout the full experience, the preview highlights a willingness to inject higher stakes and drama into the genre. With its distinct European setting, narrative-driven campaign, and unique vehicular tools, Clutch is shaping up to carve its own lane on the PS5."
-    ],
-    "highlights": [
-      "Developed by former Forza Horizon talent at Maverick Games and published by Focus Entertainment.",
-      "Features a full-blown narrative campaign starring siblings Theo and Cass navigating the high-stakes Riviera 1000 racing competition in Monaco.",
-      "Brings slightly heavier, more challenging handling physics compared to standard arcade open world racers.",
-      "Introduces ClutchTech gadgets, including a versatile harpoon used for traversal and mission objectives."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Racing game fans on social media are expressing strong excitement and cautious optimism over Clutch, particularly because it features talent from the beloved Forza Horizon series. Discussions highlight enthusiasm for the Monaco setting and narrative ambitions, though some players are debating whether the addition of sci-fi gadgets like the harpoon will enhance the gameplay or detract from pure driving mechanics.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Narrative and Setting",
-          "detail": "Many community members are thrilled to see an open-world racing game attempt a serious, character-driven story instead of relying on generic festival tropes. The gorgeous French Riviera setting is also drawing significant praise from fans tired of standard US or UK countryside backdrops."
-        },
-        {
-          "stance": "Skeptical About Gadgets",
-          "detail": "Some purists worry that the inclusion of ClutchTech gadgets like the harpoon might lean too far away from traditional racing simulation and into overly arcade territory. However, others argue that these tools add a much-needed layer of creativity to mission design."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Clutch",
-    "gameScale": "AAA",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Push Square",
-    "url": "https://www.pushsquare.com/previews/7-ways-open-world-racer-clutch-is-driving-in-its-own-lane-on-ps5",
-    "image": "https://assetsio.gnwcdn.com/Clutch-header-preview.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-17T17:00:00.000Z"
-  },
-  {
     "id": "2e722e6fff4cd993",
     "title": "GTA 6's Lucia Caminos Reshapes Latina Representation in AAA Gaming",
     "summary": "Grand Theft Auto 6 protagonist Lucia Caminos has captured the hearts of millions of players and sparked vital cultural conversations about Latinidad in video games. Critics and fans alike praise her nuanced backstory and relatable identity, which defy monolithic stereotypes.",
@@ -663,6 +663,58 @@
     "url": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
     "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-17T13:29:40.000Z"
+  },
+  {
+    "id": "04f6f653d2915f17",
+    "title": "Preview: Open World Racer Clutch Brings Fresh Story Stakes and Gadgets to PS5",
+    "summary": "Publisher Focus Entertainment recently invited press to London for an extensive hands-on preview of Clutch, an open world racing game developed by former Forza Horizon talent at Maverick Games. Set in a slightly enlarged, vertical representation of Monaco and the French Riviera, the game sets itself apart through a full narrative focus, slightly heavier handling physics, and arcade-style gadgets called ClutchTech.",
+    "content": [
+      "Earlier this month, publisher Focus Entertainment hosted a hands-on preview event in London for Clutch, an open world racing game developed by Maverick Games, a studio featuring talent formerly known for the Forza Horizon series. Spending several hours with the game, journalists explored its Monaco-based open world and tested its unique features, coming away impressed by how it attempts to differentiate itself from traditional open world racers.",
+      "Unlike contemporaries such as Forza Horizon or The Crew Motorfest, which typically favor loose festival setups over deep plots, Clutch doubles down on a full-blown narrative. The story centers on siblings Theo and Cass, who were adopted by a former pro racing driver after growing up in the UK's social care system. Now professional racers in the prestigious Riviera 1000 (R1K) competition in Monaco, their lives are upended when a competitor dies in a crash, leading to new controversial safety measures, a stolen car incident, and a web of illicit street racing and underground jobs.",
+      "The open world itself is set in a fictionalized, slightly enlarged version of Monaco and the surrounding French Riviera, designed with verticality, hills, and mountains to provide picturesque and challenging drives. Because real Monaco streets are extremely tight, developers widened some roads slightly for a better gameplay experience while preserving the opulent and luxurious vibe. Players will encounter sweeping turns and tight technical roads populated by high-end vehicles like Porsches and Aston Martins.",
+      "In terms of gameplay, Clutch occupies the middle ground between arcade and simulation physics, bearing similarities to Forza Horizon while introducing heavier car weight modeling and more demanding cornering and drifting mechanics. Art director Ben Penrose noted that the studio aimed for a driving model that is accessible yet offers rewarding depth for players who master its slightly less forgiving handling. Additionally, the game introduces larger-than-life gadgets called ClutchTech, such as a front-mounted harpoon used for swinging around hairpin bends, escaping tight spots, or interacting with the environment during missions.",
+      "While the jury is still out on whether the ambitious narrative will maintain momentum throughout the full experience, the preview highlights a willingness to inject higher stakes and drama into the genre. With its distinct European setting, narrative-driven campaign, and unique vehicular tools, Clutch is shaping up to carve its own lane on the PS5."
+    ],
+    "highlights": [
+      "Developed by former Forza Horizon talent at Maverick Games and published by Focus Entertainment.",
+      "Features a full-blown narrative campaign starring siblings Theo and Cass navigating the high-stakes Riviera 1000 racing competition in Monaco.",
+      "Brings slightly heavier, more challenging handling physics compared to standard arcade open world racers.",
+      "Introduces ClutchTech gadgets, including a versatile harpoon used for traversal and mission objectives."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Racing game fans on social media are expressing strong excitement and cautious optimism over Clutch, particularly because it features talent from the beloved Forza Horizon series. Discussions highlight enthusiasm for the Monaco setting and narrative ambitions, though some players are debating whether the addition of sci-fi gadgets like the harpoon will enhance the gameplay or detract from pure driving mechanics.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Narrative and Setting",
+          "detail": "Many community members are thrilled to see an open-world racing game attempt a serious, character-driven story instead of relying on generic festival tropes. The gorgeous French Riviera setting is also drawing significant praise from fans tired of standard US or UK countryside backdrops."
+        },
+        {
+          "stance": "Skeptical About Gadgets",
+          "detail": "Some purists worry that the inclusion of ClutchTech gadgets like the harpoon might lean too far away from traditional racing simulation and into overly arcade territory. However, others argue that these tools add a much-needed layer of creativity to mission design."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Clutch",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Push Square",
+    "url": "https://www.pushsquare.com/previews/7-ways-open-world-racer-clutch-is-driving-in-its-own-lane-on-ps5",
+    "image": "https://assetsio.gnwcdn.com/Clutch-header-preview.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-17T17:00:00.000Z"
   },
   {
     "id": "6f94b73a6bf96e30",
@@ -817,57 +869,6 @@
     "publishedAt": "2026-12-17T11:10:53.000Z"
   },
   {
-    "id": "c69863e43db4a1aa",
-    "title": "Falcom Confirms More Trails RPG Remakes Are Officially On The Way",
-    "summary": "Nihon Falcom has officially revealed its upcoming roadmap, confirming that more remakes in the sprawling Trails RPG series are currently in development. Fans of the long-running JRPG franchise have plenty to look forward to as older entries receive modern updates.",
-    "content": [
-      "Nihon Falcom has officially pulled back the curtain on its future plans, announcing that additional remakes within the sprawling Trails role-playing game series are currently in development. The studio revealed this exciting pipeline as part of its latest corporate roadmap, signaling a continued commitment to modernizing older entries for contemporary audiences.",
-      "The Trails series, known officially as Kiseki in Japan, spans numerous interconnected story arcs, starting with the classic Trails in the Sky sub-series. Because early entries in the franchise are now showing their age both visually and mechanically, these upcoming remakes aim to bridge the gap for newer fans who might find jumping into a decades-old multi-game epic daunting.",
-      "Falcom has not yet shared specific release dates, exact platforms, or the exact order of which titles will receive the remake treatment first. However, the studio's announcement has immediately energized the dedicated community, who have spent years speculating whether older chapters would ever get a fresh coat of paint.",
-      "As Nihon Falcom continues to balance the development of brand-new entries with these newly announced remakes, the studio solidifies its reputation as a powerhouse in the JRPG space. More details regarding the roadmap and specific project scopes are expected to be shared by Falcom in the coming months."
-    ],
-    "highlights": [
-      "Nihon Falcom officially announced a roadmap featuring new Trails RPG remakes.",
-      "The sprawling JRPG franchise is known for its heavily interconnected storylines.",
-      "Older titles in the series will receive modern updates for contemporary platforms.",
-      "Specific release dates and target platforms will be revealed by Falcom at a later date."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans across social media are expressing immense excitement over Falcom's announcement, with many discussing which specific older arcs deserve the remake treatment first. Veterans of the franchise are thrilled to see the sprawling series become more accessible to newcomers, while newer fans are debating how best to catch up on the lore.",
-      "viewpoints": [
-        {
-          "stance": "Excited Veteran",
-          "detail": "Longtime fans are thrilled to replay classic arcs with modern quality-of-life improvements and updated visuals. Many are hoping that the original Trails in the Sky trilogy leads the charge for these new projects."
-        },
-        {
-          "stance": "Cautious Newcomer",
-          "detail": "Newer players are optimistic that these remakes will make the massive, intimidating backlog much easier to digest. They are hoping Falcom maintains the deep storytelling integrity while streamlining the older gameplay mechanics."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Trails",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/falcom-rpg-trails-remakes-3rd-beyond-horizon-2001010357",
-    "image": "https://kotaku.com/app/uploads/2026/12/trails-3.jpg",
-    "publishedAt": "2026-12-17T18:00:58.000Z"
-  },
-  {
     "id": "63c497a6552eb8d4",
     "title": "World of Warcraft: Forever Raids Nerfed Hard After Only 1.3 Percent of Teams Clear Them",
     "summary": "Developers of World of Warcraft: Forever have rolled out massive nerfs across its latest raids, including the Barrow Deeps and Hyjal Summit. The adjustments come after telemetry and community logs revealed that an overwhelming majority of players were struggling to clear the content.",
@@ -918,6 +919,57 @@
     "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
     "image": "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-17T10:38:40.000Z"
+  },
+  {
+    "id": "c69863e43db4a1aa",
+    "title": "Falcom Confirms More Trails RPG Remakes Are Officially On The Way",
+    "summary": "Nihon Falcom has officially revealed its upcoming roadmap, confirming that more remakes in the sprawling Trails RPG series are currently in development. Fans of the long-running JRPG franchise have plenty to look forward to as older entries receive modern updates.",
+    "content": [
+      "Nihon Falcom has officially pulled back the curtain on its future plans, announcing that additional remakes within the sprawling Trails role-playing game series are currently in development. The studio revealed this exciting pipeline as part of its latest corporate roadmap, signaling a continued commitment to modernizing older entries for contemporary audiences.",
+      "The Trails series, known officially as Kiseki in Japan, spans numerous interconnected story arcs, starting with the classic Trails in the Sky sub-series. Because early entries in the franchise are now showing their age both visually and mechanically, these upcoming remakes aim to bridge the gap for newer fans who might find jumping into a decades-old multi-game epic daunting.",
+      "Falcom has not yet shared specific release dates, exact platforms, or the exact order of which titles will receive the remake treatment first. However, the studio's announcement has immediately energized the dedicated community, who have spent years speculating whether older chapters would ever get a fresh coat of paint.",
+      "As Nihon Falcom continues to balance the development of brand-new entries with these newly announced remakes, the studio solidifies its reputation as a powerhouse in the JRPG space. More details regarding the roadmap and specific project scopes are expected to be shared by Falcom in the coming months."
+    ],
+    "highlights": [
+      "Nihon Falcom officially announced a roadmap featuring new Trails RPG remakes.",
+      "The sprawling JRPG franchise is known for its heavily interconnected storylines.",
+      "Older titles in the series will receive modern updates for contemporary platforms.",
+      "Specific release dates and target platforms will be revealed by Falcom at a later date."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans across social media are expressing immense excitement over Falcom's announcement, with many discussing which specific older arcs deserve the remake treatment first. Veterans of the franchise are thrilled to see the sprawling series become more accessible to newcomers, while newer fans are debating how best to catch up on the lore.",
+      "viewpoints": [
+        {
+          "stance": "Excited Veteran",
+          "detail": "Longtime fans are thrilled to replay classic arcs with modern quality-of-life improvements and updated visuals. Many are hoping that the original Trails in the Sky trilogy leads the charge for these new projects."
+        },
+        {
+          "stance": "Cautious Newcomer",
+          "detail": "Newer players are optimistic that these remakes will make the massive, intimidating backlog much easier to digest. They are hoping Falcom maintains the deep storytelling integrity while streamlining the older gameplay mechanics."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Trails",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/falcom-rpg-trails-remakes-3rd-beyond-horizon-2001010357",
+    "image": "https://kotaku.com/app/uploads/2026/12/trails-3.jpg",
+    "publishedAt": "2026-12-17T18:00:58.000Z"
   },
   {
     "id": "5aaae8fa9cdbc67b",
@@ -1123,58 +1175,6 @@
     "publishedAt": "2026-12-16T19:37:25.000Z"
   },
   {
-    "id": "4a786d6cf3d2eb7b",
-    "title": "Blackfrost: The Long Dark 2 Unveils Deep Fire Mechanics and 36 Sq Km Columbia Basin",
-    "summary": "Developer Hinterland has released a 20-minute gameplay trailer for Blackfrost: The Long Dark 2, showcasing an intricate new fire-building and thermodynamics system. Set in the 36-square-kilometre Columbia Basin, the survival sequel is scheduled to launch into Steam early access in 2027.",
-    "content": [
-      "Hinterland has released the first chunky in-game footage of their survival sim sequel, Blackfrost: The Long Dark 2. Echoing the original game's mood-establishing Kickstarter videos, the new 20-minute trailer is all about the art, science, and peril of building a fire in the wilderness.",
-      "The footage introduces players to the Columbia Basin, a 36-square-kilometre expanse of forests and abandoned buildings that lies on the frontier of the game world. This region serves as the first area players will visit when Blackfrost launches into Steam early access in 2027.",
-      "Making a fire involves gathering fuel through a much more active process than in the first game. Players can cut down any tree, control the direction it falls, chop trunks into smaller segments, and haul them back to camp, all while managing tools and physical energy.",
-      "Fires can be placed anywhere, ideally sheltered by natural formations like boulders, and require managing tinder, twigs, and fuel. Different types of wood burn at varying temperatures and rates, allowing players to build fires for boiling water, lasting through the night, signaling other players, or managing predator attention via crackling sounds.",
-      "The development team is also experimenting with heat vision modes to help players place bedrolls or dry clothes, alongside environmental details like frost melting in the glow and logs visibly blackening."
-    ],
-    "highlights": [
-      "Blackfrost: The Long Dark 2 released a 20-minute gameplay trailer showcasing a detailed thermodynamics and fire system.",
-      "The Columbia Basin introduces a 36-square-kilometre frontier region featuring forests and abandoned buildings.",
-      "The game is scheduled to launch into Steam early access in 2027.",
-      "Fire mechanics include felling trees, managing different wood burn rates, shaping fires with rocks, and monitoring sound and heat levels."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Survival game fans are expressing significant excitement over the deep thermodynamic details and active wood-gathering mechanics shown in the trailer. Many players are praising the immersive environmental interactions, such as directional tree falling and realistic fire management, though some note the high level of survival simulation might prove punishing.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Simulation Depth",
-          "detail": "Many players love the granular approach to thermodynamics, noting that managing wood types, fire temperatures, and wind conditions adds a rewarding layer of strategy. The physics-based tree felling and environmental feedback like melting frost have also drawn widespread praise."
-        },
-        {
-          "stance": "Apprehensive About Difficulty",
-          "detail": "Some community members worry that the intricate survival requirements and micromanagement could make the game overly punishing or tedious. Players familiar with the original game recall how unforgiving the survival loops can be and wonder if the new systems will raise the barrier of entry too high."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Blackfrost: The Long Dark 2",
-    "gameScale": "Indie",
-    "fanbaseScore": 8,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed",
-    "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-17-114459.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-17T12:30:00.000Z"
-  },
-  {
     "id": "ed34e31dd78fce9d",
     "title": "GTA 6 Tattoo Parlors Guide: Locations, Exclusive Ink, Piercings & Grillz",
     "summary": "Discover every tattoo parlor location across Leonida in Grand Theft Auto 6, featuring unique regional styles, custom body art options, piercings, and grillz for both Jason and Lucia. Different shops feature distinct artistic themes ranging from traditional and tribal designs to anime, watercolor, and biker aesthetics.",
@@ -1275,6 +1275,58 @@
     "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment",
     "image": "https://cdn.mos.cms.futurecdn.net/o9tP4wjvnzfaShCeWxMMZH-1920-80.jpg",
     "publishedAt": "2026-12-16T15:30:34.000Z"
+  },
+  {
+    "id": "4a786d6cf3d2eb7b",
+    "title": "Blackfrost: The Long Dark 2 Unveils Deep Fire Mechanics and 36 Sq Km Columbia Basin",
+    "summary": "Developer Hinterland has released a 20-minute gameplay trailer for Blackfrost: The Long Dark 2, showcasing an intricate new fire-building and thermodynamics system. Set in the 36-square-kilometre Columbia Basin, the survival sequel is scheduled to launch into Steam early access in 2027.",
+    "content": [
+      "Hinterland has released the first chunky in-game footage of their survival sim sequel, Blackfrost: The Long Dark 2. Echoing the original game's mood-establishing Kickstarter videos, the new 20-minute trailer is all about the art, science, and peril of building a fire in the wilderness.",
+      "The footage introduces players to the Columbia Basin, a 36-square-kilometre expanse of forests and abandoned buildings that lies on the frontier of the game world. This region serves as the first area players will visit when Blackfrost launches into Steam early access in 2027.",
+      "Making a fire involves gathering fuel through a much more active process than in the first game. Players can cut down any tree, control the direction it falls, chop trunks into smaller segments, and haul them back to camp, all while managing tools and physical energy.",
+      "Fires can be placed anywhere, ideally sheltered by natural formations like boulders, and require managing tinder, twigs, and fuel. Different types of wood burn at varying temperatures and rates, allowing players to build fires for boiling water, lasting through the night, signaling other players, or managing predator attention via crackling sounds.",
+      "The development team is also experimenting with heat vision modes to help players place bedrolls or dry clothes, alongside environmental details like frost melting in the glow and logs visibly blackening."
+    ],
+    "highlights": [
+      "Blackfrost: The Long Dark 2 released a 20-minute gameplay trailer showcasing a detailed thermodynamics and fire system.",
+      "The Columbia Basin introduces a 36-square-kilometre frontier region featuring forests and abandoned buildings.",
+      "The game is scheduled to launch into Steam early access in 2027.",
+      "Fire mechanics include felling trees, managing different wood burn rates, shaping fires with rocks, and monitoring sound and heat levels."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Survival game fans are expressing significant excitement over the deep thermodynamic details and active wood-gathering mechanics shown in the trailer. Many players are praising the immersive environmental interactions, such as directional tree falling and realistic fire management, though some note the high level of survival simulation might prove punishing.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Simulation Depth",
+          "detail": "Many players love the granular approach to thermodynamics, noting that managing wood types, fire temperatures, and wind conditions adds a rewarding layer of strategy. The physics-based tree felling and environmental feedback like melting frost have also drawn widespread praise."
+        },
+        {
+          "stance": "Apprehensive About Difficulty",
+          "detail": "Some community members worry that the intricate survival requirements and micromanagement could make the game overly punishing or tedious. Players familiar with the original game recall how unforgiving the survival loops can be and wonder if the new systems will raise the barrier of entry too high."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Blackfrost: The Long Dark 2",
+    "gameScale": "Indie",
+    "fanbaseScore": 8,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed",
+    "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-17-114459.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-17T12:30:00.000Z"
   },
   {
     "id": "995c9011a79efcd0",
@@ -2088,6 +2140,57 @@
     "publishedAt": "2026-12-16T11:00:39.000Z"
   },
   {
+    "id": "2fdf799b12f366fc",
+    "title": "Capcom's Pragmata Surpasses 3 Million Copies Sold, Proving Original Sci-Fi IP Can Thrive",
+    "summary": "Capcom's sci-fi shooter Pragmata has officially crossed 3 million copies sold following its launch on April 17. The milestone highlights a major commercial victory for original AAA intellectual properties in an industry heavily dominated by sequels and remakes.",
+    "content": [
+      "Capcom announced in a press release that sales of Pragmata have continued to show solid growth since the game launched on April 17. Most of these sales occurred within the first three months of release, having already surpassed the 2.5 million mark back in July.",
+      "Pragmata proved to be a significant gamble for Capcom as a throwback to the Xbox 360 era of linear third-person shooters. It stood out with its peculiar infusion of hacking mechanics into gunplay and the dynamic of spending most of the game with a small child on your back.",
+      "The title endured a challenging development cycle following its initial 2020 announcement, featuring early playtests so difficult that Capcom's QA department reportedly questioned the project. However, the design team convinced leadership to persevere, leading to rave critical reception and strong commercial validation.",
+      "Reviewers highlighted its unique synthesis of shooting and hacking, praising the frantic improvisation and crunchy sound design that made it stand out from typical modern releases. Capcom has since hinted that Pragmata might eventually become an ongoing franchise alongside giants like Resident Evil and Monster Hunter, though no sequel has been formally confirmed yet."
+    ],
+    "highlights": [
+      "Pragmata officially crosses 3 million copies sold globally.",
+      "Most sales accumulated within the first three months after its April 17 launch.",
+      "The game overcame a troubled development cycle and poor early playtests.",
+      "Capcom hints the sci-fi shooter could evolve into a long-term franchise."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players across social media are celebrating Pragmata's sales milestone as a major win for original video game IPs. Fans are praising Capcom for taking a creative risk on a linear, single-player shooter rather than relying on endless sequels and remakes. Many are sharing clips of the game's unique hacking gunplay and expressing hope that Capcom will officially greenlight a sequel.",
+      "viewpoints": [
+        {
+          "stance": "A Win for Originality",
+          "detail": "Many community members argue that hitting 3 million sales proves players are genuinely hungry for fresh AAA concepts. Fans hope other major publishers take note of Pragmata's success instead of playing it safe with constant remasters."
+        },
+        {
+          "stance": "Praise for Retro Design",
+          "detail": "Retro-focused shooter fans are thrilled to see a linear, single-player campaign succeed in the modern market. Players particularly love how the game avoids bloated open-world tropes in favor of tight, focused action."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Pragmata",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels",
+    "image": "https://cdn.mos.cms.futurecdn.net/DxMSRZdDDPki4VkVe8oL3f-1920-80.jpg",
+    "publishedAt": "2026-12-16T11:38:46.000Z"
+  },
+  {
     "id": "13b6ea7ad577b579",
     "title": "Grand Theft Auto 6 Guide: When to sell AudaCity’s Dacity Coin for maximum profit",
     "summary": "This walkthrough guide covers how to maximize your in-game profit when selling Dacity Coin during Papa AudaCity's crypto questline in Grand Theft Auto 6. Players must time their cash-out precisely before the mission's motorcycle stunt triggers a total market crash.",
@@ -2592,58 +2695,6 @@
     "publishedAt": "2026-12-15T13:56:02.000Z"
   },
   {
-    "id": "cc503a142f32ee23",
-    "title": "Tainted Grail: A King Foretold Announced as Skyrim-Esque RPG Sequel with Major Verticality",
-    "summary": "Developer Questline has announced Tainted Grail: A King Foretold, a sequel to Tainted Grail: The Fall of Avalon that evolved from planned DLC. Set in a vertical realm of immortals called Wyrdness, the game introduces new traversal tools like grappling hooks and wings.",
-    "content": [
-      "A year and a half after the release of Tainted Grail: The Fall of Avalon, developer Questline has revealed a sequel titled Tainted Grail: A King Foretold. The follow-up shifts its focus to the heart of Wyrdness, described as a realm of immortals fascinated by mortal life. Unlike its predecessor, this new entry features a much more vertical open world, dominated by a massive hanging city-structure looming overhead.",
-      "The primary design focus of the sequel is verticality, offering players traversal mechanics such as a grappling hook to scale platforms or close in on distant enemies, alongside wings for gliding across chasms. Questline encourages exploration on the game's Steam page, noting that players who spot drifting sky islands can find ways to reach them.",
-      "The game is designed to be substantial yet approachable, featuring around 50 dungeons while taking approximately 20 to 25 hours to complete. Additionally, it introduces new crafting systems focused on spellcrafting, a revamped progression system, and mysterious Fore-Dweller powers.",
-      "Internally, Questline refers to A King Foretold as Tainted Grail 1.5 because the project originally began as a piece of downloadable content for The Fall of Avalon before expanding into a full sequel due to the team's growing ambitions.",
-      "There is currently no exact release date attached to the game, though Questline has established a release window of Spring 2027. In the meantime, players can wishlist the title on Steam."
-    ],
-    "highlights": [
-      "Tainted Grail: A King Foretold evolved from planned DLC into a full standalone sequel.",
-      "The open world heavily emphasizes verticality, featuring a massive hanging city and floating sky islands.",
-      "Players gain access to new traversal tools including a grappling hook and gliding wings.",
-      "The game will include 50 dungeons and an estimated completion time of 20 to 25 hours."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Fans are expressing strong enthusiasm for the sequel announcement, particularly praising the decision to make the game more focused in length rather than an endless timesink. Players are also intrigued by the new vertical exploration mechanics, though some are curious about how the scope expanded so drastically from initial DLC plans.",
-      "viewpoints": [
-        {
-          "stance": "Appreciation for Shorter Runtime",
-          "detail": "Many players on social media are thrilled that the game targets a 20 to 25-hour completion time instead of demanding hundreds of hours. This concise scope makes a sprawling RPG feel much more manageable for busy adults."
-        },
-        {
-          "stance": "Excitement for Vertical Traversal",
-          "detail": "Community discussions highlight enthusiasm for the addition of grappling hooks and gliding wings in a Skyrim-style RPG. Exploring a vertical world with floating islands is seen as a refreshing twist for the genre."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Tainted Grail: A King Foretold",
-    "gameScale": "AA",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Spring 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/tainted-grail-a-king-foretold-is-the-final-entry-in-the-skyrim-esque-rpg-series-upping-the-wyrdness-by-making-its-open-world-a-more-vertical-climbing-challenge",
-    "image": "https://assetsio.gnwcdn.com/tainted-grail-a-king-foretold.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-16T13:30:00.000Z"
-  },
-  {
     "id": "3e743be4f9757032",
     "title": "Knights of the Old Republic Remake Devs Promise Zero AI Usage, Even for Coding",
     "summary": "Developer Saber Interactive has confirmed that the upcoming Knights of the Old Republic Remake is being built entirely by human hands without the use of generative artificial intelligence. The clarification comes amidst broader industry debates regarding AI tools, though Saber explicitly stresses that no such technology is involved in crafting the KOTOR project.",
@@ -2799,6 +2850,58 @@
     "publishedAt": "2026-12-15T20:29:46.000Z"
   },
   {
+    "id": "cc503a142f32ee23",
+    "title": "Tainted Grail: A King Foretold Announced as Skyrim-Esque RPG Sequel with Major Verticality",
+    "summary": "Developer Questline has announced Tainted Grail: A King Foretold, a sequel to Tainted Grail: The Fall of Avalon that evolved from planned DLC. Set in a vertical realm of immortals called Wyrdness, the game introduces new traversal tools like grappling hooks and wings.",
+    "content": [
+      "A year and a half after the release of Tainted Grail: The Fall of Avalon, developer Questline has revealed a sequel titled Tainted Grail: A King Foretold. The follow-up shifts its focus to the heart of Wyrdness, described as a realm of immortals fascinated by mortal life. Unlike its predecessor, this new entry features a much more vertical open world, dominated by a massive hanging city-structure looming overhead.",
+      "The primary design focus of the sequel is verticality, offering players traversal mechanics such as a grappling hook to scale platforms or close in on distant enemies, alongside wings for gliding across chasms. Questline encourages exploration on the game's Steam page, noting that players who spot drifting sky islands can find ways to reach them.",
+      "The game is designed to be substantial yet approachable, featuring around 50 dungeons while taking approximately 20 to 25 hours to complete. Additionally, it introduces new crafting systems focused on spellcrafting, a revamped progression system, and mysterious Fore-Dweller powers.",
+      "Internally, Questline refers to A King Foretold as Tainted Grail 1.5 because the project originally began as a piece of downloadable content for The Fall of Avalon before expanding into a full sequel due to the team's growing ambitions.",
+      "There is currently no exact release date attached to the game, though Questline has established a release window of Spring 2027. In the meantime, players can wishlist the title on Steam."
+    ],
+    "highlights": [
+      "Tainted Grail: A King Foretold evolved from planned DLC into a full standalone sequel.",
+      "The open world heavily emphasizes verticality, featuring a massive hanging city and floating sky islands.",
+      "Players gain access to new traversal tools including a grappling hook and gliding wings.",
+      "The game will include 50 dungeons and an estimated completion time of 20 to 25 hours."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Fans are expressing strong enthusiasm for the sequel announcement, particularly praising the decision to make the game more focused in length rather than an endless timesink. Players are also intrigued by the new vertical exploration mechanics, though some are curious about how the scope expanded so drastically from initial DLC plans.",
+      "viewpoints": [
+        {
+          "stance": "Appreciation for Shorter Runtime",
+          "detail": "Many players on social media are thrilled that the game targets a 20 to 25-hour completion time instead of demanding hundreds of hours. This concise scope makes a sprawling RPG feel much more manageable for busy adults."
+        },
+        {
+          "stance": "Excitement for Vertical Traversal",
+          "detail": "Community discussions highlight enthusiasm for the addition of grappling hooks and gliding wings in a Skyrim-style RPG. Exploring a vertical world with floating islands is seen as a refreshing twist for the genre."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Tainted Grail: A King Foretold",
+    "gameScale": "AA",
+    "fanbaseScore": 6,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Spring 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/tainted-grail-a-king-foretold-is-the-final-entry-in-the-skyrim-esque-rpg-series-upping-the-wyrdness-by-making-its-open-world-a-more-vertical-climbing-challenge",
+    "image": "https://assetsio.gnwcdn.com/tainted-grail-a-king-foretold.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-16T13:30:00.000Z"
+  },
+  {
     "id": "4114d48c2ead8758",
     "title": "Grand Theft Auto 6 Early Money Guide: Best Locations for Easy Cash",
     "summary": "Master the opening hours of Grand Theft Auto 6 with this early cash and loot guide. Discover secret locations like Three Sheets Liquor, the Manatee Motel, and stilt houses to stack quick money without heavy resistance.",
@@ -2900,108 +3003,6 @@
     "url": "https://www.videogameschronicle.com/guide/gta-6-leviathan-sea-monster-roar-easter-egg-walkthrough",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-buckskin-swamp-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-15T14:29:30.000Z"
-  },
-  {
-    "id": "5b11be8259a08028",
-    "title": "Subnautica 2 Devs Had Emergency Story Plans Amid Pre-Release Studio Drama",
-    "summary": "Subnautica 2 creative director Anthony Gallegos revealed that the team kept emergency contingency story plans ready just in case its early access launch went wrong. Despite a successful debut and 5 million copies sold, the game weathered intense pre-release drama involving its publisher, Krafton.",
-    "content": [
-      "Subnautica 2 enjoyed a hugely successful early access launch, with Unknown Worlds' aquatic survival sim selling 5 million copies within its first two months on sale. But this success was by no means guaranteed, not least due to its remarkable pre-release drama that saw publisher Krafton fire Unknown Worlds' leadership in an apparent attempt to avoid paying a substantial bonus, before a judge ordered the rehire of the studio's CEO.",
-      "In the end, it all turned out well for Unknown Worlds, but creative director Anthony Gallegos did have alternative plans for the game's story if the early access launch had fared badly. Gallegos noted that he always keeps multiple versions of battle plans ready in case a project goes wrong or players heavily reject a specific part of the game.",
-      "Balancing the narrative delivery with the piecemeal cadence of early access has proven tricky, especially with a large audience hungry for the next big twist. Gallegos explained that every update does not necessarily need a massive, impactful story moment, a philosophy seemingly validated by the recent Tar Trek update that set up long-term narrative dominoes without relying on wild cliffhangers.",
-      "This measured, gradual approach differs heavily from the original Subnautica, where the studio pushed out content as soon as it was ready, frequently invalidating save files. Unknown Worlds now prefers releasing larger, more cohesive chunks of content that preserve player saves, heavily influenced by changing modern expectations around early access game polish.",
-      "To better manage development and fan feedback, the studio plans to leverage an experimental branch to showcase in-progress features. This allows them to deliver on major updates while still giving eager players an early look at what is coming down the pipeline."
-    ],
-    "highlights": [
-      "Subnautica 2 sold 5 million copies in its first two months on sale during early access.",
-      "Creative director Anthony Gallegos prepared contingency story plans in case the launch failed.",
-      "The studio survived severe pre-release drama involving publisher Krafton and a judicial rehiring order.",
-      "Unlike the first game, updates are now bundled into larger chunks to preserve player save files."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Steam"
-      ],
-      "summary": "Fans on social media are expressing massive excitement for the direction of Subnautica 2 and relief over its early sales success. Many players are discussing the behind-the-scenes revelations shared by the creative director, praising the studio's transparency regarding their development hardships and narrative structure.",
-      "viewpoints": [
-        {
-          "stance": "Praising Transparency",
-          "detail": "Fans love hearing behind-the-scenes details about how developers handle pressure and contingency plans. It builds strong trust between the community and the studio."
-        },
-        {
-          "stance": "Save File Relief",
-          "detail": "Players heavily endorse the shift toward larger update chunks that protect their existing saves, contrasting it with the frequent wipes seen during the original game's early access."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Subnautica 2",
-    "gameScale": "AA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Publisher Leadership Dispute",
-    "isTrending": false,
-    "importance": 8,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do",
-    "image": "https://cdn.mos.cms.futurecdn.net/5b3tAQ7Y2TBiUrXt2shrnJ-1920-80.jpg",
-    "publishedAt": "2026-12-15T17:50:41.000Z"
-  },
-  {
-    "id": "331b6b1b4cf1c539",
-    "title": "How to Whistle in GTA 6: Master Stealth Lures and Silent Takeaways",
-    "summary": "Discover how to master the whistling mechanic in Grand Theft Auto 6 to lure unsuspecting guards and NPCs into traps. This guide covers the precise cover requirements, button inputs, and stealth strategies needed to pull off silent takedowns.",
-    "content": [
-      "It is entirely possible to play Grand Theft Auto 6 for dozens of hours without ever discovering or using the whistling mechanic. Because most chaotic situations in Vice City can be resolved with a silenced pistol or a swift punch to the head, whistling easily becomes an overlooked feature.",
-      "However, mastering this mechanic provides a major tactical advantage for stealth infiltrations. To successfully whistle, players must first utilize cover by pressing R1 when near a wall or box to lean against it and peek around safely.",
-      "While maintaining stealth behind cover, players must highlight an enemy or NPC using L2 to make the specific whistle command become available. This action is restricted to situations where the player remains hidden, utilizes proper cover, and successfully highlights a target.",
-      "Once executed, whistling serves as an ideal tool to lure guards directly to your hidden location for silent takedowns without raising an alarm. Additionally, players can use the distraction to set up coordinated attacks, such as luring an NPC into position before switching to the second protagonist for a surprise strike."
-    ],
-    "highlights": [
-      "Whistling is an optional stealth mechanic that lets you lure enemies directly to your location.",
-      "You must be using cover (R1) and highlighting an NPC (L2) for the whistle command to appear.",
-      "Ideal for silent infiltrations and avoiding unnecessary gunfights in Vice City.",
-      "Can be paired with character-switching tactics to distract guards and set up flanking maneuvers."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players on social media have been heavily discussing various immersion features, radio station curation, and stealth gameplay mechanics following recent leaks and guides. While many fans appreciate the deep tactical options like environmental whistling, others debate specific creative decisions made regarding the in-game soundtrack and older musical eras.",
-      "viewpoints": [
-        {
-          "stance": "Appreciative of Tactical Depth",
-          "detail": "Many players love discovering niche mechanics like whistling, noting that it adds a rewarding layer of stealth and tactical planning to missions. It allows for a slower, more methodical playstyle compared to standard run-and-gun combat."
-        },
-        {
-          "stance": "Critical of Soundtrack Curation",
-          "detail": "Other community members have expressed frustration over certain radio host choices and track selections, arguing that some playlists skew too old-school. Fans feel these curation choices alienate players looking for newer musical styles on the in-game radio."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/gta-6-how-to-whistle-grand-theft-auto",
-    "image": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-15T17:24:05.000Z"
   },
   {
     "id": "b1ebc721a405b628",
