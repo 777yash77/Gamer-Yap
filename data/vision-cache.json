@@ -1,4 +1,34 @@
 {
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.1920x1080.jpg?t=1797307552::palworld": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Lamball from Palworld in a humorous, high-quality in-game screenshot holding heavy machine guns behind sandbags, which visually captures the essence of the game ",
+    "checkedAt": "2026-12-18T18:06:38.018Z"
+  },
+  "https://assetsio.gnwcdn.com/007-first-light-sequels-amazon-boss-says-more-01.jpg?width=1200&quality=85&format=jpg&auto=webp::007 first light": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly shows the protagonist from 007 First Light in character, perfectly matching the article's focus on the game and its sequel announcement. The character model is sh",
+    "checkedAt": "2026-12-18T18:04:00.063Z"
+  },
+  "https://assetsio.gnwcdn.com/Witcher-4-Ma%C5%82gorzata.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::the witcher 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a developer from CD Projekt Red alongside what appears to be a promotional or in-engine screenshot for The Witcher 4, making it highly relevant and visually comp",
+    "checkedAt": "2026-12-18T18:03:35.218Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1797610662::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality cinematic key art depicting a Witcher character in dynamic combat with a winged monster, fitting the primary game 'The Witcher 4' and aligning well ",
+    "checkedAt": "2026-12-18T18:02:25.144Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1797531228::star wars galactic racer": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features in-game racing action from Star Wars Galactic Racer in a desert setting with a downed Star Destroyer in the background, making it both topically relevant and vis",
+    "checkedAt": "2026-12-18T18:01:59.206Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1271,23 +1301,11 @@
     "reason": "The image is an in-game screenshot from Ardenfall, featuring a distinctive fantasy landscape, unique atmosphere, and stylized visuals that make it visually appealing and directly r",
     "checkedAt": "2026-12-09T16:09:31.646Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/ss_a3fd7362c9cb740c06a9bb29b9c486a5e051be32.1920x1080.jpg?w=1200::rayman legends retold": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features vibrant and detailed in-game footage from Rayman Legends, fitting the headline well. It is visually appealing with great composition, lighting, and color saturat",
-    "checkedAt": "2026-12-09T12:03:32.603Z"
-  },
   "https://assetsio.gnwcdn.com/teardown-rally.jpg?width=1200&quality=85&format=jpg&auto=webp::teardown": {
     "ok": true,
     "score": 9,
     "reason": "The image perfectly depicts the Teardown Rally mode update mentioned in the headline, showcasing voxel-style rally cars racing and kicking up dust on a destructible track with grea",
     "checkedAt": "2026-12-09T12:03:10.403Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/witcher4-Large.jpeg?w=1200::the witcher 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art or an in-game cinematic shot from The Witcher 4 showing Ciri, fitting the headline and providing a sharp, visually striking thumbnail.",
-    "checkedAt": "2026-12-09T10:03:04.427Z"
   },
   "https://kotaku.com/app/uploads/2026/12/discs-1280x699.jpg::topic:sony-march-forwa-killi": {
     "ok": true,
@@ -1295,29 +1313,11 @@
     "reason": "The image shows a collection of physical PlayStation game cases and discs, which directly matches the industry news article about Sony phasing out physical PlayStation discs.",
     "checkedAt": "2026-12-09T08:02:08.172Z"
   },
-  "https://kotaku.com/app/uploads/2026/09/rayman-legends-1280x720.jpg::rayman legends": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality, vibrant key art/render directly showing Rayman, Murfy, and Barbara from Rayman Legends, making it exceptionally relevant and visually appealing for",
-    "checkedAt": "2026-12-09T08:01:59.141Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/7XdohwM9iJprqeWWWyxDL8-1920-80.jpg::magic: the gathering": {
     "ok": true,
     "score": 8,
     "reason": "The image features vibrant sci-fi card art that fits well with a Magic: The Gathering and Star Wars crossover theme, maintaining good visual quality and composition for a widescree",
     "checkedAt": "2026-12-09T06:02:14.498Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_secretfacialhair_lead2.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from Grand Theft Auto 6, making it topically relevant to the achievement guide. It features sharp detail and good composition.",
-    "checkedAt": "2026-12-09T04:02:08.311Z"
-  },
-  "https://kotaku.com/app/uploads/2026/11/gtajasoncal-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clear in-game cutscene screenshot from Grand Theft Auto 6 showing characters in a setting relevant to the game's tone and visuals, making it a great thumbnail for a ",
-    "checkedAt": "2026-12-09T02:02:05.319Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22179902/Back_4_Blood___Stinger.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85::back 4 blood 2": {
     "ok": true,
@@ -1361,11 +1361,11 @@
     "reason": "The image is a high-quality, professional in-game or cinematic render depicting a male character holding a rifle, which strongly aligns with the Grand Theft Auto 6 theme regarding ",
     "checkedAt": "2026-12-05T16:01:44.411Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Jason from Grand Theft Auto 6 aiming a rifle from inside a car with bullet holes, directly connecting to the headline about Jason's car and vehicle-related gamep",
-    "checkedAt": "2026-12-04T16:03:01.685Z"
+  "https://assetsio.gnwcdn.com/Witcher-4-Ma%C5%82gorzata.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::the witcher 4": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image relates to The Witcher 4 and features a developer/spokesperson alongside game art, but the composition with the awkwardly cropped person superimposed over the scenic land",
+    "checkedAt": "2026-12-18T18:03:27.153Z"
   },
   "https://cdn.mos.cms.futurecdn.net/bvQL82yRZZPWDccAo5xwMT.jpg::grand theft auto 6": {
     "ok": false,
@@ -2081,11 +2081,29 @@
     "reason": "The image is an in-game screenshot from Professor Layton and the New World of Steam showing a puzzle interface, making it highly relevant to the article about spoiler rules. The vi",
     "checkedAt": "2026-12-09T18:01:39.492Z"
   },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/ss_a3fd7362c9cb740c06a9bb29b9c486a5e051be32.1920x1080.jpg?w=1200::rayman legends retold": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features vibrant and detailed in-game footage from Rayman Legends, fitting the headline well. It is visually appealing with great composition, lighting, and color saturat",
+    "checkedAt": "2026-12-09T12:03:32.603Z"
+  },
   "https://assetsio.gnwcdn.com/Arkheron.png?width=1200&quality=85&format=jpg&auto=webp::arkheron": {
     "ok": true,
     "score": 9,
     "reason": "The image is high-quality promotional key art depicting characters from Arkheron, making it visually striking and directly relevant to the article's topic.",
     "checkedAt": "2026-12-09T12:01:48.425Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/witcher4-Large.jpeg?w=1200::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art or an in-game cinematic shot from The Witcher 4 showing Ciri, fitting the headline and providing a sharp, visually striking thumbnail.",
+    "checkedAt": "2026-12-09T10:03:04.427Z"
+  },
+  "https://kotaku.com/app/uploads/2026/09/rayman-legends-1280x720.jpg::rayman legends": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality, vibrant key art/render directly showing Rayman, Murfy, and Barbara from Rayman Legends, making it exceptionally relevant and visually appealing for",
+    "checkedAt": "2026-12-09T08:01:59.141Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/Arkheron.png?w=1200::arkheron": {
     "ok": true,
@@ -2093,11 +2111,23 @@
     "reason": "The image features in-game characters and distinct art style fitting for the game Arkheron, making it relevant, and it is visually sharp, clear, and well-composed.",
     "checkedAt": "2026-12-09T04:02:18.525Z"
   },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_secretfacialhair_lead2.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from Grand Theft Auto 6, making it topically relevant to the achievement guide. It features sharp detail and good composition.",
+    "checkedAt": "2026-12-09T04:02:08.311Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-bulletproof-cars.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 9,
     "reason": "The image is a high-quality in-game screenshot featuring Grand Theft Auto 6, showing a convertible car with bullet holes in a vibrant street setting that fits the headline about sa",
     "checkedAt": "2026-12-09T04:01:53.505Z"
+  },
+  "https://kotaku.com/app/uploads/2026/11/gtajasoncal-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clear in-game cutscene screenshot from Grand Theft Auto 6 showing characters in a setting relevant to the game's tone and visuals, making it a great thumbnail for a ",
+    "checkedAt": "2026-12-09T02:02:05.319Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Easter-Egg-scaled.jpg::grand theft auto 6": {
     "ok": true,
@@ -2872,23 +2902,5 @@
     "score": 9,
     "reason": "The image is a high-quality, vibrant in-game or promotional screenshot from Grand Theft Auto 6 featuring a crowded club scene with a DJ, perfectly matching the headline about GTA 6",
     "checkedAt": "2026-12-04T20:02:03.636Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/08/13/wolverine-again-1786621307864.jpg?width=1280&format=jpg&auto=webp&quality=80::marvel's wolverine": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, sharp close-up shot of Wolverine with his iconic claws and mask, directly fitting the Marvel's Wolverine article and providing strong visual appeal for",
-    "checkedAt": "2026-12-04T18:02:36.854Z"
-  },
-  "https://assetsio.gnwcdn.com/steam-chart-down.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 7,
-    "reason": "The image features the Steam logo combined with a red declining revenue graph, which directly illustrates the article's topic about Steam's November revenue drop. While it is a gra",
-    "checkedAt": "2026-12-04T18:02:30.627Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-duval-palm-tree.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality in-game screenshot/cutscene from Grand Theft Auto 6, showing a character in a tropical setting fitting for the franchise, making it both topically",
-    "checkedAt": "2026-12-04T18:02:16.690Z"
   }
 }
