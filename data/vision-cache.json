@@ -1,4 +1,64 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vampire-party-poncle-steam.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::vampire survivors": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly shows low-poly, Mario Party-style character models representing Vampire Survivors characters like Gennaro and garlic items, perfectly matching the headline about ",
+    "checkedAt": "2026-12-18T22:05:55.338Z"
+  },
+  "https://assetsio.gnwcdn.com/007-first-light-you-only-live-once-free-dlc-01.jpg?width=1200&quality=85&format=jpg&auto=webp::007 first light": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art for 007 First Light, showing the protagonist in front of the iconic 007 branding, making it highly relevant and visually appealing for the artic",
+    "checkedAt": "2026-12-18T22:05:46.410Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Jason.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an official-looking character render from Grand Theft Auto 6, fitting the article about GTA 6 mafia role-playing. It is sharp, vibrant, well-composed, and visual",
+    "checkedAt": "2026-12-18T22:04:55.408Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/ss_7a83a64967a06edbf0d43821153a0188471d596a.1920x1080.jpg?t=1793774936::final fantasy vii": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Sephiroth and Cloud from Final Fantasy VII in a striking, cinematic in-game screenshot that is visually compelling and directly relevant to the article's subject",
+    "checkedAt": "2026-12-18T22:03:41.754Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/KOTOR-Remake.jpg?w=1200::star wars knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Darth Revan from the official Star Wars: KOTOR Remake teaser trailer, making it directly relevant. It is visually striking with vibrant magenta and red lightsabe",
+    "checkedAt": "2026-12-18T22:03:21.299Z"
+  },
+  "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Geralt of Rivia in high fidelity, fitting The Witcher 4 context well, though the crop is a bit tight on the head.",
+    "checkedAt": "2026-12-18T22:03:00.217Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality, vibrant in-game or promotional key art from Grand Theft Auto 6, showing a male character aiming a rifle out of a car window amidst action. It is vi",
+    "checkedAt": "2026-12-18T22:02:50.452Z"
+  },
+  "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows a character in sci-fi armor, but it does not represent Star Wars Galactic Racer or a winter sale, making it topically irrelevant despite decent visual quality.",
+    "checkedAt": "2026-12-18T22:02:44.496Z"
+  },
+  "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-remake.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features Star Wars key art (specifically depicting a character holding a double-bladed yellow lightsaber, resembling Star Wars Jedi: Survivor or a similar action game), w",
+    "checkedAt": "2026-12-18T22:02:23.304Z"
+  },
+  "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features concept art of an alien or elf-like character, which has no connection to Star Wars Galactic Racer or a winter store sale.",
+    "checkedAt": "2026-12-18T22:02:19.403Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.1920x1080.jpg?t=1797307552::palworld": {
     "ok": true,
     "score": 9,
@@ -16,18 +76,6 @@
     "score": 8,
     "reason": "The image features a developer from CD Projekt Red alongside what appears to be a promotional or in-engine screenshot for The Witcher 4, making it highly relevant and visually comp",
     "checkedAt": "2026-12-18T18:03:35.218Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1797610662::the witcher 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality cinematic key art depicting a Witcher character in dynamic combat with a winged monster, fitting the primary game 'The Witcher 4' and aligning well ",
-    "checkedAt": "2026-12-18T18:02:25.144Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1797531228::star wars galactic racer": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features in-game racing action from Star Wars Galactic Racer in a desert setting with a downed Star Destroyer in the background, making it both topically relevant and vis",
-    "checkedAt": "2026-12-18T18:01:59.206Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=1200::grand theft auto 6": {
     "ok": true,
@@ -365,12 +413,6 @@
     "reason": "The image is a high-quality, vibrant in-game screenshot from Grand Theft Auto 6 depicting a chaotic mud party scene that perfectly fits the game's Florida-inspired atmosphere and s",
     "checkedAt": "2026-12-16T02:02:22.991Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415230/ss_c3fa6e7d08106603981d0b8e19f1e2d8ac6774e0.1920x1080.jpg?t=1796958692::for the stars": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality, vibrant in-game space scene depicting a futuristic structure and a planet, perfectly fitting the open-universe survival theme of For the Stars.",
-    "checkedAt": "2026-12-16T02:01:57.992Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg::s&box": {
     "ok": true,
     "score": 9,
@@ -599,12 +641,6 @@
     "reason": "The image clearly shows an underwater mech suit from Subnautica 2, fitting the primary game and the creative director's work background. It is visually striking, vibrant, and well-",
     "checkedAt": "2026-12-14T14:07:32.490Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767480/6e300b19df2d25ee2435c848dca5da277ce7ebff/ss_6e300b19df2d25ee2435c848dca5da277ce7ebff.1920x1080.jpg?t=1796983317::lords of the fallen 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality promotional artwork or in-game key art depicting dark fantasy armor, gothic architecture, and dynamic combat fitting for Lords of the Fallen 2. It i",
-    "checkedAt": "2026-12-14T12:02:07.180Z"
-  },
   "https://kotaku.com/app/uploads/2026/12/titsass-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -803,12 +839,6 @@
     "reason": "The image features a striking, high-detail in-game or cinematic screenshot from The Duskbloods, perfectly aligned with the article context as a feature piece or general weekend dis",
     "checkedAt": "2026-12-13T02:02:43.893Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790::star wars knights of the old republic remake": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features the iconic Ebon Hawk spaceship from Star Wars: Knights of the Old Republic in a stunning, high-quality render set against a planet and deep space. It is extremel",
-    "checkedAt": "2026-12-13T02:02:29.917Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/D6fcS3BVEv8tL3xkLXtkeP-1920-80.jpg::the witcher 4": {
     "ok": true,
     "score": 9,
@@ -851,18 +881,6 @@
     "reason": "The image is an official-looking, high-quality in-game screenshot/cutscene from Grand Theft Auto 6, featuring the protagonists Jason and Lucia, making it highly relevant to the hea",
     "checkedAt": "2026-12-12T16:01:57.287Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_4d25ad6f263d48f04550c8ed0d4e787e5a1b6080.1920x1080.jpg?t=1768866317::phoenix wright: ace attorney": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features iconic 'Objection!' artwork directly representing the Ace Attorney series mentioned in the sale article. It is vibrant and visually appealing, although the massi",
-    "checkedAt": "2026-12-12T14:05:32.843Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/b1b119b739b485c0ab0d6778712a622639107d17/ss_b1b119b739b485c0ab0d6778712a622639107d17.1920x1080.jpg?t=1796999425::witchfire": {
-    "ok": true,
-    "score": 9,
-    "reason": "This is an official in-game screenshot from Witchfire showing first-person combat against a distinct enemy in a dark, atmospheric forest setting. The lighting and composition are s",
-    "checkedAt": "2026-12-12T14:05:09.946Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj.jpg::bioshock": {
     "ok": true,
     "score": 9,
@@ -881,12 +899,6 @@
     "reason": "The image clearly shows the Game Awards stage which directly corresponds to the headline mentioning 'At The Game Awards', making it relevant and visually clear.",
     "checkedAt": "2026-12-12T10:03:32.941Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg?t=1797015369::injustice 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Batman in what appears to be high-quality in-game character art fitting for Injustice 3. It is visually striking, sharp, dynamic, and perfectly matches the headl",
-    "checkedAt": "2026-12-12T08:02:17.899Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg::hollow knight: silksong": {
     "ok": true,
     "score": 9,
@@ -898,12 +910,6 @@
     "score": 8,
     "reason": "The image clearly depicts an in-game cutscene or key art moment from Resident Evil Requiem matching the story DLC theme, featuring a recognizable character in a tense situation. Wh",
     "checkedAt": "2026-12-12T04:03:05.646Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1796963379::final fantasy vii": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an in-game screenshot from Final Fantasy VII Rebirth showing the Tiny Bronco flying over the ocean, which is highly relevant to the franchise and visually striki",
-    "checkedAt": "2026-12-12T02:04:13.977Z"
   },
   "https://cdn.mos.cms.futurecdn.net/DPus9uHHHcQibRkXs3e6c4-1920-80.png::resident evil: requiem": {
     "ok": true,
@@ -953,23 +959,11 @@
     "reason": "The image clearly depicts an in-game scene or key art for a Twin Peaks video game, specifically featuring the iconic framed portrait of Laura Palmer which is instantly recognizable",
     "checkedAt": "2026-12-12T02:02:05.988Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790::star wars: knights of the old republic remake": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an iconic spaceship (resembling the Ebon Hawk from Star Wars: Knights of the Old Republic) flying in space with a planet backdrop, making it extremely relevant a",
-    "checkedAt": "2026-12-12T02:02:01.488Z"
-  },
   "https://kotaku.com/app/uploads/2026/08/gta-6-top-art-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
     "reason": "The image features official-style key art for Grand Theft Auto 6 depicting the main protagonists, making it highly relevant and visually appealing as a thumbnail for an in-game gui",
     "checkedAt": "2026-12-12T02:01:56.949Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1796997076::the witcher 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a stunning, high-fidelity in-game capture or cinematic shot directly tied to The Witcher 4, perfectly matching the article about the game's in-engine trailer. It featu",
-    "checkedAt": "2026-12-12T02:01:52.589Z"
   },
   "https://assetsio.gnwcdn.com/clutch-header.jpg?width=1200&quality=85&format=jpg&auto=webp::clutch": {
     "ok": true,
@@ -982,12 +976,6 @@
     "score": 9,
     "reason": "The image features high-quality key art from Skull and Bones showing pirate ships in action, making it topically relevant and visually striking for a gaming article thumbnail.",
     "checkedAt": "2026-12-12T00:02:23.610Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1796963379::final fantasy 7 revelation": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality in-game or cinematic artwork fitting for Final Fantasy 7 Revelation, displaying an airship flying over a scenic ocean with vibrant lighting and shar",
-    "checkedAt": "2026-12-11T22:02:38.314Z"
   },
   "https://assetsio.gnwcdn.com/jun-exodus.jpg?width=1200&quality=85&format=jpg&auto=webp::exodus": {
     "ok": true,
@@ -1024,12 +1012,6 @@
     "score": 9,
     "reason": "The image features Darth Malak, a central character from Star Wars: Knights of the Old Republic, depicted with high visual fidelity suitable for a remake announcement trailer. The ",
     "checkedAt": "2026-12-11T18:02:39.066Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4082030/684eef84938d871e9f693b07a8d26f774440c27d/ss_684eef84938d871e9f693b07a8d26f774440c27d.1920x1080.jpg?t=1794516600::barbie rewind": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a clean, high-resolution in-game screenshot featuring pixel art style fitting the Barbie Rewind title, complete with dialogue box and character art that makes it an ex",
-    "checkedAt": "2026-12-11T16:12:07.435Z"
   },
   "https://kotaku.com/app/uploads/2026/12/VS-19thegameawards-Twitch-22009-1280x720.jpg::ace attorney": {
     "ok": true,
@@ -1144,12 +1126,6 @@
     "score": 8,
     "reason": "The image directly matches the headline about a retirement home playing GTA 6, featuring happy elderly residents, making it a great emotional fit despite not showing in-game footag",
     "checkedAt": "2026-12-11T00:02:05.169Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/mtg-star-wars.jpg?w=1200::magic: the gathering": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art depicting a iconic Star Wars-style binary sunset scene, perfectly matching the Universes Beyond crossover announcement for Magic: The Gathering.",
-    "checkedAt": "2026-12-10T22:02:50.866Z"
   },
   "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4085376-skull-bones.jpg?w=1200::skull and bones": {
     "ok": true,
@@ -1307,35 +1283,11 @@
     "reason": "The image perfectly depicts the Teardown Rally mode update mentioned in the headline, showcasing voxel-style rally cars racing and kicking up dust on a destructible track with grea",
     "checkedAt": "2026-12-09T12:03:10.403Z"
   },
-  "https://kotaku.com/app/uploads/2026/12/discs-1280x699.jpg::topic:sony-march-forwa-killi": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows a collection of physical PlayStation game cases and discs, which directly matches the industry news article about Sony phasing out physical PlayStation discs.",
-    "checkedAt": "2026-12-09T08:02:08.172Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/7XdohwM9iJprqeWWWyxDL8-1920-80.jpg::magic: the gathering": {
     "ok": true,
     "score": 8,
     "reason": "The image features vibrant sci-fi card art that fits well with a Magic: The Gathering and Star Wars crossover theme, maintaining good visual quality and composition for a widescree",
     "checkedAt": "2026-12-09T06:02:14.498Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22179902/Back_4_Blood___Stinger.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85::back 4 blood 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly depicts a mutated zombie characteristic of the Back 4 Blood franchise, matching the leaked sequel headline. It is sharp, high-resolution, visually striking, and w",
-    "checkedAt": "2026-12-08T22:01:57.120Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-image-1.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is high-quality official key art from Grand Theft Auto 6, perfectly fitting the article headline about playing the game. It features dynamic composition, vibrant lighting",
-    "checkedAt": "2026-12-08T22:01:43.406Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_blackeaglesafecode_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an in-game screenshot directly matching the headline topic featuring the Black Eagle warehouse location in Grand Theft Auto 6. It is sharp, visually engaging, well-com",
-    "checkedAt": "2026-12-08T20:03:00.475Z"
   },
   "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1361,11 +1313,89 @@
     "reason": "The image is a high-quality, professional in-game or cinematic render depicting a male character holding a rifle, which strongly aligns with the Grand Theft Auto 6 theme regarding ",
     "checkedAt": "2026-12-05T16:01:44.411Z"
   },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/firstlightbond.jpg?w=1200::007 first light": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a soldier wearing a golden mask and holding a rocket launcher, which appears to be from a military shooter like Call of Duty or Battlefield, rather than the Jame",
+    "checkedAt": "2026-12-18T22:05:41.368Z"
+  },
+  "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image depicts a character and speeder from Star Wars Outlaws rather than Star Wars: Knights of the Old Republic, making it topically irrelevant. Visually, the lighting is very ",
+    "checkedAt": "2026-12-18T22:04:31.970Z"
+  },
+  "https://assetsio.gnwcdn.com/marathon-free-starter-edition-01.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features sci-fi characters and neon green aesthetics which look visually sharp, but it belongs to a completely different franchise and game (likely a cyberpunk or shooter",
+    "checkedAt": "2026-12-18T22:04:16.287Z"
+  },
+  "https://assetsio.gnwcdn.com/Screenshot-from-The-Duskbloods-showing-a-female-character-in-a-blue-jakcet-and-hat-standing-against-the-backdrop-of-a-dark-starry-sky.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a character from a different game (Elden Ring's Doll/Ranni style or similar dark fantasy title) rather than Star Wars: Knights of the Old Republic, making it com",
+    "checkedAt": "2026-12-18T22:04:15.151Z"
+  },
+  "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image features Rockstar Games and union logos, which is completely unrelated to the Star Wars: Knights of the Old Republic Remake article.",
+    "checkedAt": "2026-12-18T22:04:05.810Z"
+  },
+  "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=1200&quality=85&format=jpg&auto=webp::injustice 3": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image is actually a gameplay screenshot from Injustice 2 featuring Batgirl/Red Hood rather than Injustice 3, and the composition is dark and awkwardly cropped with visible figh",
+    "checkedAt": "2026-12-18T22:03:29.348Z"
+  },
+  "https://assetsio.gnwcdn.com/Screenshot-from-The-Duskbloods-showing-a-female-character-in-a-blue-jakcet-and-hat-standing-against-the-backdrop-of-a-dark-starry-sky.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars knights of the old republic remake": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a character from an unrelated franchise (looks like Final Fantasy XIV or similar JRPG) rather than Star Wars Knights of the Old Republic, making it completely ir",
+    "checkedAt": "2026-12-18T22:03:15.773Z"
+  },
+  "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars knights of the old republic remake": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image features Rockstar Games and union logos, which are completely irrelevant to an article about the Star Wars: KOTOR Remake.",
+    "checkedAt": "2026-12-18T22:03:14.364Z"
+  },
+  "https://assetsio.gnwcdn.com/marathon-free-starter-edition-01.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is visually striking and well-rendered, it depicts a futuristic sci-fi shooter environment with soldiers and monitors, which has no connection to Star Wars or a ",
+    "checkedAt": "2026-12-18T22:02:12.617Z"
+  },
+  "https://assetsio.gnwcdn.com/Screenshot-from-The-Duskbloods-showing-a-female-character-in-a-blue-jakcet-and-hat-standing-against-the-backdrop-of-a-dark-starry-sky.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a character from an entirely different game (likely Final Fantasy XIV or similar) rather than Star Wars Galactic Racer, making it completely irrelevant to the ar",
+    "checkedAt": "2026-12-18T22:02:07.196Z"
+  },
+  "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image features the Rockstar Games logo and a labor union logo, which is completely unrelated to the Fanatical Winter Sale or Star Wars Galactic Racer.",
+    "checkedAt": "2026-12-18T22:02:03.086Z"
+  },
   "https://assetsio.gnwcdn.com/Witcher-4-Ma%C5%82gorzata.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::the witcher 4": {
     "ok": false,
     "score": 4,
     "reason": "The image relates to The Witcher 4 and features a developer/spokesperson alongside game art, but the composition with the awkwardly cropped person superimposed over the scenic land",
     "checkedAt": "2026-12-18T18:03:27.153Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1797610662::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality cinematic key art depicting a Witcher character in dynamic combat with a winged monster, fitting the primary game 'The Witcher 4' and aligning well ",
+    "checkedAt": "2026-12-18T18:02:25.144Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1797531228::star wars galactic racer": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features in-game racing action from Star Wars Galactic Racer in a desert setting with a downed Star Destroyer in the background, making it both topically relevant and vis",
+    "checkedAt": "2026-12-18T18:01:59.206Z"
   },
   "https://cdn.mos.cms.futurecdn.net/bvQL82yRZZPWDccAo5xwMT.jpg::grand theft auto 6": {
     "ok": false,
@@ -1571,6 +1601,12 @@
     "reason": "Although the image is a high-quality screenshot from the Warhammer 40k universe featuring Space Marines, the article specifically discusses Total War: Warhammer 40k highlighting th",
     "checkedAt": "2026-12-16T08:02:42.372Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415230/ss_c3fa6e7d08106603981d0b8e19f1e2d8ac6774e0.1920x1080.jpg?t=1796958692::for the stars": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-quality, vibrant in-game space scene depicting a futuristic structure and a planet, perfectly fitting the open-universe survival theme of For the Stars.",
+    "checkedAt": "2026-12-16T02:01:57.992Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/gtadeer-1280x720.jpg::grand theft auto 6": {
     "ok": false,
     "score": 4,
@@ -1654,6 +1690,12 @@
     "score": 2,
     "reason": "The image depicts a completely unrelated game with cartoon characters in a laboratory setting, which has nothing to do with Subnautica 2 or Rainbow Six Siege.",
     "checkedAt": "2026-12-14T14:07:23.072Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767480/6e300b19df2d25ee2435c848dca5da277ce7ebff/ss_6e300b19df2d25ee2435c848dca5da277ce7ebff.1920x1080.jpg?t=1796983317::lords of the fallen 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality promotional artwork or in-game key art depicting dark fantasy armor, gothic architecture, and dynamic combat fitting for Lords of the Fallen 2. It i",
+    "checkedAt": "2026-12-14T12:02:07.180Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::fortnite": {
     "ok": false,
@@ -1745,6 +1787,12 @@
     "reason": "The image is visually striking and well-composed as an action screenshot, but it is not from Control Resonant; it depicts a scene from another game entirely (specifically, a game r",
     "checkedAt": "2026-12-13T04:02:25.720Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790::star wars knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features the iconic Ebon Hawk spaceship from Star Wars: Knights of the Old Republic in a stunning, high-quality render set against a planet and deep space. It is extremel",
+    "checkedAt": "2026-12-13T02:02:29.917Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK-1920-80.png::resident evil fragments": {
     "ok": false,
     "score": 4,
@@ -1768,6 +1816,18 @@
     "score": 3,
     "reason": "While the artwork is vibrant and visually appealing, it depicts Pokémon rather than Grand Theft Auto 6, which is the primary game of the article. It fails relevance despite the hea",
     "checkedAt": "2026-12-12T16:01:46.364Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_4d25ad6f263d48f04550c8ed0d4e787e5a1b6080.1920x1080.jpg?t=1768866317::phoenix wright: ace attorney": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features iconic 'Objection!' artwork directly representing the Ace Attorney series mentioned in the sale article. It is vibrant and visually appealing, although the massi",
+    "checkedAt": "2026-12-12T14:05:32.843Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/b1b119b739b485c0ab0d6778712a622639107d17/ss_b1b119b739b485c0ab0d6778712a622639107d17.1920x1080.jpg?t=1796999425::witchfire": {
+    "ok": true,
+    "score": 9,
+    "reason": "This is an official in-game screenshot from Witchfire showing first-person combat against a distinct enemy in a dark, atmospheric forest setting. The lighting and composition are s",
+    "checkedAt": "2026-12-12T14:05:09.946Z"
   },
   "https://cdn.mos.cms.futurecdn.net/TQuo94UemUGU2iraPfmqHb.png::witchfire": {
     "ok": false,
@@ -1811,6 +1871,12 @@
     "reason": "The image is a side-by-side collage showing a character from The Witcher on the left and a real-life photo of Lady Gaga in a red outfit on the right. This falls under the rule to r",
     "checkedAt": "2026-12-12T10:03:47.692Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg?t=1797015369::injustice 3": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Batman in what appears to be high-quality in-game character art fitting for Injustice 3. It is visually striking, sharp, dynamic, and perfectly matches the headl",
+    "checkedAt": "2026-12-12T08:02:17.899Z"
+  },
   "https://assetsio.gnwcdn.com/injustice-free.jpg?width=1200&quality=85&format=jpg&auto=webp::injustice 3": {
     "ok": false,
     "score": 3,
@@ -1822,6 +1888,12 @@
     "score": 8,
     "reason": "The image is a clean, high-quality in-game screenshot from For the Stars, featuring the game's logo in the corner and matching the sci-fi setting of the article perfectly.",
     "checkedAt": "2026-12-12T04:02:38.481Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1796963379::final fantasy vii": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an in-game screenshot from Final Fantasy VII Rebirth showing the Tiny Bronco flying over the ocean, which is highly relevant to the franchise and visually striki",
+    "checkedAt": "2026-12-12T02:04:13.977Z"
   },
   "https://kotaku.com/app/uploads/2026/12/SSD-cloud-ff7-1280x720.jpg::final fantasy vii": {
     "ok": false,
@@ -1846,6 +1918,18 @@
     "score": 8,
     "reason": "The image is an in-game screenshot from Grand Theft Auto 6 featuring the in-game camera UI, fitting the game's setting and the article topic well.",
     "checkedAt": "2026-12-12T02:02:48.143Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790::star wars: knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an iconic spaceship (resembling the Ebon Hawk from Star Wars: Knights of the Old Republic) flying in space with a planet backdrop, making it extremely relevant a",
+    "checkedAt": "2026-12-12T02:02:01.488Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1796997076::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a stunning, high-fidelity in-game capture or cinematic shot directly tied to The Witcher 4, perfectly matching the article about the game's in-engine trailer. It featu",
+    "checkedAt": "2026-12-12T02:01:52.589Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/witchergaga.png?w=1200::the witcher 4": {
     "ok": false,
@@ -1877,6 +1961,12 @@
     "reason": "The image features an awkward close-up crop of a character that does not appear to be from Final Fantasy 7, and the visual quality is low with blurry textures.",
     "checkedAt": "2026-12-12T00:01:42.349Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1796963379::final fantasy 7 revelation": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality in-game or cinematic artwork fitting for Final Fantasy 7 Revelation, displaying an airship flying over a scenic ocean with vibrant lighting and shar",
+    "checkedAt": "2026-12-11T22:02:38.314Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/SSD-cloud-ff7-1280x720.jpg::final fantasy 7 revelation": {
     "ok": false,
     "score": 3,
@@ -1906,6 +1996,12 @@
     "score": 8,
     "reason": "The image features Geralt of Rivia in high fidelity, directly tying into the narrative about The Witcher franchise and the upcoming Witcher 4. Although slightly dark, the compositi",
     "checkedAt": "2026-12-11T18:02:53.391Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4082030/684eef84938d871e9f693b07a8d26f774440c27d/ss_684eef84938d871e9f693b07a8d26f774440c27d.1920x1080.jpg?t=1794516600::barbie rewind": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a clean, high-resolution in-game screenshot featuring pixel art style fitting the Barbie Rewind title, complete with dialogue box and character art that makes it an ex",
+    "checkedAt": "2026-12-11T16:12:07.435Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/steam-crop-portrait-4x5.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::star wars: knights of the old republic remake": {
     "ok": false,
@@ -1966,6 +2062,12 @@
     "score": 8,
     "reason": "The image shows an in-game screenshot matching the specific AudaCity mission/character theme from the headline for Grand Theft Auto 6. It features vibrant lighting and a clear comp",
     "checkedAt": "2026-12-11T00:01:54.810Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/mtg-star-wars.jpg?w=1200::magic: the gathering": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art depicting a iconic Star Wars-style binary sunset scene, perfectly matching the Universes Beyond crossover announcement for Magic: The Gathering.",
+    "checkedAt": "2026-12-10T22:02:50.866Z"
   },
   "https://cdn.mos.cms.futurecdn.net/EZ63vChDWhPSQ55Dnu6HWM.jpg::skull and bones": {
     "ok": false,
@@ -2099,6 +2201,12 @@
     "reason": "The image features high-quality key art or an in-game cinematic shot from The Witcher 4 showing Ciri, fitting the headline and providing a sharp, visually striking thumbnail.",
     "checkedAt": "2026-12-09T10:03:04.427Z"
   },
+  "https://kotaku.com/app/uploads/2026/12/discs-1280x699.jpg::topic:sony-march-forwa-killi": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows a collection of physical PlayStation game cases and discs, which directly matches the industry news article about Sony phasing out physical PlayStation discs.",
+    "checkedAt": "2026-12-09T08:02:08.172Z"
+  },
   "https://kotaku.com/app/uploads/2026/09/rayman-legends-1280x720.jpg::rayman legends": {
     "ok": true,
     "score": 9,
@@ -2158,6 +2266,24 @@
     "score": 3,
     "reason": "The image directly relates to Persona 4 and the Switch 2 release mentioned in the headline, but it looks like a cheap, low-effort fan-made collage with awkward cropping and an unpr",
     "checkedAt": "2026-12-09T00:01:45.872Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22179902/Back_4_Blood___Stinger.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85::back 4 blood 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly depicts a mutated zombie characteristic of the Back 4 Blood franchise, matching the leaked sequel headline. It is sharp, high-resolution, visually striking, and w",
+    "checkedAt": "2026-12-08T22:01:57.120Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-image-1.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is high-quality official key art from Grand Theft Auto 6, perfectly fitting the article headline about playing the game. It features dynamic composition, vibrant lighting",
+    "checkedAt": "2026-12-08T22:01:43.406Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_blackeaglesafecode_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an in-game screenshot directly matching the headline topic featuring the Black Eagle warehouse location in Grand Theft Auto 6. It is sharp, visually engaging, well-com",
+    "checkedAt": "2026-12-08T20:03:00.475Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/11/GTA-6-45-MILLION-COPIES-scaled.jpg::grand theft auto 6": {
     "ok": true,
@@ -2872,35 +2998,5 @@
     "score": 9,
     "reason": "The image features an authentic, high-quality, and visually striking cinematic screenshot from Grand Theft Auto 6 depicting the protagonist Lucia, making it perfectly relevant and ",
     "checkedAt": "2026-12-05T00:01:58.466Z"
-  },
-  "https://kotaku.com/app/uploads/2026/11/GTa-6-clothing-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6, showing the main characters Lucia and Jason. It is visually appealing, sharp, well-composed, and di",
-    "checkedAt": "2026-12-04T22:02:57.196Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/04/carly-rae-jepsen-playing-gta-6-1796418380444.png?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image shows a person holding a game controller against a backdrop, which violates the rule to reject controller/hardware photos for an in-game quest walkthrough guide. It is no",
-    "checkedAt": "2026-12-04T22:02:46.778Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_papaaudacity_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, vibrant in-game screenshot depicting a stunt on a pink and black biplane over a coastal city resembling Vice City in Grand Theft Auto 6, making it visu",
-    "checkedAt": "2026-12-04T22:02:17.104Z"
-  },
-  "https://kotaku.com/app/uploads/2026/11/gtacrj-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game cutscene screenshot from Grand Theft Auto 6, featuring characters in a matching setting which fits the game's theme well. It is visually sharp, ",
-    "checkedAt": "2026-12-04T20:02:25.011Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/04/gtavi-48-1796400313551.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, vibrant in-game or promotional screenshot from Grand Theft Auto 6 featuring a crowded club scene with a DJ, perfectly matching the headline about GTA 6",
-    "checkedAt": "2026-12-04T20:02:03.636Z"
   }
 }

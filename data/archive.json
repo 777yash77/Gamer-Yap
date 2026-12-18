@@ -101,6 +101,106 @@
     "publishedAt": "2026-12-16T10:00:38.000Z"
   },
   {
+    "id": "3d0167bbff2c8ad5",
+    "title": "Final Fantasy Brave Exvius Dev Returns to Gaming After $85M Crypto Loss",
+    "summary": "Following a staggering $85 million loss in cryptocurrency investments, the developer behind Final Fantasy Brave Exvius is pivoting back to traditional game development. Meanwhile, community discussions have erupted over rumors and concerns surrounding the massive storage requirements for upcoming Final Fantasy titles.",
+    "content": [
+      "The gaming industry has witnessed another wild financial pivot as the developer behind Final Fantasy Brave Exvius returns to traditional game development. This strategic shift comes directly on the heels of a disastrous $85 million loss incurred through cryptocurrency investments.",
+      "While the studio looks to rebuild its core business through game creation, players online have seized on other massive Final Fantasy talking points. A prominent live community thread has sparked intense debate regarding storage demands, with discussions highlighting how massive modern triple-A scopes require unprecedented hardware space.",
+      "Community members weighed heavily on the practicalities of modern storage footprints, balancing technical scale against rising hardware costs. Some users pointed out that sprawling modern content and cinematic sequences naturally demand significantly more gigabytes than retro releases from decades past.",
+      "As developers navigate financial missteps and players debate storage footprints, the overarching sentiment reflects both caution and anticipation. The studio's return to game development signals a renewed focus on core strengths after costly speculative ventures."
+    ],
+    "highlights": [
+      "Final Fantasy Brave Exvius developer returns to gaming after losing $85 million in crypto.",
+      "Community discussions spark over massive SSD storage requirements for modern gaming.",
+      "Gamers debate the trade-offs between expansive game scope and hardware costs."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players are actively debating the financial missteps of traditional developers entering volatile markets like crypto while simultaneously arguing over modern game file sizes. Some community members express frustration over ballooning storage demands, while others defend the massive scope and ambition of modern releases.",
+      "viewpoints": [
+        {
+          "stance": "Storage Concern",
+          "detail": "Many players argue that ballooning game file sizes pose a genuine financial and logistical challenge for modern hardware. They believe developers need to optimize their assets better to respect player storage limits."
+        },
+        {
+          "stance": "Scope Justification",
+          "detail": "Other fans contend that the massive scale, high-fidelity assets, and cinematic scope of modern games naturally demand far more space than 90s classics. They view the storage trade-off as a worthwhile price for modern gaming ambition."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Final Fantasy Brave Exvius",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Crypto Financial Loss",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/final-fantasy-brave-exvius-developer-comes-crawling-back-to-game-development-after-85-million-in-crypto-investing-losses-2001009392",
+    "image": "https://kotaku.com/app/uploads/2026/12/Brave-Exvius-1280x720.jpg",
+    "publishedAt": "2026-12-15T20:30:34.000Z"
+  },
+  {
+    "id": "ae216aa9f8f163a5",
+    "title": "GTA 6 Gets Its First Ever Discount With $10 Off On PS5",
+    "summary": "Rockstar's massive blockbuster Grand Theft Auto 6 has received its very first discount, with Amazon's Woot offering the PS5 edition for $70 instead of its standard $80 price point. The deal requires buyers to accept a digital code delivered via tracking number rather than a traditional physical disc.",
+    "content": [
+      "Rockstar's Grand Theft Auto 6 is currently the biggest game in the world and has just received its first-ever discount, at least on the PlayStation 5 platform. Amazon's Woot is offering the PS5 digital edition for $70, providing a $10 markdown from its standard $80 price point.",
+      "A key detail for buyers to note is that this specific discounted version includes a digital code only and does not come with a traditional physical game box. According to the fine print on Woot's website, the digital key to authorize and register the game will be delivered directly via email as the tracking number within one to two days after purchase.",
+      "For shoppers who prefer a physical collectible item, the standard physical version of GTA 6 also lacks a disc but includes a game box and a poster. Customers purchasing through the Woot deal have the option to spend 99 cents to buy a double-sided Leonida poster directly from Rockstar.",
+      "While a $10 discount may not sound massive, it marks the first time the blockbuster has seen a price cut since launch. The promotion temporarily brings the cost back down to the typical pricing tier for AAA titles before other major publishers adopt the higher $80 standard."
+    ],
+    "highlights": [
+      "GTA 6 receives its first-ever discount with a $10 price cut on PS5.",
+      "Amazon's Woot sells the digital version for $70 instead of $80.",
+      "The digital key is delivered via email as the tracking number within 1-2 days.",
+      "Standard physical boxes do not include discs but offer posters."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players across social media are actively discussing various aspects of Grand Theft Auto 6, ranging from the recent pricing deals to community debates surrounding the in-game radio station selections. While some users are frustrated by song curation choices and older band inclusions, others are dissecting the nuances of buying digital codes through alternative retail promotions.",
+      "viewpoints": [
+        {
+          "stance": "Radio Curator Frustration",
+          "detail": "Some community members expressed extreme disappointment over reported song rejections for the in-game radio stations, arguing it limits newer bands from getting a spotlight. Fans feel the playlist leans too heavily into older, traditional tracks that fail to resonate with younger player demographics."
+        },
+        {
+          "stance": "Deal Skepticism",
+          "detail": "Other players noted caution regarding the digital code delivery method used by third-party retailers like Woot. While saving ten dollars is appealing, the unusual delivery of keys via tracking numbers has sparked discussions about digital ownership preferences."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_17.jpg?w=1200",
+    "publishedAt": "2026-12-15T20:29:46.000Z"
+  },
+  {
     "id": "8c5dfb1c0cff2077",
     "title": "Garry's Mod Successor s&box Goes Free-to-Play on Steam After Overhauling Its Unpopular 'Sausage' Mascots",
     "summary": "Facepunch Studios has made its Garry's Mod successor, s&box, free-to-play on Steam much earlier than planned following a rough launch filled with negative reviews and backlash. Founder Garry Newman explained that the team has sped up the engine, replaced unpopular sausage-like player models, and turned recent user reviews around to positive.",
@@ -247,7 +347,7 @@
     "importance": 8,
     "source": "Kotaku",
     "url": "https://kotaku.com/10-things-we-know-about-the-witcher-4-2001009383",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1796997076",
+    "image": "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-15T18:00:38.000Z"
   },
   {
@@ -1422,7 +1522,7 @@
     "importance": 6,
     "source": "Kotaku",
     "url": "https://kotaku.com/matthew-lewis-joins-the-witcher-4-cast-as-a-huge-fan-id-have-been-a-little-goblin-thats-being-slaughtered-in-a-cave-somewhere-2001008618",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1796997076",
+    "image": "https://assetsio.gnwcdn.com/geralt-ciri.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-14T21:30:07.000Z"
   },
   {
@@ -2501,57 +2601,6 @@
     "url": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
     "image": "https://assetsio.gnwcdn.com/diana-header-pragmata.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-14T11:38:50.000Z"
-  },
-  {
-    "id": "f15b34848c9ca34b",
-    "title": "Lords of the Fallen 2 Expansion Set for 2028 as Pre-Orders Surge Past Predecessor",
-    "summary": "CI Games has confirmed a 2028 post-launch expansion for Lords of the Fallen 2 following a strong opening two days of pre-orders. The sequel, scheduled for April 29, 2027, is seeing high demand with 83% of early buyers opting for the Ultimate Edition.",
-    "content": [
-      "Lords of the Fallen 2 is officially set to launch on April 29, 2027, following a release date confirmation at The Game Awards 2026. The sequel was previously expected to arrive near the end of 2026 but was pushed back to avoid overshadowing by Grand Theft Auto 6 and to give the development team ample time for polish.",
-      "Following this revelation, CI Games founder Marek Tyminski announced that a post-launch expansion is already planned for 2028. This expansion will introduce a brand new biome, alongside fresh bosses, enemies, quests, and equipment, though full production will not begin until late March 2027 as the studio focuses on finishing the core game.",
-      "Early financial and pre-order indicators have painted an encouraging picture for CI Games. According to Tyminski, pre-orders during the first two days doubled those of the 2023 original, with an impressive 83% of customers purchasing the Ultimate Edition.",
-      "This strong early consumer response may also be aided by pricing strategy, as Lords of the Fallen 2 is retailing at $10 less than its predecessor to offer better value. Additionally, CI Games confirmed that the game's in-game Performance Mode is already largely hitting its targeted 60 FPS ahead of launch."
-    ],
-    "highlights": [
-      "Lords of the Fallen 2 launches on April 29, 2027.",
-      "A major post-launch expansion is officially slated for release in 2028.",
-      "First two days of pre-orders doubled the original game's numbers, with 83% buying the Ultimate Edition.",
-      "The sequel is priced $10 cheaper than its predecessor and targets 60 FPS in Performance Mode."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Discord",
-        "Reddit"
-      ],
-      "summary": "The gaming community is expressing significant enthusiasm over the early pre-order numbers and developer transparency regarding Lords of the Fallen 2. Players are particularly praising the lower price point and the confirmation of a post-launch expansion, though some remain cautiously optimistic about performance targets following the delays.",
-      "viewpoints": [
-        {
-          "stance": "Excited by Value and Transparency",
-          "detail": "Fans on social media are thrilled that CI Games dropped the price by $10 compared to the first game while offering a massive Ultimate Edition. The upfront roadmap detailing a 2028 expansion has also given players high confidence in long-term support."
-        },
-        {
-          "stance": "Cautious Optimism on Performance",
-          "detail": "Some community members are keeping expectations in check regarding the targeted 60 FPS Performance Mode until they see independent technical benchmarks. However, the decision to delay the game out of 2026 to avoid blockbusters like GTA 6 is widely viewed as a smart move."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Lords of the Fallen 2",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "April 29, 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/lords-of-the-fallen-2-expansion-2028-pre-orders",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767480/6e300b19df2d25ee2435c848dca5da277ce7ebff/ss_6e300b19df2d25ee2435c848dca5da277ce7ebff.1920x1080.jpg?t=1796983317",
-    "publishedAt": "2026-12-14T11:25:15.000Z"
   },
   {
     "id": "bc0c387a95e33ff1",
@@ -3987,7 +4036,7 @@
     "importance": 9,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/kotor-remake-director-story-true-to-original",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/KOTOR-Remake.jpg?w=1200",
     "publishedAt": "2026-12-12T21:27:08.000Z"
   },
   {
@@ -4599,7 +4648,7 @@
     "importance": 9,
     "source": "Nintendo Life",
     "url": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg?t=1797015369",
+    "image": "https://kotaku.com/app/uploads/2026/12/injustice3.jpg",
     "publishedAt": "2026-12-12T06:30:00.000Z"
   },
   {
@@ -4650,7 +4699,7 @@
     "importance": 9,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/roger-craig-smith-batman-injustice-3-april-27",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg?t=1797015369",
+    "image": "https://kotaku.com/app/uploads/2026/12/injustice3.jpg",
     "publishedAt": "2026-12-12T00:21:54.000Z"
   },
   {
@@ -4853,7 +4902,7 @@
     "importance": 8,
     "source": "Kotaku",
     "url": "https://kotaku.com/final-fantasy-7-revelation-will-demand-250-gb-or-more-of-your-ssd-2001007916",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1796963379",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/ss_7a83a64967a06edbf0d43821153a0188471d596a.1920x1080.jpg?t=1793774936",
     "publishedAt": "2026-12-11T20:30:01.000Z"
   },
   {
@@ -4954,7 +5003,7 @@
     "importance": 7,
     "source": "Push Square",
     "url": "https://www.pushsquare.com/features/poll-what-was-the-best-ps5-announcement-at-the-game-awards-2026",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1797610662",
+    "image": "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-ciri-1796986236753.jpg?width=1280&format=jpg&auto=webp&quality=80",
     "publishedAt": "2026-12-11T18:30:00.000Z"
   },
   {
@@ -5162,57 +5211,6 @@
     "publishedAt": "2026-12-11T18:00:59.000Z"
   },
   {
-    "id": "4870d6a169559aaa",
-    "title": "Supernatural RPG Shooter Witchfire Sets Full 1.0 Release Date After Three Years in Early Access",
-    "summary": "The supernatural roguelite shooter Witchfire is finally exiting early access for its official 1.0 launch. Developed by The Astronauts, the Vatican-themed kill-em-up is set to arrive in February with its blend of aggressive combat, exploration, and grim fantasy worldbuilding.",
-    "content": [
-      "After more than three years in early access, the supernatural kill-em-up Witchfire is just about ready to go into full release. Developer The Astronauts announced at The Game Awards that Witchfire 1.0 is finally set to arrive on February 16.",
-      "Witchfire combines guns, powers, and puzzles with roguelite gameplay in an unrelentingly grim fantasy world in which players act as one of the Vatican's top killers. As a supernaturally-infused murder machine sent to deal with witches and their army of minions, players must navigate a dark conflict where the boundary between good and evil is blurred.",
-      "The game encourages an aggressive approach to combat while rewarding slower exploration once enemies are cleared out. Alongside unavoidable boss fights, there are numerous secrets to unlock and hidden areas to discover, creating a deeply immersive world with a compelling story to tell.",
-      "Witchfire is currently available in early access on Steam at a discounted price for players looking to jump in before the full release. The title represents the latest project from veterans of People Can Fly, bringing fast-paced action and atmospheric worldbuilding together."
-    ],
-    "highlights": [
-      "Witchfire 1.0 official launch arrives on February 16 after three years in early access.",
-      "Combines fast-paced roguelite shooter mechanics with dark fantasy exploration.",
-      "Developed by industry veterans from People Can Fly.",
-      "Currently available on Steam with a temporary early access discount."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players on social media are expressing strong enthusiasm for Witchfire finally hitting its 1.0 milestone. Many community members are praising the atmospheric worldbuilding and the satisfying evolution of the shooter's gameplay mechanics throughout its early access run.",
-      "viewpoints": [
-        {
-          "stance": "Early Access Success",
-          "detail": "Fans praise how much the game has improved over three years of iterative updates by The Astronauts. The polish and depth added during early access have built high confidence for the upcoming 1.0 launch."
-        },
-        {
-          "stance": "Combat and Worldbuilding",
-          "detail": "Players highlight the unique combination of aggressive shooter mechanics and grim Vatican-themed lore as a standout concept. The detailed hidden areas and secrets make exploration just as engaging as the intense combat encounters."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Witchfire",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "February 16",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/b1b119b739b485c0ab0d6778712a622639107d17/ss_b1b119b739b485c0ab0d6778712a622639107d17.1920x1080.jpg?t=1796999425",
-    "publishedAt": "2026-12-11T17:29:05.000Z"
-  },
-  {
     "id": "adeed0bf095963e6",
     "title": "Nintendo Unveils Stunning Limited-Edition Switch 2 Console for From Software's The Duskbloods",
     "summary": "Nintendo has revealed a special limited-edition Switch 2 console themed around From Software's upcoming multiplayer PvPvE game, The Duskbloods. Priced at $520, the custom bundle features a blood moon dock design and blood-red Joy-Con controllers, launching alongside the game on March 18, 2027.",
@@ -5363,60 +5361,8 @@
     "importance": 9,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/developers-confirm-the-witcher-4-trailer-was-made-in-game",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1797610662",
+    "image": "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-11T16:07:53.000Z"
-  },
-  {
-    "id": "aa1587a55599299f",
-    "title": "Review: Barbie Rewind (Switch 2) - Nostalgia Can't Fix Our Pinkwashed Past",
-    "summary": "Barbie Rewind compiles 17 historical Barbie games, aimed at catering to women's nostalgia, but even Digital Eclipse's framing and historical curation cannot mask the inherent sexism and rough gameplay of the titles. While the compilation includes neat features, museum-quality historical scans, and a fun Dream House decoration framing device, playing through the actual games leaves much to be desired.",
-    "content": [
-      "Barbie Rewind is a complicated collection of 17 Barbie games aimed at a demographic of women who rarely get catered to with nostalgia-bait. Despite the efforts of developer Digital Eclipse to recontextualise and frame the titles through a modern lens, the collection struggles to soften the sharp edges of sexism inherent in the original games, leaving players feeling deeply conflicted.",
-      "The titles begin in the early '90s with rudimentary shopping mall platformers like Barbie SNES and Barbie: Game Girl, where Barbie uses jewellery to fight mall-themed enemies and possessed outfits. Following these are minigame-heavy titles focusing heavily on shopping and makeup, alongside brief forays into other careers like vets, princesses, or riding horses in Barbie Race & Ride and Barbie Horse Adventures.",
-      "A few standouts like WayForward's Barbie in the 12 Dancing Princesses, The Barbie Diaries: High School Mystery, and Detective Barbie: The Mystery Cruise provide varying degrees of quality, from moderately cared-for platforming to endearingly bad voice acting and impossibly hard minigames. Digital Eclipse presents these titles within a new Barbie Dream House decoration framing device, allowing players to unlock rooms and vintage pixel furniture as they progress.",
-      "The technical implementation includes great new music from an all-female lineup of game soundtrack composers, along with thoughtful features like a generous save system, screen filters, and invincibility options. However, the emulation itself suffers from audio bugs, crashes, unskippable pop-ups, unsynced voice-over, and lag that hinders rhythm-based gameplay.",
-      "The true highlight of the package is the comprehensive historical catalog created with the help of the Video Game History Foundation and historian Rachel Simone Weil. Featuring manual scans, magazine clippings, and insightful text backgrounds, this archival effort outshines many of the actual games included, offering a respectful tribute to girls' media despite Mattel's heavy involvement limiting deeper critical commentary."
-    ],
-    "highlights": [
-      "A collection of 17 historical Barbie games curated by Digital Eclipse for modern platforms.",
-      "Includes a cute Dream House decoration mechanic and great new music by all-female composers.",
-      "Technical issues plague the emulation, featuring audio bugs, crashes, and input lag.",
-      "An exceptional historical catalog featuring manual scans and insights from the Video Game History Foundation."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Community discussions highlight a deep appreciation for the historical preservation effort and the nostalgic aesthetic, contrasted by disappointment over the poor quality of the actual 90s and 2000s gameplay. Players are debating whether the nostalgic value outweighs the inherent limitations and sexism of the original titles included in the package.",
-      "viewpoints": [
-        {
-          "stance": "Appreciation for Archival Work",
-          "detail": "Many players praise the inclusion of the Video Game History Foundation and rare historical scans as a monumental win for preserving neglected media. Fans note that the catalog and memorabilia aspects alone make the release worth discussing."
-        },
-        {
-          "stance": "Frustration with Aging Gameplay",
-          "detail": "Others point out that the original games simply hold up poorly, feeling like low-effort cash grabs designed for young girls in past decades. Critics argue that nostalgia can only carry clumsy platforming and repetitive minigames so far."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Barbie Rewind",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4082030/684eef84938d871e9f693b07a8d26f774440c27d/ss_684eef84938d871e9f693b07a8d26f774440c27d.1920x1080.jpg?t=1794516600",
-    "publishedAt": "2026-12-11T16:00:00.000Z"
   },
   {
     "id": "19caee1dfec18c0e",
@@ -5467,57 +5413,6 @@
     "url": "https://www.pcgamesn.com/grand-theft-auto-vi/kcd-2-lead-designer-high-budget-games-interview",
     "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-roger-craig-smith.jpg",
     "publishedAt": "2026-12-11T15:57:19.000Z"
-  },
-  {
-    "id": "1c0ad79b52955143",
-    "title": "Fanatical Winter Sale Discounting the Entire Ace Attorney Series Following New Game News",
-    "summary": "Fanatical has launched its major Winter Sale, offering massive discounts on thousands of PC Steam games including the complete Ace Attorney franchise. The sale follows recent confirmation that a brand new Phoenix Wright game is currently in development.",
-    "content": [
-      "Fanatical's big Winter Sale has officially kicked off, bringing substantial discounts to thousands of PC Steam games on the storefront. This timing coincides perfectly with the recent news that a new Phoenix Wright game is in development, giving players an ideal opportunity to catch up on earlier entries.",
-      "Shoppers on the Fanatical store can currently pick up the original Phoenix Wright: Ace Attorney Trilogy for $8.69 / £7.24, marking a steep drop from its usual $29.99 / £24.98 price tag. Additionally, the Apollo Justice: Ace Attorney Trilogy, which contains the fourth through sixth games, is available for $21.74 / £17.39 down from $49.99 / £39.98.",
-      "For those looking for the most comprehensive savings, a special 2-in-1 bundle featuring both the Phoenix Wright and Apollo Justice trilogies is priced at $23.69 / £19.74, compared to its standard $59.99 / £49.99 cost. Fans who have already finished the six mainline games can also grab the Ace Attorney Investigations Collection for $20.99 / £17.31.",
-      "Furthermore, The Great Ace Attorney Chronicles, which bundles two previously Japan-only spin-offs in English, is discounted to $13.99 / £11.54 down from $39.99 / £32.98. Purchasing the entire series together during the sale amounts to a total of $58.67 / £48.59, a major saving from the standard combined price of $139.97 / £115.95."
-    ],
-    "highlights": [
-      "Fanatical Winter Sale features major discounts across thousands of PC Steam games.",
-      "The entire Ace Attorney series is heavily discounted following recent news of a new Phoenix Wright game in development.",
-      "Trilogies and spin-off collections like The Great Ace Attorney Chronicles see price cuts of over fifty percent.",
-      "Buying the entire franchise bundle drops the total cost from nearly $140 down to under $60."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Steam"
-      ],
-      "summary": "Fans are buzzing with excitement following both the announcement of a new Phoenix Wright game and the timing of these deep discounts. Many players in the community are sharing the deal to help newcomers jump into the franchise for the first time without breaking the bank. Others are discussing the incredible value of picking up the spin-off collections alongside the mainline trilogies.",
-      "viewpoints": [
-        {
-          "stance": "Perfect Entry Point",
-          "detail": "Many long-time fans are thrilled that newcomers have a cheap way to experience the entire storyline before the upcoming sequel launches. Purchasing the massive bundle for under twenty-five dollars is being widely praised as an absolute steal."
-        },
-        {
-          "stance": "Spin-off Appreciation",
-          "detail": "Community members are particularly glad to see deep discounts on the Investigations Collection and The Great Ace Attorney Chronicles. These spin-offs are finally getting the broader player attention they deserve at a fraction of their regular cost."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Phoenix Wright: Ace Attorney",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-started-including-big-discounts-on-the-entire-ace-attorney-series",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_4d25ad6f263d48f04550c8ed0d4e787e5a1b6080.1920x1080.jpg?t=1768866317",
-    "publishedAt": "2026-12-11T15:26:08.000Z"
   },
   {
     "id": "81d2f8b9b497b542",
@@ -6182,7 +6077,7 @@
     "importance": 7,
     "source": "Push Square",
     "url": "https://www.pushsquare.com/features/poll-how-would-you-rate-the-game-awards-2026",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1797610662",
+    "image": "https://assetsio.gnwcdn.com/Witcher-4-Ma%C5%82gorzata.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp",
     "publishedAt": "2026-12-11T04:20:00.000Z"
   },
   {
@@ -6696,57 +6591,6 @@
     "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-is-getting-a-wild-animatrix-style-animated-anthology-and-new-requiem-dlc",
     "image": "https://cdn.mos.cms.futurecdn.net/DPus9uHHHcQibRkXs3e6c4-1920-80.png",
     "publishedAt": "2026-12-11T03:15:56.000Z"
-  },
-  {
-    "id": "d1d88302b8c90548",
-    "title": "For the Stars Unveils Ambitious Open Universe Survival Gameplay Trailer at The Game Awards 2026",
-    "summary": "Snail has debuted a new trailer and screenshots for its upcoming intergalactic open universe survival game, For the Stars, during The Game Awards 2026. The ambitious title challenges players to explore diverse planets, manage colonies, and navigate fully organic ecosystems across PlayStation 5, Xbox Series, and PC.",
-    "content": [
-      "Snail has released a brand-new trailer and a fresh batch of screenshots for the intergalactic open universe survival game For the Stars as part of The Game Awards 2026 presentation. The title places players in the role of an intrepid explorer and scientist tasked with traveling from world to world. Throughout their journey, players will uncover the secrets of alien civilizations, seek out rare and exotic creatures, and harness resources to tame treacherous biomes across a vast array of diverse planets.",
-      "Set within an ambitious persistent multiplayer universe, For the Stars empowers players to establish and expand intricate outposts. Survivors must carefully balance the needs of their colonies by utilizing advanced construction options, such as constructing laboratories, factories, and living quarters. Upgrading these outposts, crafting powerful new tools, and developing cutting-edge technology are highlighted as key components for success against the unique challenges presented by each region's distinct ecosystems, creatures, and resources.",
-      "Gathering resources in this sci-fi universe will require strategic decision-making, particularly regarding the types of vehicles players choose to utilize to survive hazardous climates and aggressive alien wildlife. Transporting a worthwhile amount of cargo back to base safely is another core logistical challenge. Furthermore, the game features fully organic ecosystems, meaning that wiping out a nest of alien insects will trigger a distinct domino effect across neighboring flora and fauna.",
-      "For the Stars is currently planned for release on PlayStation 5, Xbox Series, and PC via Steam. However, publisher Snail has not yet announced an official release date for the ambitious survival title."
-    ],
-    "highlights": [
-      "Snail revealed a new trailer and screenshots for For the Stars at The Game Awards 2026.",
-      "Players explore diverse planets, research alien civilizations, and build outposts in a persistent multiplayer universe.",
-      "Ecosystems are fully organic, meaning actions like wiping out a nest of alien insects cause domino effects on local flora and fauna.",
-      "The game is coming to PlayStation 5, Xbox Series, and PC via Steam, though no release date has been announced yet."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "YouTube",
-        "Reddit"
-      ],
-      "summary": "Gamers on social media are expressing strong excitement over the ambitious scope of For the Stars, particularly praising its organic ecosystems and multiplayer base-building mechanics. Many users on YouTube and Reddit are comparing its visual style and survival elements favorably against other prominent space exploration titles. However, some players remain cautiously optimistic, noting that the lack of a concrete release window leaves plenty of room for skepticism regarding its grand scale.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Ecosystem Mechanics",
-          "detail": "Many players on social media are thrilled by the promise of fully organic ecosystems where eliminating alien creatures triggers real ecological domino effects. Fans feel this adds a much-needed layer of depth and consequence to traditional survival gameplay loops."
-        },
-        {
-          "stance": "Cautious About Scale",
-          "detail": "Some community members are skeptical about whether a persistent multiplayer universe can successfully deliver on all of its ambitious base-building and exploration promises. Without a confirmed release date, veteran survival gamers prefer to wait for hands-on preview footage before declaring it a must-play."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "For the Stars",
-    "gameScale": "AAA",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Gematsu",
-    "url": "https://www.gematsu.com/2026/12/for-the-stars-the-game-awards-2026-trailer-screenshots",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415230/ss_c3fa6e7d08106603981d0b8e19f1e2d8ac6774e0.1920x1080.jpg?t=1796958692",
-    "publishedAt": "2026-12-11T03:09:49.000Z"
   },
   {
     "id": "260404755dc19c00",
@@ -8285,7 +8129,7 @@
     "importance": 9,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/kotor-remake-trailer-leaks-online-day-one-game-pass",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/kotorremake.png?w=1200",
     "publishedAt": "2026-12-10T08:10:05.000Z"
   },
   {
@@ -9511,309 +9355,5 @@
     "url": "https://www.rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing",
     "image": "https://assetsio.gnwcdn.com/teardown-rally.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-08T22:55:00.000Z"
-  },
-  {
-    "id": "a0a48a5a5d9a7008",
-    "title": "Star Wars Is Coming To Magic: The Gathering In A Massive 2027 Collaboration",
-    "summary": "Wizards of the Coast has officially announced that Star Wars will be the fifth expansion for Magic: The Gathering in 2027. The set marks the beginning of a multi-year collaboration and will launch to coincide with the 50th anniversary of the original film.",
-    "content": [
-      "After a busy year featuring seven new expansions added to Magic: The Gathering's card pool, players are already turning their attention ahead to 2027. While four of the six planned expansions for that year had previously been revealed, Wizards of the Coast has officially announced a fifth major crossover: Star Wars is coming to MTG.",
-      "The official announcement was delivered via a brief 45-second teaser video utilizing actual Magic cards as practical effects props. As the camera panned around the cards, they were cleverly arranged to reveal the iconic scene of Luke Skywalker looking out over Tatooine.",
-      "According to an official post on StarWars.com, the upcoming Star Wars expansion will serve as the very first entry in a multi-year collaboration between the two massive franchises. The set is slated to launch in time to celebrate the 50th anniversary of the original Star Wars film, which premiered in theaters on May 25, 1977.",
-      "While exact specifics regarding mechanics or card reveals remain under wraps, Wizards of the Coast has already outlined portions of the 2027 release calendar. Magic's 2027 lineup will kick off with the in-universe set Nauctis: The Sunken Realm in February, followed by Marvel Darkhold Destiny in April, Kamigawa Titanbreach in June, and the Zhalfir expansion in October, leaving the exact slot for Star Wars unconfirmed between August and November."
-    ],
-    "highlights": [
-      "Star Wars officially announced as an upcoming Magic: The Gathering Universes Beyond expansion for 2027.",
-      "Teaser video revealed the set via practical effects using physical MTG cards to form Luke Skywalker on Tatooine.",
-      "Collaboration is confirmed to be the first of a multi-year partnership between Wizards of the Coast and Star Wars.",
-      "Set arrives to celebrate the 50th anniversary of the original 1977 film."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing immense excitement over the Star Wars crossover, particularly praising the creative practical effects used in the announcement teaser. While some purists express ongoing fatigue with the continuous flow of Universes Beyond pop-culture crossovers, the majority are eager to see how iconic characters and ships translate into MTG card mechanics.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Crossover Potential",
-          "detail": "Many players are thrilled at the prospect of building decks themed around iconic Star Wars factions and characters. The connection to the 50th anniversary makes it feel like a momentous pop-culture event for both fandoms."
-        },
-        {
-          "stance": "Universes Beyond Fatigue",
-          "detail": "A vocal segment of the community remains skeptical about the relentless parade of non-MTG intellectual properties entering the game. These players feel that the constant influx of external franchises dilutes the classic fantasy identity of Magic."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Magic: The Gathering",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/star-wars-is-magic-the-gatherings-next-universes-beyond-expansion",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/mtg-star-wars.jpg?w=1200",
-    "publishedAt": "2026-12-08T19:33:02.000Z"
-  },
-  {
-    "id": "9de11bab18b9a765",
-    "title": "Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards",
-    "summary": "A SteamDB listing for a closed beta test has seemingly leaked the existence of Back 4 Blood 2 just days before The Game Awards 2026. The discovery points to an imminent reveal by Turtle Rock Studios, reigniting discussions about the cooperative zombie shooter franchise.",
-    "content": [
-      "The zombie apocalypse may not be over just yet as Back 4 Blood 2 appears to be real, with a Steam listing for an upcoming closed beta test surfacing just days before The Game Awards 2026. The listing, spotted on SteamDB on Monday, includes a Steam app ID for Back 4 Blood 2 along with promotional artwork branded as the game's closed beta test. While the rumored game's store page isn't live yet, the appearance of official-looking materials suggests developer Turtle Rock Studios could be preparing to unveil the project soon.",
-      "The artwork shows four new survivors rappelling from a helicopter into a horde of infected, known as Ridden. It also features the return of the Tallboy, one of the original game's most recognizable special infected. With The Game Awards scheduled for Thursday, Dec. 10, a reveal during Geoff Keighley's annual showcase seems increasingly plausible, and the timing raises the possibility that a closed beta could launch alongside the announcement.",
-      "The potential sequel follows a mixed first outing released in October 2021 by Turtle Rock Studios, the team behind the original Left 4 Dead. Positioned as a spiritual successor to Valve's cooperative zombie shooter, the original game received generally positive reviews but struggled to escape comparisons to its predecessor. Critics praised its shooting, mission design, and replayability, while its card-based character progression and roguelite mechanics proved divisive among players who felt they added unnecessary complexity.",
-      "Despite receiving multiple post-launch expansions, the original game had a harder time establishing cultural staying power, leading Turtle Rock to end development on new content in February 2023 to focus on its next project. Rumors of a sequel have circulated for years, and while details regarding its release date, platforms, and gameplay remain unknown, fans might soon find out what is next for the franchise."
-    ],
-    "highlights": [
-      "A SteamDB listing for a closed beta test suggests Back 4 Blood 2 is in development.",
-      "Leaked promotional artwork reveals four new survivors and the return of the Tallboy special infected.",
-      "The leak arrives just days before The Game Awards 2026, pointing to a potential reveal.",
-      "The original 2021 game had a mixed reception regarding its card-based progression system."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Steam"
-      ],
-      "summary": "Fans are buzzing on social media following the unexpected SteamDB leak, expressing excitement about a potential sequel and a possible shadow-dropped closed beta. Discussions are heavily focused on whether Turtle Rock Studios will address the divisive card-system mechanics of the first game. While longtime co-op shooter fans are eager to dive into new zombie-slaying action, others remain cautiously optimistic given the first title's mixed legacy.",
-      "viewpoints": [
-        {
-          "stance": "Cautious Optimism",
-          "detail": "Some veteran players are thrilled about the prospect of a sequel but hope the developers return to a simpler formula without the divisive card progression mechanics. They want a streamlined cooperative experience that feels closer to the original Left 4 Dead."
-        },
-        {
-          "stance": "Eager for Beta",
-          "detail": "Other community members are hyper-focused on the leaked beta listing and are hoping for an immediate playtest announcement during The Game Awards. They are excited to test out the new survivor characters and see how the Ridden horde behaves."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Back 4 Blood 2",
-    "gameScale": "AAA",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": true,
-    "releaseWindow": "TBA 2026",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/back-4-blood-2-steam-leak",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22179902/Back_4_Blood___Stinger.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-08T19:32:00.000Z"
-  },
-  {
-    "id": "d076f8daca04cad0",
-    "title": "Samsung Lets You Play GTA 6 Without A Console Using Cloud Gaming",
-    "summary": "Samsung has announced that players can now stream Grand Theft Auto 6 directly on supported Samsung Smart TVs using the Xbox Cloud Gaming app. The service eliminates the need for a physical console or downloads, requiring only a compatible Bluetooth controller and an internet connection.",
-    "content": [
-      "Just ahead of major industry events, Samsung announced that it is bringing Grand Theft Auto 6 to millions of Smart TVs through the Xbox Cloud Gaming app. The company posted the news on its official website on December 8, confirming that players can experience the open-world title without owning a physical console.",
-      "To access the game, users simply need to turn on a Samsung Smart TV released in 2021 or later, navigate to the Samsung Gaming Hub, sign in to an Xbox account, and connect a compatible Bluetooth controller. Because the game is streamed, no heavy downloads are required to start playing.",
-      "Players who already own the title and have an Xbox Game Pass Ultimate subscription can use their included playtime to stream GTA 6. Those who own the game without a subscription can pay for playtime or utilize an ad-supported version, with all progress carrying over seamlessly between the Smart TV and Xbox console.",
-      "Samsung recommends an internet connection of at least 20 Mbps, preferably using a wired Ethernet connection or a 5 GHz WiFi network for the optimal gameplay experience. However, users should note that Microsoft has recently implemented strict hourly limits on the cloud service before additional purchases are required.",
-      "Maya Harris, vice president of business development and strategic partnerships, stated that Samsung is thrilled to bring the blockbuster franchise to a brand-new platform. The integration provides a fast, frictionless way to enjoy the massive open-world release on big screens without traditional hardware barriers."
-    ],
-    "highlights": [
-      "Stream GTA 6 directly on Samsung Smart TVs without a physical console.",
-      "Requires a 2021 or newer Samsung Smart TV and the Xbox Cloud Gaming app.",
-      "Supports game progress carryover between the Smart TV and Xbox consoles.",
-      "Requires a solid internet connection of at least 20 Mbps and a compatible Bluetooth controller."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers are reacting with a mix of amusement and skepticism regarding the cloud gaming announcement. Many are joking about the irony of playing GTA 6 on a television before a native PC port is even announced, while others criticize the technical limitations and strict hourly limits of cloud streaming services.",
-      "viewpoints": [
-        {
-          "stance": "Platform Irony",
-          "detail": "Many players are having fun with the meme that GTA 6 has arrived on televisions through the cloud before ever getting a dedicated PC port release date. It highlights the unpredictable rollout strategies adopted for modern blockbuster titles."
-        },
-        {
-          "stance": "Cloud Skepticism",
-          "detail": "Some users remain doubtful about the practicality of cloud streaming for fast-paced action games due to connection requirements and strict playtime service limits. They argue that traditional local hardware still offers a superior experience."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-image-1.jpg?w=1200",
-    "publishedAt": "2026-12-08T18:51:42.000Z"
-  },
-  {
-    "id": "a8c8271406abc225",
-    "title": "How to Find the Black Eagle Warehouse Safe Code and Unique Weapons in GTA 6",
-    "summary": "This walkthrough guide details how to track down the Black Eagle warehouse safe code and padlocked room in Grand Theft Auto 6. Follow these steps to secure the unique Black Eagle Import Kalinga .50 pistol, cash, and the hidden M306 TMR rifle.",
-    "content": [
-      "With the Black Eagle warehouse safe code in Grand Theft Auto 6, you can obtain the unique Black Eagle Import Kalinga .50 pistol. To find it, visit the warehouse beside the Black Eagle Ammu-Nation store in Balsero, northwest of Vice City, enter the locked room, and open the safe. However, this powerful pistol isn't the only weapon you can get your hands on once inside the warehouse, as the place also hides a unique rifle.",
-      "Before you can access the computer containing the code to open the warehouse safe, you must first find the code required to unlock the padlocked room. Instead of heading straight to the warehouse, go to the Black Eagle shop next door, head to the back behind the counter, and read the paper on the clipboard to find a clue. By examining a matching shooting target in the room, you can discover the sequence of numbers needed to proceed.",
-      "Once you have the room code, you can enter the warehouse either through the front entrance or stealthily by using a ladder on the southeast side to drop in from the roof. Inside the northwestern small room, access the computer using your discovered code to read notes revealing a 'Top secret' date, which serves as the combination for the nearby safe. Opening the safe yields the Kalinga .50 pistol, ammo, and $4,652 in cash.",
-      "Players looking to save time can bypass the lengthy investigation by using the direct codes provided: the Black Eagle warehouse code is 789987 and the safe code is 031462. Additionally, players can secure a second unique weapon, the Black Eagle Import M306 TMR rifle, by navigating to the back of the warehouse, hopping a fence, and using a forklift to clear boxes blocking a short corridor."
-    ],
-    "highlights": [
-      "Locate the Black Eagle warehouse in Balsero, northwest of Vice City.",
-      "Use warehouse code 789987 and safe code 031462 to skip the puzzle.",
-      "Collect the unique Black Eagle Import Kalinga .50 pistol, cash, and ammo from the safe.",
-      "Use a forklift inside the fenced warehouse area to uncover the hidden M306 TMR rifle."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit"
-      ],
-      "summary": "Community discussions revolve around related developer news, technical exploits, and game mechanics. While some users joke about prompt costs and exploit loopholes, others analyze the practical realities of software development and community ports.",
-      "viewpoints": [
-        {
-          "stance": "Exploit Loophole Debate",
-          "detail": "Some users argue that if systems or chatbots allow an action, it shouldn't necessarily be classified as a criminal offense. Others compare the situation to obvious pricing errors or systemic vulnerabilities."
-        },
-        {
-          "stance": "Humorous Take",
-          "detail": "Commentators frequently joke about forwarding high token usage costs to AI executives or roleplaying absurd chatbot prompts. These lighthearted reactions provide comic relief amid serious legal developments."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-black-eagle-warehouse-safe-code-location",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_blackeaglesafecode_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-08T18:40:14.000Z"
-  },
-  {
-    "id": "0be9abea85f094d2",
-    "title": "Grand Theft Auto 6 Character Deaths Guide: Every Major Casualty And How They Happen",
-    "summary": "Weeks after the launch of Grand Theft Auto 6, players are diving into the definitive breakdown of major character deaths throughout the story. Featuring spoiler-heavy guides and multiple branching narrative paths, the game leaves few allies safe from the Rockstar grim reaper.",
-    "content": [
-      "It goes without saying that this is an incredibly spoiler-heavy article, discussing character deaths throughout GTA 6. Weeks have passed since the game came out, so let's round up any key character deaths in GTA 6. Many people won't play GTA 6, but will be curious as to what happens in the story, and from Arthur Morgan to Cole Phelps, no one's safe from the Rockstar grim reaper.",
-      "Donnie is pretty much the first major character killed off in GTA 6. Cal and Jason's buddy is unceremoniously fed to some pigs as an act of retribution, kicking off a hefty list of casualties. Other notable crew members, such as Nicole and Karim, meet grim fates during major heists, with Karim getting his back broken and thrown from a moving truck.",
-      "Heartbreaking and shocking moments continue with characters like Nate, who sacrifices himself for Lucia, and Raina, who plummets thousands of feet during the airport heist in Chapter 4. Meanwhile, antagonists like Kordell and Cisco face their own violent ends during the VCIA Takedown mission, while Raul suffers a brutal torture fate before either Jason or Lucia must put him out of his misery.",
-      "Branching paths allow certain figures like Méndez to survive if players take his deal, though most players prefer to see the corrupt cop pay for his abuses of power. Vinny provides a humorous, coke-fueled action-hero sacrifice, and Giorgio meets his end in a massive action-packed finale sequence.",
-      "Finally, the fate of protagonists Jason and Lucia depends heavily on which of the 16 known endings players unlock. While the game's considered True Ending keeps the main duo alive, Rockstar went ahead and programmed various death scenes and tragic outcomes for players to discover across multiple playthroughs."
-    ],
-    "highlights": [
-      "Donnie is the first major character killed, unceremoniously fed to pigs.",
-      "Karim suffers a brutal fate in Chapter 4, getting his back broken by Cisco.",
-      "Raul faces a horrific torture sequence before being put out of his misery.",
-      "GTA 6 features 16 known endings, some of which result in the deaths of Jason and Lucia."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Discord",
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans on social media are deeply engaged in discussing the brutal character fates, branching paths, and various narrative outcomes available in GTA 6. While many players share tips on how to keep certain characters alive or unlock specific endings, others debate the shocking nature of the game's heaviest emotional beats.",
-      "viewpoints": [
-        {
-          "stance": "Appreciative of Branching Choices",
-          "detail": "Many players enjoy discovering how different choices can save characters like Nicole or Méndez, adding massive replayability to the campaign. They praise the depth of having 16 distinct endings to uncover."
-        },
-        {
-          "stance": "Shocked by Brutal Fates",
-          "detail": "Other community members express heartbreak and shock over specific character deaths, particularly loyal allies like Nate and the gruesome torture sequence endured by Raul. They highlight how unexpectedly grim the narrative stakes feel."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/major-character-deaths-gta-6",
-    "image": "https://kotaku.com/app/uploads/2026/12/gta-6-dancing-1280x731.jpg",
-    "publishedAt": "2026-12-08T18:19:38.000Z"
-  },
-  {
-    "id": "f879617330a055d6",
-    "title": "Sony Marches Forward With Killing PlayStation Discs, Giving Companies Less Than A Year To Order",
-    "summary": "Sony is reportedly pushing forward with its plans to phase out physical PlayStation discs, giving publishers a tight deadline of December 2027 to place their final orders. The move has ignited heated discussions across the gaming community regarding digital rights, preservation, and the future of physical media on consoles.",
-    "content": [
-      "Sony is continuing its march toward an all-digital console future despite ongoing complaints and pushback from preservationists and physical media collectors. According to recent reports, the company has set a firm boundary for publishers, giving them until December 2027 to put in new orders for PlayStation discs.",
-      "This aggressive timeline signals a rapid shift away from physical media support for PlayStation hardware moving forward. While digital storefronts have grown increasingly dominant over the past decade, the complete phasing out of manufactured discs marks a historic turning point for console gaming.",
-      "The announcement has triggered a wave of community debate across platforms like Reddit and social media. Gamers are intensely divided over whether this shift represents natural technological progress or an alarming step backward for consumer ownership and long-term game preservation.",
-      "Critics argue that eliminating physical media gives corporations total control over game libraries through restrictive digital rights management. Meanwhile, others point out that consoles like the PlayStation remain popular precisely because they offer an idiot-proof, plug-and-play alternative to PC gaming complexity."
-    ],
-    "highlights": [
-      "Sony sets a December 2027 deadline for publishers to order new PlayStation discs.",
-      "The move accelerates the transition toward a purely digital console ecosystem.",
-      "Community reactions highlight deep divisions over digital rights management and game preservation."
-    ],
-    "socialPulse": {
-      "sentiment": "Heated",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Gamers are fiercely debating Sony's disc phase-out timeline, with many expressing anger over the death of physical media and consumer ownership. Critics argue that DRM and digital-only ecosystems strip players of true ownership, while others view it as an inevitable transition that simplifies the modern gaming experience.",
-      "viewpoints": [
-        {
-          "stance": "Anti-DRM Preservationist",
-          "detail": "Players argue that moving away from discs is a thinly veiled excuse to enforce stricter digital rights management. They believe losing physical media directly threatens game preservation and true consumer ownership."
-        },
-        {
-          "stance": "Convenience Realist",
-          "detail": "Some community members acknowledge that physical media is naturally phasing out and defend consoles for remaining an easy, idiot-proof box for casual players. They argue that fighting the digital transition ignores broader technological trends."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Physical Media Phase-Out",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/sony-marches-forward-with-killing-playstation-discs-giving-companies-less-than-a-year-to-put-new-orders-in-2001006234",
-    "image": "https://kotaku.com/app/uploads/2026/12/discs-1280x699.jpg",
-    "publishedAt": "2026-12-08T18:14:09.000Z"
   }
 ]
