@@ -1,4 +1,16 @@
 {
+  "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-HEAVEN-Demo_12-17-26.jpg::stranger than heaven": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art for STRANGER THAN HEAVEN along with the game's title and 'PROLOGUE DEMO' text, matching the headline perfectly and offering sharp, professional ",
+    "checkedAt": "2026-12-19T04:02:20.852Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Ever-After-Again-Date_12-17-26.jpg::ever after again: a stories adventure": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art for Ever After Again: A Stories Adventure, clearly displaying the exact title, release date, and target platforms matching the article headline.",
+    "checkedAt": "2026-12-19T04:02:05.707Z"
+  },
   "https://kotaku.com/app/uploads/2026/08/large-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2998,11 +3010,5 @@
     "score": 9,
     "reason": "The image is an in-game screenshot from Grand Theft Auto 6 depicting a character looking at a smartphone next to a vehicle, directly connecting to the headline about texting and dr",
     "checkedAt": "2026-12-05T08:02:54.852Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2025/11/upcoming-pc-games-2027.jpg::topic:upcom-pc-relea-sched": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features striking red lighting and high-contrast character art that fits well as a general gaming feature thumbnail for upcoming releases, although the subject is a bit a",
-    "checkedAt": "2026-12-05T04:01:49.277Z"
   }
 }
