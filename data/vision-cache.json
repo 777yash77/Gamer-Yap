@@ -1,4 +1,10 @@
 {
+  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=1200::grand theft auto 5": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official high-quality promotional artwork from Grand Theft Auto 5 showing Trevor Philips, which is directly relevant to an article about GTA 5 sales. The visual ",
+    "checkedAt": "2026-12-19T00:02:43.404Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vampire-party-poncle-steam.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::vampire survivors": {
     "ok": true,
     "score": 8,
@@ -76,6 +82,12 @@
     "score": 8,
     "reason": "The image features a developer from CD Projekt Red alongside what appears to be a promotional or in-engine screenshot for The Witcher 4, making it highly relevant and visually comp",
     "checkedAt": "2026-12-18T18:03:35.218Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1797531228::star wars galactic racer": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features in-game racing action from Star Wars Galactic Racer in a desert setting with a downed Star Destroyer in the background, making it both topically relevant and vis",
+    "checkedAt": "2026-12-18T18:01:59.206Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=1200::grand theft auto 6": {
     "ok": true,
@@ -1277,18 +1289,6 @@
     "reason": "The image is an in-game screenshot from Ardenfall, featuring a distinctive fantasy landscape, unique atmosphere, and stylized visuals that make it visually appealing and directly r",
     "checkedAt": "2026-12-09T16:09:31.646Z"
   },
-  "https://assetsio.gnwcdn.com/teardown-rally.jpg?width=1200&quality=85&format=jpg&auto=webp::teardown": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image perfectly depicts the Teardown Rally mode update mentioned in the headline, showcasing voxel-style rally cars racing and kicking up dust on a destructible track with grea",
-    "checkedAt": "2026-12-09T12:03:10.403Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/7XdohwM9iJprqeWWWyxDL8-1920-80.jpg::magic: the gathering": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features vibrant sci-fi card art that fits well with a Magic: The Gathering and Star Wars crossover theme, maintaining good visual quality and composition for a widescree",
-    "checkedAt": "2026-12-09T06:02:14.498Z"
-  },
   "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1390,12 +1390,6 @@
     "score": 9,
     "reason": "The image features high-quality cinematic key art depicting a Witcher character in dynamic combat with a winged monster, fitting the primary game 'The Witcher 4' and aligning well ",
     "checkedAt": "2026-12-18T18:02:25.144Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1797531228::star wars galactic racer": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features in-game racing action from Star Wars Galactic Racer in a desert setting with a downed Star Destroyer in the background, making it both topically relevant and vis",
-    "checkedAt": "2026-12-18T18:01:59.206Z"
   },
   "https://cdn.mos.cms.futurecdn.net/bvQL82yRZZPWDccAo5xwMT.jpg::grand theft auto 6": {
     "ok": false,
@@ -2189,6 +2183,12 @@
     "reason": "The image features vibrant and detailed in-game footage from Rayman Legends, fitting the headline well. It is visually appealing with great composition, lighting, and color saturat",
     "checkedAt": "2026-12-09T12:03:32.603Z"
   },
+  "https://assetsio.gnwcdn.com/teardown-rally.jpg?width=1200&quality=85&format=jpg&auto=webp::teardown": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image perfectly depicts the Teardown Rally mode update mentioned in the headline, showcasing voxel-style rally cars racing and kicking up dust on a destructible track with grea",
+    "checkedAt": "2026-12-09T12:03:10.403Z"
+  },
   "https://assetsio.gnwcdn.com/Arkheron.png?width=1200&quality=85&format=jpg&auto=webp::arkheron": {
     "ok": true,
     "score": 9,
@@ -2212,6 +2212,12 @@
     "score": 9,
     "reason": "The image features high-quality, vibrant key art/render directly showing Rayman, Murfy, and Barbara from Rayman Legends, making it exceptionally relevant and visually appealing for",
     "checkedAt": "2026-12-09T08:01:59.141Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/7XdohwM9iJprqeWWWyxDL8-1920-80.jpg::magic: the gathering": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features vibrant sci-fi card art that fits well with a Magic: The Gathering and Star Wars crossover theme, maintaining good visual quality and composition for a widescree",
+    "checkedAt": "2026-12-09T06:02:14.498Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/Arkheron.png?w=1200::arkheron": {
     "ok": true,
@@ -2992,11 +2998,5 @@
     "score": 8,
     "reason": "The image clearly connects to the headline by featuring an in-game character alongside a side-by-side or composite layout that works well for a voice actor article, and the visual ",
     "checkedAt": "2026-12-05T02:01:54.151Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-30.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an authentic, high-quality, and visually striking cinematic screenshot from Grand Theft Auto 6 depicting the protagonist Lucia, making it perfectly relevant and ",
-    "checkedAt": "2026-12-05T00:01:58.466Z"
   }
 }
