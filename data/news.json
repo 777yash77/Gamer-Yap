@@ -50,6 +50,109 @@
     "publishedAt": "2026-12-18T23:00:46.000Z"
   },
   {
+    "id": "5703cf958be954b0",
+    "title": "Warhammer 40,000: Dawn of War 4 Forces Players Out of Their Strategy Comfort Zones",
+    "summary": "Warhammer 40,000: Dawn of War 4 is challenging players to abandon traditional turtling strategies and fully embrace aggressive playstyles like the Waaagh!. The game's design mechanics actively force strategic adaptation, sparking discussions across the strategy community.",
+    "content": [
+      "Warhammer 40,000: Dawn of War 4 is making waves in the real-time strategy community by fundamentally altering how players approach tactical gameplay. Known in the genre as turtling—where players hunker down behind heavy defenses and build up massive reserves before attacking—the traditional strategy is heavily discouraged by the game's aggressive flow.",
+      "Instead of rewarding passive defense, the design mechanics of Dawn of War 4 push players directly into the heat of combat. Whether playing as the Orks and embracing the chaotic momentum of a Waaagh! or managing other factions, the pacing demands constant map control and aggressive forward movement.",
+      "This shift in design philosophy has created a refreshing yet challenging experience for veterans of the franchise. Longtime fans who prefer slow, methodical base-building are being forced to rethink their entire approach to resource management and unit positioning.",
+      "Ultimately, Dawn of War 4 stands out by refusing to let players rely on familiar, safe tactics. By demanding dynamic decision-making and relentless pressure, the title is reshaping expectations for what a modern real-time strategy game can achieve."
+    ],
+    "highlights": [
+      "Forces players to abandon safe turtling strategies",
+      "Encourages aggressive, fast-paced tactical engagement",
+      "Redefines resource management and map control mechanics",
+      "Challenges long-time franchise veterans to adapt"
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "Steam"
+      ],
+      "summary": "Players are heavily debating the shift away from defensive playstyles in Dawn of War 4. While aggressive players praise the fast-paced action and forced engagement, traditional strategy fans express frustration over the lack of viable defensive options.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Aggression",
+          "detail": "Many players love how the game forces constant action and eliminates boring stalemates. The emphasis on aggressive momentum makes every match feel dynamic and unpredictable."
+        },
+        {
+          "stance": "Frustration with Turtling Limits",
+          "detail": "Some traditional strategy fans feel alienated by the inability to build defensive strongholds. They argue that removing slow, methodical pacing limits strategic diversity."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Warhammer 40,000: Dawn of War 4",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/warhammer-40000-dawn-of-war-4-is-the-best-at-forcing-you-out-of-your-strategy-comfort-zone-2001010829",
+    "image": "https://kotaku.com/app/uploads/2026/12/daw4kotakureview-1280x720.jpg",
+    "publishedAt": "2026-12-18T22:45:22.000Z"
+  },
+  {
+    "id": "f6b07e1851abdfee",
+    "title": "Crusader Kings Developer Paradox Interactive Reportedly Issues Generative AI Mandate",
+    "summary": "Paradox Interactive has reportedly forced a strict generative AI mandate on its developers following backlash over AI usage in a recent Crusader Kings 3 DLC. Internal presentations leaked to Vertical Slice show that opting out of AI is no longer accepted and will carry professional consequences.",
+    "content": [
+      "Paradox Interactive, the publisher renowned for grand strategy titles like the Crusader Kings series, has reportedly instituted a mandatory generative AI policy for its development teams. According to a report by Vertical Slice, the decision follows player discoveries of hamfisted AI implementation in the recently released Crusader Kings 3 Silk and Silver DLC.",
+      "The internal presentation obtained by Vertical Slice details a firm stance against resisting the technology, featuring slides explicitly stating that opting out, waiting for the trend to pass, or refusing to build AI skills will no longer be accepted. Messages from Paradox vice president of data, analytics, and AI Serge de Gosson de Varennes acknowledged that the tone may have landed poorly among staff, but emphasized that these expectations come with real consequences, including factoring AI usage into employee performance reviews.",
+      "In response to the report, Paradox issued a statement to Vertical Slice admitting that the language and tone used during the presentation were unnecessarily aggressive and did not reflect the company's communication goals. The studio clarified that while it expects teams to explore and test AI tools to add value, development teams retain flexibility and freedom in how they choose to implement them in a way that suits their work.",
+      "The controversy arrives hot on the heels of the Crusader Kings 3 Silk and Silver expansion launch, where fans quickly spotted and criticized the use of generative AI-written text. The creative director previously confessed to its use, admitting it fell short of quality standards and jokingly noting their personal taste aligned with how AI text sounds, which has since left the DLC sitting at a one-star rating on Steam.",
+      "Paradox joins other major industry giants like Epic Games and Amazon Game Studios in pushing internal AI integration. Amazon previously faced widespread criticism and subsequent studio layoffs after issuing a similar developer mandate that ultimately led to the cancellation of an internal action game project."
+    ],
+    "highlights": [
+      "Paradox Interactive has reportedly introduced a mandatory generative AI policy for its developers.",
+      "Leaked internal presentations state that opting out or refusing to use AI is no longer accepted.",
+      "The mandate follows severe fan backlash over AI-written text discovered in the Crusader Kings 3 Silk and Silver DLC.",
+      "Paradox defended its push for AI integration while admitting the tone of its internal presentation was unnecessarily aggressive."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Steam"
+      ],
+      "summary": "Gamers and community members are heavily criticizing Paradox Interactive for imposing mandatory generative AI tools on developers, especially following the poor reception of the Crusader Kings 3 Silk and Silver DLC. Players on Steam have review-bombed the expansion down to a one-star rating to protest the lowered writing quality and reliance on automation. Meanwhile, developers and industry observers are expressing concern over corporate mandates stripping away creative autonomy and punishing staff for refusing to use AI.",
+      "viewpoints": [
+        {
+          "stance": "Anti-AI Quality Concerns",
+          "detail": "Fans argue that generative AI produces low-quality, soulless content that degrades beloved franchises like Crusader Kings 3. They are fiercely pushing back with negative Steam reviews to signal that shortcuts will not be tolerated by paying customers."
+        },
+        {
+          "stance": "Critique of Corporate Mandates",
+          "detail": "Observers and developers are alarmed by internal policies that remove personal autonomy and tie performance reviews to AI adoption. Many feel management is unfairly shifting creative burdens onto staff without regard for artistic integrity."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Crusader Kings 3",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "AI Mandate Backlash",
+    "isTrending": true,
+    "importance": 9,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
+    "image": "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-18T16:52:20.000Z"
+  },
+  {
     "id": "914a8e7965fbb42d",
     "title": "Fortnite x Palworld Crossover Pulled Indefinitely From Epic Games Store",
     "summary": "The highly anticipated Fortnite and Palworld collaboration has been suddenly canceled and removed from the Epic Games Store. Gamers are left wondering why the partnership fell through so quickly after its initial launch.",
@@ -150,6 +253,107 @@
     "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam",
     "image": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-1920-80.png",
     "publishedAt": "2026-12-18T20:04:21.000Z"
+  },
+  {
+    "id": "ee687c19dd9a5e9b",
+    "title": "Sony Explains Why It Is in No Rush to Release the PS6 Just Yet",
+    "summary": "Sony CEO Hiroki Totoki has revealed that the company is in no rush to aggressively push a generational transition to a PS6 while the PS5 continues to post strong sales figures. Despite fluctuating memory prices and AI data centre booms impacting components, Sony has already secured the necessary memory for the next fiscal year.",
+    "content": [
+      "Memory prices are currently uncertain, and because the PS5 is doing so well on the market, Sony does not feel any immediate pressure to rush into the next generation of PlayStation hardware. Sony CEO Hiroki Totoki discussed these realities in a recent interview with Mizuho Securities analyst Yasuo Nakane, specifically addressing the prickly issue of rising memory costs. The massive boom in AI data centres has created a component shortage over the past few years, snowballed, and impacted prices across various consumer products including major gaming consoles.",
+      "Despite these component pressures, Totoki assured consumers that shortages will likely not affect overall PS5 production levels for the upcoming fiscal year. This is largely because the company has already reached supply agreements to secure a predetermined quantity of memory needed for both its consoles and cameras. Totoki noted that while shortages will not prevent products from coming to market, the primary challenge remains managing profitability and deciding how to handle pricing impacts moving forward.",
+      "Speaking specifically about the current console generation, Totoki highlighted that the PS5 is performing very well and customers have continued purchasing units even after previous price increases. The anticipated launch of blockbusters like GTA 6 has also likely given hardware sales a healthy boost. Sony has successfully sold 100 million PS5 units to date, and user engagement across the platform remains remarkably high, meaning leadership is focused on driving incremental unit sales while maintaining that robust ecosystem engagement.",
+      "Ultimately, Totoki emphasized that Sony is not in a position where it needs to aggressively force a generational transition or aggressively chase immediate hardware penetration. Instead, the corporation plans to carefully take player feedback into account as it weighs future options. Although the president stopped short of explicitly naming the PS6, previous statements from executives like CFO Lin Tao indicate that next-gen machinery is progressing as scheduled with solid staff progress."
+    ],
+    "highlights": [
+      "Sony CEO Hiroki Totoki confirms the company is in no rush to aggressively push a generational transition to a PS6.",
+      "The PS5 has surpassed 100 million units sold to date with exceptionally high platform user engagement.",
+      "Sony has already secured necessary memory components for the next fiscal year, avoiding major production shortages despite AI data centre demands.",
+      "Executives previously noted that next-generation hardware development is progressing steadily on schedule without a firm release date set in stone."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers across social media are currently divided over Sony's cautious approach to the next generation. While many players praise the decision to maximize the lifespan and value of the PS5—especially given recent hardware pricing and economic pressures—others express impatience for next-gen performance leaps and technical innovation.",
+      "viewpoints": [
+        {
+          "stance": "Praising Longevity",
+          "detail": "Many players are happy that Sony is focusing on the current hardware lifecycle instead of forcing an early upgrade cycle. Fans argue that keeping the PS5 relevant longer gives developers more time to fully master the platform's capabilities."
+        },
+        {
+          "stance": "Desiring Innovation",
+          "detail": "Conversely, some hardcore enthusiasts feel that waiting too long might stall hardware advancement, particularly regarding frame rates and demanding graphical features. These critics are eager to hear concrete technical specifications for whatever comes next."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 8,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+    "image": "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-18T17:55:10.000Z"
+  },
+  {
+    "id": "3ab4cdcf9f5db984",
+    "title": "Epic Games Exec Doubles Down on Claim That AI Can Build a GTA 6-Tier Game by 2027",
+    "summary": "Epic Games COO Daniel Vogel has doubled down on controversial comments suggesting that artificial intelligence could develop a Grand Theft Auto 6-tier game in just a few months by early 2027. Vogel argues that an AI-pilled core team could guide automated agents to handle heavy lifting, sparking intense debate across the industry.",
+    "content": [
+      "Epic Games COO Daniel Vogel has continued to double down on his provocative assertions regarding the future of game development using generative artificial intelligence. Following initial comments suggesting that massive blockbusters like Grand Theft Auto are within reach of advanced AI models, Vogel published an extensive 2,000-word post on X attempting to clarify his position against what he called misinterpretation.",
+      "Laying out a aggressive timeline, Vogel pointed to March 2027 as a pivotal milestone for game creation. Comparing the leap in capability between December 2025 and December 2026 models, he argued that exponential trajectories in utility will fundamentally alter how games are built. According to Vogel, the ideal development unit would shift to a small core team of domain experts supported by a framework of automated agents.",
+      "Vogel posits that the role of human developers in this AI-driven future would shift from hands-on creation to setting direction, injecting taste, and filtering out generic outputs. He suggests that while AI naturally produces polished and safe content, human intervention is required to maintain deliberate risks and hooks that resonate with players. Critics, however, argue this vision reduces artistic creation to a mere industrial pipeline that strips away soul and craft.",
+      "The remarks have ignited heavy discussions regarding the value of human labor, artistic vision, and the hundreds of micro-decisions that go into crafting a masterpiece. While executives like Vogel champion efficiency and speed, critics and developers alike question whether artificially generated content can ever truly replicate the human experiences and personal quirks embedded in beloved video games."
+    ],
+    "highlights": [
+      "Epic Games COO Daniel Vogel claims AI could build a GTA 6-tier game by March 2027.",
+      "Vogel envisions small core teams of domain experts using fleets of AI agents to bypass traditional production hurdles.",
+      "The executive argues that human developers will serve as editors to inject taste and preserve deliberate risks.",
+      "The comments have sparked widespread debate regarding the devaluation of human creativity and artistic vision in game development."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Players and developers on social media have expressed strong negative reactions to Vogel's comments, calling the vision depressing and insulting to the craft of game design. Many commenters argue that reducing art to an automated pipeline strips away the human experiences and deep personal choices that make games meaningful. Others point out that executives pushing these ideas fundamentally misunderstand what makes video games enjoyable to play.",
+      "viewpoints": [
+        {
+          "stance": "Devalues True Art",
+          "detail": "Many community members argue that treating game development as a product to be expedited through automated pipelines destroys the sense of human accomplishment and artistic expression. Commenters emphasize that the struggles and deliberate choices made by real creators are what give games their soul."
+        },
+        {
+          "stance": "Out-of-Touch Executive View",
+          "detail": "Critics on social platforms claim that leadership figures promoting generative AI solutions have rarely sat down to actually make art themselves. They argue that equating ease of use with true freedom of expression fundamentally misunderstands the creative process."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "March 2027",
+    "isControversy": true,
+    "controversyAngle": "AI Development Mandate",
+    "isTrending": true,
+    "importance": 9,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people",
+    "image": "https://cdn.mos.cms.futurecdn.net/AcdJAwhDDrMcgdCiMZLoN6.jpg",
+    "publishedAt": "2026-12-18T13:27:54.000Z"
   },
   {
     "id": "830b5c10405e8cc4",
@@ -256,56 +460,6 @@
     "publishedAt": "2026-12-18T17:11:37.000Z"
   },
   {
-    "id": "3ab4cdcf9f5db984",
-    "title": "Epic Games Exec Doubles Down on Claim That AI Can Build a GTA 6-Tier Game by 2027",
-    "summary": "Epic Games COO Daniel Vogel has doubled down on controversial comments suggesting that artificial intelligence could develop a Grand Theft Auto 6-tier game in just a few months by early 2027. Vogel argues that an AI-pilled core team could guide automated agents to handle heavy lifting, sparking intense debate across the industry.",
-    "content": [
-      "Epic Games COO Daniel Vogel has continued to double down on his provocative assertions regarding the future of game development using generative artificial intelligence. Following initial comments suggesting that massive blockbusters like Grand Theft Auto are within reach of advanced AI models, Vogel published an extensive 2,000-word post on X attempting to clarify his position against what he called misinterpretation.",
-      "Laying out a aggressive timeline, Vogel pointed to March 2027 as a pivotal milestone for game creation. Comparing the leap in capability between December 2025 and December 2026 models, he argued that exponential trajectories in utility will fundamentally alter how games are built. According to Vogel, the ideal development unit would shift to a small core team of domain experts supported by a framework of automated agents.",
-      "Vogel posits that the role of human developers in this AI-driven future would shift from hands-on creation to setting direction, injecting taste, and filtering out generic outputs. He suggests that while AI naturally produces polished and safe content, human intervention is required to maintain deliberate risks and hooks that resonate with players. Critics, however, argue this vision reduces artistic creation to a mere industrial pipeline that strips away soul and craft.",
-      "The remarks have ignited heavy discussions regarding the value of human labor, artistic vision, and the hundreds of micro-decisions that go into crafting a masterpiece. While executives like Vogel champion efficiency and speed, critics and developers alike question whether artificially generated content can ever truly replicate the human experiences and personal quirks embedded in beloved video games."
-    ],
-    "highlights": [
-      "Epic Games COO Daniel Vogel claims AI could build a GTA 6-tier game by March 2027.",
-      "Vogel envisions small core teams of domain experts using fleets of AI agents to bypass traditional production hurdles.",
-      "The executive argues that human developers will serve as editors to inject taste and preserve deliberate risks.",
-      "The comments have sparked widespread debate regarding the devaluation of human creativity and artistic vision in game development."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Players and developers on social media have expressed strong negative reactions to Vogel's comments, calling the vision depressing and insulting to the craft of game design. Many commenters argue that reducing art to an automated pipeline strips away the human experiences and deep personal choices that make games meaningful. Others point out that executives pushing these ideas fundamentally misunderstand what makes video games enjoyable to play.",
-      "viewpoints": [
-        {
-          "stance": "Devalues True Art",
-          "detail": "Many community members argue that treating game development as a product to be expedited through automated pipelines destroys the sense of human accomplishment and artistic expression. Commenters emphasize that the struggles and deliberate choices made by real creators are what give games their soul."
-        },
-        {
-          "stance": "Out-of-Touch Executive View",
-          "detail": "Critics on social platforms claim that leadership figures promoting generative AI solutions have rarely sat down to actually make art themselves. They argue that equating ease of use with true freedom of expression fundamentally misunderstands the creative process."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "March 2027",
-    "isControversy": true,
-    "controversyAngle": "AI Development Mandate",
-    "isTrending": true,
-    "importance": 9,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people",
-    "image": "https://cdn.mos.cms.futurecdn.net/AcdJAwhDDrMcgdCiMZLoN6.jpg",
-    "publishedAt": "2026-12-18T13:27:54.000Z"
-  },
-  {
     "id": "4edc440ed83757b2",
     "title": "GTA 5 Sales Surged During GTA 6 Launch Month Due To Lower Price",
     "summary": "Grand Theft Auto 5 experienced a notable sales surge during the launch month of Grand Theft Auto 6, climbing from No. 18 to No. 9 in November 2026 charts. Industry analysts suggest the spike was driven by its lower average selling price of $23 as fans weighed their options amidst heavy blockbuster hype.",
@@ -407,57 +561,6 @@
     "publishedAt": "2026-12-18T14:41:34.000Z"
   },
   {
-    "id": "3508595942ea40ef",
-    "title": "A PS1 RPG Classic Has Mysteriously Appeared On Steam And Everyone’s Worried It’s A Rogue AI Port",
-    "summary": "Alundra, a beloved PS1 RPG classic, has mysteriously appeared on Steam, sparking concerns among players that it might be a rogue AI port. Fans are discussing the situation across social media and communities, wishing for a proper remaster instead.",
-    "content": [
-      "A PS1 RPG classic has mysteriously appeared on Steam, prompting immediate concern and speculation from the gaming community regarding its legitimacy and quality. Players are worried that the sudden storefront appearance might be a rogue AI port rather than a carefully handled classic release.",
-      "The ongoing discussion highlights a broader anxiety within the PC and retro gaming space regarding low-effort ports, unauthorized emulated builds, or artificial intelligence-generated assets hitting major storefronts without proper oversight from original creators.",
-      "Amidst the confusion, long-time fans have reiterated that Alundra deserves a proper remaster rather than questionable digital releases that bypass the care and attention a classic title warrants.",
-      "As the community continues to analyze the Steam listing, players and observers are closely monitoring the situation for any official statements from rights holders or Valve regarding the authenticity of the port."
-    ],
-    "highlights": [
-      "PS1 RPG classic Alundra has mysteriously appeared on Steam.",
-      "Players express worry that the listing might be a rogue AI port.",
-      "Fans emphasize that the beloved franchise deserves a proper remaster instead.",
-      "The gaming community continues to monitor the storefront for official verification."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Steam"
-      ],
-      "summary": "Gamers and retro enthusiasts on social media are expressing strong skepticism and frustration over the sudden appearance of the classic title on Steam. Many are warning others about potential low-effort or rogue AI ports, demanding higher quality standards and proper remasters for beloved PlayStation 1 games.",
-      "viewpoints": [
-        {
-          "stance": "Suspicious of Quality",
-          "detail": "Players are worried that unverified or rogue AI ports flood digital storefronts without respecting the original source material. They argue that classic games deserve professional restoration rather than rushed, automated cash-grabs."
-        },
-        {
-          "stance": "Desire for Proper Remasters",
-          "detail": "Fans point out that masterpieces like Alundra deserve dedicated, high-effort remasters built with genuine care. The community remains protective of retro classics and critical of questionable modern publishing practices."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Alundra",
-    "gameScale": "AA",
-    "fanbaseScore": 6,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Rogue AI Port",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/a-ps1-rpg-classic-has-mysteriously-appeared-on-steam-and-everyones-worried-its-a-rogue-ai-port-2001010807",
-    "image": "https://kotaku.com/app/uploads/2026/12/alundras.jpg",
-    "publishedAt": "2026-12-18T18:00:48.000Z"
-  },
-  {
     "id": "33f7d99ce3ceabb3",
     "title": "Nexus Mods Warns Community to Chill on Unofficial GTA 6 PC Ports and Leaks",
     "summary": "Nexus Mods has officially urged its community to wait for an official PC release rather than downloading unofficial ports based on leaked console files. Cybersecurity experts are also warning that bad actors are using fake GTA 6 PC downloads to spread malware and infostealers.",
@@ -510,6 +613,107 @@
     "publishedAt": "2026-12-18T13:27:06.000Z"
   },
   {
+    "id": "ca07d059bf54b2f7",
+    "title": "IO Interactive Confirms Sequel to James Bond Game 007 First Light",
+    "summary": "IO Interactive has officially announced a sequel to their James Bond game, 007 First Light, promising a globe-trotting cinematic story, memorable characters, and more gadgets. The announcement follows months of teasing from Amazon MGM and comes as the studio looks to build on the first game's success.",
+    "content": [
+      "IO Interactive, the creators behind the Hitman series and 007 First Light, are officially making another James Bond game. According to a press release, the upcoming sequel will expand on everything players loved about Bond's initial adventure.",
+      "The developers promise a continuation of the globe-trotting cinematic story, memorable characters, action set-pieces, gadgets, and a creative approach at the heart of the gameplay. The announcement confirms what Amazon MGM executives have been dangling as a prospect for months.",
+      "Critical reception for the first game was generally positive, with reviewers calling it a thoroughly enjoyable romp recommended to any fan of the Bond films, games, or IO's previous work on Hitman. However, critics noted it lacked the deep replayability of Hitman's sandbox levels, relying instead on a more linear action world tour.",
+      "To address some of those criticisms, IO previously introduced DLC packs featuring a roguelite mode and campaign permadeath options. Fans now look forward to seeing how the studio will evolve these gameplay loops in the newly confirmed sequel."
+    ],
+    "highlights": [
+      "IO Interactive announces a sequel to 007 First Light",
+      "Developers promise a globe-trotting cinematic story and more gadgets",
+      "Amazon MGM previously teased the prospect of a sequel for months",
+      "First game praised for its cinematic romp but noted for lacking sandbox replayability"
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans online are expressing excitement over the official confirmation of a sequel, discussing what improvements they want to see from the first game. Many are eager to see how IO Interactive incorporates feedback regarding the linearity of the first outing into the next project.",
+      "viewpoints": [
+        {
+          "stance": "Excited for More Action",
+          "detail": "Many community members are thrilled to get another globe-trotting adventure from the studio behind Hitman. They are particularly looking forward to seeing how the narrative and gadget mechanics expand in the sequel."
+        },
+        {
+          "stance": "Desiring Sandbox Freedom",
+          "detail": "Other players hope the developers lean closer to the open-ended design of the Hitman series rather than the linear campaign style of the first game. They want more replayable levels and systemic freedom in the next title."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "007 First Light",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Coming Soon",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson",
+    "image": "https://assetsio.gnwcdn.com/007-first-light-sequels-amazon-boss-says-more-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-18T15:27:50.000Z"
+  },
+  {
+    "id": "3508595942ea40ef",
+    "title": "A PS1 RPG Classic Has Mysteriously Appeared On Steam And Everyone’s Worried It’s A Rogue AI Port",
+    "summary": "Alundra, a beloved PS1 RPG classic, has mysteriously appeared on Steam, sparking concerns among players that it might be a rogue AI port. Fans are discussing the situation across social media and communities, wishing for a proper remaster instead.",
+    "content": [
+      "A PS1 RPG classic has mysteriously appeared on Steam, prompting immediate concern and speculation from the gaming community regarding its legitimacy and quality. Players are worried that the sudden storefront appearance might be a rogue AI port rather than a carefully handled classic release.",
+      "The ongoing discussion highlights a broader anxiety within the PC and retro gaming space regarding low-effort ports, unauthorized emulated builds, or artificial intelligence-generated assets hitting major storefronts without proper oversight from original creators.",
+      "Amidst the confusion, long-time fans have reiterated that Alundra deserves a proper remaster rather than questionable digital releases that bypass the care and attention a classic title warrants.",
+      "As the community continues to analyze the Steam listing, players and observers are closely monitoring the situation for any official statements from rights holders or Valve regarding the authenticity of the port."
+    ],
+    "highlights": [
+      "PS1 RPG classic Alundra has mysteriously appeared on Steam.",
+      "Players express worry that the listing might be a rogue AI port.",
+      "Fans emphasize that the beloved franchise deserves a proper remaster instead.",
+      "The gaming community continues to monitor the storefront for official verification."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Steam"
+      ],
+      "summary": "Gamers and retro enthusiasts on social media are expressing strong skepticism and frustration over the sudden appearance of the classic title on Steam. Many are warning others about potential low-effort or rogue AI ports, demanding higher quality standards and proper remasters for beloved PlayStation 1 games.",
+      "viewpoints": [
+        {
+          "stance": "Suspicious of Quality",
+          "detail": "Players are worried that unverified or rogue AI ports flood digital storefronts without respecting the original source material. They argue that classic games deserve professional restoration rather than rushed, automated cash-grabs."
+        },
+        {
+          "stance": "Desire for Proper Remasters",
+          "detail": "Fans point out that masterpieces like Alundra deserve dedicated, high-effort remasters built with genuine care. The community remains protective of retro classics and critical of questionable modern publishing practices."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Alundra",
+    "gameScale": "AA",
+    "fanbaseScore": 6,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Rogue AI Port",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/a-ps1-rpg-classic-has-mysteriously-appeared-on-steam-and-everyones-worried-its-a-rogue-ai-port-2001010807",
+    "image": "https://kotaku.com/app/uploads/2026/12/alundras.jpg",
+    "publishedAt": "2026-12-18T18:00:48.000Z"
+  },
+  {
     "id": "a680962722ecc1da",
     "title": "IO Interactive Embraces AI Workflows For Future Games While Stressing Importance Of Human Soul",
     "summary": "IO Interactive CEO Hakan Abrak revealed that while their upcoming 007 game First Light was made with zero AI, the studio is actively researching artificial intelligence to improve internal workflows. Abrak emphasized that any future use of AI must preserve the studio's core humanity and creative soul.",
@@ -560,56 +764,6 @@
     "url": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games",
     "image": "https://assetsio.gnwcdn.com/007-first-light-you-only-live-once-free-dlc-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-18T16:40:02.000Z"
-  },
-  {
-    "id": "ca07d059bf54b2f7",
-    "title": "IO Interactive Confirms Sequel to James Bond Game 007 First Light",
-    "summary": "IO Interactive has officially announced a sequel to their James Bond game, 007 First Light, promising a globe-trotting cinematic story, memorable characters, and more gadgets. The announcement follows months of teasing from Amazon MGM and comes as the studio looks to build on the first game's success.",
-    "content": [
-      "IO Interactive, the creators behind the Hitman series and 007 First Light, are officially making another James Bond game. According to a press release, the upcoming sequel will expand on everything players loved about Bond's initial adventure.",
-      "The developers promise a continuation of the globe-trotting cinematic story, memorable characters, action set-pieces, gadgets, and a creative approach at the heart of the gameplay. The announcement confirms what Amazon MGM executives have been dangling as a prospect for months.",
-      "Critical reception for the first game was generally positive, with reviewers calling it a thoroughly enjoyable romp recommended to any fan of the Bond films, games, or IO's previous work on Hitman. However, critics noted it lacked the deep replayability of Hitman's sandbox levels, relying instead on a more linear action world tour.",
-      "To address some of those criticisms, IO previously introduced DLC packs featuring a roguelite mode and campaign permadeath options. Fans now look forward to seeing how the studio will evolve these gameplay loops in the newly confirmed sequel."
-    ],
-    "highlights": [
-      "IO Interactive announces a sequel to 007 First Light",
-      "Developers promise a globe-trotting cinematic story and more gadgets",
-      "Amazon MGM previously teased the prospect of a sequel for months",
-      "First game praised for its cinematic romp but noted for lacking sandbox replayability"
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans online are expressing excitement over the official confirmation of a sequel, discussing what improvements they want to see from the first game. Many are eager to see how IO Interactive incorporates feedback regarding the linearity of the first outing into the next project.",
-      "viewpoints": [
-        {
-          "stance": "Excited for More Action",
-          "detail": "Many community members are thrilled to get another globe-trotting adventure from the studio behind Hitman. They are particularly looking forward to seeing how the narrative and gadget mechanics expand in the sequel."
-        },
-        {
-          "stance": "Desiring Sandbox Freedom",
-          "detail": "Other players hope the developers lean closer to the open-ended design of the Hitman series rather than the linear campaign style of the first game. They want more replayable levels and systemic freedom in the next title."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "007 First Light",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Coming Soon",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson",
-    "image": "https://assetsio.gnwcdn.com/007-first-light-sequels-amazon-boss-says-more-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-18T15:27:50.000Z"
   },
   {
     "id": "b1d5be4a6b131e00",
@@ -1123,56 +1277,6 @@
     "publishedAt": "2026-12-17T19:28:13.000Z"
   },
   {
-    "id": "37c30a8df2356693",
-    "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
-    "summary": "Sideshow Collectibles has revealed a new official partnership with Rockstar Games to produce high-end sixth-scale collectible figures for Grand Theft Auto 6. Fans on social media are already discussing the partnership alongside recent commentary from Rockstar leadership regarding the game's earnest love story.",
-    "content": [
-      "Sideshow Collectibles has officially announced a brand-new partnership with Rockstar Games, bringing high-end sixth-scale collectible figures based on the highly anticipated Grand Theft Auto 6 to the market. The collaboration was revealed by Insider Gaming, noting that the collectible maker will be crafting detailed figures for the upcoming blockbuster.",
-      "This announcement arrives amidst ongoing community discussions regarding Grand Theft Auto 6. Recently, a Rockstar executive described the game's earnest love story between protagonists Jason and Lucia as a rebellious act in a polarized world, sparking widespread conversation across online platforms.",
-      "While many fans are excited about the merchandise and narrative direction, the community on Reddit and other platforms has also seized the opportunity to critique corporate practices and dissect the commentary surrounding the game's characters and relationships.",
-      "The sixth-scale figures mark some of the earliest premium physical merchandise tied directly to Grand Theft Auto 6, signaling that Rockstar Games is ramping up its marketing and licensing efforts ahead of the game's eventual launch."
-    ],
-    "highlights": [
-      "Sideshow Collectibles partners with Rockstar Games for official GTA 6 sixth-scale figures.",
-      "Announcement follows recent statements from Rockstar regarding the game's central love story.",
-      "Community reactions online touch on both merchandise excitement and broader studio criticisms."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Fans are actively discussing the new figure announcement alongside Rockstar's recent comments about the game's romance storyline. While some players are intrigued by the high-end merchandise and narrative themes, others are using the live community threads to voice skepticism about studio practices and mock online commentary regarding the protagonists.",
-      "viewpoints": [
-        {
-          "stance": "Merchandise Enthusiasm",
-          "detail": "Collectors and dedicated fans are excited to see high-end sixth-scale figures being produced for Grand Theft Auto 6 so early. They expect the partnership with Sideshow Collectibles to yield exceptionally detailed representations of the main characters."
-        },
-        {
-          "stance": "Skeptical Commentary",
-          "detail": "Some community members are using the discussion to poke fun at corporate messaging and online discourse surrounding the characters. Commenters quickly pivoted to critiquing studio history and dissecting promotional remarks."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures",
-    "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-17T21:02:00.000Z"
-  },
-  {
     "id": "feacdb52ba58bd99",
     "title": "GTA 6 and Zelda Remake Shatter Records, Driving US Gaming Spending to $7.14 Billion",
     "summary": "Grand Theft Auto 6 and Nintendo's The Legend of Zelda: Ocarina of Time remake turned a lagging 2026 gaming market into a record-breaking holiday season. Total US gaming spending for November surged 31% year-over-year to $7.14 billion, breaking the previous record set in 2020.",
@@ -1223,6 +1327,56 @@
     "url": "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november",
     "image": "https://kotaku.com/app/uploads/2026/11/Grand-Theft-Auto-VI_20261109212016-1280x720.jpg",
     "publishedAt": "2026-12-17T14:00:00.000Z"
+  },
+  {
+    "id": "37c30a8df2356693",
+    "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
+    "summary": "Sideshow Collectibles has revealed a new official partnership with Rockstar Games to produce high-end sixth-scale collectible figures for Grand Theft Auto 6. Fans on social media are already discussing the partnership alongside recent commentary from Rockstar leadership regarding the game's earnest love story.",
+    "content": [
+      "Sideshow Collectibles has officially announced a brand-new partnership with Rockstar Games, bringing high-end sixth-scale collectible figures based on the highly anticipated Grand Theft Auto 6 to the market. The collaboration was revealed by Insider Gaming, noting that the collectible maker will be crafting detailed figures for the upcoming blockbuster.",
+      "This announcement arrives amidst ongoing community discussions regarding Grand Theft Auto 6. Recently, a Rockstar executive described the game's earnest love story between protagonists Jason and Lucia as a rebellious act in a polarized world, sparking widespread conversation across online platforms.",
+      "While many fans are excited about the merchandise and narrative direction, the community on Reddit and other platforms has also seized the opportunity to critique corporate practices and dissect the commentary surrounding the game's characters and relationships.",
+      "The sixth-scale figures mark some of the earliest premium physical merchandise tied directly to Grand Theft Auto 6, signaling that Rockstar Games is ramping up its marketing and licensing efforts ahead of the game's eventual launch."
+    ],
+    "highlights": [
+      "Sideshow Collectibles partners with Rockstar Games for official GTA 6 sixth-scale figures.",
+      "Announcement follows recent statements from Rockstar regarding the game's central love story.",
+      "Community reactions online touch on both merchandise excitement and broader studio criticisms."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Fans are actively discussing the new figure announcement alongside Rockstar's recent comments about the game's romance storyline. While some players are intrigued by the high-end merchandise and narrative themes, others are using the live community threads to voice skepticism about studio practices and mock online commentary regarding the protagonists.",
+      "viewpoints": [
+        {
+          "stance": "Merchandise Enthusiasm",
+          "detail": "Collectors and dedicated fans are excited to see high-end sixth-scale figures being produced for Grand Theft Auto 6 so early. They expect the partnership with Sideshow Collectibles to yield exceptionally detailed representations of the main characters."
+        },
+        {
+          "stance": "Skeptical Commentary",
+          "detail": "Some community members are using the discussion to poke fun at corporate messaging and online discourse surrounding the characters. Commenters quickly pivoted to critiquing studio history and dissecting promotional remarks."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures",
+    "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-17T21:02:00.000Z"
   },
   {
     "id": "612e546568db6e66",
@@ -1328,6 +1482,57 @@
     "publishedAt": "2026-12-17T13:29:40.000Z"
   },
   {
+    "id": "7677b487d2ff3eb4",
+    "title": "GTA 6 NSFW Real Dimez Track Officially Released With Confirmed Canonical Lyrics",
+    "summary": "Rockstar Games has officially released the NSFW Real Dimez track from Grand Theft Auto 6 as a standalone single, finally confirming its canonical lyrics. The release arrives alongside ongoing community discussions regarding the game's central themes of romance and rebellion.",
+    "content": [
+      "Rockstar Games has officially released the Real Dimez track from Grand Theft Auto 6 as an actual song, putting an end to fan speculation by confirming which lyrics from the game are canonical. The track has quickly captured the attention of the community as players dig into every piece of promotional and official media released ahead of the game's launch.",
+      "The song's release comes at a time when Rockstar leadership has been vocal about the creative direction of the upcoming blockbuster. Rockstar executives recently described the central love story between protagonists Jason and Lucia as an earnest narrative that serves as a rebellious act in a world that has become increasingly polarized and angry.",
+      "However, the studio's framing of the story has sparked lively debates across social media and community forums. While many fans have embraced the Bonnie-and-Clyde style dynamic, critics and internet commentators have questioned the framing of the narrative, with online discussions frequently shifting toward debates over the studio's corporate culture and past labor practices.",
+      "As fans continue to dissect every update regarding Grand Theft Auto 6, the official release of the Real Dimez song offers a tangible piece of the game's in-universe radio and cultural fabric. With expectations at an all-time high, players are closely monitoring Rockstar for any further reveals regarding the game's soundtrack, features, and eventual launch details."
+    ],
+    "highlights": [
+      "Rockstar Games officially released the Real Dimez track from Grand Theft Auto 6 as a single.",
+      "The official release confirms the canonical lyrics to the NSFW song featured in the game.",
+      "Studio leadership previously described the game's central romance as a rebellious act.",
+      "The release has sparked extensive debate and discussion across online gaming communities."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players across social media are fiercely debating Rockstar's framing of the game's romance, with some praising the Bonnie-and-Clyde dynamic while critics mock the narrative's themes. The conversation has also drawn in broader criticisms regarding studio management, internet commentary culture, and corporate labor history.",
+      "viewpoints": [
+        {
+          "stance": "Defending the Narrative",
+          "detail": "Many fans argue that an earnest, character-driven love story in a satirical sandbox like Grand Theft Auto is a refreshing and genuinely rebellious creative choice. Supporters have pushed back against cynical online figures who dismiss the romance as unappealing."
+        },
+        {
+          "stance": "Skeptical Commentary",
+          "detail": "Other community members have used the news to criticize Rockstar's corporate messaging, contrasting the game's themes of rebellion with the company's past labor practices and employee relations. Critics feel that the studio's philosophical statements ring hollow given corporate realities."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": true,
+    "controversyAngle": "Studio Messaging Backlash",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/gta-6-nsfw-real-dimez-song-out-now-true-lyrics-confirmed",
+    "image": "https://assetsio.gnwcdn.com/Jason_and_Lucia_10.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-17T10:52:32.000Z"
+  },
+  {
     "id": "dc44398583b44a5e",
     "title": "How to Get Doctor Doom & Cyclops Skins in Fortnite: Release Date, Time, & Price",
     "summary": "Find out all the essential details on securing the upcoming Doctor Doom and Cyclops skins in Fortnite as part of the Avengers: Doomsday Bundle. Discover release dates, timing, and pricing information for these iconic character outfits.",
@@ -1427,57 +1632,6 @@
     "url": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it",
     "image": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-swamp-love-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-17T16:19:16.000Z"
-  },
-  {
-    "id": "7677b487d2ff3eb4",
-    "title": "GTA 6 NSFW Real Dimez Track Officially Released With Confirmed Canonical Lyrics",
-    "summary": "Rockstar Games has officially released the NSFW Real Dimez track from Grand Theft Auto 6 as a standalone single, finally confirming its canonical lyrics. The release arrives alongside ongoing community discussions regarding the game's central themes of romance and rebellion.",
-    "content": [
-      "Rockstar Games has officially released the Real Dimez track from Grand Theft Auto 6 as an actual song, putting an end to fan speculation by confirming which lyrics from the game are canonical. The track has quickly captured the attention of the community as players dig into every piece of promotional and official media released ahead of the game's launch.",
-      "The song's release comes at a time when Rockstar leadership has been vocal about the creative direction of the upcoming blockbuster. Rockstar executives recently described the central love story between protagonists Jason and Lucia as an earnest narrative that serves as a rebellious act in a world that has become increasingly polarized and angry.",
-      "However, the studio's framing of the story has sparked lively debates across social media and community forums. While many fans have embraced the Bonnie-and-Clyde style dynamic, critics and internet commentators have questioned the framing of the narrative, with online discussions frequently shifting toward debates over the studio's corporate culture and past labor practices.",
-      "As fans continue to dissect every update regarding Grand Theft Auto 6, the official release of the Real Dimez song offers a tangible piece of the game's in-universe radio and cultural fabric. With expectations at an all-time high, players are closely monitoring Rockstar for any further reveals regarding the game's soundtrack, features, and eventual launch details."
-    ],
-    "highlights": [
-      "Rockstar Games officially released the Real Dimez track from Grand Theft Auto 6 as a single.",
-      "The official release confirms the canonical lyrics to the NSFW song featured in the game.",
-      "Studio leadership previously described the game's central romance as a rebellious act.",
-      "The release has sparked extensive debate and discussion across online gaming communities."
-    ],
-    "socialPulse": {
-      "sentiment": "Heated",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players across social media are fiercely debating Rockstar's framing of the game's romance, with some praising the Bonnie-and-Clyde dynamic while critics mock the narrative's themes. The conversation has also drawn in broader criticisms regarding studio management, internet commentary culture, and corporate labor history.",
-      "viewpoints": [
-        {
-          "stance": "Defending the Narrative",
-          "detail": "Many fans argue that an earnest, character-driven love story in a satirical sandbox like Grand Theft Auto is a refreshing and genuinely rebellious creative choice. Supporters have pushed back against cynical online figures who dismiss the romance as unappealing."
-        },
-        {
-          "stance": "Skeptical Commentary",
-          "detail": "Other community members have used the news to criticize Rockstar's corporate messaging, contrasting the game's themes of rebellion with the company's past labor practices and employee relations. Critics feel that the studio's philosophical statements ring hollow given corporate realities."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": true,
-    "controversyAngle": "Studio Messaging Backlash",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-nsfw-real-dimez-song-out-now-true-lyrics-confirmed",
-    "image": "https://assetsio.gnwcdn.com/Jason_and_Lucia_10.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-17T10:52:32.000Z"
   },
   {
     "id": "3a5c04d23e846f2c",
@@ -2345,6 +2499,57 @@
     "publishedAt": "2026-12-16T23:14:37.000Z"
   },
   {
+    "id": "18568b79086d424a",
+    "title": "The Witcher 4 Brings Back Fan-Favorite Iorveth Because He Fits the Story's Moment",
+    "summary": "CD Projekt Red has confirmed that the iconic elven rebel Iorveth will return in The Witcher 4 after being notably absent from The Witcher 3: Wild Hunt. Game director Sebastian Kalemba explained that the character's inclusion goes beyond mere fan service, perfectly fitting the narrative needs of the upcoming sequel.",
+    "content": [
+      "In the wake of The Game Awards, CD Projekt Red has shared a wealth of new details regarding The Witcher 4, including the return of the one-eyed elven rebel Iorveth. Regarded by many players as the standout character in The Witcher 2: Assassins of Kings, Iorveth was entirely absent from The Witcher 3: Wild Hunt after a planned questline featuring him was ultimately cut from the game.",
+      "Speaking to PC Gamer, The Witcher 4 game director Sebastian Kalemba revealed that bringing the character back was driven by narrative necessity rather than just fan service. While mapping out the plot surrounding Cintra, the development team realized the story required a figure precisely like Iorveth, prompting them to officially write him into the sequel.",
+      "Kalemba admitted that he was personally disappointed when Iorveth failed to make the cut for The Witcher 3 due to a lack of room in the game's structure. Having the opportunity to explore the next steps for Iorveth's story in the upcoming sequel brought a sense of closure and excitement to the creative team at CD Projekt Red.",
+      "Describing Iorveth as one of his favorite characters from the franchise alongside Letho, Kalemba emphasized that the elven rebel simply fits the role, the place, and the moment. Alongside Iorveth's return, the studio has also teased other major elements for the game, including a focus on multiple Witcher schools and a planned appearance by the King Ciri was once supposed to marry."
+    ],
+    "highlights": [
+      "Iorveth is officially returning in The Witcher 4 after being cut from The Witcher 3.",
+      "Game director Sebastian Kalemba stated that the character fits the narrative framing of the new plot.",
+      "Kalemba admitted he was sad Iorveth missed out on Wild Hunt due to a lack of development room.",
+      "The sequel will also explore multiple Witcher schools and feature characters linked to Ciri's past."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are overwhelmingly thrilled to see the return of Iorveth after his glaring absence in The Witcher 3. Community discussions have also focused on other unexpected reveals from the recent wave of news, blending excitement for the story with lighthearted jokes about viral community threads and announcements.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Iorveth's Return",
+          "detail": "Many long-time fans of The Witcher 2 are celebrating the comeback of the elven rebel, noting that his absence in Wild Hunt felt like a major missed opportunity. Players are glad CD Projekt Red is finally giving the character the narrative continuation he deserves."
+        },
+        {
+          "stance": "Amused by Wild Rumors and Announcements",
+          "detail": "Community threads have heavily engaged with the massive influx of information surrounding the game's development and voice casting. Fans have been swapping jokes about unexpected announcements and sharing enthusiasm for the studio's broader localization efforts."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "The Witcher 4",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment",
+    "image": "https://cdn.mos.cms.futurecdn.net/haVaswfiLqmtHRQckYVFiA-1920-80.jpg",
+    "publishedAt": "2026-12-16T17:33:09.000Z"
+  },
+  {
     "id": "5aaae8fa9cdbc67b",
     "title": "GTA 6 Guide: Where to find the secret Candy Cane Lure and Candy Fish location",
     "summary": "This quick walkthrough guide details where players can locate the secret Candy Cane Lure and the rare Candy Fish in Grand Theft Auto 6. Fans looking to complete their collectible fishing logs can follow these specific location steps.",
@@ -2444,57 +2649,6 @@
     "publishedAt": "2026-12-17T17:50:52.000Z"
   },
   {
-    "id": "18568b79086d424a",
-    "title": "The Witcher 4 Brings Back Fan-Favorite Iorveth Because He Fits the Story's Moment",
-    "summary": "CD Projekt Red has confirmed that the iconic elven rebel Iorveth will return in The Witcher 4 after being notably absent from The Witcher 3: Wild Hunt. Game director Sebastian Kalemba explained that the character's inclusion goes beyond mere fan service, perfectly fitting the narrative needs of the upcoming sequel.",
-    "content": [
-      "In the wake of The Game Awards, CD Projekt Red has shared a wealth of new details regarding The Witcher 4, including the return of the one-eyed elven rebel Iorveth. Regarded by many players as the standout character in The Witcher 2: Assassins of Kings, Iorveth was entirely absent from The Witcher 3: Wild Hunt after a planned questline featuring him was ultimately cut from the game.",
-      "Speaking to PC Gamer, The Witcher 4 game director Sebastian Kalemba revealed that bringing the character back was driven by narrative necessity rather than just fan service. While mapping out the plot surrounding Cintra, the development team realized the story required a figure precisely like Iorveth, prompting them to officially write him into the sequel.",
-      "Kalemba admitted that he was personally disappointed when Iorveth failed to make the cut for The Witcher 3 due to a lack of room in the game's structure. Having the opportunity to explore the next steps for Iorveth's story in the upcoming sequel brought a sense of closure and excitement to the creative team at CD Projekt Red.",
-      "Describing Iorveth as one of his favorite characters from the franchise alongside Letho, Kalemba emphasized that the elven rebel simply fits the role, the place, and the moment. Alongside Iorveth's return, the studio has also teased other major elements for the game, including a focus on multiple Witcher schools and a planned appearance by the King Ciri was once supposed to marry."
-    ],
-    "highlights": [
-      "Iorveth is officially returning in The Witcher 4 after being cut from The Witcher 3.",
-      "Game director Sebastian Kalemba stated that the character fits the narrative framing of the new plot.",
-      "Kalemba admitted he was sad Iorveth missed out on Wild Hunt due to a lack of development room.",
-      "The sequel will also explore multiple Witcher schools and feature characters linked to Ciri's past."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are overwhelmingly thrilled to see the return of Iorveth after his glaring absence in The Witcher 3. Community discussions have also focused on other unexpected reveals from the recent wave of news, blending excitement for the story with lighthearted jokes about viral community threads and announcements.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Iorveth's Return",
-          "detail": "Many long-time fans of The Witcher 2 are celebrating the comeback of the elven rebel, noting that his absence in Wild Hunt felt like a major missed opportunity. Players are glad CD Projekt Red is finally giving the character the narrative continuation he deserves."
-        },
-        {
-          "stance": "Amused by Wild Rumors and Announcements",
-          "detail": "Community threads have heavily engaged with the massive influx of information surrounding the game's development and voice casting. Fans have been swapping jokes about unexpected announcements and sharing enthusiasm for the studio's broader localization efforts."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "The Witcher 4",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment",
-    "image": "https://cdn.mos.cms.futurecdn.net/haVaswfiLqmtHRQckYVFiA-1920-80.jpg",
-    "publishedAt": "2026-12-16T17:33:09.000Z"
-  },
-  {
     "id": "af21f96306aea5c2",
     "title": "Classic Halo Lead Joins Activision To Help Build A New Halo Rival",
     "summary": "A classic Halo lead has moved to Activision to assist in building a new Halo-style experience. Meanwhile, what remains of Halo Studios faces leadership changes as boss Pierre Hintze exits.",
@@ -2546,108 +2700,6 @@
     "publishedAt": "2026-12-16T23:00:36.000Z"
   },
   {
-    "id": "7299310816456043",
-    "title": "CD Projekt Red Feels Validated by GTA 6 Success Ahead of The Witcher 4",
-    "summary": "Following the record-breaking success of Grand Theft Auto 6 at The Game Awards, CD Projekt Red directors shared renewed confidence in the enduring market for massive single-player RPGs. Team members expressed that the industry-wide celebration of narrative-driven experiences reaffirms their current development path for The Witcher 4.",
-    "content": [
-      "The Game Awards demonstrated a powerful ongoing appetite for single-player gaming experiences, punctuated by the massive sweep of awards claimed by Rockstar Games' Grand Theft Auto 6. For developers watching both live in the auditorium and from home, the night served as an encouraging rallying cry emphasizing the deep player desire for rich storytelling, expansive game worlds, and meaningful gameplay choices.",
-      "This sentiment resonated deeply at CD Projekt Red, according to production director Małgorzata Mitręga and cinematic director Kajetan Kapuscinski during an interview with Eurogamer. Reflecting on the impact of GTA 6's monumental launch, Mitręga noted that hearing creators champion single-player games felt like a validation that their studio's current creative direction is entirely on target.",
-      "The Witcher 4 was also notably recognized at the event as the most anticipated game of the year, a distinction that Kapuscinski described as both a major privilege and a heavy responsibility. While the studio is keeping specific details close to the chest regarding future DLC plans or exact release timelines following the upcoming Songs of the Past expansion for The Witcher 3, leadership confirmed that plans for a new trilogy released within a six-year window remain unchanged.",
-      "CD Projekt Red has previously drawn parallels between the technical and stylistic leap from The Witcher 3 to The Witcher 4 and the generational jump seen between GTA 5 and GTA 6. Addressing these comparisons and the inherent pressures involved, Kapuscinski emphasized that the team's primary focus is simply on delivering the most ambitious and impressive Witcher game to date."
-    ],
-    "highlights": [
-      "GTA 6's monumental success at The Game Awards reinforced CD Projekt Red's commitment to single-player storytelling.",
-      "The Witcher 4 was honored as the most anticipated game of the year at the awards ceremony.",
-      "CD Projekt Red confirmed that plans for a rapid multi-game trilogy release schedule remain intact, though the immediate focus is strictly on The Witcher 4.",
-      "Studio directors promise that the upcoming title will be the most ambitious and impressive entry in the franchise to date."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Community discussions are heavily buzzing with excitement over the future of single-player RPGs following recent industry milestones. Fans are actively debating how CD Projekt Red will handle the monumental technical leap from The Witcher 3 to the upcoming saga, while also discussing the studio's ambitious release timelines.",
-      "viewpoints": [
-        {
-          "stance": "Optimistic for Narrative RPGs",
-          "detail": "Many fans feel reassured that massive, story-driven blockbusters are still the king of the industry despite the rise of live-service titles. They believe the massive success of games like GTA 6 paves the way for CD Projekt Red to deliver an uncompromising single-player experience."
-        },
-        {
-          "stance": "Cautious About Timelines",
-          "detail": "Some community members express skepticism regarding the studio's plan to release a new trilogy within a tight six-year window. They worry that rushing development could lead to technical compromises similar to past industry launches."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "The Witcher 4",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
-    "image": "https://assetsio.gnwcdn.com/Witcher-4-Ma%C5%82gorzata.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp",
-    "publishedAt": "2026-12-16T11:40:30.000Z"
-  },
-  {
-    "id": "7f109c617eee8cf0",
-    "title": "Why CDPR Chose Lady Gaga and Travis Fimmel for The Witcher 4",
-    "summary": "CD Projekt Red recently unveiled a cinematic trailer for The Witcher 4, showcasing a star-studded cast featuring Lady Gaga and Travis Fimmel. Developers revealed that these celebrity castings were chosen strictly to elevate pre-written characters rather than leading the creative process.",
-    "content": [
-      "The Game Awards proved to be a significant event for CD Projekt Red, highlighted by the debut of a new cinematic trailer for The Witcher 4, targeting a tentative 2028 release. Fans quickly noticed high-profile figures attached to the project, including musician Lady Gaga and actor Travis Fimmel, who are set to play major roles in the start of a brand-new Witcher saga.",
-      "Speaking to Eurogamer, production director Małgorzata Mitręga and cinematic director Kajetan Kapuscinski explained that the studio deliberately avoided casting celebrities just for the sake of it. Characters and their deep narratives were fully developed first, and the team only later sought out ideal actors capable of elevating those roles even further.",
-      "Each cast member brought distinct qualities to their respective parts. Matthew Lewis, portraying King Tankred Thyssen, leveraged his pre-existing franchise knowledge to challenge the team on lore. Meanwhile, Lady Gaga contributed stage presence and complexity for the monstrous character Aurelia Vanderhoff, and Travis Fimmel offered a wild spark and humor to portray Zayin, a School of the Griffin witcher based in Kovir.",
-      "Fimmel's character will act as a companion to Ciri, who takes the front seat in this new narrative while Geralt steps into a background role. Kapuscinski noted that Fimmel's natural chemistry with Ciri's actor, Ciara Berkley, helps anchor a dynamic where both characters learn from one another, creating an entirely fresh experience compared to previous entries in the series."
-    ],
-    "highlights": [
-      "The Witcher 4 features a tentative release window of 2028.",
-      "Celebrities like Lady Gaga and Travis Fimmel were cast only after characters were written.",
-      "Ciri takes the lead role in the story while Geralt steps into the background.",
-      "Travis Fimmel plays Zayin, a rebellious School of the Griffin witcher and companion to Ciri."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing intense excitement and curiosity regarding the star-studded cast announcements from The Game Awards. While some users are humorously reacting to unexpected additions like Lady Gaga, others are deeply analyzing the lore implications of the School of the Griffin and Zayin's rebellious nature.",
-      "viewpoints": [
-        {
-          "stance": "Cautious Optimism for Star Power",
-          "detail": "Some fans initially worried about celebrity casting gimmicks, but are relieved to hear CDPR prioritized writing first. They believe actors like Travis Fimmel and Lady Gaga could genuinely elevate the narrative if integrated properly."
-        },
-        {
-          "stance": "Lore and Character Intrigue",
-          "detail": "Lore enthusiasts are actively debating Zayin's role as a Griffin school witcher in Kovir and how his dynamic with Ciri will shape the game. Players are excited to see a fresh protagonist pairing while Geralt takes a back seat."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "The Witcher 4",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2028",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters",
-    "image": "https://assetsio.gnwcdn.com/Witcher-4-Kapuscinski.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "publishedAt": "2026-12-16T11:40:20.000Z"
-  },
-  {
     "id": "32064974b9103d5a",
     "title": "GTA 6 Players Turn Dead Deer Into Exploding Sticky-Bomb Weapons To Bypass No-Weapon Rules",
     "summary": "A viral video shows a clever Grand Theft Auto 6 player bypassing safe-zone weapons restrictions by dragging a dead deer covered in sticky bombs into a nightclub. The resulting chain reaction sends the carcass flying across the room and obliterating everyone inside.",
@@ -2695,56 +2747,6 @@
     "url": "https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/10/GTA-6-Nightclub.jpg?w=1200",
     "publishedAt": "2026-12-16T16:14:06.000Z"
-  },
-  {
-    "id": "498f8c00acbe0dae",
-    "title": "STRANGER THAN HEAVEN Prologue Demo Now Available on PS5 and Xbox Series",
-    "summary": "A prologue demo for the action-adventure game STRANGER THAN HEAVEN has been released for PlayStation 5 and Xbox Series consoles. Players can now dive into the early experience of this upcoming title.",
-    "content": [
-      "A Prologue Demo for the upcoming action adventure title STRANGER THAN HEAVEN is officially now available for players to download. Console owners on both PlayStation 5 and Xbox Series X|S can access the demo right now.",
-      "The game is part of a series described in the source materials as a 50-year action adventure saga, bringing high expectations and a legacy context to its current generation console debut.",
-      "With the release of this prologue demo, fans and curious players alike have a direct opportunity to experience the gameplay mechanics, tone, and technical performance of the game firsthand ahead of its eventual full launch.",
-      "As publisher and developer details continue to unfold surrounding the complete release schedule, the immediate availability of the demo offers a substantial taste of what the franchise's newest entry has in store."
-    ],
-    "highlights": [
-      "Prologue Demo is now available for download",
-      "Target platforms include PlayStation 5 and Xbox Series X|S",
-      "Part of a broader action-adventure saga framework"
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "YouTube",
-        "Reddit"
-      ],
-      "summary": "Gamers across social media are expressing excitement over the sudden availability of the playable demo on current-gen consoles. Discussions center around how the demo performs on PS5 and Xbox Series hardware and what it reveals about the broader saga.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Demo Access",
-          "detail": "Fans are thrilled to jump straight into the prologue without needing to wait for a full release date. Many are sharing their initial gameplay impressions and praising the developers for offering a hands-on preview."
-        },
-        {
-          "stance": "Curious About Saga Continuity",
-          "detail": "Longtime followers of the franchise are analyzing every detail of the prologue to see how it ties into the overarching narrative. Discussion is thriving around what the final game's scale and scope will look like."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "STRANGER THAN HEAVEN",
-    "gameScale": "AA",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Gematsu",
-    "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series",
-    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-HEAVEN-Demo_12-17-26.jpg",
-    "publishedAt": "2026-12-17T14:22:39.000Z"
   },
   {
     "id": "dab87c73f7b99733",
@@ -2848,6 +2850,56 @@
     "publishedAt": "2026-12-16T16:30:39.000Z"
   },
   {
+    "id": "498f8c00acbe0dae",
+    "title": "STRANGER THAN HEAVEN Prologue Demo Now Available on PS5 and Xbox Series",
+    "summary": "A prologue demo for the action-adventure game STRANGER THAN HEAVEN has been released for PlayStation 5 and Xbox Series consoles. Players can now dive into the early experience of this upcoming title.",
+    "content": [
+      "A Prologue Demo for the upcoming action adventure title STRANGER THAN HEAVEN is officially now available for players to download. Console owners on both PlayStation 5 and Xbox Series X|S can access the demo right now.",
+      "The game is part of a series described in the source materials as a 50-year action adventure saga, bringing high expectations and a legacy context to its current generation console debut.",
+      "With the release of this prologue demo, fans and curious players alike have a direct opportunity to experience the gameplay mechanics, tone, and technical performance of the game firsthand ahead of its eventual full launch.",
+      "As publisher and developer details continue to unfold surrounding the complete release schedule, the immediate availability of the demo offers a substantial taste of what the franchise's newest entry has in store."
+    ],
+    "highlights": [
+      "Prologue Demo is now available for download",
+      "Target platforms include PlayStation 5 and Xbox Series X|S",
+      "Part of a broader action-adventure saga framework"
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "YouTube",
+        "Reddit"
+      ],
+      "summary": "Gamers across social media are expressing excitement over the sudden availability of the playable demo on current-gen consoles. Discussions center around how the demo performs on PS5 and Xbox Series hardware and what it reveals about the broader saga.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Demo Access",
+          "detail": "Fans are thrilled to jump straight into the prologue without needing to wait for a full release date. Many are sharing their initial gameplay impressions and praising the developers for offering a hands-on preview."
+        },
+        {
+          "stance": "Curious About Saga Continuity",
+          "detail": "Longtime followers of the franchise are analyzing every detail of the prologue to see how it ties into the overarching narrative. Discussion is thriving around what the final game's scale and scope will look like."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "STRANGER THAN HEAVEN",
+    "gameScale": "AA",
+    "fanbaseScore": 6,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Gematsu",
+    "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-HEAVEN-Demo_12-17-26.jpg",
+    "publishedAt": "2026-12-17T14:22:39.000Z"
+  },
+  {
     "id": "eb9f5a6b80b5d8f5",
     "title": "Vampire Survivors Announces Final Update Expansion With Terraria Crossover",
     "summary": "Developer poncle has announced Final Update, a massive new Vampire Survivors expansion featuring a Terraria crossover, over 80 new weapons, and more than 30 playable characters. Despite the name, the game will continue receiving patches and content throughout 2027 alongside upcoming official mod support.",
@@ -2899,58 +2951,6 @@
     "url": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
     "image": "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-17T09:48:30.000Z"
-  },
-  {
-    "id": "50ce2a5be502a0b4",
-    "title": "Path of Exile 2 Dominates Steam at 1.0 Launch with New Hotfix, Maps, and Buffs",
-    "summary": "Path of Exile 2 has hit a massive all-time peak of over 682,000 concurrent players on Steam following its official 1.0 release. Developer Grinding Gear Games has rolled out a major update introducing missing unique items, ten endgame maps, and significant balance adjustments for League content and classes like the Shadow and Duelist.",
-    "content": [
-      "Path of Exile 2 is out now in version 1.0, and the ARPG has been dominating Steam with a new all-time peak of 682,105 concurrent players. Now entirely free to play and sitting at a 76% positive rating, players are actively exploring the full release, including the new Shadow and Duelist classes and the campaign finale. Meanwhile, Grinding Gear Games has been hard at work deploying essential post-launch fixes and adjustments to League content and character builds.",
-      "Several items missing from the initial 1.0 launch have now arrived in the game, including five unique items: Thunderstep, Zalatl's Ire, Gatecrasher, Graveturn Bell, and Grasp of Undeath. A sixth unique item, The Silver Wolves Heirloom, remains temporarily disabled due to ongoing issues. Additionally, ten endgame maps previously pulled due to significant problems are now live alongside three new hideouts, completing the integration of remaining Act 5 and 6 monsters across endgame mapping.",
-      "The Conquerors of Wraeclast League content has received a comprehensive balance sweep featuring halved gold costs for recruiting endgame units and a new map-owner loot cache designed to offset unit losses. Armies can now be reinforced with new Veteran and Elite troops boasting 50% and 100% more power respectively. The Sevira's Castle encounter was also streamlined with a clearer retreat button, and vampire stacking mechanics were removed from enemy Sevira troops while keeping player vampire synergies intact.",
-      "Class-specific adjustments target the Duelist and Shadow to improve gameplay flow and combat viability. The Duelist receives Cyclone buffs including a shorter channel time, a 28% base damage increase, and faster post-channel item pickup. The Shadow receives clearspeed enhancements, featuring a new Scattered Fragments support gem and reworked Multiple Traps support gem mechanics that improve poison builds and trap synergies like Shrapnel combined with Ice, Fire, or Electrocution traps."
-    ],
-    "highlights": [
-      "Path of Exile 2 reached a massive all-time peak of 682,105 concurrent players on Steam following its 1.0 free-to-play launch.",
-      "Grinding Gear Games added five missing unique items, ten endgame maps, and three new hideouts to the game.",
-      "Conquerors of Wraeclast League content received a major balance sweep, reducing endgame unit recruitment gold costs by half.",
-      "New buffs for Shadow and Duelist classes improve clearspeed, trap mechanics, and Cyclone ability performance."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players on Steam and community hubs are largely excited about the massive player counts and the transition to the full 1.0 release. While some users are discussing early balance quirks and the need for ongoing class tweaks, the overall community reception is enthusiastic as they dive into the new endgame maps and league systems.",
-      "viewpoints": [
-        {
-          "stance": "Impressed by Scale",
-          "detail": "Many players praise the massive peak concurrency numbers and the wealth of content available in version 1.0. Fans feel that the transition to free-to-play and the addition of new classes make it a strong competitor in the ARPG space."
-        },
-        {
-          "stance": "Eager for Balance",
-          "detail": "Community discussions highlight appreciation for the swift post-launch hotfixes addressing missing uniques and league balance. Players note that adjustments to classes like the Shadow are a step in the right direction for endgame clearspeeds."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Path of Exile 2",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "PCGamesN",
-    "url": "https://www.pcgamesn.com/path-of-exile-2/1-0-launch-conquerors-league-maps-uniques",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/path-of-exile-2-post-release-patch-notes-shadow-duelist-changes-conquerors-league.jpg",
-    "publishedAt": "2026-12-16T11:03:06.000Z"
   },
   {
     "id": "5b24afe3545bf9df",
