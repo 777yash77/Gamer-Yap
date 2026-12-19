@@ -1,4 +1,10 @@
 {
+  "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=1200&quality=85&format=jpg&auto=webp::vampire survivors": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features skeleton miner characters clearly associated with the Vampire Survivors aesthetic, making it topically relevant to the update announcement. It is visually clean,",
+    "checkedAt": "2026-12-19T10:02:27.723Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/fbcc354766866314c13b429b3d14aabfda4ec3ef/ss_fbcc354766866314c13b429b3d14aabfda4ec3ef.1920x1080.jpg?t=1797579352::professor layton and the new world of steam": {
     "ok": true,
     "score": 8,
@@ -1366,6 +1372,12 @@
     "score": 9,
     "reason": "The image is a high-quality, professional in-game or cinematic render depicting a male character holding a rifle, which strongly aligns with the Grand Theft Auto 6 theme regarding ",
     "checkedAt": "2026-12-05T16:01:44.411Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688595/LuciaPham_210623_ecl1087_Marvel.png?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a colorful Marvel logo and aesthetic, which is completely unrelated to Grand Theft Auto 6 or the specific guide mentioned in the headline.",
+    "checkedAt": "2026-12-19T10:01:43.384Z"
   },
   "https://kotaku.com/app/uploads/2026/12/GTa-6-modding.jpg::grand theft auto 6": {
     "ok": false,
@@ -3034,23 +3046,5 @@
     "score": 9,
     "reason": "The image features an authentic in-game screenshot from Octopath Traveler showing its distinctive HD-2D art style during a dramatic sunset, making it highly relevant and visually a",
     "checkedAt": "2026-12-05T12:01:43.795Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Dodos-Rising-Miami-10-e1796253130634.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly depicts the real-life PETA protest themed around Grand Theft Auto 6's Burger Shot and in-game activist groups, matching the headline perfectly with clear, high-q",
-    "checkedAt": "2026-12-05T10:02:29.828Z"
-  },
-  "https://kotaku.com/app/uploads/2026/09/wolfie-1280x720.jpg::marvel's spider-man 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality in-game screenshot/cutscene of Wolverine in his iconic yellow and black suit, directly matching the article about Marvel's Wolverine game update. ",
-    "checkedAt": "2026-12-05T08:04:23.147Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_04.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an in-game screenshot from Grand Theft Auto 6 depicting a character looking at a smartphone next to a vehicle, directly connecting to the headline about texting and dr",
-    "checkedAt": "2026-12-05T08:02:54.852Z"
   }
 }
