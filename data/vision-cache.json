@@ -1,4 +1,22 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg::raft": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features characters from the survival game Raft looking out from a porthole, which is visually engaging and directly relevant to an article about the game receiving an ex",
+    "checkedAt": "2026-12-19T14:02:40.745Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/AboqE2UJ2ybU9QWLZ2za6W-1920-80.jpg::doom": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art of the Doom Slayer wearing his armor, which is directly relevant to the article discussing the future of the Doom series and its design phil",
+    "checkedAt": "2026-12-19T14:02:27.398Z"
+  },
+  "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=1200&quality=85&format=jpg&auto=webp::topic:sony-expla-rush-relea": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a PlayStation console amid vibrant, dynamic light trails, making it highly relevant to an article about hardware generations like the PS6 and visually striking.",
+    "checkedAt": "2026-12-19T14:02:02.785Z"
+  },
   "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=1200&quality=85&format=jpg&auto=webp::topic:plays-rush-relea-ps6": {
     "ok": true,
     "score": 9,
@@ -208,12 +226,6 @@
     "score": 9,
     "reason": "The image directly depicts the Godzilla DLC content for Dave the Diver mentioned in the headline, featuring vibrant in-game art, clear composition, and strong visual appeal.",
     "checkedAt": "2026-12-18T12:02:15.041Z"
-  },
-  "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, professional in-game cutscene screenshot from Grand Theft Auto 6, showing the protagonists Jason and Lucia in an emotional embrace at night. It is topi",
-    "checkedAt": "2026-12-18T12:01:52.125Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1331,12 +1343,6 @@
     "reason": "The image features high-quality official key art characters from Grand Theft Auto 6, making it visually striking, vibrant, and fully relevant to an in-game guide article.",
     "checkedAt": "2026-12-10T02:02:05.642Z"
   },
-  "https://assetsio.gnwcdn.com/assetto-corsa-evo-free-roam-mode-debut-01.jpg?width=1200&quality=85&format=jpg&auto=webp::assetto corsa evo": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly shows an in-game cockpit view driving through a scenic, open environment matching the Assetto Corsa Evo free roam mode headline. The visuals are sharp, well-compo",
-    "checkedAt": "2026-12-10T00:01:55.011Z"
-  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/DokeV-Tease_12-09-26.jpg::dokev": {
     "ok": true,
     "score": 8,
@@ -1486,6 +1492,12 @@
     "score": 3,
     "reason": "The image shows actor Anthony Mackie, but the rules explicitly state to reject live-action TV show or actor photos even if the headline mentions them, as we want game-related visua",
     "checkedAt": "2026-12-18T12:02:26.815Z"
+  },
+  "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, professional in-game cutscene screenshot from Grand Theft Auto 6, showing the protagonists Jason and Lucia in an emotional embrace at night. It is topi",
+    "checkedAt": "2026-12-18T12:01:52.125Z"
   },
   "https://kotaku.com/app/uploads/2026/12/steam26-wintsale-1280x720.jpg::topic:steam-big-holid-winte": {
     "ok": false,
@@ -2236,6 +2248,12 @@
     "score": 3,
     "reason": "The image features a character that appears to be from a completely different franchise (likely Call of Duty or similar tactical shooter) rather than Grand Theft Auto 6, making it ",
     "checkedAt": "2026-12-10T02:01:50.957Z"
+  },
+  "https://assetsio.gnwcdn.com/assetto-corsa-evo-free-roam-mode-debut-01.jpg?width=1200&quality=85&format=jpg&auto=webp::assetto corsa evo": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly shows an in-game cockpit view driving through a scenic, open environment matching the Assetto Corsa Evo free roam mode headline. The visuals are sharp, well-compo",
+    "checkedAt": "2026-12-10T00:01:55.011Z"
   },
   "https://insider-gaming.com/wp-content/uploads/2026/12/64c24dcf-d6e2-40eb-a462-2a87dc07c01b-1-1024x576.png::grand theft auto 6": {
     "ok": true,
@@ -3022,29 +3040,5 @@
     "score": 3,
     "reason": "While the image is a genuine screenshot from Grand Theft Auto 6, it features loud YouTube clickbait elements such as a speech bubble with an exclamation mark and a picture-in-pictu",
     "checkedAt": "2026-12-05T16:01:38.874Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/UmXn7GB6fZw97kbHjw9zNW-1920-80.jpg::thief": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art of Garrett from Thief, making it perfectly relevant and visually striking for an article about the Thief remaster.",
-    "checkedAt": "2026-12-05T14:01:58.268Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/grand-theft-auto-6-vcia-takedown.png?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game gameplay screenshot depicting an action mission set at an airport, complete with HUD elements matching Grand Theft Auto style gameplay, making it both topic",
-    "checkedAt": "2026-12-05T14:01:49.569Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-gun.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
-    "ok": false,
-    "score": 4,
-    "reason": "Although the image is visually sharp and well-composed with police lighting, it depicts a character holding a submachine gun who does not match the protagonists of Grand Theft Auto",
-    "checkedAt": "2026-12-05T14:01:45.461Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-gun.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": false,
-    "score": 4,
-    "reason": "Although the image is visually sharp and well-lit with high production quality, it depicts a character holding a tactical weapon in front of a police car with red flashing lights, ",
-    "checkedAt": "2026-12-05T14:01:41.552Z"
   }
 }
