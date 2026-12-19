@@ -1,4 +1,16 @@
 {
+  "https://kotaku.com/app/uploads/2026/08/large-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality, official in-game cutscene artwork from Grand Theft Auto 6 showing Lucia in a car, making it extremely relevant to the headline about driving and ra",
+    "checkedAt": "2026-12-19T02:02:29.269Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-1920-80.png::ace combat 8: wings of theve": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an authentic, high-quality in-game screenshot of a fighter jet from Ace Combat 8, perfectly fitting the article headline about the game's demo launch. It is shar",
+    "checkedAt": "2026-12-19T02:02:07.065Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=1200::grand theft auto 5": {
     "ok": true,
     "score": 9,
@@ -946,12 +958,6 @@
     "score": 9,
     "reason": "The image features official key art / cutscene imagery from Grand Theft Auto 6 showing the main protagonists, Lucia and her partner, in a club setting. It is visually striking, vib",
     "checkedAt": "2026-12-12T02:02:26.741Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2025/12/Jason_and_Lucia_11.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "This is a high-quality, official in-game screenshot/cutscene from Grand Theft Auto 6 showing the main characters Jason and Lucia in a convertible. It is exceptionally well-composed",
-    "checkedAt": "2026-12-12T02:02:21.989Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/ss_3cfdbd8a5d94f9005d33ba17bb6b163dc458ddf7.1920x1080.jpg?t=1777395134::mass effect legendary edition": {
     "ok": true,
@@ -1912,6 +1918,12 @@
     "score": 8,
     "reason": "The image is an in-game screenshot from Grand Theft Auto 6 featuring the in-game camera UI, fitting the game's setting and the article topic well.",
     "checkedAt": "2026-12-12T02:02:48.143Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2025/12/Jason_and_Lucia_11.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "This is a high-quality, official in-game screenshot/cutscene from Grand Theft Auto 6 showing the main characters Jason and Lucia in a convertible. It is exceptionally well-composed",
+    "checkedAt": "2026-12-12T02:02:21.989Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790::star wars: knights of the old republic remake": {
     "ok": true,
@@ -2992,11 +3004,5 @@
     "score": 8,
     "reason": "The image features striking red lighting and high-contrast character art that fits well as a general gaming feature thumbnail for upcoming releases, although the subject is a bit a",
     "checkedAt": "2026-12-05T04:01:49.277Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly connects to the headline by featuring an in-game character alongside a side-by-side or composite layout that works well for a voice actor article, and the visual ",
-    "checkedAt": "2026-12-05T02:01:54.151Z"
   }
 }
