@@ -1,4 +1,22 @@
 {
+  "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=1200&quality=85&format=jpg&auto=webp::vampire party": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art fitting the Vampire Survivors aesthetic and theme of Vampire Party, showing a vampire holding a goblet of red wine with vibrant colors and g",
+    "checkedAt": "2026-12-19T16:03:30.291Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-legacy-of-skywalker-rey-star-wars-unlimited.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::star wars: unlimited": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official artwork from Star Wars: Unlimited depicting Rey with dual lightsabers and Force lightning, perfectly matching the headline about the Star Wars sequel tr",
+    "checkedAt": "2026-12-19T16:03:23.060Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/dqZaALCQZnYquUqr5afbRF-1920-80.jpg::marathon": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features official character key art and cinematic style imagery from Bungie's Marathon, making it fully relevant to the headline and visually striking.",
+    "checkedAt": "2026-12-19T16:01:52.756Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg::raft": {
     "ok": true,
     "score": 8,
@@ -1319,23 +1337,11 @@
     "reason": "The image features iconic Final Fantasy concept artwork by Yoshitaka Amano, which directly relates to the Final Fantasy franchise discussed in the headline. It is visually appealin",
     "checkedAt": "2026-12-10T08:02:17.560Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_06.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6 depicting characters in a bar setting, which is directly relevant to the article and visually appeal",
-    "checkedAt": "2026-12-10T06:02:15.834Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/9D5UDmWP2i7iKJrrnYMtbY-1920-80.jpg::injustice 3": {
     "ok": true,
     "score": 8,
     "reason": "The image features Superman in his distinct Injustice character design with glowing red eyes, which fits the Injustice franchise well. It is sharp, well-composed, and visually appe",
     "checkedAt": "2026-12-10T06:01:48.253Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Brian_Heder_01_0f276a.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly shows an in-game cinematic screenshot from Grand Theft Auto 6 featuring the character voiced by Stephen Root, fitting the article headline perfectly. It is sharp,",
-    "checkedAt": "2026-12-10T02:02:36.713Z"
   },
   "https://kotaku.com/app/uploads/2026/12/GTA-6-landlords-1280x720.jpg::grand theft auto 6": {
     "ok": true,
@@ -1355,12 +1361,6 @@
     "reason": "The image is a high-quality in-game cutscene screenshot from Grand Theft Auto 6, perfectly matching the article headline about the game. It is visually engaging, sharp, well-compos",
     "checkedAt": "2026-12-09T20:02:00.389Z"
   },
-  "https://kotaku.com/app/uploads/2026/12/WoWScrnShot_120726_171404-1280x720.jpg::world of warcraft": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from World of Warcraft, featuring the iconic landscape of The Barrens with warm sunset lighting, making it both topically relevant and visually a",
-    "checkedAt": "2026-12-09T16:10:41.332Z"
-  },
   "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1379,11 +1379,47 @@
     "reason": "The image is a high-quality, vibrant in-game screenshot/still from Grand Theft Auto 6, perfectly matching the article's focus on the game and its missions while featuring stunning ",
     "checkedAt": "2026-12-07T10:01:56.973Z"
   },
-  "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, professional in-game or cinematic render depicting a male character holding a rifle, which strongly aligns with the Grand Theft Auto 6 theme regarding ",
-    "checkedAt": "2026-12-05T16:01:44.411Z"
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16026025/ep8_ff_006225_8c6a1dd3.jpeg?fit=crop&w=1200&h=675&fm=webp&q=85::star wars: unlimited": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features a live-action still from the Star Wars sequel trilogy (specifically Luke Skywalker from The Last Jedi), but the article's primary game is Star Wars: Unlimited (a",
+    "checkedAt": "2026-12-19T16:03:12.203Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16026025/ep8_ff_006225_8c6a1dd3.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85::star wars: unlimited": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a live-action actor (Mark Hamill as Luke Skywalker from the sequel trilogy films), but the primary article context is related to the Star Wars: Unlimited trading",
+    "checkedAt": "2026-12-19T16:03:07.147Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/brian_heder_landscape.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::topic:picki-relea-date-bad": {
+    "ok": false,
+    "score": 4,
+    "reason": "While the artwork is vibrant and visually appealing, it depicts a specific character and setting from Grand Theft Auto, whereas the article headline is about general gaming industr",
+    "checkedAt": "2026-12-19T16:02:35.835Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/slp_pianoroomdodge.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:picki-relea-date-bad": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image is a specific gameplay screenshot from a particular title, but the article is about general gaming industry release dates, making the specific game screenshot topically i",
+    "checkedAt": "2026-12-19T16:02:31.805Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/murals-campfire.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:picki-relea-date-bad": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image is a specific gameplay screenshot from an indie game, whereas the article is a general industry/hardware/gaming discussion piece about release dates. It does not fit the ",
+    "checkedAt": "2026-12-19T16:02:25.735Z"
+  },
+  "https://static0.polygonimages.com/wordpress%2Fwp-content%2Fuploads%2F2024%2F08%2FOli-Welsh-Green-Purple-1.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:picki-relea-date-bad": {
+    "ok": false,
+    "score": 3,
+    "reason": "The article is about the gaming industry and release dates, which relates to general gaming topics, but the image is a heavily filtered, garish close-up portrait with harsh pink an",
+    "checkedAt": "2026-12-19T16:02:22.012Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/murals-campfire.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:picki-relea-date-bad": {
+    "ok": false,
+    "score": 4,
+    "reason": "While the image is a clean in-game screenshot, the article is about the gaming industry and release dates generally, making a specific gameplay screenshot from an unidentified game",
+    "checkedAt": "2026-12-19T16:02:17.255Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688595/LuciaPham_210623_ecl1087_Marvel.png?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": false,
@@ -2231,6 +2267,18 @@
     "reason": "The image features Cloud Strife from Final Fantasy VII, which is irrelevant to an article specifically discussing Final Fantasy 17 not appearing at The Game Awards 2026. Even thoug",
     "checkedAt": "2026-12-10T08:02:08.026Z"
   },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_06.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6 depicting characters in a bar setting, which is directly relevant to the article and visually appeal",
+    "checkedAt": "2026-12-10T06:02:15.834Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Brian_Heder_01_0f276a.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly shows an in-game cinematic screenshot from Grand Theft Auto 6 featuring the character voiced by Stephen Root, fitting the article headline perfectly. It is sharp,",
+    "checkedAt": "2026-12-10T02:02:36.713Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd.jpg::grand theft auto 6": {
     "ok": false,
     "score": 2,
@@ -2284,6 +2332,12 @@
     "score": 8,
     "reason": "The image is an in-game screenshot from Professor Layton and the New World of Steam showing a puzzle interface, making it highly relevant to the article about spoiler rules. The vi",
     "checkedAt": "2026-12-09T18:01:39.492Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/WoWScrnShot_120726_171404-1280x720.jpg::world of warcraft": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from World of Warcraft, featuring the iconic landscape of The Barrens with warm sunset lighting, making it both topically relevant and visually a",
+    "checkedAt": "2026-12-09T16:10:41.332Z"
   },
   "https://assetsio.gnwcdn.com/ardenfall.jpg?width=1200&quality=85&format=jpg&auto=webp::ardenfall": {
     "ok": true,
@@ -3034,11 +3088,5 @@
     "score": 8,
     "reason": "The image features artwork directly relating to Dan Houser's American Caper, which is the primary subject of the article comparing it to GTA 6. The comic art style is striking, dyn",
     "checkedAt": "2026-12-05T18:01:40.747Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "While the image is a genuine screenshot from Grand Theft Auto 6, it features loud YouTube clickbait elements such as a speech bubble with an exclamation mark and a picture-in-pictu",
-    "checkedAt": "2026-12-05T16:01:38.874Z"
   }
 }
