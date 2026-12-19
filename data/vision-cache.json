@@ -1,4 +1,16 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/gettyimages-2171423235.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::cyberpunk 2077": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Chappell Roan in costume performing on stage with fire and medieval-themed background elements, which directly matches the article's headline suggesting her incl",
+    "checkedAt": "2026-12-19T22:02:21.897Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/brian_heder_landscape.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art for Grand Theft Auto 6, perfectly matching the primary game. It is vibrant, sharp, and visually appealing as a thumbnail.",
+    "checkedAt": "2026-12-19T22:02:12.946Z"
+  },
   "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::the witcher 4": {
     "ok": true,
     "score": 9,
@@ -52,6 +64,12 @@
     "score": 9,
     "reason": "The image features official artwork from Star Wars: Unlimited depicting Rey with dual lightsabers and Force lightning, perfectly matching the headline about the Star Wars sequel tr",
     "checkedAt": "2026-12-19T16:03:23.060Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/brian_heder_landscape.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::topic:picki-relea-date-bad": {
+    "ok": false,
+    "score": 4,
+    "reason": "While the artwork is vibrant and visually appealing, it depicts a specific character and setting from Grand Theft Auto, whereas the article headline is about general gaming industr",
+    "checkedAt": "2026-12-19T16:02:35.835Z"
   },
   "https://cdn.mos.cms.futurecdn.net/dqZaALCQZnYquUqr5afbRF-1920-80.jpg::marathon": {
     "ok": true,
@@ -1103,12 +1121,6 @@
     "reason": "The image features official key art / cutscene imagery from Grand Theft Auto 6 showing the main protagonists, Lucia and her partner, in a club setting. It is visually striking, vib",
     "checkedAt": "2026-12-12T02:02:26.741Z"
   },
-  "https://assetsio.gnwcdn.com/twin-peaks-header-2.jpg?width=1200&quality=85&format=jpg&auto=webp::twin peaks": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly depicts an in-game scene or key art for a Twin Peaks video game, specifically featuring the iconic framed portrait of Laura Palmer which is instantly recognizable",
-    "checkedAt": "2026-12-12T02:02:05.988Z"
-  },
   "https://kotaku.com/app/uploads/2026/08/gta-6-top-art-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1331,24 +1343,6 @@
     "reason": "The image is a high-quality, clear in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the headline about the game's release and online mode details. The compos",
     "checkedAt": "2026-12-10T12:01:59.777Z"
   },
-  "https://assetsio.gnwcdn.com/twin-peaks-header-2.jpg?width=1200&quality=85&format=jpg&auto=webp::twin peaks: the game": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image depicts a retro-styled in-game screenshot featuring the iconic framed photo of Laura Palmer and save/item elements reminiscent of classic survival horror games like Resid",
-    "checkedAt": "2026-12-10T10:02:48.922Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-02-at-2-30-19-pm.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:final-fanta-17-proba": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features classic Yoshitaka Amano artwork associated with the Final Fantasy franchise, making it relevant to an article about Final Fantasy 17. The illustration is vibrant",
-    "checkedAt": "2026-12-10T10:01:50.751Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-02-at-2-30-19-pm.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:3-reaso-final-fanta": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features iconic Final Fantasy concept artwork by Yoshitaka Amano, which directly relates to the Final Fantasy franchise discussed in the headline. It is visually appealin",
-    "checkedAt": "2026-12-10T08:02:17.560Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/9D5UDmWP2i7iKJrrnYMtbY-1920-80.jpg::injustice 3": {
     "ok": true,
     "score": 8,
@@ -1385,6 +1379,30 @@
     "reason": "The image is a high-quality, vibrant in-game screenshot/still from Grand Theft Auto 6, perfectly matching the article's focus on the game and its missions while featuring stunning ",
     "checkedAt": "2026-12-07T10:01:56.973Z"
   },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/slp_pianoroomdodge.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features gameplay from an isometric game (resembling Hades or a similar title), which is completely unrelated to the primary game, Grand Theft Auto 6.",
+    "checkedAt": "2026-12-19T22:02:08.190Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/murals-campfire.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The article is about Grand Theft Auto 6 and industry release dates, but the image is a screenshot from an entirely different indie-style cartoon game, making it irrelevant despite ",
+    "checkedAt": "2026-12-19T22:02:03.179Z"
+  },
+  "https://static0.polygonimages.com/wordpress%2Fwp-content%2Fuploads%2F2024%2F08%2FOli-Welsh-Green-Purple-1.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image shows a heavily filtered, stylized portrait of an unidentified person with green and pink tones, which has no topical relevance to Grand Theft Auto 6 or the discussion ab",
+    "checkedAt": "2026-12-19T22:01:58.843Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/murals-campfire.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features an unrelated indie game instead of Grand Theft Auto 6, making it topically irrelevant despite its good visual quality.",
+    "checkedAt": "2026-12-19T22:01:54.323Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16026025/ep8_ff_006225_8c6a1dd3.jpeg?fit=crop&w=1200&h=675&fm=webp&q=85::star wars: unlimited": {
     "ok": false,
     "score": 4,
@@ -1396,12 +1414,6 @@
     "score": 3,
     "reason": "The image features a live-action actor (Mark Hamill as Luke Skywalker from the sequel trilogy films), but the primary article context is related to the Star Wars: Unlimited trading",
     "checkedAt": "2026-12-19T16:03:07.147Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/brian_heder_landscape.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::topic:picki-relea-date-bad": {
-    "ok": false,
-    "score": 4,
-    "reason": "While the artwork is vibrant and visually appealing, it depicts a specific character and setting from Grand Theft Auto, whereas the article headline is about general gaming industr",
-    "checkedAt": "2026-12-19T16:02:35.835Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/slp_pianoroomdodge.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:picki-relea-date-bad": {
     "ok": false,
@@ -2063,6 +2075,12 @@
     "reason": "The image features Minecraft gameplay with striking blue glowing entities and effects, making it visually appealing and directly relevant to the game franchise mentioned in the hea",
     "checkedAt": "2026-12-12T02:02:11.033Z"
   },
+  "https://assetsio.gnwcdn.com/twin-peaks-header-2.jpg?width=1200&quality=85&format=jpg&auto=webp::twin peaks": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly depicts an in-game scene or key art for a Twin Peaks video game, specifically featuring the iconic framed portrait of Laura Palmer which is instantly recognizable",
+    "checkedAt": "2026-12-12T02:02:05.988Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790::star wars: knights of the old republic remake": {
     "ok": true,
     "score": 9,
@@ -2279,17 +2297,35 @@
     "reason": "The image features a high-quality, cinematic screenshot that fits the visual style of Grand Theft Auto 6, showing characters in a tense standoff with clear composition and lighting",
     "checkedAt": "2026-12-10T14:04:31.223Z"
   },
+  "https://assetsio.gnwcdn.com/twin-peaks-header-2.jpg?width=1200&quality=85&format=jpg&auto=webp::twin peaks: the game": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image depicts a retro-styled in-game screenshot featuring the iconic framed photo of Laura Palmer and save/item elements reminiscent of classic survival horror games like Resid",
+    "checkedAt": "2026-12-10T10:02:48.922Z"
+  },
   "https://insider-gaming.com/wp-content/uploads/2026/12/kotor-remake.jpg::star wars: knights of the old republic remake": {
     "ok": true,
     "score": 9,
     "reason": "The image features a high-quality, striking shot of Darth Revan from Star Wars: Knights of the Old Republic, perfectly matching the headline about the KOTOR Remake trailer leak. Th",
     "checkedAt": "2026-12-10T10:02:39.227Z"
   },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-02-at-2-30-19-pm.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:final-fanta-17-proba": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features classic Yoshitaka Amano artwork associated with the Final Fantasy franchise, making it relevant to an article about Final Fantasy 17. The illustration is vibrant",
+    "checkedAt": "2026-12-10T10:01:50.751Z"
+  },
   "https://insider-gaming.com/wp-content/uploads/2026/12/minecraft-for-switch-2.png::minecraft": {
     "ok": true,
     "score": 8,
     "reason": "The image features an in-game Minecraft screenshot showing Steve exploring a lush cave biome, directly fitting the primary game and topic, and is well-composed and visually appeali",
     "checkedAt": "2026-12-10T08:02:26.644Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-02-at-2-30-19-pm.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:3-reaso-final-fanta": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features iconic Final Fantasy concept artwork by Yoshitaka Amano, which directly relates to the Final Fantasy franchise discussed in the headline. It is visually appealin",
+    "checkedAt": "2026-12-10T08:02:17.560Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/screenshot-2026-04-09-at-11-26-46-am-1.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:3-reaso-final-fanta": {
     "ok": false,
@@ -3082,29 +3118,5 @@
     "score": 8,
     "reason": "The image depicts a vibrant, detailed in-game nightlife/club scene fitting for Grand Theft Auto 6. It is visually striking with great lighting, though slightly busy, making it a so",
     "checkedAt": "2026-12-06T00:01:44.491Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/man-with-mini-gold-club-grand-theft-auto-6.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an official-looking, high-quality in-game screenshot from Grand Theft Auto 6 depicting characters at a miniature golf course. While it does not explicitly feature the ",
-    "checkedAt": "2026-12-05T22:02:00.459Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/victoria-3-dlc-century-of-strife-release-date-paradox-grand-strategy-game.jpg::grand theft auto 6": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image depicts historical figures in traditional Qing dynasty attire interacting with machinery, which is completely unrelated to Grand Theft Auto 6 or its vehicle locations.",
-    "checkedAt": "2026-12-05T22:01:56.144Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/vLxWu72wz3kyBxV5poEgKd-1920-80.jpg::divinity": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image depicts a striking, high-detail in-game cinematic scene fitting for the dark fantasy aesthetic of Divinity, making it visually compelling and relevant as a thumbnail.",
-    "checkedAt": "2026-12-05T22:01:45.643Z"
-  },
-  "https://assetsio.gnwcdn.com/rockstar-union-gta-6.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a split-screen design showing a corporate meeting setting (fitting the article topic about Rockstar employees and unionization fears) alongside the iconic Rockst",
-    "checkedAt": "2026-12-05T22:01:36.811Z"
   }
 }
