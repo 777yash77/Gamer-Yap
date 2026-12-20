@@ -1,9 +1,15 @@
 {
-  "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png::topic:one-world-first-inter": {
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Everholme-Console_12-17-26.jpg::everholm": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image is official, highly vibrant, and charming key art for Everholm featuring the game's title, characters, and environment, making it a perfect fit for the headline.",
+    "checkedAt": "2026-12-20T06:01:57.766Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/qLPx2oUXGMtiS7tpZwsSMk.jpg::topic:1990s-dial-doom-servi": {
     "ok": true,
     "score": 8,
-    "reason": "The image features Monokuma from Danganronpa, representing Spike Chunsoft (a famous Japanese developer known for the franchise), which fits the industry acquisition story well. Vis",
-    "checkedAt": "2026-12-20T04:02:09.283Z"
+    "reason": "The headline discusses the 1990s dial-up Doom service growing into a Japanese gaming empire, making classic Doom imagery and retro retro-style screenshots relevant. The image displ",
+    "checkedAt": "2026-12-20T06:01:47.953Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_unite_-_team_up-_take_down-_-_screenshot_1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::pokemon unite": {
     "ok": true,
@@ -1391,12 +1397,6 @@
     "reason": "The image is a high-quality, clear in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the headline about the game's release and online mode details. The compos",
     "checkedAt": "2026-12-10T12:01:59.777Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/9D5UDmWP2i7iKJrrnYMtbY-1920-80.jpg::injustice 3": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features Superman in his distinct Injustice character design with glowing red eyes, which fits the Injustice franchise well. It is sharp, well-composed, and visually appe",
-    "checkedAt": "2026-12-10T06:01:48.253Z"
-  },
   "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1420,6 +1420,24 @@
     "score": 9,
     "reason": "The image is a high-quality, vibrant in-game screenshot/still from Grand Theft Auto 6, perfectly matching the article's focus on the game and its missions while featuring stunning ",
     "checkedAt": "2026-12-07T10:01:56.973Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/cLDGhcbcyPNKSiShp9zEsA.jpg::topic:1990s-dial-doom-servi": {
+    "ok": false,
+    "score": 2,
+    "reason": "The article is about a 1990s dial-up Doom service growing into a Japanese gaming empire (likely relating to a company like SoftBank or similar historical industry features), wherea",
+    "checkedAt": "2026-12-20T06:01:43.601Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png::topic:1990s-dial-doom-servi": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Monokuma from the Danganronpa franchise, which is unrelated to the article topic about a 1990s dial-up Doom service and a multibillion-dollar Japanese gaming emp",
+    "checkedAt": "2026-12-20T06:01:40.074Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png::topic:one-world-first-inter": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Monokuma from Danganronpa, representing Spike Chunsoft (a famous Japanese developer known for the franchise), which fits the industry acquisition story well. Vis",
+    "checkedAt": "2026-12-20T04:02:09.283Z"
   },
   "https://cdn.mos.cms.futurecdn.net/pE9Z8iwCiorkE6FXZcoaZ4.png::phantom blade zero": {
     "ok": false,
@@ -2399,6 +2417,12 @@
     "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6 depicting characters in a bar setting, which is directly relevant to the article and visually appeal",
     "checkedAt": "2026-12-10T06:02:15.834Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/9D5UDmWP2i7iKJrrnYMtbY-1920-80.jpg::injustice 3": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Superman in his distinct Injustice character design with glowing red eyes, which fits the Injustice franchise well. It is sharp, well-composed, and visually appe",
+    "checkedAt": "2026-12-10T06:01:48.253Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/Brian_Heder_01_0f276a.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -3124,35 +3148,5 @@
     "score": 9,
     "reason": "The image features in-game character models from Crusader Kings 3, making it topically relevant. Furthermore, the central character's expression of dismay/facepalming perfectly mat",
     "checkedAt": "2026-12-06T08:01:44.925Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/eN26P3DRLi8uyqm9zcUu5B-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows a clear, high-quality in-game screenshot of a luxury sports car parked in front of a villa, matching the subject of the guide for GTA 6.",
-    "checkedAt": "2026-12-06T06:02:02.103Z"
-  },
-  "https://assetsio.gnwcdn.com/Divinity-header.jpg?width=1200&quality=85&format=jpg&auto=webp::divinity": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality cinematic artwork fitting the fantasy theme of the Divinity series, showcasing a character in a lively tavern setting which matches the playful and ",
-    "checkedAt": "2026-12-06T06:01:52.748Z"
-  },
-  "https://assetsio.gnwcdn.com/Trailer-Screenshots_04---edited.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::divinity": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features an orcish character holding a mug from an unrelated franchise or live-action media rather than a screenshot or official key art from the Divinity series, making ",
-    "checkedAt": "2026-12-06T06:01:48.430Z"
-  },
-  "https://assetsio.gnwcdn.com/Trailer-Screenshots_04---edited.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::divinity": {
-    "ok": false,
-    "score": 3,
-    "reason": "Although the image is visually appealing and features a fantasy character holding a mug, it does not depict the Divinity franchise and appears to be from an unrelated property, mak",
-    "checkedAt": "2026-12-06T06:01:43.937Z"
-  },
-  "https://assetsio.gnwcdn.com/Trailer-Screenshots_04---edited.jpg?width=1200&quality=85&format=jpg&auto=webp::divinity": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image depicts a scene from a live-action or different media franchise (specifically Baldur's Gate 3 live-action cinematic or similar fantasy media), but it does not represent D",
-    "checkedAt": "2026-12-06T06:01:38.563Z"
   }
 }
