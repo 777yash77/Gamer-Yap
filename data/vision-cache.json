@@ -1,4 +1,10 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/ygEMii2HYzPDsGsg4s4tG6-1920-80.jpg::league of legends": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official high-quality splash art from League of Legends depicting a character in a festive, chaotic setting fitting the ARAM game mode theme. It is vibrant, shar",
+    "checkedAt": "2026-12-20T16:02:33.722Z"
+  },
   "https://assetsio.gnwcdn.com/Screenshot-2026-12-17-162049.png?width=1200&quality=85&format=jpg&auto=webp::sword hero": {
     "ok": true,
     "score": 7,
@@ -1121,12 +1127,6 @@
     "reason": "This is striking official promotional key art for Back 4 Blood featuring cleaners, hordes of zombies, and a dramatic red color palette that fits the co-op zombie shooter theme perf",
     "checkedAt": "2026-12-13T06:02:32.405Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/422f3eed36d3033c4b0f4fde485c29b980e49454/ss_422f3eed36d3033c4b0f4fde485c29b980e49454.1920x1080.jpg?t=1796909401::control resonant": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a stunning, high-action in-game screenshot featuring dynamic lighting and combat elements that fit the theme of an update announcement for Control Resonant.",
-    "checkedAt": "2026-12-13T04:02:48.821Z"
-  },
   "https://www.gamespot.com/wp-content/uploads/2026/06/RE-Veronica_2853b3.jpg?w=1200::resident evil: veronica": {
     "ok": true,
     "score": 9,
@@ -1415,17 +1415,17 @@
     "reason": "The image is a high-quality, vibrant in-game screenshot from Warhammer 40,000: Dawn of War 4 featuring Necron units, making it perfectly relevant and visually engaging for an updat",
     "checkedAt": "2026-12-10T18:05:54.154Z"
   },
-  "https://assetsio.gnwcdn.com/Control-Resonant-patterned-outfit.png?width=1200&quality=85&format=jpg&auto=webp::control resonant": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game screenshot/cutscene from Control Resonant showing a surreal urban setting fitting the game's aesthetic, making it an excellent and engaging thum",
-    "checkedAt": "2026-12-10T18:05:20.421Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_15-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 9,
     "reason": "The image is an official, highly detailed in-game screenshot/key art piece from Grand Theft Auto 6 showing a bank heist scene, perfectly matching the headline about sales and gamep",
     "checkedAt": "2026-12-10T18:02:21.948Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-discord-respond-potential-subpoena-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, clear in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the headline about the game's release and online mode details. The compos",
+    "checkedAt": "2026-12-10T12:01:59.777Z"
   },
   "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -2027,6 +2027,12 @@
     "reason": "The image is official, high-quality key art for Grand Theft Auto 6, perfectly fitting the article headline. It is sharp, vibrant, and visually compelling.",
     "checkedAt": "2026-12-13T08:01:52.961Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/422f3eed36d3033c4b0f4fde485c29b980e49454/ss_422f3eed36d3033c4b0f4fde485c29b980e49454.1920x1080.jpg?t=1796909401::control resonant": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a stunning, high-action in-game screenshot featuring dynamic lighting and combat elements that fit the theme of an update announcement for Control Resonant.",
+    "checkedAt": "2026-12-13T04:02:48.821Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.1920x1080.jpg?t=1796909401::control resonant": {
     "ok": false,
     "score": 2,
@@ -2417,6 +2423,12 @@
     "reason": "The image is an official screenshot/key art piece from Call of Juarez: Gunslinger, perfectly matching the article's subject. It is visually striking, high quality, and features cle",
     "checkedAt": "2026-12-10T18:06:24.516Z"
   },
+  "https://assetsio.gnwcdn.com/Control-Resonant-patterned-outfit.png?width=1200&quality=85&format=jpg&auto=webp::control resonant": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game screenshot/cutscene from Control Resonant showing a surreal urban setting fitting the game's aesthetic, making it an excellent and engaging thum",
+    "checkedAt": "2026-12-10T18:05:20.421Z"
+  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Layton-New-World-Steam-Sales_12-10-26.jpg::professor layton and the new world of steam": {
     "ok": true,
     "score": 8,
@@ -2452,12 +2464,6 @@
     "score": 10,
     "reason": "The image features Darth Revan, the iconic protagonist/antagonist of Star Wars: Knights of the Old Republic, directly fitting the article about a leaked KOTOR remake trailer. Visua",
     "checkedAt": "2026-12-10T12:02:39.385Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-discord-respond-potential-subpoena-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, clear in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the headline about the game's release and online mode details. The compos",
-    "checkedAt": "2026-12-10T12:01:59.777Z"
   },
   "https://assetsio.gnwcdn.com/twin-peaks-header-2.jpg?width=1200&quality=85&format=jpg&auto=webp::twin peaks: the game": {
     "ok": true,
@@ -3154,41 +3160,5 @@
     "score": 9,
     "reason": "The image features the Red Ranger from Power Rangers: Battle for the Grid in a dynamic, high-quality, and visually striking in-game screenshot with vibrant lighting and effects, ma",
     "checkedAt": "2026-12-06T18:01:43.379Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::the legend of zelda: ocarina of time": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features King Dodongo from The Legend of Zelda: Ocarina of Time, which directly ties into the article about video game remakes and nostalgia. The visual is clear, vibrant",
-    "checkedAt": "2026-12-06T16:02:25.532Z"
-  },
-  "https://assetsio.gnwcdn.com/Rayman-Legends-Retold-header.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: ocarina of time": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features Rayman and characters from another franchise, which is completely unrelated to the primary game, The Legend of Zelda: Ocarina of Time.",
-    "checkedAt": "2026-12-06T16:02:18.460Z"
-  },
-  "https://assetsio.gnwcdn.com/rayman-legends-retold_0000_heroes-on-a-walk.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: ocarina of time": {
-    "ok": false,
-    "score": 3,
-    "reason": "Although the image is visually vibrant and well-composed, it depicts characters from the Rayman franchise instead of The Legend of Zelda: Ocarina of Time, making it completely irre",
-    "checkedAt": "2026-12-06T16:02:14.173Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-review.jpg::the legend of zelda: ocarina of time": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features Rayman, which is unrelated to the primary game, The Legend of Zelda: Ocarina of Time, making it topically irrelevant for this article.",
-    "checkedAt": "2026-12-06T16:02:11.065Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::the legend of zelda: ocarina of time": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features Rayman and unrelated characters, which does not match the article's primary game, The Legend of Zelda: Ocarina of Time, making it topically irrelevant despite be",
-    "checkedAt": "2026-12-06T16:02:04.072Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/532320c3-7048-42fe-9fcc-f35a750118aa-1024x576.png::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Lucia working out in a gym setting directly relating to the article's theme about gym missions and steroids, with sharp in-game graphics and great composition.",
-    "checkedAt": "2026-12-06T16:01:47.637Z"
   }
 }
