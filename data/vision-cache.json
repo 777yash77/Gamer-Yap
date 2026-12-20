@@ -1,4 +1,16 @@
 {
+  "https://assetsio.gnwcdn.com/marathon-free-starter-edition-01.jpg?width=1200&quality=85&format=jpg&auto=webp::marathon": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features in-game characters and aesthetic matching Bungie's Marathon, with a striking cyan and green color palette, high fidelity, and good composition suitable for a gam",
+    "checkedAt": "2026-12-20T02:02:48.381Z"
+  },
+  "https://kotaku.com/app/uploads/2026/11/gta-6-1-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6 showing a character in intense action with a rifle and helicopters in the background,",
+    "checkedAt": "2026-12-20T02:02:39.338Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/CG76CztHFLMWgYfgyHVBEP-1200-80.jpg::phantom blade zero": {
     "ok": true,
     "score": 9,
@@ -221,6 +233,12 @@
     "reason": "The image features an official-looking character render from Grand Theft Auto 6, fitting the article about GTA 6 mafia role-playing. It is sharp, vibrant, well-composed, and visual",
     "checkedAt": "2026-12-18T22:04:55.408Z"
   },
+  "https://assetsio.gnwcdn.com/marathon-free-starter-edition-01.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features sci-fi characters and neon green aesthetics which look visually sharp, but it belongs to a completely different franchise and game (likely a cyberpunk or shooter",
+    "checkedAt": "2026-12-18T22:04:16.287Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/ss_7a83a64967a06edbf0d43821153a0188471d596a.1920x1080.jpg?t=1793774936::final fantasy vii": {
     "ok": true,
     "score": 9,
@@ -262,6 +280,12 @@
     "score": 3,
     "reason": "The image features concept art of an alien or elf-like character, which has no connection to Star Wars Galactic Racer or a winter store sale.",
     "checkedAt": "2026-12-18T22:02:19.403Z"
+  },
+  "https://assetsio.gnwcdn.com/marathon-free-starter-edition-01.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is visually striking and well-rendered, it depicts a futuristic sci-fi shooter environment with soldiers and monitors, which has no connection to Star Wars or a ",
+    "checkedAt": "2026-12-18T22:02:12.617Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.1920x1080.jpg?t=1797307552::palworld": {
     "ok": true,
@@ -1361,12 +1385,6 @@
     "reason": "The image features Superman in his distinct Injustice character design with glowing red eyes, which fits the Injustice franchise well. It is sharp, well-composed, and visually appe",
     "checkedAt": "2026-12-10T06:01:48.253Z"
   },
-  "https://kotaku.com/app/uploads/2026/12/GTA-6-landlords-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality official key art characters from Grand Theft Auto 6, making it visually striking, vibrant, and fully relevant to an in-game guide article.",
-    "checkedAt": "2026-12-10T02:02:05.642Z"
-  },
   "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1493,12 +1511,6 @@
     "reason": "The image depicts a character and speeder from Star Wars Outlaws rather than Star Wars: Knights of the Old Republic, making it topically irrelevant. Visually, the lighting is very ",
     "checkedAt": "2026-12-18T22:04:31.970Z"
   },
-  "https://assetsio.gnwcdn.com/marathon-free-starter-edition-01.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features sci-fi characters and neon green aesthetics which look visually sharp, but it belongs to a completely different franchise and game (likely a cyberpunk or shooter",
-    "checkedAt": "2026-12-18T22:04:16.287Z"
-  },
   "https://assetsio.gnwcdn.com/Screenshot-from-The-Duskbloods-showing-a-female-character-in-a-blue-jakcet-and-hat-standing-against-the-backdrop-of-a-dark-starry-sky.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
     "ok": false,
     "score": 3,
@@ -1528,12 +1540,6 @@
     "score": 1,
     "reason": "The image features Rockstar Games and union logos, which are completely irrelevant to an article about the Star Wars: KOTOR Remake.",
     "checkedAt": "2026-12-18T22:03:14.364Z"
-  },
-  "https://assetsio.gnwcdn.com/marathon-free-starter-edition-01.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
-    "ok": false,
-    "score": 3,
-    "reason": "Although the image is visually striking and well-rendered, it depicts a futuristic sci-fi shooter environment with soldiers and monitors, which has no connection to Star Wars or a ",
-    "checkedAt": "2026-12-18T22:02:12.617Z"
   },
   "https://assetsio.gnwcdn.com/Screenshot-from-The-Duskbloods-showing-a-female-character-in-a-blue-jakcet-and-hat-standing-against-the-backdrop-of-a-dark-starry-sky.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
     "ok": false,
@@ -2387,6 +2393,12 @@
     "reason": "The image clearly shows an in-game cinematic screenshot from Grand Theft Auto 6 featuring the character voiced by Stephen Root, fitting the article headline perfectly. It is sharp,",
     "checkedAt": "2026-12-10T02:02:36.713Z"
   },
+  "https://kotaku.com/app/uploads/2026/12/GTA-6-landlords-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality official key art characters from Grand Theft Auto 6, making it visually striking, vibrant, and fully relevant to an in-game guide article.",
+    "checkedAt": "2026-12-10T02:02:05.642Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd.jpg::grand theft auto 6": {
     "ok": false,
     "score": 2,
@@ -3142,11 +3154,5 @@
     "score": 9,
     "reason": "The image clearly relates to Fortnite Infinite with its infinity symbol motif, cosmic backdrop, and Fortnite-style landscape elements. It is sharp, vibrant, and visually striking.",
     "checkedAt": "2026-12-06T04:01:47.814Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-003012-1024x578.png::grand theft auto 6": {
-    "ok": true,
-    "score": 7,
-    "reason": "The image features an in-game screenshot showing dramatic weather conditions, fitting the Grand Theft Auto 6 theme, though it depicts a stormy sky rather than snow weather specific",
-    "checkedAt": "2026-12-06T02:01:53.724Z"
   }
 }
