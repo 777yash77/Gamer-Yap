@@ -1,4 +1,16 @@
 {
+  "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::injustice 3": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clear, high-quality in-game screenshot from the Injustice franchise featuring Batwoman, perfectly matching the article's theme about reminiscing over the series.",
+    "checkedAt": "2026-12-20T08:03:08.733Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Rabi-x-Laby-Forgotten-Story_12-18-26.jpg::rabi x laby: the forgotten story": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official, high-quality key art for 'Rabi x Laby: The Forgotten Story', showing the game's title logo and main characters in a vibrant, sharp, and visually appeal",
+    "checkedAt": "2026-12-20T08:02:21.639Z"
+  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Everholme-Console_12-17-26.jpg::everholm": {
     "ok": true,
     "score": 10,
@@ -1420,6 +1432,36 @@
     "score": 9,
     "reason": "The image is a high-quality, vibrant in-game screenshot/still from Grand Theft Auto 6, perfectly matching the article's focus on the game and its missions while featuring stunning ",
     "checkedAt": "2026-12-07T10:01:56.973Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-city-and-the-city.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:8-near-perfe-fanta": {
+    "ok": false,
+    "score": 3,
+    "reason": "The article is about fantasy miniseries, but the image depicts a live-action scene from a detective or drama series (The City & The City) rather than video game content or fantasy ",
+    "checkedAt": "2026-12-20T08:02:48.962Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-10th-kiongdom.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:8-near-perfe-fanta": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features live-action actors from a TV show/movie, which violates the rule against using live-action photos for general gaming articles.",
+    "checkedAt": "2026-12-20T08:02:44.680Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/hofgather.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:8-near-perfe-fanta": {
+    "ok": false,
+    "score": 2,
+    "reason": "The article is about fantasy miniseries, but the image features a live-action or modified cinematic still from a specific holiday/fantasy film (such as A Christmas Carol adaptation",
+    "checkedAt": "2026-12-20T08:02:40.280Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jonathan-strange-mr-norrell-2015.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:8-near-perfe-fanta": {
+    "ok": false,
+    "score": 3,
+    "reason": "The article is about fantasy miniseries, but Gamer Yap is a gaming news publication and the rules state to reject live-action TV show or actor photos for general gaming articles.",
+    "checkedAt": "2026-12-20T08:02:35.493Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jonathan-strange-mr-norrell-2015.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:8-near-perfe-fanta": {
+    "ok": false,
+    "score": 3,
+    "reason": "The article is about fantasy miniseries/television shows, but Gamer Yap is a gaming publication and the image shows live-action actors from a TV series rather than gaming content, ",
+    "checkedAt": "2026-12-20T08:02:31.910Z"
   },
   "https://cdn.mos.cms.futurecdn.net/cLDGhcbcyPNKSiShp9zEsA.jpg::topic:1990s-dial-doom-servi": {
     "ok": false,
@@ -3136,17 +3178,5 @@
     "score": 4,
     "reason": "The image features in-game gameplay from Professor Layton and the New World of Steam, making it topically relevant. However, it is an in-game puzzle screenshot heavily cluttered wi",
     "checkedAt": "2026-12-06T10:02:26.726Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg?width=1280&format=jpg&auto=webp&quality=80::marvel's iron man": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a sharp, high-quality, and vibrant close-up of Iron Man's helmet, which directly fits the primary game and article topic without any unwanted overlays.",
-    "checkedAt": "2026-12-06T08:01:54.141Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1920-80.jpg::crusader kings 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features in-game character models from Crusader Kings 3, making it topically relevant. Furthermore, the central character's expression of dismay/facepalming perfectly mat",
-    "checkedAt": "2026-12-06T08:01:44.925Z"
   }
 }

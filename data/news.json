@@ -51,57 +51,6 @@
     "publishedAt": "2026-12-20T02:15:16.000Z"
   },
   {
-    "id": "73b0ec8433df8d1c",
-    "title": "Persona 4 Revival System Requirements Released, Demanding an RTX 3070Ti for 1080p Quality",
-    "summary": "Atlus has published the official Steam system specifications for Persona 4 Revival, surprising fans with its hefty hardware demands for a PS2 remake. The game recommends an NVIDIA GeForce RTX 3070Ti or AMD Radeon RX 6750 XT to hit 60 fps at 1080p Quality settings.",
-    "content": [
-      "Persona 4 Revival's system requirements are officially out on its Steam page, revealing that the remake demands a surprising amount of graphical muscle compared to its PlayStation 2 origins. The game recommends players show up with at least an NVIDIA GeForce RTX 3070Ti or an AMD Radeon RX 6750 XT in order to hit a steady 60 fps at 1080p Quality settings. While the recommended hardware is a few years old, it represents a notable step up for the traditionally lightweight JRPG genre.",
-      "JRPG fans who are accustomed to lighter hardware requirements might be mildly put off by the new specs. Past Atlus titles like Persona 5 Royal, Persona 3 Reload, and Metaphor: ReFantazio required much modest cards like the GTX 760, 1650, and 970 respectively. By contrast, Persona 4 Revival's recommendations are even heavier than those seen for Final Fantasy 7 Rebirth and Granblue Fantasy: Relink, signaling that Atlus games are becoming more demanding.",
-      "On the bright side, the minimum requirements remain somewhat forgiving. The game asks for an 11-year-old GTX 1070 or a nine-year-old RX 590 to achieve a stable 30 FPS at 1080p on low settings, proving that older hardware can still squeeze out some performance. Storage requirements are also relatively breezy, needing only 65 GB of available space, which is tame compared to many modern blockbusters.",
-      "Because the Persona series is primarily recognized for its striking UI and anime-inspired stylization rather than bleeding-edge graphical tech, it remains to be seen whether this hardware leap will be entirely justified. Players will find out when Persona 4 Revival officially launches on February 18 of next year. Meanwhile, players with older rigs can still opt for Persona 4 Golden on Steam, which runs wonderfully on the Steam Deck."
-    ],
-    "highlights": [
-      "Persona 4 Revival recommends an RTX 3070Ti or RX 6750 XT for 60 fps at 1080p Quality settings.",
-      "Minimum requirements ask for an older GTX 1070 or RX 590 to run at 30 fps on low settings.",
-      "The game requires 65 GB of available storage space.",
-      "Persona 4 Revival is scheduled to release on February 18 of next year."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "JRPG fans and PC players are having a mixed reaction to Persona 4 Revival's unexpected hardware requirements. While some understand that modern remakes require better tech and praise the lenient minimum specs, others are surprised that a stylistic JRPG demands a card as powerful as an RTX 3070Ti for optimal 1080p play.",
-      "viewpoints": [
-        {
-          "stance": "Surprised by Demands",
-          "detail": "Some community members feel that a stylized JRPG shouldn't require such beefy recommended hardware compared to previous entries in the franchise. They worry it points to unnecessary bloat for a classic remake."
-        },
-        {
-          "stance": "Accepting of Modern Standards",
-          "detail": "Other players point out that the recommended RTX 3070Ti is a five-year-old card that aligns with current mid-range PC setups, meaning most modern players won't be left behind. They are also relieved that the minimum specs still support decade-old hardware."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Persona 4 Revival",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "February 18, next year",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware",
-    "image": "https://cdn.mos.cms.futurecdn.net/MMKtGTRMH4GYhxPut6LeF4-1920-80.jpg",
-    "publishedAt": "2026-12-19T22:41:42.000Z"
-  },
-  {
     "id": "83da261d37b7c78c",
     "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
     "summary": "A viral clip has revealed a clever glitch involving an SUV and a pile of tires that allows players to register a military war machine just like a normal vehicle. Meanwhile, industry executives are sparking heavy debate over whether AI could replicate a GTA-tier blockbuster by 2027.",
@@ -151,6 +100,57 @@
     "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
     "image": "https://kotaku.com/app/uploads/2026/11/gta-6-1-1280x720.jpg",
     "publishedAt": "2026-12-19T20:30:31.000Z"
+  },
+  {
+    "id": "73b0ec8433df8d1c",
+    "title": "Persona 4 Revival System Requirements Released, Demanding an RTX 3070Ti for 1080p Quality",
+    "summary": "Atlus has published the official Steam system specifications for Persona 4 Revival, surprising fans with its hefty hardware demands for a PS2 remake. The game recommends an NVIDIA GeForce RTX 3070Ti or AMD Radeon RX 6750 XT to hit 60 fps at 1080p Quality settings.",
+    "content": [
+      "Persona 4 Revival's system requirements are officially out on its Steam page, revealing that the remake demands a surprising amount of graphical muscle compared to its PlayStation 2 origins. The game recommends players show up with at least an NVIDIA GeForce RTX 3070Ti or an AMD Radeon RX 6750 XT in order to hit a steady 60 fps at 1080p Quality settings. While the recommended hardware is a few years old, it represents a notable step up for the traditionally lightweight JRPG genre.",
+      "JRPG fans who are accustomed to lighter hardware requirements might be mildly put off by the new specs. Past Atlus titles like Persona 5 Royal, Persona 3 Reload, and Metaphor: ReFantazio required much modest cards like the GTX 760, 1650, and 970 respectively. By contrast, Persona 4 Revival's recommendations are even heavier than those seen for Final Fantasy 7 Rebirth and Granblue Fantasy: Relink, signaling that Atlus games are becoming more demanding.",
+      "On the bright side, the minimum requirements remain somewhat forgiving. The game asks for an 11-year-old GTX 1070 or a nine-year-old RX 590 to achieve a stable 30 FPS at 1080p on low settings, proving that older hardware can still squeeze out some performance. Storage requirements are also relatively breezy, needing only 65 GB of available space, which is tame compared to many modern blockbusters.",
+      "Because the Persona series is primarily recognized for its striking UI and anime-inspired stylization rather than bleeding-edge graphical tech, it remains to be seen whether this hardware leap will be entirely justified. Players will find out when Persona 4 Revival officially launches on February 18 of next year. Meanwhile, players with older rigs can still opt for Persona 4 Golden on Steam, which runs wonderfully on the Steam Deck."
+    ],
+    "highlights": [
+      "Persona 4 Revival recommends an RTX 3070Ti or RX 6750 XT for 60 fps at 1080p Quality settings.",
+      "Minimum requirements ask for an older GTX 1070 or RX 590 to run at 30 fps on low settings.",
+      "The game requires 65 GB of available storage space.",
+      "Persona 4 Revival is scheduled to release on February 18 of next year."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "JRPG fans and PC players are having a mixed reaction to Persona 4 Revival's unexpected hardware requirements. While some understand that modern remakes require better tech and praise the lenient minimum specs, others are surprised that a stylistic JRPG demands a card as powerful as an RTX 3070Ti for optimal 1080p play.",
+      "viewpoints": [
+        {
+          "stance": "Surprised by Demands",
+          "detail": "Some community members feel that a stylized JRPG shouldn't require such beefy recommended hardware compared to previous entries in the franchise. They worry it points to unnecessary bloat for a classic remake."
+        },
+        {
+          "stance": "Accepting of Modern Standards",
+          "detail": "Other players point out that the recommended RTX 3070Ti is a five-year-old card that aligns with current mid-range PC setups, meaning most modern players won't be left behind. They are also relieved that the minimum specs still support decade-old hardware."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Persona 4 Revival",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "February 18, next year",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/MMKtGTRMH4GYhxPut6LeF4-1920-80.jpg",
+    "publishedAt": "2026-12-19T22:41:42.000Z"
   },
   {
     "id": "48ce2caed8f99d17",
@@ -919,57 +919,6 @@
     "publishedAt": "2026-12-18T13:27:54.000Z"
   },
   {
-    "id": "71e0f0a65ef5ab5d",
-    "title": "Four Years After Leaving Early Access, Survival Sim Raft Announces Its First Major Expansion The Deep",
-    "summary": "Popular survival crafting game Raft is finally receiving its first expansion, titled Raft: The Deep, more than four years after its 1.0 launch. Developed by Redbeet Interactive, the DLC will focus heavily on underwater exploration and sunken facilities, with a release window set for early 2027.",
-    "content": [
-      "Over four years since it launched out of Steam early access, popular survival sim Raft is getting an expansion. Simply titled Raft: The Deep, the DLC will see players venture further beneath the waves, exploring the ocean floor and strange underwater facilities in Raft's post-apocalyptic world.",
-      "Developer Redbeet Interactive announced the expansion with a short trailer, showing a group of survivors descending into the depths inside a diving bell and exploring new subaquatic biomes. The studio teased that the waters will be filled with untold tales, perilous puzzles, and sunken ruins.",
-      "Redbeet has been largely quiet since the 1.0 launch of Raft in 2022, making The Deep the studio's first major announcement in years. Despite the radio silence, the game maintains a solid player base, pulling in over 14,000 concurrent players on Steam according to SteamDB data.",
-      "Raft is celebrated for letting players take their base with them on the ocean, solving a common backtracking issue in the survival genre. For players looking to jump in ahead of the expansion, the base game is currently discounted during Steam's winter sale, while The Deep is slated to launch in early 2027."
-    ],
-    "highlights": [
-      "Raft's first expansion is officially titled Raft: The Deep.",
-      "The DLC centers around deep-sea exploration, diving bells, and underwater facilities.",
-      "Redbeet Interactive plans to release the expansion in early 2027.",
-      "The base game currently maintains over 14,000 concurrent players on Steam."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Fans of Raft are expressing genuine surprise and excitement over the unexpected announcement of new content after years of developer silence. Many are discussing how the diving bell mechanic and underwater biomes will compare to other dedicated subaquatic survival titles like Subnautica.",
-      "viewpoints": [
-        {
-          "stance": "Excited for New Content",
-          "detail": "Many veteran players are thrilled that Redbeet is returning to the game with a substantial expansion after years of no major updates. They are particularly eager to see how the base-building mechanics interact with deep-sea environments."
-        },
-        {
-          "stance": "Curious About Depth",
-          "detail": "Some community members are wondering if the underwater mechanics will be robust enough to rival dedicated subaquatic games. They hope the perilous puzzles and sunken ruins offer a distinct challenge compared to surface-level survival."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Raft",
-    "gameScale": "Indie",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Early 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion",
-    "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg",
-    "publishedAt": "2026-12-19T12:16:41.000Z"
-  },
-  {
     "id": "5703cf958be954b0",
     "title": "Warhammer 40,000: Dawn of War 4 Forces Players Out of Their Strategy Comfort Zones",
     "summary": "Warhammer 40,000: Dawn of War 4 is challenging players to abandon traditional turtling strategies and fully embrace aggressive playstyles like the Waaagh!. The game's design mechanics actively force strategic adaptation, sparking discussions across the strategy community.",
@@ -1019,6 +968,57 @@
     "url": "https://kotaku.com/warhammer-40000-dawn-of-war-4-is-the-best-at-forcing-you-out-of-your-strategy-comfort-zone-2001010829",
     "image": "https://kotaku.com/app/uploads/2026/12/daw4kotakureview-1280x720.jpg",
     "publishedAt": "2026-12-18T22:45:22.000Z"
+  },
+  {
+    "id": "71e0f0a65ef5ab5d",
+    "title": "Four Years After Leaving Early Access, Survival Sim Raft Announces Its First Major Expansion The Deep",
+    "summary": "Popular survival crafting game Raft is finally receiving its first expansion, titled Raft: The Deep, more than four years after its 1.0 launch. Developed by Redbeet Interactive, the DLC will focus heavily on underwater exploration and sunken facilities, with a release window set for early 2027.",
+    "content": [
+      "Over four years since it launched out of Steam early access, popular survival sim Raft is getting an expansion. Simply titled Raft: The Deep, the DLC will see players venture further beneath the waves, exploring the ocean floor and strange underwater facilities in Raft's post-apocalyptic world.",
+      "Developer Redbeet Interactive announced the expansion with a short trailer, showing a group of survivors descending into the depths inside a diving bell and exploring new subaquatic biomes. The studio teased that the waters will be filled with untold tales, perilous puzzles, and sunken ruins.",
+      "Redbeet has been largely quiet since the 1.0 launch of Raft in 2022, making The Deep the studio's first major announcement in years. Despite the radio silence, the game maintains a solid player base, pulling in over 14,000 concurrent players on Steam according to SteamDB data.",
+      "Raft is celebrated for letting players take their base with them on the ocean, solving a common backtracking issue in the survival genre. For players looking to jump in ahead of the expansion, the base game is currently discounted during Steam's winter sale, while The Deep is slated to launch in early 2027."
+    ],
+    "highlights": [
+      "Raft's first expansion is officially titled Raft: The Deep.",
+      "The DLC centers around deep-sea exploration, diving bells, and underwater facilities.",
+      "Redbeet Interactive plans to release the expansion in early 2027.",
+      "The base game currently maintains over 14,000 concurrent players on Steam."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Fans of Raft are expressing genuine surprise and excitement over the unexpected announcement of new content after years of developer silence. Many are discussing how the diving bell mechanic and underwater biomes will compare to other dedicated subaquatic survival titles like Subnautica.",
+      "viewpoints": [
+        {
+          "stance": "Excited for New Content",
+          "detail": "Many veteran players are thrilled that Redbeet is returning to the game with a substantial expansion after years of no major updates. They are particularly eager to see how the base-building mechanics interact with deep-sea environments."
+        },
+        {
+          "stance": "Curious About Depth",
+          "detail": "Some community members are wondering if the underwater mechanics will be robust enough to rival dedicated subaquatic games. They hope the perilous puzzles and sunken ruins offer a distinct challenge compared to surface-level survival."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Raft",
+    "gameScale": "Indie",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Early 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion",
+    "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg",
+    "publishedAt": "2026-12-19T12:16:41.000Z"
   },
   {
     "id": "830b5c10405e8cc4",
@@ -1637,6 +1637,58 @@
     "publishedAt": "2026-12-18T11:17:58.000Z"
   },
   {
+    "id": "6c567ecac961cf57",
+    "title": "GTA 6 Livestream Ban Expands Across Major Chinese Platforms Following Flag Controversy",
+    "summary": "Major Chinese streaming platforms like Bilibili and Douyin have issued a blanket ban on Grand Theft Auto 6 livestreams following user complaints over the appearance of a Taiwan flag in the game. Despite lack of official approval and ongoing enforcement, millions of copies have reportedly been sold in mainland China as creators seek workarounds.",
+    "content": [
+      "Grand Theft Auto 6 might be banned in China, but purchasing physical or digital copies remains possible for dedicated players. However, livestreaming the title has become significantly harder after major platforms including Bilibili and Douyin implemented a strict blanket ban on GTA 6 content on December 12. Previously, enforcement regarding streams was quite lax, prompting users to now search for cunning workarounds to continue sharing gameplay with their audiences.",
+      "According to research firm Niko Partners, this sudden escalation in enforcement likely stems from the presence of a Taiwan flag and the notable absence of a Chinese flag in a GTA 6 garage location. This detail prompted user complaints on platforms like Weibo. The Chinese government does not recognize the sovereignty of Taiwan, maintaining an aggressive stance on reunification under the One China principle, making Taiwan's independence a deeply sensitive political topic.",
+      "Officially, Chinese social media platforms are required to comply with a 2022 directive from the National Radio and Television Administration prohibiting the online streaming of unapproved games lacking a domestic publication license. Because GTA 6 never received official government approval for sale in mainland China, platforms are strictly adhering to this law by clamping down on broadcasts.",
+      "Prior to December 12, clips and streams of Grand Theft Auto 6 pulled in millions of views across Bilibili and Douyin. Once the Taiwanese flag was spotted next to other national flags like those of Brazil and Canada while China's flag was omitted, a massive wave of online complaints followed, amplified further by state-run media outlets. Nevertheless, Niko Partners notes that an estimated 1.6 million copies have already been sold in the region.",
+      "The restrictions in China mirror broader regulatory hurdles elsewhere, such as in Iraq where the media regulatory body banned GTA 6 over claims it promotes harmful digital content. Meanwhile, the blockbuster release continues to drive massive global sales, helping fuel a major month for the games industry alongside other hits."
+    ],
+    "highlights": [
+      "Major Chinese streaming platforms Bilibili and Douyin issued a blanket ban on GTA 6 streams on December 12.",
+      "The crackdown follows user complaints on Weibo regarding the visibility of a Taiwan flag in a GTA 6 garage location.",
+      "China's National Radio and Television Administration previously mandated that unapproved foreign games cannot be streamed online.",
+      "Despite official restrictions and bans, Niko Partners estimates that 1.6 million copies of the game have already been sold in China."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Community discussions are deeply engaged with the geopolitical friction surrounding the game's assets and corporate commentary. While gamers debate the real-world censorship and flagging policies in international markets, other players on forums are simultaneously reacting to recent statements from studio leadership regarding the game's romance storylines and real-world studio controversies.",
+      "viewpoints": [
+        {
+          "stance": "Geopolitical Censorship",
+          "detail": "Many players are discussing how real-world international politics directly impact media availability and streaming freedoms in major markets like China. Others point out that strict local licensing laws always leave high-profile releases vulnerable to sudden crackdowns."
+        },
+        {
+          "stance": "Studio Messaging Debate",
+          "detail": "Community threads also highlighted comments from studio executives calling the game's narrative elements a rebellious act. This drew cynical replies from fans questioning corporate ethics compared to internal studio labor practices."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Flag Controversy Ban",
+    "isTrending": false,
+    "importance": 9,
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/1a284d0865d55-screenshotUrl.jpg?w=1200",
+    "publishedAt": "2026-12-17T16:36:54.000Z"
+  },
+  {
     "id": "b1d5be4a6b131e00",
     "title": "Sony Tests Dirty PS5 Consoles Because They Know You Never Clean Them",
     "summary": "Sony subjects the PlayStation 5 to extreme environmental tests featuring heavy dust buildup to ensure the hardware survives long-term player neglect. Engineers specifically study how console cooling systems handle neglected interiors where dust accumulates over years.",
@@ -1688,56 +1740,54 @@
     "publishedAt": "2026-12-18T20:00:43.000Z"
   },
   {
-    "id": "6c567ecac961cf57",
-    "title": "GTA 6 Livestream Ban Expands Across Major Chinese Platforms Following Flag Controversy",
-    "summary": "Major Chinese streaming platforms like Bilibili and Douyin have issued a blanket ban on Grand Theft Auto 6 livestreams following user complaints over the appearance of a Taiwan flag in the game. Despite lack of official approval and ongoing enforcement, millions of copies have reportedly been sold in mainland China as creators seek workarounds.",
+    "id": "40bf5258b2e39790",
+    "title": "Injustice 3 Teased by NetherRealm Studios with January 2027 Reveal Date",
+    "summary": "NetherRealm Studios has officially sparked excitement among fighting game fans by sharing a Brother Eye teaser for Injustice 3. The announcement confirms that the next transmission and full game details will arrive in January 2027.",
     "content": [
-      "Grand Theft Auto 6 might be banned in China, but purchasing physical or digital copies remains possible for dedicated players. However, livestreaming the title has become significantly harder after major platforms including Bilibili and Douyin implemented a strict blanket ban on GTA 6 content on December 12. Previously, enforcement regarding streams was quite lax, prompting users to now search for cunning workarounds to continue sharing gameplay with their audiences.",
-      "According to research firm Niko Partners, this sudden escalation in enforcement likely stems from the presence of a Taiwan flag and the notable absence of a Chinese flag in a GTA 6 garage location. This detail prompted user complaints on platforms like Weibo. The Chinese government does not recognize the sovereignty of Taiwan, maintaining an aggressive stance on reunification under the One China principle, making Taiwan's independence a deeply sensitive political topic.",
-      "Officially, Chinese social media platforms are required to comply with a 2022 directive from the National Radio and Television Administration prohibiting the online streaming of unapproved games lacking a domestic publication license. Because GTA 6 never received official government approval for sale in mainland China, platforms are strictly adhering to this law by clamping down on broadcasts.",
-      "Prior to December 12, clips and streams of Grand Theft Auto 6 pulled in millions of views across Bilibili and Douyin. Once the Taiwanese flag was spotted next to other national flags like those of Brazil and Canada while China's flag was omitted, a massive wave of online complaints followed, amplified further by state-run media outlets. Nevertheless, Niko Partners notes that an estimated 1.6 million copies have already been sold in the region.",
-      "The restrictions in China mirror broader regulatory hurdles elsewhere, such as in Iraq where the media regulatory body banned GTA 6 over claims it promotes harmful digital content. Meanwhile, the blockbuster release continues to drive massive global sales, helping fuel a major month for the games industry alongside other hits."
+      "NetherRealm Studios has officially begun teasing the long-awaited continuation of its DC Comics fighting game franchise with a cryptic Brother Eye message. Fans of the series have spent years speculating about a potential third installment, and this latest official nod provides the first concrete timeline for when more information will surface.",
+      "According to the studio's communication, the next transmission containing official game details is scheduled to arrive in January 2027. While concrete details regarding the roster, platform availability, and gameplay mechanics remain under wraps until that reveal window, the confirmation alone has electrified the fighting game community.",
+      "The Injustice series, known for its cinematic storytelling and brutal combat featuring iconic DC heroes and villains, has maintained a massive dedicated fanbase since the release of Injustice 2. NetherRealm's focus has largely been on Mortal Kombat in recent years, making this teaser a major milestone for players eager to return to the DC universe.",
+      "As January 2027 approaches, anticipation is expected to build with potential leaks, community discussions, and speculation about which characters might join the upcoming roster. For now, players will have to wait for NetherRealm's official broadcast to see what the studio has in store for the franchise's next chapter."
     ],
     "highlights": [
-      "Major Chinese streaming platforms Bilibili and Douyin issued a blanket ban on GTA 6 streams on December 12.",
-      "The crackdown follows user complaints on Weibo regarding the visibility of a Taiwan flag in a GTA 6 garage location.",
-      "China's National Radio and Television Administration previously mandated that unapproved foreign games cannot be streamed online.",
-      "Despite official restrictions and bans, Niko Partners estimates that 1.6 million copies of the game have already been sold in China."
+      "NetherRealm Studios shared a Brother Eye teaser confirming Injustice 3 is in development.",
+      "The next official game transmission and details are scheduled to arrive in January 2027.",
+      "The announcement marks a major return for the DC Comics fighting game franchise after years of speculation."
     ],
     "socialPulse": {
-      "sentiment": "Heated",
+      "sentiment": "Hyped",
       "viralPlatforms": [
         "X / Twitter",
         "Reddit",
         "YouTube"
       ],
-      "summary": "Community discussions are deeply engaged with the geopolitical friction surrounding the game's assets and corporate commentary. While gamers debate the real-world censorship and flagging policies in international markets, other players on forums are simultaneously reacting to recent statements from studio leadership regarding the game's romance storylines and real-world studio controversies.",
+      "summary": "Fans on social media are overwhelmingly thrilled by the unexpected tease from NetherRealm Studios, expressing excitement to finally see a third Injustice title. Community members are already discussing dream rosters, storyline theories, and how the combat system might evolve for current-generation hardware.",
       "viewpoints": [
         {
-          "stance": "Geopolitical Censorship",
-          "detail": "Many players are discussing how real-world international politics directly impact media availability and streaming freedoms in major markets like China. Others point out that strict local licensing laws always leave high-profile releases vulnerable to sudden crackdowns."
+          "stance": "Overjoyed Fanbase",
+          "detail": "Many players on X and Reddit are celebrating the confirmation after years of waiting for news following Injustice 2. They believe the extended development time means NetherRealm can deliver a massive step forward for the franchise."
         },
         {
-          "stance": "Studio Messaging Debate",
-          "detail": "Community threads also highlighted comments from studio executives calling the game's narrative elements a rebellious act. This drew cynical replies from fans questioning corporate ethics compared to internal studio labor practices."
+          "stance": "Cautious Optimism",
+          "detail": "Some community members are tempering their excitement given the distant January 2027 reveal window. They are hoping to see substantial gameplay footage rather than just cinematic teasers when the studio finally shares more details."
         }
       ]
     },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
+    "category": "Console",
+    "gameTitle": "Injustice 3",
     "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
+    "fanbaseScore": 9,
+    "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Flag Controversy Ban",
+    "releaseWindow": "January 2027",
+    "isControversy": false,
+    "controversyAngle": "",
     "isTrending": false,
     "importance": 9,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/1a284d0865d55-screenshotUrl.jpg?w=1200",
-    "publishedAt": "2026-12-17T16:36:54.000Z"
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/injustice-3-teases-january-2027-reveal",
+    "image": "https://kotaku.com/app/uploads/2026/12/injustice3.jpg",
+    "publishedAt": "2026-12-17T20:24:31.000Z"
   },
   {
     "id": "5eaabb4c7b35106c",
@@ -1791,19 +1841,21 @@
     "publishedAt": "2026-12-18T18:52:05.000Z"
   },
   {
-    "id": "40bf5258b2e39790",
-    "title": "Injustice 3 Teased by NetherRealm Studios with January 2027 Reveal Date",
-    "summary": "NetherRealm Studios has officially sparked excitement among fighting game fans by sharing a Brother Eye teaser for Injustice 3. The announcement confirms that the next transmission and full game details will arrive in January 2027.",
+    "id": "28e27534143f1065",
+    "title": "The Witcher 4 Director Teases a Clever Solution for The Witcher 3's Multiple Endings",
+    "summary": "CD Projekt Red has confirmed that The Witcher 4 will not simply ignore the branching conclusions of The Witcher 3 when following Ciri's new journey. Game director Sebastian Kalemba hinted that the studio has devised a mysterious solution linked to the cataclysmic conjunction of the spheres.",
     "content": [
-      "NetherRealm Studios has officially begun teasing the long-awaited continuation of its DC Comics fighting game franchise with a cryptic Brother Eye message. Fans of the series have spent years speculating about a potential third installment, and this latest official nod provides the first concrete timeline for when more information will surface.",
-      "According to the studio's communication, the next transmission containing official game details is scheduled to arrive in January 2027. While concrete details regarding the roster, platform availability, and gameplay mechanics remain under wraps until that reveal window, the confirmation alone has electrified the fighting game community.",
-      "The Injustice series, known for its cinematic storytelling and brutal combat featuring iconic DC heroes and villains, has maintained a massive dedicated fanbase since the release of Injustice 2. NetherRealm's focus has largely been on Mortal Kombat in recent years, making this teaser a major milestone for players eager to return to the DC universe.",
-      "As January 2027 approaches, anticipation is expected to build with potential leaks, community discussions, and speculation about which characters might join the upcoming roster. For now, players will have to wait for NetherRealm's official broadcast to see what the studio has in store for the franchise's next chapter."
+      "The Witcher 4 shifts its focus to Ciri striking out on her own as a professional monster hunter, taking inspiration from her adoptive father, Geralt of Rivia. However, players who experienced The Witcher 3: Wild Hunt know that Ciri's fate could conclude in several vastly different ways depending on their choices. This left many wondering how CD Projekt Red could possibly select a single canonical conclusion without alienating players.",
+      "According to game director Sebastian Kalemba, the studio has actively discussed how to address these alternative conclusions and has established a solid plan. While Kalemba stopped short of revealing the exact details of this solution during an interview with PC Gamer, he pointed toward the cosmic conjunction of the spheres as a major narrative anchor.",
+      "Kalemba explained that a cosmic event like the conjunction cannot be permanently stopped and operates in recurring cycles, much like a poem. Because the conjunction reshapes the world, spews forth new monsters, and influences the very origin of the witchers, it may serve as the narrative device that allows multiple past outcomes to coexist or be bypassed.",
+      "Beyond addressing the prior game's conclusions, Kalemba emphasized that becoming a witcher in the upcoming sequel comes with a heavy and painful personal cost. The development team wants to ensure players feel that weight, noting details such as the intense physical pain of Ciri's eye transformation shown in the cinematic trailer.",
+      "While CD Projekt Red continues to keep its exact plot mechanics under wraps, recent updates have revealed that The Witcher 2's Iorveth will return, different witcher schools will feature prominently, and the overarching story will focus on Ciri finding her place during a turbulent era."
     ],
     "highlights": [
-      "NetherRealm Studios shared a Brother Eye teaser confirming Injustice 3 is in development.",
-      "The next official game transmission and details are scheduled to arrive in January 2027.",
-      "The announcement marks a major return for the DC Comics fighting game franchise after years of speculation."
+      "CD Projekt Red confirms they have a specific narrative solution for The Witcher 3's branching endings.",
+      "Game director Sebastian Kalemba tied the narrative plans to the cyclical nature of the conjunction of the spheres.",
+      "The sequel will heavily emphasize the brutal, painful physical and emotional costs of becoming a witcher.",
+      "Additional reveals include the return of Iorveth and a major focus on the various witcher schools."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
@@ -1812,33 +1864,33 @@
         "Reddit",
         "YouTube"
       ],
-      "summary": "Fans on social media are overwhelmingly thrilled by the unexpected tease from NetherRealm Studios, expressing excitement to finally see a third Injustice title. Community members are already discussing dream rosters, storyline theories, and how the combat system might evolve for current-generation hardware.",
+      "summary": "Fans across social media are expressing immense excitement and curiosity regarding how CD Projekt Red plans to respect player choices from the previous game. Many are enthusiastically debating lore implications, speculating about the conjunction of the spheres, and praising the studio's narrative ambition.",
       "viewpoints": [
         {
-          "stance": "Overjoyed Fanbase",
-          "detail": "Many players on X and Reddit are celebrating the confirmation after years of waiting for news following Injustice 2. They believe the extended development time means NetherRealm can deliver a massive step forward for the franchise."
+          "stance": "Lore Theorist",
+          "detail": "Fans are meticulously analyzing past game lore and books to predict how CD Projekt Red can cleverly reconcile different endings without rendering player choices meaningless. Many believe the cyclical nature of the conjunction offers a brilliant narrative loophole."
         },
         {
-          "stance": "Cautious Optimism",
-          "detail": "Some community members are tempering their excitement given the distant January 2027 reveal window. They are hoping to see substantial gameplay footage rather than just cinematic teasers when the studio finally shares more details."
+          "stance": "Cautiously Optimistic",
+          "detail": "Some community members remain wary about how developers handle branching RPG choices, fearing some player endings might still get sidelined. However, most are willing to give the studio the benefit of the doubt given their strong storytelling track record."
         }
       ]
     },
-    "category": "Console",
-    "gameTitle": "Injustice 3",
+    "category": "Industry",
+    "gameTitle": "The Witcher 4",
     "gameScale": "AAA",
-    "fanbaseScore": 9,
+    "fanbaseScore": 10,
     "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "January 2027",
+    "releaseWindow": "2027",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
     "importance": 9,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/injustice-3-teases-january-2027-reveal",
-    "image": "https://kotaku.com/app/uploads/2026/12/injustice3.jpg",
-    "publishedAt": "2026-12-17T20:24:31.000Z"
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that",
+    "image": "https://cdn.mos.cms.futurecdn.net/eEB2SePjUz5osfXraU5HwA-1920-80.jpg",
+    "publishedAt": "2026-12-17T16:40:06.000Z"
   },
   {
     "id": "a834db1c6628a2dc",
@@ -1891,56 +1943,56 @@
     "publishedAt": "2026-12-18T19:18:48.000Z"
   },
   {
-    "id": "28e27534143f1065",
-    "title": "The Witcher 4 Director Teases a Clever Solution for The Witcher 3's Multiple Endings",
-    "summary": "CD Projekt Red has confirmed that The Witcher 4 will not simply ignore the branching conclusions of The Witcher 3 when following Ciri's new journey. Game director Sebastian Kalemba hinted that the studio has devised a mysterious solution linked to the cataclysmic conjunction of the spheres.",
+    "id": "a55f5a72672acb5a",
+    "title": "Fighting Game Fans Reminisce Over Wacky Moments As Injustice 3 Set For April Release",
+    "summary": "Following the surprise reveal of Injustice 3 at The Game Awards 2026 by NetherRealm chief creative officer Ed Boon, fighting game fans are looking back at the wildest, madcap moments from the franchise. From legendary stage interactables to absurdly over-tuned characters, the community is celebrating the series' unique brand of chaotic competitive play while eagerly anticipating next April's launch.",
     "content": [
-      "The Witcher 4 shifts its focus to Ciri striking out on her own as a professional monster hunter, taking inspiration from her adoptive father, Geralt of Rivia. However, players who experienced The Witcher 3: Wild Hunt know that Ciri's fate could conclude in several vastly different ways depending on their choices. This left many wondering how CD Projekt Red could possibly select a single canonical conclusion without alienating players.",
-      "According to game director Sebastian Kalemba, the studio has actively discussed how to address these alternative conclusions and has established a solid plan. While Kalemba stopped short of revealing the exact details of this solution during an interview with PC Gamer, he pointed toward the cosmic conjunction of the spheres as a major narrative anchor.",
-      "Kalemba explained that a cosmic event like the conjunction cannot be permanently stopped and operates in recurring cycles, much like a poem. Because the conjunction reshapes the world, spews forth new monsters, and influences the very origin of the witchers, it may serve as the narrative device that allows multiple past outcomes to coexist or be bypassed.",
-      "Beyond addressing the prior game's conclusions, Kalemba emphasized that becoming a witcher in the upcoming sequel comes with a heavy and painful personal cost. The development team wants to ensure players feel that weight, noting details such as the intense physical pain of Ciri's eye transformation shown in the cinematic trailer.",
-      "While CD Projekt Red continues to keep its exact plot mechanics under wraps, recent updates have revealed that The Witcher 2's Iorveth will return, different witcher schools will feature prominently, and the overarching story will focus on Ciri finding her place during a turbulent era."
+      "One of the biggest reveals during The Game Awards 2026 was Injustice 3, with NetherRealm chief creative officer Ed Boon walking on stage to give the world its first official look at the studio's next DC fighting game. In the wake of this major announcement, fighting game fans have taken to social media to look back at the series' most wild, chaotic, and madcap moments from both previous entries.",
+      "While Injustice enjoyed strong popularity, players who dug into the deep end of its systems discovered its truly wacky nature. The community has long celebrated the potential for long, stylish combos, allowing players to pull off absurd juggles across both games with sufficient dexterity. However, the series also carved out a soft spot in players' hearts due to its rougher edges, which often sacrificed strict competitive balance in favor of sheer entertainment value.",
+      "Infamous gameplay elements included stage interactables like street bins and pig carcasses that could be used endlessly for high-damage attacks, giving rise to terms like \"pig advantage.\" Similarly, character balancing was notoriously wild; Injustice 1 featured an overwhelmingly powerful Superman capable of ending tournament matches in a blistering 19 seconds, alongside notoriously lopsided zoning match-ups like Lex Luthor versus General Zod.",
+      "Despite these quirks, the community emphasizes that the games are incredibly fun to play and watch, capturing the fantasy of favorite DC heroes with brilliant speed. Some prominent community figures, such as content creator Maximilian Dood, have already expressed concern that the newly revealed gameplay for the upcoming sequel looks a bit too slow compared to older titles.",
+      "With Injustice 3 scheduled to release next April, the turnaround from its reveal is surprisingly fast. Fans are eagerly awaiting further details in the new year to see if the upcoming title can capture the same uniquely entertaining and frantic energy as its celebrated predecessors."
     ],
     "highlights": [
-      "CD Projekt Red confirms they have a specific narrative solution for The Witcher 3's branching endings.",
-      "Game director Sebastian Kalemba tied the narrative plans to the cyclical nature of the conjunction of the spheres.",
-      "The sequel will heavily emphasize the brutal, painful physical and emotional costs of becoming a witcher.",
-      "Additional reveals include the return of Iorveth and a major focus on the various witcher schools."
+      "Injustice 3 was officially revealed by NetherRealm chief creative officer Ed Boon at The Game Awards 2026.",
+      "Fans are reminiscing about franchise quirks, including overpowered stage interactables like the infamous \"pig advantage.\"",
+      "Content creator Maximilian Dood and other community members have debated whether the new sequel's gameplay looks too slow.",
+      "The game is scheduled for a fast release window next April, with more details expected in the new year."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
         "X / Twitter",
-        "Reddit",
-        "YouTube"
+        "YouTube",
+        "Reddit"
       ],
-      "summary": "Fans across social media are expressing immense excitement and curiosity regarding how CD Projekt Red plans to respect player choices from the previous game. Many are enthusiastically debating lore implications, speculating about the conjunction of the spheres, and praising the studio's narrative ambition.",
+      "summary": "Fans are overwhelmingly excited about the Injustice 3 reveal while diving into nostalgic debates about past roster mechanics, combo potential, and combat speed. Some players are reminiscing about absurd tournament moments and broken character matchups, while prominent community figures like Maximilian Dood are already scrutinizing the newly shown gameplay pace.",
       "viewpoints": [
         {
-          "stance": "Lore Theorist",
-          "detail": "Fans are meticulously analyzing past game lore and books to predict how CD Projekt Red can cleverly reconcile different endings without rendering player choices meaningless. Many believe the cyclical nature of the conjunction offers a brilliant narrative loophole."
+          "stance": "Excited Combo Enthusiasts",
+          "detail": "Many hardcore fighting game fans are sharing their favorite legacy combos and juggles, hoping the new sequel retains the deep, stylish mechanical potential of the first two games."
         },
         {
-          "stance": "Cautiously Optimistic",
-          "detail": "Some community members remain wary about how developers handle branching RPG choices, fearing some player endings might still get sidelined. However, most are willing to give the studio the benefit of the doubt given their strong storytelling track record."
+          "stance": "Pace Skeptics",
+          "detail": "Some community voices and creators like Maximilian Dood have voiced concern that the newly revealed footage looks a bit too slow, wishing for the rapid pace of the earlier titles."
         }
       ]
     },
-    "category": "Industry",
-    "gameTitle": "The Witcher 4",
+    "category": "Social Opinions",
+    "gameTitle": "Injustice 3",
     "gameScale": "AAA",
-    "fanbaseScore": 10,
+    "fanbaseScore": 9,
     "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "2027",
+    "releaseWindow": "April",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
     "importance": 9,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that",
-    "image": "https://cdn.mos.cms.futurecdn.net/eEB2SePjUz5osfXraU5HwA-1920-80.jpg",
-    "publishedAt": "2026-12-17T16:40:06.000Z"
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+    "image": "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+    "publishedAt": "2026-12-17T17:27:30.000Z"
   },
   {
     "id": "c9358763aac4165f",
@@ -2759,6 +2811,57 @@
     "publishedAt": "2026-12-17T16:25:14.000Z"
   },
   {
+    "id": "93934729ee88ac54",
+    "title": "GTA 6 Completed in a 22-Hour Speedrun by PlayStation 5 Player",
+    "summary": "A PlayStation 5 user has pulled off a massive feat, completing Grand Theft Auto 6 in a 22-hour speedrun and securing an early world record for the highly anticipated open-world epic. This astonishing accomplishment arrives amid widespread community discussion surrounding Rockstar's recent comments about the game's earnest love story.",
+    "content": [
+      "A PlayStation 5 user has officially completed Grand Theft Auto 6 in under 24 hours, securing what is believed to be an early world record for a speedrun of the sprawling open-world epic. The incredible run demonstrates remarkable dedication and route-planning within the massive game world. Details regarding the exact methodology and specific missions executed during the run continue to circulate among early gaming circles as players look toward future competitive attempts.",
+      "This lightning-fast playthrough arrives concurrently with heavy community engagement regarding recent statements from Rockstar leadership. Rockstar executives recently described the game's earnest love story as a rebellious act in a polarized world, which instantly sparked extensive debates across various social media platforms. Fans have dissected every angle of the narrative design and the studio's public relations messaging.",
+      "Online discussion boards and live community threads quickly filled with hundreds of comments reacting to both the speedrun achievement and the studio's thematic commentary. While some gamers focused on the impressive logistical feat of finishing the massive title in less than a day, others engaged in lively debates about the cultural implications of the game's narrative tone and romantic subplots.",
+      "The intersection of high-profile speedrunning feats and intense community discourse highlights the massive cultural footprint surrounding Grand Theft Auto 6. As more players get their hands on the open-world masterpiece, further records are expected to fall alongside ongoing conversations regarding its characters, themes, and overall design."
+    ],
+    "highlights": [
+      "A PlayStation 5 user completed GTA 6 in a 22-hour speedrun.",
+      "The rapid playthrough sets an early milestone for open-world competitive runs.",
+      "Rockstar's commentary on the game's love story sparked intense community debate.",
+      "Players across social media continue to heavily analyze the title's narrative themes."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Lemmy"
+      ],
+      "summary": "Gamers across multiple platforms are deeply split between marveling at the incredible speedrunning milestone and debating Rockstar's narrative choices. While some users focus on the impressive 22-hour completion time, others argue over the studio's framing of the game's love story and corporate history.",
+      "viewpoints": [
+        {
+          "stance": "Impressed by the Speedrun",
+          "detail": "Many players are amazed that anyone managed to navigate and finish the massive open-world game in under 24 hours. This achievement sets an exciting precedent for future competitive speedrunning categories in the title."
+        },
+        {
+          "stance": "Skeptical of Narrative Framing",
+          "detail": "Other community members are more critical, questioning the studio's PR statements about the game's romance being a rebellious act. Commenters frequently bring up unrelated studio controversies and mock the framing of standard storytelling tropes."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/gta-6-speedrun-under-24-hours",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg",
+    "publishedAt": "2026-12-17T11:10:53.000Z"
+  },
+  {
     "id": "04f6f653d2915f17",
     "title": "Preview: Open World Racer Clutch Brings Fresh Story Stakes and Gadgets to PS5",
     "summary": "Publisher Focus Entertainment recently invited press to London for an extensive hands-on preview of Clutch, an open world racing game developed by former Forza Horizon talent at Maverick Games. Set in a slightly enlarged, vertical representation of Monaco and the French Riviera, the game sets itself apart through a full narrative focus, slightly heavier handling physics, and arcade-style gadgets called ClutchTech.",
@@ -2809,57 +2912,6 @@
     "url": "https://www.pushsquare.com/previews/7-ways-open-world-racer-clutch-is-driving-in-its-own-lane-on-ps5",
     "image": "https://assetsio.gnwcdn.com/Clutch-header-preview.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-17T17:00:00.000Z"
-  },
-  {
-    "id": "93934729ee88ac54",
-    "title": "GTA 6 Completed in a 22-Hour Speedrun by PlayStation 5 Player",
-    "summary": "A PlayStation 5 user has pulled off a massive feat, completing Grand Theft Auto 6 in a 22-hour speedrun and securing an early world record for the highly anticipated open-world epic. This astonishing accomplishment arrives amid widespread community discussion surrounding Rockstar's recent comments about the game's earnest love story.",
-    "content": [
-      "A PlayStation 5 user has officially completed Grand Theft Auto 6 in under 24 hours, securing what is believed to be an early world record for a speedrun of the sprawling open-world epic. The incredible run demonstrates remarkable dedication and route-planning within the massive game world. Details regarding the exact methodology and specific missions executed during the run continue to circulate among early gaming circles as players look toward future competitive attempts.",
-      "This lightning-fast playthrough arrives concurrently with heavy community engagement regarding recent statements from Rockstar leadership. Rockstar executives recently described the game's earnest love story as a rebellious act in a polarized world, which instantly sparked extensive debates across various social media platforms. Fans have dissected every angle of the narrative design and the studio's public relations messaging.",
-      "Online discussion boards and live community threads quickly filled with hundreds of comments reacting to both the speedrun achievement and the studio's thematic commentary. While some gamers focused on the impressive logistical feat of finishing the massive title in less than a day, others engaged in lively debates about the cultural implications of the game's narrative tone and romantic subplots.",
-      "The intersection of high-profile speedrunning feats and intense community discourse highlights the massive cultural footprint surrounding Grand Theft Auto 6. As more players get their hands on the open-world masterpiece, further records are expected to fall alongside ongoing conversations regarding its characters, themes, and overall design."
-    ],
-    "highlights": [
-      "A PlayStation 5 user completed GTA 6 in a 22-hour speedrun.",
-      "The rapid playthrough sets an early milestone for open-world competitive runs.",
-      "Rockstar's commentary on the game's love story sparked intense community debate.",
-      "Players across social media continue to heavily analyze the title's narrative themes."
-    ],
-    "socialPulse": {
-      "sentiment": "Divided",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Lemmy"
-      ],
-      "summary": "Gamers across multiple platforms are deeply split between marveling at the incredible speedrunning milestone and debating Rockstar's narrative choices. While some users focus on the impressive 22-hour completion time, others argue over the studio's framing of the game's love story and corporate history.",
-      "viewpoints": [
-        {
-          "stance": "Impressed by the Speedrun",
-          "detail": "Many players are amazed that anyone managed to navigate and finish the massive open-world game in under 24 hours. This achievement sets an exciting precedent for future competitive speedrunning categories in the title."
-        },
-        {
-          "stance": "Skeptical of Narrative Framing",
-          "detail": "Other community members are more critical, questioning the studio's PR statements about the game's romance being a rebellious act. Commenters frequently bring up unrelated studio controversies and mock the framing of standard storytelling tropes."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-speedrun-under-24-hours",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg",
-    "publishedAt": "2026-12-17T11:10:53.000Z"
   },
   {
     "id": "63c497a6552eb8d4",
@@ -2967,103 +3019,52 @@
     "publishedAt": "2026-12-17T12:49:50.000Z"
   },
   {
-    "id": "c69863e43db4a1aa",
-    "title": "Falcom Confirms More Trails RPG Remakes Are Officially On The Way",
-    "summary": "Nihon Falcom has officially revealed its upcoming roadmap, confirming that more remakes in the sprawling Trails RPG series are currently in development. Fans of the long-running JRPG franchise have plenty to look forward to as older entries receive modern updates.",
+    "id": "cc59020f16293b62",
+    "title": "Rabi x Laby: The Forgotten Story Launches April 2027 in Japan for Switch 2",
+    "summary": "NIS America and developer Nippon Ichi Software have announced that Rabi x Laby: The Forgotten Story, a full-scale remake compiling all four games in the series, will launch on April 22, 2027, in Japan for the successor to the Nintendo Switch.",
     "content": [
-      "Nihon Falcom has officially pulled back the curtain on its future plans, announcing that additional remakes within the sprawling Trails role-playing game series are currently in development. The studio revealed this exciting pipeline as part of its latest corporate roadmap, signaling a continued commitment to modernizing older entries for contemporary audiences.",
-      "The Trails series, known officially as Kiseki in Japan, spans numerous interconnected story arcs, starting with the classic Trails in the Sky sub-series. Because early entries in the franchise are now showing their age both visually and mechanically, these upcoming remakes aim to bridge the gap for newer fans who might find jumping into a decades-old multi-game epic daunting.",
-      "Falcom has not yet shared specific release dates, exact platforms, or the exact order of which titles will receive the remake treatment first. However, the studio's announcement has immediately energized the dedicated community, who have spent years speculating whether older chapters would ever get a fresh coat of paint.",
-      "As Nihon Falcom continues to balance the development of brand-new entries with these newly announced remakes, the studio solidifies its reputation as a powerhouse in the JRPG space. More details regarding the roadmap and specific project scopes are expected to be shared by Falcom in the coming months."
+      "Rabi x Laby: The Forgotten Story has officially been given a concrete release date for Japanese audiences, locking in an April 22, 2027 launch window. The title is being developed as a comprehensive, full-scale remake that brings together all four games into a single cohesive package.",
+      "The upcoming title has been confirmed for release on Nintendo's successor console, widely referred to in the industry as the Switch 2. This announcement gives fans a clear look at the software lineup heading to Nintendo's upcoming hardware generation.",
+      "Originally spanning multiple releases, the Rabi x Laby franchise is known for its puzzle-platforming elements. This new compilation aims to modernize the classic experiences for current and upcoming hardware generations while preserving the core mechanics that fans remember.",
+      "Further details regarding international release dates, pricing, and specific gameplay enhancements included in the remake are expected to be shared by the publisher at a later date as the launch window approaches."
     ],
     "highlights": [
-      "Nihon Falcom officially announced a roadmap featuring new Trails RPG remakes.",
-      "The sprawling JRPG franchise is known for its heavily interconnected storylines.",
-      "Older titles in the series will receive modern updates for contemporary platforms.",
-      "Specific release dates and target platforms will be revealed by Falcom at a later date."
+      "Rabi x Laby: The Forgotten Story launches April 22, 2027 in Japan.",
+      "The game is a full-scale remake compiling all four games in the series.",
+      "Confirmed for release on the successor to the Nintendo Switch."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
         "X / Twitter",
-        "Reddit",
-        "YouTube"
+        "Reddit"
       ],
-      "summary": "Fans across social media are expressing immense excitement over Falcom's announcement, with many discussing which specific older arcs deserve the remake treatment first. Veterans of the franchise are thrilled to see the sprawling series become more accessible to newcomers, while newer fans are debating how best to catch up on the lore.",
+      "summary": "Fans of the classic puzzle-platformer series are expressing excitement over the announcement of a comprehensive remake. Much of the community discussion centers around the confirmation of the game heading to Nintendo's next-generation hardware.",
       "viewpoints": [
         {
-          "stance": "Excited Veteran",
-          "detail": "Longtime fans are thrilled to replay classic arcs with modern quality-of-life improvements and updated visuals. Many are hoping that the original Trails in the Sky trilogy leads the charge for these new projects."
+          "stance": "Excited for the Remake",
+          "detail": "Longtime fans are thrilled to see the classic series return in a full-scale compilation that bundles all four games together."
         },
         {
-          "stance": "Cautious Newcomer",
-          "detail": "Newer players are optimistic that these remakes will make the massive, intimidating backlog much easier to digest. They are hoping Falcom maintains the deep storytelling integrity while streamlining the older gameplay mechanics."
+          "stance": "Next-Gen Speculation",
+          "detail": "Gamers are closely examining what this announcement means for the software lineup and performance capabilities of Nintendo's upcoming hardware."
         }
       ]
     },
-    "category": "Industry",
-    "gameTitle": "Trails",
+    "category": "Console",
+    "gameTitle": "Rabi x Laby: The Forgotten Story",
     "gameScale": "AA",
-    "fanbaseScore": 7,
+    "fanbaseScore": 4,
     "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/falcom-rpg-trails-remakes-3rd-beyond-horizon-2001010357",
-    "image": "https://kotaku.com/app/uploads/2026/12/trails-3.jpg",
-    "publishedAt": "2026-12-17T18:00:58.000Z"
-  },
-  {
-    "id": "5aaae8fa9cdbc67b",
-    "title": "GTA 6 Guide: Where to find the secret Candy Cane Lure and Candy Fish location",
-    "summary": "This quick walkthrough guide details where players can locate the secret Candy Cane Lure and the rare Candy Fish in Grand Theft Auto 6. Fans looking to complete their collectible fishing logs can follow these specific location steps.",
-    "content": [
-      "For players diving into Grand Theft Auto 6 and looking to master every side activity, tracking down rare collectibles is a major priority. One of the more elusive finds in the game's open-world ecosystem is the secret Candy Cane Lure and its corresponding catch, the Candy Fish.",
-      "While the main campaign focuses on the gritty criminal partnership and earnest romance between protagonists Jason and Lucia, Rockstar has also packed the map with various hidden easter eggs and unique side distractions.",
-      "To secure the Candy Cane Lure, players will need to explore specific waterways and hidden vendor spots scattered across the game's expansive map region. Once equipped, this specialized lure dramatically increases the spawn rate for unique aquatic fauna.",
-      "After securing the lure, heading to the designated coastal coordinates will allow anglers to reel in the rare Candy Fish. This guide provides the exact steps needed to add this unique catch to your completionist checklist."
-    ],
-    "highlights": [
-      "Learn the exact location of the secret Candy Cane Lure",
-      "Discover where to catch the rare Candy Fish",
-      "Essential guide for completionists and fishing enthusiasts"
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Community discussions around Grand Theft Auto 6 recently focused on a mix of gameplay guides and broader interviews regarding the game's story themes. While some players shared tips on secrets and collectibles, others debated statements from studio executives about the game's rebellious nature.",
-      "viewpoints": [
-        {
-          "stance": "Guide Hunters",
-          "detail": "Players are eager to find hidden items like the Candy Cane Lure to complete side activities as early as possible. Sharing exact map coordinates helps the community uncover hidden easter eggs faster."
-        },
-        {
-          "stance": "Skeptical Fans",
-          "detail": "Some community members have questioned studio messaging regarding rebellious themes while contrasting it with corporate business practices. Others have mocked online commentators reacting negatively to cooperative character dynamics."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
+    "releaseWindow": "April 22, 2027",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
     "importance": 5,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location",
-    "image": "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-17T16:14:19.000Z"
+    "source": "Gematsu",
+    "url": "https://www.gematsu.com/2026/12/rabi-x-laby-the-forgotten-story-launches-april-22-2027-in-japan-for-switch-2",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Rabi-x-Laby-Forgotten-Story_12-18-26.jpg",
+    "publishedAt": "2026-12-18T06:28:22.000Z"
   }
 ]
