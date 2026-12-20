@@ -1,4 +1,22 @@
 {
+  "https://www.gematsu.com/wp-content/uploads/2026/12/007-First-Light-Sequel_12-18-26.jpg::007 first light": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features official branding for the 007 game franchise along with the developer IO Interactive and Amazon MGM Studios, making it highly relevant to a news story about the ",
+    "checkedAt": "2026-12-20T22:02:19.747Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/tptPhk6DiijKG5ipJThGM8.jpg::the witcher 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image combines a classic conspiracy meme fitting the headline about hunting hidden clues in the trailer, alongside the actual Lynx School medallion from The Witcher 4, making i",
+    "checkedAt": "2026-12-20T22:01:49.963Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/vREjgDxAK7JJiPEYFq5bD7-1920-80.jpg::topic:your-favor-video-track": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a striking in-game character shot which fits a general gaming discussion article well, although it includes a large graphic overlay that slightly detracts from p",
+    "checkedAt": "2026-12-20T22:01:34.395Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/vREjgDxAK7JJiPEYFq5bD7-1920-80.jpg::topic:your-top-video-track": {
     "ok": true,
     "score": 8,
@@ -310,12 +328,6 @@
     "score": 8,
     "reason": "The image features a striking, stylized in-game screenshot or character art from Queen's Domain matching the title perfectly, with a distinct retro-pixel aesthetic that is visually",
     "checkedAt": "2026-12-19T08:02:06.982Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/GTA-6-Taiwan-flag-from-Threads-post-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly shows an in-game screenshot from Grand Theft Auto 6 featuring the protagonists outside Emilio's Auto Center, making it topically relevant for a guide. It is sharp",
-    "checkedAt": "2026-12-19T08:01:57.874Z"
   },
   "https://kotaku.com/app/uploads/2026/12/Dirty-ps5-1280x720.jpg::topic:sony-tests-dirty-ps5": {
     "ok": true,
@@ -1271,6 +1283,12 @@
     "reason": "The image clearly shows the Game Awards stage which directly corresponds to the headline mentioning 'At The Game Awards', making it relevant and visually clear.",
     "checkedAt": "2026-12-12T10:03:32.941Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg?t=1797015369::injustice 3": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Batman in what appears to be high-quality in-game character art fitting for Injustice 3. It is visually striking, sharp, dynamic, and perfectly matches the headl",
+    "checkedAt": "2026-12-12T08:02:17.899Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg::hollow knight: silksong": {
     "ok": true,
     "score": 9,
@@ -1463,12 +1481,6 @@
     "reason": "The image features iconic, high-quality key art from BioShock showing a Big Daddy and a Little Sister, perfectly fitting an article about the BioShock Legacy Editions update.",
     "checkedAt": "2026-12-11T00:02:31.768Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4085376-skull-bones.jpg?w=1200::skull and bones": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art and imagery directly associated with Skull and Bones, showing a ship's wheel with a golden octopus emblem on a deck overlooking a stormy sea. It",
-    "checkedAt": "2026-12-10T22:02:40.522Z"
-  },
   "https://assetsio.gnwcdn.com/gta-6-discord-respond-potential-subpoena-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1498,6 +1510,12 @@
     "score": 9,
     "reason": "The image is a high-quality, vibrant in-game screenshot/still from Grand Theft Auto 6, perfectly matching the article's focus on the game and its missions while featuring stunning ",
     "checkedAt": "2026-12-07T10:01:56.973Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/tptPhk6DiijKG5ipJThGM8-1920-80.jpg::the witcher 4": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a generic internet meme on the left side combined with an official teaser image on the right, which violates the rules against generic meme graphics and creates ",
+    "checkedAt": "2026-12-20T22:01:46.466Z"
   },
   "https://cdn.mos.cms.futurecdn.net/UMkukXK9EVcP3nzuFKyhiF.jpg::nighthawks": {
     "ok": false,
@@ -1684,6 +1702,12 @@
     "score": 2,
     "reason": "The image features a colorful Marvel logo and aesthetic, which is completely unrelated to Grand Theft Auto 6 or the specific guide mentioned in the headline.",
     "checkedAt": "2026-12-19T10:01:43.384Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/GTA-6-Taiwan-flag-from-Threads-post-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly shows an in-game screenshot from Grand Theft Auto 6 featuring the protagonists outside Emilio's Auto Center, making it topically relevant for a guide. It is sharp",
+    "checkedAt": "2026-12-19T08:01:57.874Z"
   },
   "https://kotaku.com/app/uploads/2026/12/GTa-6-modding.jpg::grand theft auto 6": {
     "ok": false,
@@ -2243,12 +2267,6 @@
     "reason": "The image is a side-by-side collage showing a character from The Witcher on the left and a real-life photo of Lady Gaga in a red outfit on the right. This falls under the rule to r",
     "checkedAt": "2026-12-12T10:03:47.692Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg?t=1797015369::injustice 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Batman in what appears to be high-quality in-game character art fitting for Injustice 3. It is visually striking, sharp, dynamic, and perfectly matches the headl",
-    "checkedAt": "2026-12-12T08:02:17.899Z"
-  },
   "https://assetsio.gnwcdn.com/injustice-free.jpg?width=1200&quality=85&format=jpg&auto=webp::injustice 3": {
     "ok": false,
     "score": 3,
@@ -2476,6 +2494,12 @@
     "score": 9,
     "reason": "The image features official key art depicting a iconic Star Wars-style binary sunset scene, perfectly matching the Universes Beyond crossover announcement for Magic: The Gathering.",
     "checkedAt": "2026-12-10T22:02:50.866Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4085376-skull-bones.jpg?w=1200::skull and bones": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art and imagery directly associated with Skull and Bones, showing a ship's wheel with a golden octopus emblem on a deck overlooking a stormy sea. It",
+    "checkedAt": "2026-12-10T22:02:40.522Z"
   },
   "https://cdn.mos.cms.futurecdn.net/EZ63vChDWhPSQ55Dnu6HWM.jpg::skull and bones": {
     "ok": false,
@@ -3214,17 +3238,5 @@
     "score": 3,
     "reason": "The image clearly shows a character from Final Fantasy XIV, making it topically relevant to the article. However, it suffers from a very tight, awkward head crop, low fidelity, and",
     "checkedAt": "2026-12-07T00:02:08.386Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/05/fortnite-infinite-key-art-1796501025926.png?width=1280&format=jpg&auto=webp&quality=80::fortnite": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art from Fortnite showcasing various characters, making it highly relevant to the article update headline. It is visually vibrant, sharp, and well-c",
-    "checkedAt": "2026-12-06T22:01:52.243Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/does-lucia-die-in-gta-6-1024x576.png::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a character from Grand Theft Auto 6 in an in-game cinematic setting, perfectly matching the article headline about the game's tone and stakes. It is visually eng",
-    "checkedAt": "2026-12-06T22:01:43.238Z"
   }
 }
