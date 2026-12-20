@@ -1,4 +1,46 @@
 {
+  "https://assetsio.gnwcdn.com/ss_a5dc2606f11a318044cff8b9d48270f9ed034f7a.1920x1080.jpg?width=1200&quality=85&format=jpg&auto=webp::like a dragon": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality character models from Like a Dragon (Ichiban Kasuga and another character), fitting the franchise perfectly. The resolution is crisp, lighting is dr",
+    "checkedAt": "2026-12-20T18:03:35.072Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/xE4qHnPRsmChr5v7Hgmd9n-1920-80.jpg::bioshock": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image features iconic and high-quality key art of a Big Daddy from BioShock, perfectly matching the topic of the article regarding the BioShock remake. It is visually striking,",
+    "checkedAt": "2026-12-20T18:03:26.577Z"
+  },
+  "https://assetsio.gnwcdn.com/demi-and-the-fractured-dream_7SfTAnR.jpg?width=1200&quality=85&format=jpg&auto=webp::tomodachi life: living the dream": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a character in a desert ruin setting with strong sunlight, but the primary game specified is Tomodachi Life: Living the Dream, making this irrelevant. Additional",
+    "checkedAt": "2026-12-20T18:03:11.866Z"
+  },
+  "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=1200&quality=85&format=jpg&auto=webp::topic:just-10-perce-steam": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly features the Steam logo and a collection of various Steam game titles in the background, perfectly fitting the industry article about Steam playtime trends and p",
+    "checkedAt": "2026-12-20T18:03:02.237Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/KGJFwuu7PbJazeNxXfWNNn-1920-80.jpg::outlast": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official, highly recognisable screenshot from Outlast featuring a terrifying encounter, perfectly capturing the horror atmosphere of the game and fitting an article",
+    "checkedAt": "2026-12-20T18:02:52.679Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/372a7277b44fbcd1697d048b9630f57e6fa1a22b/ss_372a7277b44fbcd1697d048b9630f57e6fa1a22b.1920x1080.jpg?t=1797578563::ananta": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a stunning, vibrant in-game screenshot of an open-world cityscape that fits the game Ananta perfectly, featuring great lighting and composition ideal for a thumbnail.",
+    "checkedAt": "2026-12-20T18:02:34.563Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/e8jCoYqUXMMJctHQpS8jNd.jpg::topic:steam-block-third-party": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly features the Steam Next Fest branding and logo, which is highly relevant to the article's topic regarding Steam demo events and Next Fest backlog.",
+    "checkedAt": "2026-12-20T18:02:20.489Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/ygEMii2HYzPDsGsg4s4tG6-1920-80.jpg::league of legends": {
     "ok": true,
     "score": 9,
@@ -1409,18 +1451,6 @@
     "reason": "The image perfectly captures The Game Awards stage with the Game of the Year display and live orchestra, making it extremely relevant and visually striking for a live update articl",
     "checkedAt": "2026-12-10T20:02:25.283Z"
   },
-  "https://assetsio.gnwcdn.com/dawn-of-war-4-iv-_0006_DOW4_SkullsScreenshot_03-2.jpg?width=1200&quality=85&format=jpg&auto=webp::warhammer 40,000: dawn of war 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, vibrant in-game screenshot from Warhammer 40,000: Dawn of War 4 featuring Necron units, making it perfectly relevant and visually engaging for an updat",
-    "checkedAt": "2026-12-10T18:05:54.154Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_15-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, highly detailed in-game screenshot/key art piece from Grand Theft Auto 6 showing a bank heist scene, perfectly matching the headline about sales and gamep",
-    "checkedAt": "2026-12-10T18:02:21.948Z"
-  },
   "https://assetsio.gnwcdn.com/gta-6-discord-respond-potential-subpoena-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1450,6 +1480,24 @@
     "score": 9,
     "reason": "The image is a high-quality, vibrant in-game screenshot/still from Grand Theft Auto 6, perfectly matching the article's focus on the game and its missions while featuring stunning ",
     "checkedAt": "2026-12-07T10:01:56.973Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/rb6dXdQqbw9PMGNwL5V5ha.jpg::topic:steam-block-third-party": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features the Steam logo which is relevant to the industry news headline, but it is a poor quality photograph taken of a screen with visible moiré patterns, glare, and an ",
+    "checkedAt": "2026-12-20T18:02:16.494Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/rb6dXdQqbw9PMGNwL5V5ha-2560-80.jpg::topic:steam-block-third-party": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image clearly shows the Steam logo which is relevant to the headline about Steam blocking third-party demo events. However, it is a poor quality photograph taken of a screen, s",
+    "checkedAt": "2026-12-20T18:02:11.691Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/rb6dXdQqbw9PMGNwL5V5ha-1920-80.jpg::topic:steam-block-third-party": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features the Steam logo, which is relevant to the headline about Steam blocking third-party demo events. However, the visual quality is poor due to visible monitor pixels",
+    "checkedAt": "2026-12-20T18:02:06.720Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/victoria-3-dlc-century-of-strife-release-date-paradox-grand-strategy-game.jpg::grand theft auto 6": {
     "ok": false,
@@ -2423,11 +2471,23 @@
     "reason": "The image is an official screenshot/key art piece from Call of Juarez: Gunslinger, perfectly matching the article's subject. It is visually striking, high quality, and features cle",
     "checkedAt": "2026-12-10T18:06:24.516Z"
   },
+  "https://assetsio.gnwcdn.com/dawn-of-war-4-iv-_0006_DOW4_SkullsScreenshot_03-2.jpg?width=1200&quality=85&format=jpg&auto=webp::warhammer 40,000: dawn of war 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game screenshot from Warhammer 40,000: Dawn of War 4 featuring Necron units, making it perfectly relevant and visually engaging for an updat",
+    "checkedAt": "2026-12-10T18:05:54.154Z"
+  },
   "https://assetsio.gnwcdn.com/Control-Resonant-patterned-outfit.png?width=1200&quality=85&format=jpg&auto=webp::control resonant": {
     "ok": true,
     "score": 9,
     "reason": "The image is a high-quality in-game screenshot/cutscene from Control Resonant showing a surreal urban setting fitting the game's aesthetic, making it an excellent and engaging thum",
     "checkedAt": "2026-12-10T18:05:20.421Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_15-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official, highly detailed in-game screenshot/key art piece from Grand Theft Auto 6 showing a bank heist scene, perfectly matching the headline about sales and gamep",
+    "checkedAt": "2026-12-10T18:02:21.948Z"
   },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Layton-New-World-Steam-Sales_12-10-26.jpg::professor layton and the new world of steam": {
     "ok": true,
@@ -3118,47 +3178,5 @@
     "score": 8,
     "reason": "The image features characters from Grand Theft Auto 6, which directly aligns with the primary game mentioned in the headline about Steam sales performance and GTA 6's market impact",
     "checkedAt": "2026-12-06T20:01:42.130Z"
-  },
-  "https://assetsio.gnwcdn.com/halo-campaign-evolved-apprent-halo-studios-layoffs-01.jpg?width=1200&quality=85&format=jpg&auto=webp::halo": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Master Chief and an alien combatant from the Halo series in an action-oriented shot. It is visually sharp, vibrant, and well-composed, making it an excellent thu",
-    "checkedAt": "2026-12-06T18:02:34.767Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/Doom-Breaker-Game_12-04-26.jpg::doom breaker": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art for Doom Breaker, displaying the main character with a glowing sword and the game title clearly visible. It is vibrant, sharp, and perfectly sui",
-    "checkedAt": "2026-12-06T18:02:20.831Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-lori.webp?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6 featuring prominent characters, perfectly fitting the headline and providing a vibrant, clear visual",
-    "checkedAt": "2026-12-06T18:02:11.216Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-shark-hunt.webp?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::grand theft auto 6": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image features an underwater scene with a diver and a shark, which does not relate to Grand Theft Auto 6.",
-    "checkedAt": "2026-12-06T18:02:07.037Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_vice_city_style_04.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "Although the image is visually sharp and well-composed, it depicts a character from the Like a Dragon / Yakuza series rather than Grand Theft Auto 6, making it irrelevant to the ar",
-    "checkedAt": "2026-12-06T18:02:01.500Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_vice_city_style_04.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features Ichiban Kasuga from the Yakuza/Like a Dragon series, which is completely unrelated to Grand Theft Auto 6.",
-    "checkedAt": "2026-12-06T18:01:57.511Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/06/power-rangers-battle-for-the-grid-1796576566182.png?width=1280&format=jpg&auto=webp&quality=80::power rangers: battle for the grid": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features the Red Ranger from Power Rangers: Battle for the Grid in a dynamic, high-quality, and visually striking in-game screenshot with vibrant lighting and effects, ma",
-    "checkedAt": "2026-12-06T18:01:43.379Z"
   }
 }
