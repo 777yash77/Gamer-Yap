@@ -1433,6 +1433,12 @@
     "reason": "The image is a high-quality, vibrant in-game screenshot/still from Grand Theft Auto 6, perfectly matching the article's focus on the game and its missions while featuring stunning ",
     "checkedAt": "2026-12-07T10:01:56.973Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/victoria-3-dlc-century-of-strife-release-date-paradox-grand-strategy-game.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features historical artwork depicting officials in Qing dynasty attire operating machinery, which is completely unrelated to Grand Theft Auto 6 or The Game Awards.",
+    "checkedAt": "2026-12-20T10:01:44.525Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-city-and-the-city.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:8-near-perfe-fanta": {
     "ok": false,
     "score": 3,
@@ -3160,23 +3166,5 @@
     "score": 9,
     "reason": "The image is an official piece of key art / event illustration for Victoria 3 featuring Qing officials inspecting industrial machinery, perfectly matching the article's headline ab",
     "checkedAt": "2026-12-06T12:01:58.164Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/ZF2EqvDR8JEm2GFnstf6Yd-1920-80.jpg::resident evil requiem": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality in-game cutscene graphics showing a character from Resident Evil, fitting the game and article topic well with great visual appeal.",
-    "checkedAt": "2026-12-06T10:02:45.467Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/514ab001dcd93773ce4bf6b6abced22563391478/ss_514ab001dcd93773ce4bf6b6abced22563391478.1920x1080.jpg?t=1796208543::professor layton and the new world of steam": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an authentic in-game screenshot from Professor Layton and the New World of Steam, featuring a classic puzzle interface that is sharp, vibrant, and perfectly fits the a",
-    "checkedAt": "2026-12-06T10:02:38.619Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/fbcc354766866314c13b429b3d14aabfda4ec3ef/ss_fbcc354766866314c13b429b3d14aabfda4ec3ef.1920x1080.jpg?t=1796208543::professor layton and the new world of steam": {
-    "ok": false,
-    "score": 4,
-    "reason": "The image features in-game gameplay from Professor Layton and the New World of Steam, making it topically relevant. However, it is an in-game puzzle screenshot heavily cluttered wi",
-    "checkedAt": "2026-12-06T10:02:26.726Z"
   }
 }

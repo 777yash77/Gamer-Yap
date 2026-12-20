@@ -306,57 +306,6 @@
     "publishedAt": "2026-12-19T22:55:00.000Z"
   },
   {
-    "id": "956b0b57310f62c2",
-    "title": "How a 1990s Dial-Up Doom Service Grew Into a Multibillion-Dollar Japanese Gaming Empire",
-    "summary": "This retrospective feature explores the bizarre history of Dwango, an early dial-up online gaming network born out of a 1990s obsession with Doom. Co-founded by Bob Huntley and Kee Kimbrell, the service eventually expanded globally and evolved into a massive corporate entity in Japan.",
-    "content": [
-      "Dwango, which stands for Dial-up Wide-Area Network Game Operation, has roots stretching back to the 1990s PC gaming boom. The company was founded by Texan businessman Bob Huntley and his partner Kee Kimbrell after Kimbrell became intensely obsessed with id Software's landmark first-person shooter, Doom. When Huntley ordered Kimbrell to clear the game off all office computers, Kimbrell merely renamed the file to keep playing, leading to a fateful realization about the profound passion players had for the game.",
-      "Recognizing the potential of allowing players to battle via the internet before Doom had native online support, Kimbrell spent five weeks coding a dial-up deathmatch system. To get id Software's attention, Huntley and Kimbrell attended a Doom 2 press event in New York, where they were entered into a tournament and easily defeated. Following the event, they managed to hand a disk containing Dwango to co-creator John Romero, who tested it in a spontaneous game between Dallas and Houston and immediately declared it the future of gaming.",
-      "Id Software struck a deal taking 20 percent of Dwango's revenue, while Romero rewrote the client software to launch in time for Raven Software's fantasy FPS Heretic, which used the Doom engine. Upon release, Dwango exploded in popularity. By January 1995, a single server earned nearly $90,000, and the creators quickly expanded into a franchise business selling servers across the United States for $35,000 each.",
-      "Over the next three years, Dwango expanded internationally, establishing servers in Japan, South Korea, and Singapore by 1996 and operating in 23 cities worldwide by 1997. However, as competitors began entering the market with alternative online services, the original American venture faced severe market pressures and eventually began to collapse, setting the stage for its surprising later evolution into the multibillion-dollar Japanese giant it is today."
-    ],
-    "highlights": [
-      "Dwango was created in the 1990s after its founders became obsessed with id Software's Doom.",
-      "Co-founder Kee Kimbrell spent five weeks coding a custom dial-up system to facilitate online deathmatches.",
-      "A chance encounter with John Romero at a New York press event secured id Software's backing and a 20 percent revenue-sharing deal.",
-      "The service rapidly expanded across the US and internationally to Japan, South Korea, and Singapore by 1996."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers on social media are expressing nostalgia for the wild west era of 1990s PC networking while debating the fascinating corporate butterfly effect that turned a dial-up Doom server into a massive Japanese media and tech conglomerate.",
-      "viewpoints": [
-        {
-          "stance": "Retro Gaming Historians",
-          "detail": "Fans of retro gaming lore are fascinated by the chaotic early days of PC networking and the colorful anecdotes detailed in books like Masters of Doom. Many are sharing disbelief at how informal business meetings with id Software founders launched a global enterprise."
-        },
-        {
-          "stance": "Corporate Evolution Skeptics",
-          "detail": "Some community members express astonishment at the bizarre corporate trajectory of Dwango, finding it surreal that a startup rooted in dial-up deathmatches eventually morphed into a massive modern Japanese corporation."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers",
-    "image": "https://cdn.mos.cms.futurecdn.net/qLPx2oUXGMtiS7tpZwsSMk.jpg",
-    "publishedAt": "2026-12-19T18:00:00.000Z"
-  },
-  {
     "id": "7433dfade6bb8b5b",
     "title": "Jujutsu Kaisen Season 4 Teases The Culling Game Part 2 With Flashy October 2027 Trailer",
     "summary": "Jump Festa 2027 brought a massive wave of anime news, including a brand-new trailer for Jujutsu Kaisen Season 4 confirming a premier window of next October. The footage has already generated immense excitement online, racking up over 5 million views in under 12 hours.",
@@ -406,6 +355,57 @@
     "url": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/panda-jujutsu-kaisen.png?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-19T15:13:19.000Z"
+  },
+  {
+    "id": "956b0b57310f62c2",
+    "title": "How a 1990s Dial-Up Doom Service Grew Into a Multibillion-Dollar Japanese Gaming Empire",
+    "summary": "This retrospective feature explores the bizarre history of Dwango, an early dial-up online gaming network born out of a 1990s obsession with Doom. Co-founded by Bob Huntley and Kee Kimbrell, the service eventually expanded globally and evolved into a massive corporate entity in Japan.",
+    "content": [
+      "Dwango, which stands for Dial-up Wide-Area Network Game Operation, has roots stretching back to the 1990s PC gaming boom. The company was founded by Texan businessman Bob Huntley and his partner Kee Kimbrell after Kimbrell became intensely obsessed with id Software's landmark first-person shooter, Doom. When Huntley ordered Kimbrell to clear the game off all office computers, Kimbrell merely renamed the file to keep playing, leading to a fateful realization about the profound passion players had for the game.",
+      "Recognizing the potential of allowing players to battle via the internet before Doom had native online support, Kimbrell spent five weeks coding a dial-up deathmatch system. To get id Software's attention, Huntley and Kimbrell attended a Doom 2 press event in New York, where they were entered into a tournament and easily defeated. Following the event, they managed to hand a disk containing Dwango to co-creator John Romero, who tested it in a spontaneous game between Dallas and Houston and immediately declared it the future of gaming.",
+      "Id Software struck a deal taking 20 percent of Dwango's revenue, while Romero rewrote the client software to launch in time for Raven Software's fantasy FPS Heretic, which used the Doom engine. Upon release, Dwango exploded in popularity. By January 1995, a single server earned nearly $90,000, and the creators quickly expanded into a franchise business selling servers across the United States for $35,000 each.",
+      "Over the next three years, Dwango expanded internationally, establishing servers in Japan, South Korea, and Singapore by 1996 and operating in 23 cities worldwide by 1997. However, as competitors began entering the market with alternative online services, the original American venture faced severe market pressures and eventually began to collapse, setting the stage for its surprising later evolution into the multibillion-dollar Japanese giant it is today."
+    ],
+    "highlights": [
+      "Dwango was created in the 1990s after its founders became obsessed with id Software's Doom.",
+      "Co-founder Kee Kimbrell spent five weeks coding a custom dial-up system to facilitate online deathmatches.",
+      "A chance encounter with John Romero at a New York press event secured id Software's backing and a 20 percent revenue-sharing deal.",
+      "The service rapidly expanded across the US and internationally to Japan, South Korea, and Singapore by 1996."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers on social media are expressing nostalgia for the wild west era of 1990s PC networking while debating the fascinating corporate butterfly effect that turned a dial-up Doom server into a massive Japanese media and tech conglomerate.",
+      "viewpoints": [
+        {
+          "stance": "Retro Gaming Historians",
+          "detail": "Fans of retro gaming lore are fascinated by the chaotic early days of PC networking and the colorful anecdotes detailed in books like Masters of Doom. Many are sharing disbelief at how informal business meetings with id Software founders launched a global enterprise."
+        },
+        {
+          "stance": "Corporate Evolution Skeptics",
+          "detail": "Some community members express astonishment at the bizarre corporate trajectory of Dwango, finding it surreal that a startup rooted in dial-up deathmatches eventually morphed into a massive modern Japanese corporation."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers",
+    "image": "https://cdn.mos.cms.futurecdn.net/qLPx2oUXGMtiS7tpZwsSMk.jpg",
+    "publishedAt": "2026-12-19T18:00:00.000Z"
   },
   {
     "id": "bf55b7372f8a0f06",
@@ -709,7 +709,7 @@
     "releaseWindow": "Next month",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 5,
     "source": "Nintendo Life",
     "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-19th-december",
@@ -970,57 +970,6 @@
     "publishedAt": "2026-12-18T22:45:22.000Z"
   },
   {
-    "id": "71e0f0a65ef5ab5d",
-    "title": "Four Years After Leaving Early Access, Survival Sim Raft Announces Its First Major Expansion The Deep",
-    "summary": "Popular survival crafting game Raft is finally receiving its first expansion, titled Raft: The Deep, more than four years after its 1.0 launch. Developed by Redbeet Interactive, the DLC will focus heavily on underwater exploration and sunken facilities, with a release window set for early 2027.",
-    "content": [
-      "Over four years since it launched out of Steam early access, popular survival sim Raft is getting an expansion. Simply titled Raft: The Deep, the DLC will see players venture further beneath the waves, exploring the ocean floor and strange underwater facilities in Raft's post-apocalyptic world.",
-      "Developer Redbeet Interactive announced the expansion with a short trailer, showing a group of survivors descending into the depths inside a diving bell and exploring new subaquatic biomes. The studio teased that the waters will be filled with untold tales, perilous puzzles, and sunken ruins.",
-      "Redbeet has been largely quiet since the 1.0 launch of Raft in 2022, making The Deep the studio's first major announcement in years. Despite the radio silence, the game maintains a solid player base, pulling in over 14,000 concurrent players on Steam according to SteamDB data.",
-      "Raft is celebrated for letting players take their base with them on the ocean, solving a common backtracking issue in the survival genre. For players looking to jump in ahead of the expansion, the base game is currently discounted during Steam's winter sale, while The Deep is slated to launch in early 2027."
-    ],
-    "highlights": [
-      "Raft's first expansion is officially titled Raft: The Deep.",
-      "The DLC centers around deep-sea exploration, diving bells, and underwater facilities.",
-      "Redbeet Interactive plans to release the expansion in early 2027.",
-      "The base game currently maintains over 14,000 concurrent players on Steam."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Fans of Raft are expressing genuine surprise and excitement over the unexpected announcement of new content after years of developer silence. Many are discussing how the diving bell mechanic and underwater biomes will compare to other dedicated subaquatic survival titles like Subnautica.",
-      "viewpoints": [
-        {
-          "stance": "Excited for New Content",
-          "detail": "Many veteran players are thrilled that Redbeet is returning to the game with a substantial expansion after years of no major updates. They are particularly eager to see how the base-building mechanics interact with deep-sea environments."
-        },
-        {
-          "stance": "Curious About Depth",
-          "detail": "Some community members are wondering if the underwater mechanics will be robust enough to rival dedicated subaquatic games. They hope the perilous puzzles and sunken ruins offer a distinct challenge compared to surface-level survival."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Raft",
-    "gameScale": "Indie",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Early 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion",
-    "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg",
-    "publishedAt": "2026-12-19T12:16:41.000Z"
-  },
-  {
     "id": "830b5c10405e8cc4",
     "title": "The Witcher 4 Introduces All-New Monsters and Complete Redesigns for Classic Creatures via Second Conjunction",
     "summary": "CD Projekt Red has confirmed that The Witcher 4 will feature brand-new monsters and completely overhauled classic creatures tied to a second Conjunction of the Spheres. Game director Sebastian Kalemba also highlighted a renewed focus on immersive hunting mechanics that leverage environmental awareness and tracking.",
@@ -1176,56 +1125,55 @@
     "publishedAt": "2026-12-18T17:55:10.000Z"
   },
   {
-    "id": "83b25067f8abf9ac",
-    "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam with progress carryover",
-    "summary": "Ace Combat 8: Wings of Theve has released a brand-new free demo on Steam, allowing players to experience the first four missions of the critically acclaimed arcade flight game. Reviewers have praised the title as a masterpiece, highlighting its blend of high-octane dogfights and dramatic anime-style storytelling. For those convinced by the demo, the full game is currently discounted by 30% during the Steam Winter Sale.",
+    "id": "71e0f0a65ef5ab5d",
+    "title": "Four Years After Leaving Early Access, Survival Sim Raft Announces Its First Major Expansion The Deep",
+    "summary": "Popular survival crafting game Raft is finally receiving its first expansion, titled Raft: The Deep, more than four years after its 1.0 launch. Developed by Redbeet Interactive, the DLC will focus heavily on underwater exploration and sunken facilities, with a release window set for early 2027.",
     "content": [
-      "Ace Combat 8: Wings of Theve has earned high praise across the industry, securing an impressive 92% score in its September review and being hailed as a masterpiece of arcade flight action. For players who have been on the fence about stepping into the cockpit, a brand-new playable demo is now officially available on Steam.",
-      "The newly released demo gives players a generous taste of the campaign by including the first four missions of the full game. In these opening chapters, players assume the role of the legendary pilot known as the Wings of Theve, leading the Joker Flight squadron into intense aerial battles against the Federation of Central Usea.",
-      "One of the most convenient features of the Steam demo is that player progress will carry over directly into the full game for those who decide to make a purchase. However, players who want to re-experience the opening hours from a blank slate always have the option to start completely fresh.",
-      "Beyond the tight arcade mechanics, Ace Combat 8 distinguishes itself with a heavy dose of anime melodrama and chatty character interactions that elevate the campaign into a full-on soap opera. Reviewers have commended the surprising consistency and quality of the writing, culminating in a massive and dramatic third act.",
-      "Alongside the demo launch, the full version of Ace Combat 8: Wings of Theve is currently featured in the Steam Winter Sale with a 30% discount. The standard edition is available for $49/£38.49/€49, while the deluxe edition is priced at $63/£52.49/€63."
+      "Over four years since it launched out of Steam early access, popular survival sim Raft is getting an expansion. Simply titled Raft: The Deep, the DLC will see players venture further beneath the waves, exploring the ocean floor and strange underwater facilities in Raft's post-apocalyptic world.",
+      "Developer Redbeet Interactive announced the expansion with a short trailer, showing a group of survivors descending into the depths inside a diving bell and exploring new subaquatic biomes. The studio teased that the waters will be filled with untold tales, perilous puzzles, and sunken ruins.",
+      "Redbeet has been largely quiet since the 1.0 launch of Raft in 2022, making The Deep the studio's first major announcement in years. Despite the radio silence, the game maintains a solid player base, pulling in over 14,000 concurrent players on Steam according to SteamDB data.",
+      "Raft is celebrated for letting players take their base with them on the ocean, solving a common backtracking issue in the survival genre. For players looking to jump in ahead of the expansion, the base game is currently discounted during Steam's winter sale, while The Deep is slated to launch in early 2027."
     ],
     "highlights": [
-      "A free demo for Ace Combat 8: Wings of Theve is now available on Steam.",
-      "The demo includes the first four missions, letting players face off against the Federation of Central Usea.",
-      "Any progress made in the demo carries over seamlessly into the full game.",
-      "The full game is currently 30% off as part of the ongoing Steam Winter Sale."
+      "Raft's first expansion is officially titled Raft: The Deep.",
+      "The DLC centers around deep-sea exploration, diving bells, and underwater facilities.",
+      "Redbeet Interactive plans to release the expansion in early 2027.",
+      "The base game currently maintains over 14,000 concurrent players on Steam."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
         "Steam",
-        "X / Twitter",
-        "Reddit"
+        "Reddit",
+        "X / Twitter"
       ],
-      "summary": "Players on Steam and community forums are expressing immense excitement over the surprise drop of the Ace Combat 8 demo. Many are praising the generous four-mission length and confirming that progress carryover makes trying the game risk-free. Veterans and newcomers alike are also debating the game's unique blend of arcade flight mechanics and over-the-top anime melodrama.",
+      "summary": "Fans of Raft are expressing genuine surprise and excitement over the unexpected announcement of new content after years of developer silence. Many are discussing how the diving bell mechanic and underwater biomes will compare to other dedicated subaquatic survival titles like Subnautica.",
       "viewpoints": [
         {
-          "stance": "Excited for the Demo",
-          "detail": "Fans love that developers are bringing back the tradition of substantial game demos with progress carryover. Being able to play the first four missions for free makes it an easy recommendation for anyone hesitant about the genre."
+          "stance": "Excited for New Content",
+          "detail": "Many veteran players are thrilled that Redbeet is returning to the game with a substantial expansion after years of no major updates. They are particularly eager to see how the base-building mechanics interact with deep-sea environments."
         },
         {
-          "stance": "Surprised by the Story",
-          "detail": "Community discussions are heavily focused on the game's soap-opera style narrative and dialogue. While some traditional flight sim purists find the chatty melodrama unusual, most players are thoroughly entertained by the high-stakes dramatic twists."
+          "stance": "Curious About Depth",
+          "detail": "Some community members are wondering if the underwater mechanics will be robust enough to rival dedicated subaquatic games. They hope the perilous puzzles and sunken ruins offer a distinct challenge compared to surface-level survival."
         }
       ]
     },
     "category": "PC",
-    "gameTitle": "Ace Combat 8: Wings of Theve",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
+    "gameTitle": "Raft",
+    "gameScale": "Indie",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "",
+    "releaseWindow": "Early 2027",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
+    "isTrending": true,
+    "importance": 6,
     "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam",
-    "image": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-1920-80.png",
-    "publishedAt": "2026-12-18T20:04:21.000Z"
+    "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion",
+    "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg",
+    "publishedAt": "2026-12-19T12:16:41.000Z"
   },
   {
     "id": "4edc440ed83757b2",
@@ -1277,6 +1225,58 @@
     "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=1200",
     "publishedAt": "2026-12-18T14:54:50.000Z"
+  },
+  {
+    "id": "83b25067f8abf9ac",
+    "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam with progress carryover",
+    "summary": "Ace Combat 8: Wings of Theve has released a brand-new free demo on Steam, allowing players to experience the first four missions of the critically acclaimed arcade flight game. Reviewers have praised the title as a masterpiece, highlighting its blend of high-octane dogfights and dramatic anime-style storytelling. For those convinced by the demo, the full game is currently discounted by 30% during the Steam Winter Sale.",
+    "content": [
+      "Ace Combat 8: Wings of Theve has earned high praise across the industry, securing an impressive 92% score in its September review and being hailed as a masterpiece of arcade flight action. For players who have been on the fence about stepping into the cockpit, a brand-new playable demo is now officially available on Steam.",
+      "The newly released demo gives players a generous taste of the campaign by including the first four missions of the full game. In these opening chapters, players assume the role of the legendary pilot known as the Wings of Theve, leading the Joker Flight squadron into intense aerial battles against the Federation of Central Usea.",
+      "One of the most convenient features of the Steam demo is that player progress will carry over directly into the full game for those who decide to make a purchase. However, players who want to re-experience the opening hours from a blank slate always have the option to start completely fresh.",
+      "Beyond the tight arcade mechanics, Ace Combat 8 distinguishes itself with a heavy dose of anime melodrama and chatty character interactions that elevate the campaign into a full-on soap opera. Reviewers have commended the surprising consistency and quality of the writing, culminating in a massive and dramatic third act.",
+      "Alongside the demo launch, the full version of Ace Combat 8: Wings of Theve is currently featured in the Steam Winter Sale with a 30% discount. The standard edition is available for $49/£38.49/€49, while the deluxe edition is priced at $63/£52.49/€63."
+    ],
+    "highlights": [
+      "A free demo for Ace Combat 8: Wings of Theve is now available on Steam.",
+      "The demo includes the first four missions, letting players face off against the Federation of Central Usea.",
+      "Any progress made in the demo carries over seamlessly into the full game.",
+      "The full game is currently 30% off as part of the ongoing Steam Winter Sale."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Players on Steam and community forums are expressing immense excitement over the surprise drop of the Ace Combat 8 demo. Many are praising the generous four-mission length and confirming that progress carryover makes trying the game risk-free. Veterans and newcomers alike are also debating the game's unique blend of arcade flight mechanics and over-the-top anime melodrama.",
+      "viewpoints": [
+        {
+          "stance": "Excited for the Demo",
+          "detail": "Fans love that developers are bringing back the tradition of substantial game demos with progress carryover. Being able to play the first four missions for free makes it an easy recommendation for anyone hesitant about the genre."
+        },
+        {
+          "stance": "Surprised by the Story",
+          "detail": "Community discussions are heavily focused on the game's soap-opera style narrative and dialogue. While some traditional flight sim purists find the chatty melodrama unusual, most players are thoroughly entertained by the high-stakes dramatic twists."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Ace Combat 8: Wings of Theve",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam",
+    "image": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-1920-80.png",
+    "publishedAt": "2026-12-18T20:04:21.000Z"
   },
   {
     "id": "1b11bdb0e4677ec2",
@@ -1379,6 +1379,56 @@
     "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-pool.jpg?w=1200",
     "publishedAt": "2026-12-18T13:27:06.000Z"
+  },
+  {
+    "id": "17a84c99a39a572c",
+    "title": "Grand Theft Auto 6 Walkthrough: Where to Find the Gallivanter Baller ST-D Vehicle",
+    "summary": "Looking to track down the Gallivanter Baller ST-D in Grand Theft Auto 6? This quick walkthrough guide details the exact location where players can find this specific vehicle in the game world.",
+    "content": [
+      "Players diving into Grand Theft Auto 6 often hunt down high-end luxury vehicles and specific models to add to their personal garages or use for cruising around the open world. Among the sought-after rides is the Gallivanter Baller ST-D, which has caught the attention of vehicle collectors and completionists alike.",
+      "Finding this specific SUV requires knowing where to look in the sprawling map design provided by Rockstar Games. While many vehicles spawn dynamically depending on the player's current neighborhood or mission progression, certain models tend to concentrate in upscale districts, commercial hubs, or specific parking zones.",
+      "Our community and gameplay tracking indicates that checking high-end residential areas and major thoroughfares during daylight hours yields the highest chance of a spawn. Players can also keep an eye out for parked variants outside luxury storefronts or country club zones depending on the current regional traffic cycle.",
+      "If the vehicle fails to appear on the first pass, driving away a short distance to reset the local asset spawn grid and returning can force the model to render. Be sure to check back for additional Grand Theft Auto 6 vehicle locations, hidden collectibles, and comprehensive mission walkthroughs as more of the map is fully explored."
+    ],
+    "highlights": [
+      "Locate the Gallivanter Baller ST-D in Grand Theft Auto 6",
+      "Target upscale residential areas and commercial zones for high spawn rates",
+      "Reset local spawn grids by driving away and returning if the vehicle is missing"
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "The broader community remains intensely focused on any and all gameplay details emerging about Grand Theft Auto 6. While players hunt for vehicle locations and map secrets, discussions frequently pivot to anticipation for the upcoming blockbuster release.",
+      "viewpoints": [
+        {
+          "stance": "Vehicle Hunters",
+          "detail": "Players love scouring early guides and map details to find rare or luxury cars before anyone else. Tracking down models like the Gallivanter Baller ST-D adds an extra layer of fun to open-world exploration."
+        },
+        {
+          "stance": "General Anticipation",
+          "detail": "The community is scrutinizing every piece of available media and guide content to piece together how the game's economy and vehicle spawning systems will function. Hype remains at an absolute fever pitch across all social channels."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location",
+    "image": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-18T14:55:53.000Z"
   },
   {
     "id": "ca07d059bf54b2f7",
@@ -1740,6 +1790,58 @@
     "publishedAt": "2026-12-18T20:00:43.000Z"
   },
   {
+    "id": "f30c4bb7a470a403",
+    "title": "GTA 6 Becomes PS5's Best-Selling US Game in Just Two Weeks",
+    "summary": "Grand Theft Auto 6 has officially shattered records by becoming the best-selling PS5 game in the United States in a mere two weeks. Circana data confirms the blockbuster's dominance has propelled the US gaming industry to a record-breaking $7.1 billion month.",
+    "content": [
+      "Grand Theft Auto 6 has achieved a remarkable milestone, taking just two weeks to become the best-selling PS5 game in the United States according to Circana data. As of November 28th, the massive blockbuster has officially outsold every other first-party and third-party title on Sony's current-generation console by total dollar sales. Unsurprisingly, it also stands comfortably as 2026's best-selling game so far.",
+      "An extraordinary report released by analyst Mat Piscatella reveals that the broader US gaming industry generated a staggering $7.1 billion in November 2026, marking a 31% increase year-over-year. This figure represents an all-time record high for the month of November, surpassing even the previous peak set back in November 2020.",
+      "Virtually all major sales metrics experienced an upswing during this period, including the PS5 hardware itself, which saw dollar sales climb 26% year-over-year. While it narrowly missed outselling the Nintendo Switch 2, analyst Mat Piscatella noted that the Switch 2 remains heavily supply-constrained and effectively difficult to locate on store shelves.",
+      "Additional hardware and accessory spending also surged, with the Midnight Black DualSense controller claiming the title of the most purchased peripheral of both the month and the entirety of 2026. Despite the overwhelmingly positive financial landscape for the industry at large, the momentum was slightly hindered by ongoing component shortages impacting PS5 and Xbox console availability.",
+      "Sony likely feels the sting of the hardware component crisis, as the exceptional demand clearly indicates the company could have shifted even more systems despite the prevailing price points. Meanwhile, other industry staples faced shifting fortunes, as highlighted by reports that Callvof Duty's influence is cooling down after Modern Warfare 4 failed to crack the US top 10 charts."
+    ],
+    "highlights": [
+      "GTA 6 became the top-selling PS5 game in the US in just two weeks.",
+      "US gaming industry hit a record $7.1 billion in November 2026.",
+      "PS5 dollar sales increased by 26% year-over-year despite supply constraints.",
+      "Midnight Black DualSense crowned top-selling peripheral of the year."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Community discussions have erupted into intense debates, particularly sparked by Epic Games executive comments predicting AI-generated games matching GTA 6's scale by 2027. While some commentators lean into internet sarcasm about being 'AI-pilled', veteran gamers heavily push back against the notion that procedural slop can ever genuinely replicate Rockstar's level of craft.",
+      "viewpoints": [
+        {
+          "stance": "Skeptical of AI Claims",
+          "detail": "Many community members heavily mock executive predictions that artificial intelligence can replace human developers to produce a GTA-tier blockbuster within a few months. Critics argue that nobody has managed to match Rockstar's quality even with traditional development, making AI slop an entirely unrealistic solution."
+        },
+        {
+          "stance": "Sarcastic Adoption",
+          "detail": "Other internet users lean into ironic industry slang, joking about being 'AI-pilled and tokenmaxxing' in response to modern corporate tech trends. This contingent highlights the growing disconnect between tech executives pushing generative tools and everyday players looking for handcrafted gaming experiences."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 10,
+    "source": "Push Square",
+    "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa",
+    "image": "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-17T15:00:00.000Z"
+  },
+  {
     "id": "40bf5258b2e39790",
     "title": "Injustice 3 Teased by NetherRealm Studios with January 2027 Reveal Date",
     "summary": "NetherRealm Studios has officially sparked excitement among fighting game fans by sharing a Brother Eye teaser for Injustice 3. The announcement confirms that the next transmission and full game details will arrive in January 2027.",
@@ -1893,56 +1995,6 @@
     "publishedAt": "2026-12-17T16:40:06.000Z"
   },
   {
-    "id": "a834db1c6628a2dc",
-    "title": "Vampire Survivors Creator Shadow Drops Brand-New Party Game Called Vampire Party",
-    "summary": "The developer behind Vampire Survivors, poncle, has shocked fans by shadow dropping an entirely new party game titled Vampire Party. The unexpected release brings the studio's signature chaotic energy into a brand-new multiplayer-focused genre.",
-    "content": [
-      "In a major surprise for the gaming community, poncle, the acclaimed studio behind the viral sensation Vampire Survivors, has officially shadow dropped a brand-new title. Titled Vampire Party, the game pivots away from the studio's traditional roguelike bullet-heaven formula into a fresh party game experience.",
-      "The sudden release caught fans completely off guard, as poncle offered no prior marketing campaign or prolonged beta testing phase before bringing the title to players. This stealth-launch strategy mirrors the independent and community-driven ethos that initially propelled Vampire Survivors to massive mainstream success.",
-      "While full mechanical details of Vampire Party are still emerging as players dive into the surprise release, the title promises to capture the whimsical charm and chaotic fun that fans have come to expect from poncle. The shift into the party game genre marks an exciting new direction for the developer.",
-      "Gamers across multiple platforms can now access and explore Vampire Party following its unannounced debut. As the community begins to unpack the hidden depths and multiplayer features of the game, poncle has once again proven its ability to captivate the industry with unexpected moves."
-    ],
-    "highlights": [
-      "Vampire Survivors developer poncle has officially shadow dropped Vampire Party.",
-      "The new game shifts genres into a chaotic party game experience.",
-      "No prior marketing or announcement preceded the surprise release."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Players across social media are expressing immense excitement and disbelief over the sudden shadow drop from poncle. Fans are praising the studio for keeping the release a complete secret while diving headfirst into the game to explore its multiplayer mechanics and party features.",
-      "viewpoints": [
-        {
-          "stance": "Excited for the Surprise",
-          "detail": "Many fans love the nostalgic stealth-drop approach and are eager to jump into a new multiplayer experience created by poncle. They feel that shadow dropping games adds a sense of pure excitement that traditional marketing campaigns lack."
-        },
-        {
-          "stance": "Curious About Gameplay",
-          "detail": "Other community members are closely examining how poncle's chaotic style translates into a party game format. They are sharing early impressions and organizing play sessions to test out the mechanics together."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Vampire Party",
-    "gameScale": "Indie",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/vampire-survivors-developer-shadow-drops-new-game-vampire-party",
-    "image": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-18T19:18:48.000Z"
-  },
-  {
     "id": "a55f5a72672acb5a",
     "title": "Fighting Game Fans Reminisce Over Wacky Moments As Injustice 3 Set For April Release",
     "summary": "Following the surprise reveal of Injustice 3 at The Game Awards 2026 by NetherRealm chief creative officer Ed Boon, fighting game fans are looking back at the wildest, madcap moments from the franchise. From legendary stage interactables to absurdly over-tuned characters, the community is celebrating the series' unique brand of chaotic competitive play while eagerly anticipating next April's launch.",
@@ -1993,6 +2045,56 @@
     "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
     "image": "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
     "publishedAt": "2026-12-17T17:27:30.000Z"
+  },
+  {
+    "id": "a834db1c6628a2dc",
+    "title": "Vampire Survivors Creator Shadow Drops Brand-New Party Game Called Vampire Party",
+    "summary": "The developer behind Vampire Survivors, poncle, has shocked fans by shadow dropping an entirely new party game titled Vampire Party. The unexpected release brings the studio's signature chaotic energy into a brand-new multiplayer-focused genre.",
+    "content": [
+      "In a major surprise for the gaming community, poncle, the acclaimed studio behind the viral sensation Vampire Survivors, has officially shadow dropped a brand-new title. Titled Vampire Party, the game pivots away from the studio's traditional roguelike bullet-heaven formula into a fresh party game experience.",
+      "The sudden release caught fans completely off guard, as poncle offered no prior marketing campaign or prolonged beta testing phase before bringing the title to players. This stealth-launch strategy mirrors the independent and community-driven ethos that initially propelled Vampire Survivors to massive mainstream success.",
+      "While full mechanical details of Vampire Party are still emerging as players dive into the surprise release, the title promises to capture the whimsical charm and chaotic fun that fans have come to expect from poncle. The shift into the party game genre marks an exciting new direction for the developer.",
+      "Gamers across multiple platforms can now access and explore Vampire Party following its unannounced debut. As the community begins to unpack the hidden depths and multiplayer features of the game, poncle has once again proven its ability to captivate the industry with unexpected moves."
+    ],
+    "highlights": [
+      "Vampire Survivors developer poncle has officially shadow dropped Vampire Party.",
+      "The new game shifts genres into a chaotic party game experience.",
+      "No prior marketing or announcement preceded the surprise release."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Players across social media are expressing immense excitement and disbelief over the sudden shadow drop from poncle. Fans are praising the studio for keeping the release a complete secret while diving headfirst into the game to explore its multiplayer mechanics and party features.",
+      "viewpoints": [
+        {
+          "stance": "Excited for the Surprise",
+          "detail": "Many fans love the nostalgic stealth-drop approach and are eager to jump into a new multiplayer experience created by poncle. They feel that shadow dropping games adds a sense of pure excitement that traditional marketing campaigns lack."
+        },
+        {
+          "stance": "Curious About Gameplay",
+          "detail": "Other community members are closely examining how poncle's chaotic style translates into a party game format. They are sharing early impressions and organizing play sessions to test out the mechanics together."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Vampire Party",
+    "gameScale": "Indie",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/vampire-survivors-developer-shadow-drops-new-game-vampire-party",
+    "image": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-18T19:18:48.000Z"
   },
   {
     "id": "c9358763aac4165f",
@@ -2407,56 +2509,6 @@
     "publishedAt": "2026-12-17T18:46:49.000Z"
   },
   {
-    "id": "37c30a8df2356693",
-    "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
-    "summary": "Sideshow Collectibles has revealed a new official partnership with Rockstar Games to produce high-end sixth-scale collectible figures for Grand Theft Auto 6. Fans on social media are already discussing the partnership alongside recent commentary from Rockstar leadership regarding the game's earnest love story.",
-    "content": [
-      "Sideshow Collectibles has officially announced a brand-new partnership with Rockstar Games, bringing high-end sixth-scale collectible figures based on the highly anticipated Grand Theft Auto 6 to the market. The collaboration was revealed by Insider Gaming, noting that the collectible maker will be crafting detailed figures for the upcoming blockbuster.",
-      "This announcement arrives amidst ongoing community discussions regarding Grand Theft Auto 6. Recently, a Rockstar executive described the game's earnest love story between protagonists Jason and Lucia as a rebellious act in a polarized world, sparking widespread conversation across online platforms.",
-      "While many fans are excited about the merchandise and narrative direction, the community on Reddit and other platforms has also seized the opportunity to critique corporate practices and dissect the commentary surrounding the game's characters and relationships.",
-      "The sixth-scale figures mark some of the earliest premium physical merchandise tied directly to Grand Theft Auto 6, signaling that Rockstar Games is ramping up its marketing and licensing efforts ahead of the game's eventual launch."
-    ],
-    "highlights": [
-      "Sideshow Collectibles partners with Rockstar Games for official GTA 6 sixth-scale figures.",
-      "Announcement follows recent statements from Rockstar regarding the game's central love story.",
-      "Community reactions online touch on both merchandise excitement and broader studio criticisms."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Fans are actively discussing the new figure announcement alongside Rockstar's recent comments about the game's romance storyline. While some players are intrigued by the high-end merchandise and narrative themes, others are using the live community threads to voice skepticism about studio practices and mock online commentary regarding the protagonists.",
-      "viewpoints": [
-        {
-          "stance": "Merchandise Enthusiasm",
-          "detail": "Collectors and dedicated fans are excited to see high-end sixth-scale figures being produced for Grand Theft Auto 6 so early. They expect the partnership with Sideshow Collectibles to yield exceptionally detailed representations of the main characters."
-        },
-        {
-          "stance": "Skeptical Commentary",
-          "detail": "Some community members are using the discussion to poke fun at corporate messaging and online discourse surrounding the characters. Commenters quickly pivoted to critiquing studio history and dissecting promotional remarks."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures",
-    "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-17T21:02:00.000Z"
-  },
-  {
     "id": "dc44398583b44a5e",
     "title": "How to Get Doctor Doom & Cyclops Skins in Fortnite: Release Date, Time, & Price",
     "summary": "Find out all the essential details on securing the upcoming Doctor Doom and Cyclops skins in Fortnite as part of the Avengers: Doomsday Bundle. Discover release dates, timing, and pricing information for these iconic character outfits.",
@@ -2505,6 +2557,56 @@
     "url": "https://insider-gaming.com/doctor-doom-cyclops-skin-fortnite",
     "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/fortnite-infinite-ai-backlash.jpg",
     "publishedAt": "2026-12-17T19:24:14.000Z"
+  },
+  {
+    "id": "37c30a8df2356693",
+    "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
+    "summary": "Sideshow Collectibles has revealed a new official partnership with Rockstar Games to produce high-end sixth-scale collectible figures for Grand Theft Auto 6. Fans on social media are already discussing the partnership alongside recent commentary from Rockstar leadership regarding the game's earnest love story.",
+    "content": [
+      "Sideshow Collectibles has officially announced a brand-new partnership with Rockstar Games, bringing high-end sixth-scale collectible figures based on the highly anticipated Grand Theft Auto 6 to the market. The collaboration was revealed by Insider Gaming, noting that the collectible maker will be crafting detailed figures for the upcoming blockbuster.",
+      "This announcement arrives amidst ongoing community discussions regarding Grand Theft Auto 6. Recently, a Rockstar executive described the game's earnest love story between protagonists Jason and Lucia as a rebellious act in a polarized world, sparking widespread conversation across online platforms.",
+      "While many fans are excited about the merchandise and narrative direction, the community on Reddit and other platforms has also seized the opportunity to critique corporate practices and dissect the commentary surrounding the game's characters and relationships.",
+      "The sixth-scale figures mark some of the earliest premium physical merchandise tied directly to Grand Theft Auto 6, signaling that Rockstar Games is ramping up its marketing and licensing efforts ahead of the game's eventual launch."
+    ],
+    "highlights": [
+      "Sideshow Collectibles partners with Rockstar Games for official GTA 6 sixth-scale figures.",
+      "Announcement follows recent statements from Rockstar regarding the game's central love story.",
+      "Community reactions online touch on both merchandise excitement and broader studio criticisms."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Fans are actively discussing the new figure announcement alongside Rockstar's recent comments about the game's romance storyline. While some players are intrigued by the high-end merchandise and narrative themes, others are using the live community threads to voice skepticism about studio practices and mock online commentary regarding the protagonists.",
+      "viewpoints": [
+        {
+          "stance": "Merchandise Enthusiasm",
+          "detail": "Collectors and dedicated fans are excited to see high-end sixth-scale figures being produced for Grand Theft Auto 6 so early. They expect the partnership with Sideshow Collectibles to yield exceptionally detailed representations of the main characters."
+        },
+        {
+          "stance": "Skeptical Commentary",
+          "detail": "Some community members are using the discussion to poke fun at corporate messaging and online discourse surrounding the characters. Commenters quickly pivoted to critiquing studio history and dissecting promotional remarks."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures",
+    "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-17T21:02:00.000Z"
   },
   {
     "id": "4c29a844776377b2",
@@ -2964,107 +3066,5 @@
     "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
     "image": "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-17T10:38:40.000Z"
-  },
-  {
-    "id": "fa226b6b5ce79eaa",
-    "title": "Bungie Announces Free Marathon Starter Edition and Evolved Update for March 2027",
-    "summary": "Bungie has revealed plans to release a free starter edition for Marathon alongside a major Evolved update in March 2027. The move aims to boost player numbers following a launch that failed to meet expectations, making it easier for friends to join the game together.",
-    "content": [
-      "Marathon is set to receive a trimmed back free version in March 2027, as Bungie continues trying to juice up its player numbers by making the shooter a more attractive proposition for groups of friends. March will generally be a big month for Marathon, with an update dubbed Evolved set to bring a new zone and changes to progression.",
-      "Bungie announced that they want to expand beyond a single week of open access in the future, prompting the launch of the free starter edition alongside the Evolved update next March. This edition of the game will provide players with a free and easy entry point to join friends, get some loot, and try many of Marathon's offerings across Tau Ceti IV, with the option to seamlessly upgrade to the full experience at any time.",
-      "For players who already own Marathon, nothing will change other than the ease of inviting friends to play the game. The studio promised more details regarding the contents of the starter edition and the Evolved update in the months ahead, ensuring players know what to expect before launch.",
-      "This free edition and Marathon's current slate of big additions and revamps, which kicked off with this month's Symbiosis update, are all part of Bungie's efforts to spark a resurgence for the shooter. The game follows a launch that didn't hit expectations in terms of player numbers, serving as a key puzzle piece for a studio working through corporate pressures and recent restructuring.",
-      "While it remains to be seen whether the free version and upcoming additions will give Marathon the leg up it needs to reverse Bungie's fortunes, player numbers remain crucial for multiplayer shooters. Bungie hopes this lowered barrier to entry will finally help get more folks on board."
-    ],
-    "highlights": [
-      "A free Marathon starter edition launches in March 2027 alongside the Evolved update.",
-      "The update introduces a new zone, progression changes, and Tau Ceti IV accessibility.",
-      "Full-game owners will experience no changes other than easier friend invites.",
-      "Bungie aims to boost player numbers following a softer-than-expected launch."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube",
-        "Discord"
-      ],
-      "summary": "Community discussions around Marathon's ongoing updates and the newly announced free starter edition reflect a mixture of cautious optimism and skepticism. While some players appreciate the lower barrier to entry for gathering friends, others debate whether these measures will be enough to salvage the shooter's long-term player base following its rocky rollout.",
-      "viewpoints": [
-        {
-          "stance": "Pragmatic Optimism",
-          "detail": "Some community members believe offering a free entry point is a necessary and smart move to solve the multiplayer matchmaking bottleneck. Making it frictionless to play with friends could successfully breathe new life into the lobbies."
-        },
-        {
-          "stance": "Deep Skepticism",
-          "detail": "Other players argue that free starter editions are too little, too late if the core game loop does not radically improve. They worry about intrusive upsell prompts ruining the experience for invited friends."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Marathon",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "March 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/marathons-getting-a-free-starter-edition-next-year-as-bungie-continue-trying-to-make-it-easier-to-get-your-mates-into-running",
-    "image": "https://assetsio.gnwcdn.com/marathon-free-starter-edition-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-17T12:49:50.000Z"
-  },
-  {
-    "id": "cc59020f16293b62",
-    "title": "Rabi x Laby: The Forgotten Story Launches April 2027 in Japan for Switch 2",
-    "summary": "NIS America and developer Nippon Ichi Software have announced that Rabi x Laby: The Forgotten Story, a full-scale remake compiling all four games in the series, will launch on April 22, 2027, in Japan for the successor to the Nintendo Switch.",
-    "content": [
-      "Rabi x Laby: The Forgotten Story has officially been given a concrete release date for Japanese audiences, locking in an April 22, 2027 launch window. The title is being developed as a comprehensive, full-scale remake that brings together all four games into a single cohesive package.",
-      "The upcoming title has been confirmed for release on Nintendo's successor console, widely referred to in the industry as the Switch 2. This announcement gives fans a clear look at the software lineup heading to Nintendo's upcoming hardware generation.",
-      "Originally spanning multiple releases, the Rabi x Laby franchise is known for its puzzle-platforming elements. This new compilation aims to modernize the classic experiences for current and upcoming hardware generations while preserving the core mechanics that fans remember.",
-      "Further details regarding international release dates, pricing, and specific gameplay enhancements included in the remake are expected to be shared by the publisher at a later date as the launch window approaches."
-    ],
-    "highlights": [
-      "Rabi x Laby: The Forgotten Story launches April 22, 2027 in Japan.",
-      "The game is a full-scale remake compiling all four games in the series.",
-      "Confirmed for release on the successor to the Nintendo Switch."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans of the classic puzzle-platformer series are expressing excitement over the announcement of a comprehensive remake. Much of the community discussion centers around the confirmation of the game heading to Nintendo's next-generation hardware.",
-      "viewpoints": [
-        {
-          "stance": "Excited for the Remake",
-          "detail": "Longtime fans are thrilled to see the classic series return in a full-scale compilation that bundles all four games together."
-        },
-        {
-          "stance": "Next-Gen Speculation",
-          "detail": "Gamers are closely examining what this announcement means for the software lineup and performance capabilities of Nintendo's upcoming hardware."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Rabi x Laby: The Forgotten Story",
-    "gameScale": "AA",
-    "fanbaseScore": 4,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "April 22, 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Gematsu",
-    "url": "https://www.gematsu.com/2026/12/rabi-x-laby-the-forgotten-story-launches-april-22-2027-in-japan-for-switch-2",
-    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Rabi-x-Laby-Forgotten-Story_12-18-26.jpg",
-    "publishedAt": "2026-12-18T06:28:22.000Z"
   }
 ]
