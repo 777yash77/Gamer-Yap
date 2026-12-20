@@ -1,5 +1,105 @@
 [
   {
+    "id": "0751d3d22f2025e8",
+    "title": "Ubisoft Announces Massive Esports Overhaul for Rainbow Six Siege Starting in 2027",
+    "summary": "Ubisoft has revealed sweeping changes to the Rainbow Six Siege competitive esports ecosystem, with the major overhaul officially slated to kick off in May 2027. The announcement outlines significant structural updates designed to reshape the future of the game's competitive scene.",
+    "content": [
+      "Ubisoft has officially unveiled a major overhaul coming to the Rainbow Six Siege esports landscape, marking a significant strategic pivot for the long-running tactical shooter's competitive scene.",
+      "The sweeping changes to the ecosystem are scheduled to go into effect as soon as May 2027, giving teams, organizations, and tournament organizers plenty of runway to prepare for the new era.",
+      "While specific details regarding the format changes, tier structures, and prize pools have yet to be fully detailed, the announcement signals Ubisoft's continued long-term investment in the Rainbow Six esports community.",
+      "Fans and competitive stakeholders will be watching closely in the coming months as Ubisoft reveals more concrete information about how the 2027 competitive roadmap will function in practice."
+    ],
+    "highlights": [
+      "Ubisoft unveils major overhaul for Rainbow Six Siege esports",
+      "New competitive structure is scheduled to launch in May 2027",
+      "Signals continued long-term developer support for the tactical shooter's competitive scene"
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "The community is currently processing the announcement, balancing long-term optimism about the game's competitive future with skepticism given the distant 2027 timeline. Many fans are eager to see concrete details on format changes before forming a definitive opinion.",
+      "viewpoints": [
+        {
+          "stance": "Cautiously Optimistic",
+          "detail": "Some fans believe a major structural overhaul is desperately needed to keep the competitive scene fresh and healthy. They appreciate that Ubisoft is giving organizations ample time to prepare for the massive shift."
+        },
+        {
+          "stance": "Impatient for Details",
+          "detail": "Other community members are frustrated by the distant rollout window, noting that 2027 is too far away to get excited about right now. They want immediate transparency on how the current scene will be managed until then."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Rainbow Six Siege",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "May 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/rainbow-six-esports-major-changes",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/95f0d691f313ccd1b913c1e9c016ffaf89bcd8af/ss_95f0d691f313ccd1b913c1e9c016ffaf89bcd8af.1920x1080.jpg?t=1797341176",
+    "publishedAt": "2026-12-20T19:19:15.000Z"
+  },
+  {
+    "id": "e86cf57490c3e46a",
+    "title": "Former Destiny Designer Advises Developers To Ignore Reddit",
+    "summary": "Former Destiny designer Max Nichols has advised fellow game developers to ignore Reddit when building multiplayer games. Nichols revealed that teams frequently checked the platform multiple times a week, highlighting the challenge of balancing real player data with noisy community perceptions.",
+    "content": [
+      "Former Destiny designer Max Nichols has offered a candid piece of advice to other video game developers: ignore Reddit entirely. Speaking about the delicate art of crafting a successful multiplayer experience, Nichols pointed out the psychological trap that online forums can present for development teams striving to understand their player base.",
+      "According to Nichols, keeping a pulse on the community is notoriously difficult because forums tend to amplify a loud, niche vocal minority rather than the silent majority of players. Despite this recognized risk, he openly admitted that developers were frequently guilty of checking platforms like Reddit at least a few times a week during active development cycles.",
+      "The core challenge for studios, as Nichols frames it, lies in delicately balancing hard telemetry and reality against subjective community perception. When developers allow online feedback loops to heavily dictate design choices, it can sometimes distort the broader vision of what the actual player population is experiencing in-game.",
+      "While online discussion boards remain a primary hub for player sentiment, Nichols' insights shed light on the complicated relationship between game creators and digital communities. As multiplayer live-service games continue to evolve, the debate over how much attention developers should pay to public forums remains an ongoing topic within the industry."
+    ],
+    "highlights": [
+      "Former Destiny designer Max Nichols advises developers to ignore Reddit.",
+      "Nichols admits that development teams frequently checked Reddit multiple times a week.",
+      "Balancing hard reality against subjective community perception is a major challenge.",
+      "Online forums often amplify loud vocal minorities over the silent majority."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players and developers are discussing the eternal tug-of-war between community feedback and creative vision. Some gamers argue that listening to forums helps developers catch critical flaws and balance issues quickly, while others agree that online echo chambers often breed toxic negativity and unrealistic demands.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Feedback",
+          "detail": "Many players believe developers need to stay connected to forums because communities often identify broken mechanics and quality-of-life needs much faster than internal testing teams. Ignoring player hubs entirely risks completely alienating the most dedicated segment of the player base."
+        },
+        {
+          "stance": "Anti-Echo Chamber",
+          "detail": "Other community members support Nichols' advice, noting that subreddits frequently turn into toxic echo chambers that do not represent the vast majority of casual players. Developers trying to appease every vocal complaint online often end up ruining the core experience for everyone else."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Destiny",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419",
+    "image": "https://kotaku.com/app/uploads/2025/09/2025_Behemoth_Reveal_Press_Kit_Mission_COMPRESSED_13-1280x720.jpg",
+    "publishedAt": "2026-12-20T19:47:08.000Z"
+  },
+  {
     "id": "cd1205d327cf72ec",
     "title": "Steam Replay 2026 Shows Just 10 Percent of Playtime Went to New Releases",
     "summary": "Data from Steam Replay 2026 reveals that only 10 percent of total platform playtime went to games released this year. Meanwhile, older titles continue to dominate, with games over eight years old accounting for nearly half of all playtime.",
@@ -49,6 +149,57 @@
     "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
     "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-20T17:18:10.000Z"
+  },
+  {
+    "id": "65db02e82f45611b",
+    "title": "What was your favorite video game track of 2026? PC Gamer wants to know",
+    "summary": "PC Gamer is reflecting on the incredible video game music, audio design, and memorable soundtracks that defined 2026. Staff and readers alike are sharing their top musical picks from a year that saw releases like Crimson Desert, Resident Evil Requiem, Mewgenics, and Queen's Domain.",
+    "content": [
+      "Welcome to Critical Hit, where the PC Gamer team celebrates and laments all things videogame music, audio design, and the ways our favorite games make our ears tingle. It is hard to believe that 2026 is almost finished, having simultaneously felt like both the longest and shortest year yet. Big titles like Crimson Desert and Resident Evil Requiem feel like a distant memory, or in the case of Crimson Desert, a bit of a fever dream.",
+      "The approach of the new year provides a great opportunity to reflect on the months that came before it. Although the latter half of the year experienced a relatively quiet launch period—especially for PC players waiting on Rockstar—there have still been plenty of fantastic games featuring banger soundtracks that pleasantly tickle our ears.",
+      "The publication is currently asking readers about their personal videogame music picks for 2026. Players are invited to consider whether they were endeared to Mewgenics' cat-themed cacophony, if Highguard's soundtrack stuck with them despite its brief 45-day existence, or if they are obsessed with the music of Queen's Domain.",
+      "Looking through the 2026 PC games release calendar reveals numerous cracking games and plenty of excellent musical numbers tucked amongst titles players might have missed. Fans can either vote in the provided poll featuring options from games released this year or drop a comment to share their favorite track or song, while keeping an eye out for PC Gamer's official staff selections."
+    ],
+    "highlights": [
+      "Reflecting on the best video game music and audio design of 2026",
+      "Mentioning notable 2026 releases including Crimson Desert, Resident Evil Requiem, and Mewgenics",
+      "PC Gamer is asking readers to vote in a poll and share their favorite tracks in the comments",
+      "Upcoming staff picks from the PC Gamer team will be shared in the coming weeks"
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Gamers are actively debating their favorite soundtracks of the year, highlighting standout compositions from both major blockbusters and smaller indie titles. While some players are fondly remembering brief experiences like Highguard or quirky releases like Mewgenics, others are heavily praising deeper atmospheric scores from games like Queen's Domain.",
+      "viewpoints": [
+        {
+          "stance": "Indie Soundtracks Stand Out",
+          "detail": "Many players argue that smaller indie titles and quirky releases like Mewgenics delivered much more memorable and creative audio experiences this year than major blockbusters. Fans love discussing how unique stylistic choices in indie games translate into earworms that stick around long after finishing the game."
+        },
+        {
+          "stance": "Blockbuster Immersion",
+          "detail": "Other community members focus on the cinematic impact of orchestral scores and audio design found in major 2026 releases like Crimson Desert and Resident Evil Requiem. These players emphasize how high-budget soundscapes elevate tension and make the world feel genuinely alive."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 4,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026",
+    "image": "https://cdn.mos.cms.futurecdn.net/vREjgDxAK7JJiPEYFq5bD7-1920-80.jpg",
+    "publishedAt": "2026-12-20T18:00:00.000Z"
   },
   {
     "id": "312748fbb99a6e1c",
@@ -202,6 +353,57 @@
     "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/372a7277b44fbcd1697d048b9630f57e6fa1a22b/ss_372a7277b44fbcd1697d048b9630f57e6fa1a22b.1920x1080.jpg?t=1797578563",
     "publishedAt": "2026-12-20T13:30:00.000Z"
+  },
+  {
+    "id": "feee50de561a57e8",
+    "title": "Nighthawks Is A 30-Hour Vampire RPG That Masters Horror, Mystery, And Tone",
+    "summary": "Nighthawks is a text-based vampire RPG that delivers surprising tonal variety, shifting from political squabbles between factions to bizarre side quests and terrifying self-contained stories. Running for over 30 hours, the game combines horror, comedy, and mystery into a memorable narrative experience.",
+    "content": [
+      "Horror games are often quite short, but Nighthawks breaks the mold as a text-based vampire RPG that players can easily spend over 30 hours exploring. Set in a world where humanity has only recently discovered the existence of blood-drinkers, fledgling vampires must navigate a fractured society where mortal fanatics and undead factions alike are all fighting for dominance.",
+      "Factions on the vampire side range from peaceful integrationists who drink ethically sourced bottled blood to ruthless elites looking to rule the night. Despite this grand political backdrop, the game's standout moments often come from its self-contained stories. A prime example is the 'Broken Toys' questline involving a haunted dollhouse, which proved so deeply disturbing that developers had to patch in an option for players to opt out.",
+      "Beyond its horror roots, Nighthawks excels at tonal variety by effortlessly weaving in comedy, mystery, and romance. Players can investigate high-society crimes in 'Madness in the Blood,' befriend naive vampire hunters to play a parody of Vampire: The Masquerade, or help a chirpy orphan girl who talks to rats settle disputes between rodent gangs.",
+      "The game draws comparisons to short-story anthologies, transitioning seamlessly from political intrigue and grand arcs to intimate moments like delivering a moving eulogy or assisting a stage magician. This eclectic mix of haunting horrors and lighthearted diversions makes it one of the most uniquely engaging narrative games of the year."
+    ],
+    "highlights": [
+      "A 30-hour text-based vampire RPG featuring deep political factionalism between undead and mortals.",
+      "Includes the infamous 'Broken Toys' haunted house quest, which required a patch to let players skip it if it became too terrifying.",
+      "Features wide tonal variety, shifting from dark horror to comedy, mysteries, and parodies of Vampire: The Masquerade.",
+      "Highlighted as a standout personal favorite by the PC Gamer team for its memorable storytelling and side quests."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "Steam"
+      ],
+      "summary": "Players on social media frequently point to the haunting 'Broken Toys' questline as a standout, terrifying experience that leaves a lasting impression. Others praise the game's impressive tonal whiplash, balancing genuinely creepy horror scenarios with lighthearted comedy, detective work, and bizarre side activities.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Horror and Tonal Variety",
+          "detail": "Fans love how the game seamlessly shifts between high-stakes political intrigue, comedy, and genuinely unsettling horror elements like the dollhouse quest. The variety prevents the narrative fatigue often found in strictly linear horror games."
+        },
+        {
+          "stance": "Intimidation by Content Intensity",
+          "detail": "Some players found specific self-contained horror arcs, such as the haunted house storyline, to be intensely scary and distressing. This led to widespread discussions about the necessity of the patch that allowed players to bypass the terrifying segment."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Nighthawks",
+    "gameScale": "Indie",
+    "fanbaseScore": 4,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1221950/0d37810b2cdcef6669fc9a472e23aad5da2c1536/ss_0d37810b2cdcef6669fc9a472e23aad5da2c1536.1920x1080.jpg?t=1790085705",
+    "publishedAt": "2026-12-20T18:00:00.000Z"
   },
   {
     "id": "bd60adde75179832",
@@ -555,7 +757,7 @@
     "releaseWindow": "TBA",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 8,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/the-witcher-4-teases-future-sequels-in-new-trilogy",
@@ -924,6 +1126,56 @@
     "publishedAt": "2026-12-19T13:52:23.000Z"
   },
   {
+    "id": "5a45291c9b3ed3b7",
+    "title": "Star Wars Sequel Trilogy Officially Returns to Tabletop with New 2027 TCG Set",
+    "summary": "Fantasy Flight Games has announced that its Star Wars: Unlimited trading card game will officially revisit the sequel trilogy with a brand-new set titled The Legacy of Skywalker. Launching on February 12, 2027, the 10th main set brings over 260 cards, unique mechanics, and Spotlight Decks led by Rey and Kylo Ren.",
+    "content": [
+      "Disney’s Star Wars sequel trilogy, which began in 2015 with The Force Awakens and continued through The Last Jedi and The Rise of Skywalker, introduced a fresh wave of characters like Rey, Finn, Poe Dameron, and Kylo Ren alongside classic favorites. Now, the sequel era is returning to the spotlight through Fantasy Flight Games’ Star Wars: Unlimited trading card game with a dedicated expansion named The Legacy of Skywalker.",
+      "Launched originally in 2024, Star Wars: Unlimited tasks players with using cards representing heroes, villains, ships, and events to destroy their opponent’s base while protecting their own. The game features various modes, including Twin Suns, and continues to expand rapidly with multiple sets slated for release throughout the coming years.",
+      "Set to debut on February 12, 2027, The Legacy of Skywalker serves as the TCG's 10th main set, featuring more than 260 cards focused on the Skywalker family legacy across the episodic films. Its two Spotlight Decks are fronted by sequel characters Rey and Kylo Ren, introducing three brand-new gameplay mechanics: Inherit, Bolster, and Purge.",
+      "The new mechanics tie directly into the characters' narrative arcs from the films. The Rey leader card utilizes the Inherit ability to take the powers of Jedi cards and use them as her own, while Kylo Ren’s leader card allows him and his commanded units to attack using their health instead of their power, reflecting his gritty durability in the movies."
+    ],
+    "highlights": [
+      "Star Wars: Unlimited is releasing a new 260+ card set titled The Legacy of Skywalker.",
+      "The set officially launches on February 12, 2027.",
+      "Spotlight Decks feature Rey and Kylo Ren, introducing three new mechanics: Inherit, Bolster, and Purge."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Star Wars fans and trading card game enthusiasts are expressing immense excitement over the sequel trilogy finally receiving dedicated tabletop representation. Players are particularly intrigued by how the new mechanics—like Rey's Inherit and Kylo Ren's health-based attack system—faithfully mirror their movie storylines.",
+      "viewpoints": [
+        {
+          "stance": "Sequel Fans Rejoice",
+          "detail": "Many players are thrilled to see characters like Rey and Kylo Ren take center stage in a major card game release. Fans feel that the mechanics brilliantly capture iconic cinematic moments from the sequel films."
+        },
+        {
+          "stance": "TCG Strategy Enthusiasts",
+          "detail": "Card game veterans are eager to test out the new mechanics in competitive play and see how the 10th main set shakes up the existing meta. The inclusion of three entirely new gameplay systems has sparked heavy theorycrafting online."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Star Wars: Unlimited",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "February 12, 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/star-wars-sequel-trilogy-returns-2027-the-legacy-of-skywalker",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-legacy-of-skywalker-rey-star-wars-unlimited.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp",
+    "publishedAt": "2026-12-19T13:00:17.000Z"
+  },
+  {
     "id": "b615d4d8a1defc1f",
     "title": "Vampire Survivors Devs Surprise Drop Vampire Party, A Free PS1 Homage",
     "summary": "The creators of Vampire Survivors have surprised fans with Vampire Party, a local multiplayer party game heavily inspired by the obscure PS1 classic Poy Poy. The title features familiar characters tossing rocks at each other and is currently free to keep on Steam for a limited time.",
@@ -975,54 +1227,54 @@
     "publishedAt": "2026-12-19T22:55:00.000Z"
   },
   {
-    "id": "5a45291c9b3ed3b7",
-    "title": "Star Wars Sequel Trilogy Officially Returns to Tabletop with New 2027 TCG Set",
-    "summary": "Fantasy Flight Games has announced that its Star Wars: Unlimited trading card game will officially revisit the sequel trilogy with a brand-new set titled The Legacy of Skywalker. Launching on February 12, 2027, the 10th main set brings over 260 cards, unique mechanics, and Spotlight Decks led by Rey and Kylo Ren.",
+    "id": "ded2e95d6648c75a",
+    "title": "GTA 6 Radio Host Admits Rejecting Bands He Hates, Sparking Fan Outrage",
+    "summary": "Fans are expressing major disappointment after a GTA 6 radio host revealed he rejected specific heavy metal and rock bands because he dislikes them. Community members are frustrated that personal biases have resulted in an outdated and narrow playlist.",
     "content": [
-      "Disney’s Star Wars sequel trilogy, which began in 2015 with The Force Awakens and continued through The Last Jedi and The Rise of Skywalker, introduced a fresh wave of characters like Rey, Finn, Poe Dameron, and Kylo Ren alongside classic favorites. Now, the sequel era is returning to the spotlight through Fantasy Flight Games’ Star Wars: Unlimited trading card game with a dedicated expansion named The Legacy of Skywalker.",
-      "Launched originally in 2024, Star Wars: Unlimited tasks players with using cards representing heroes, villains, ships, and events to destroy their opponent’s base while protecting their own. The game features various modes, including Twin Suns, and continues to expand rapidly with multiple sets slated for release throughout the coming years.",
-      "Set to debut on February 12, 2027, The Legacy of Skywalker serves as the TCG's 10th main set, featuring more than 260 cards focused on the Skywalker family legacy across the episodic films. Its two Spotlight Decks are fronted by sequel characters Rey and Kylo Ren, introducing three brand-new gameplay mechanics: Inherit, Bolster, and Purge.",
-      "The new mechanics tie directly into the characters' narrative arcs from the films. The Rey leader card utilizes the Inherit ability to take the powers of Jedi cards and use them as her own, while Kylo Ren’s leader card allows him and his commanded units to attack using their health instead of their power, reflecting his gritty durability in the movies."
+      "A live community discussion has shed light on a controversial design choice behind one of the in-game radio stations in GTA 6. According to recent reports, a radio host for the game outright rejected songs from certain bands simply because he personally hates them, preventing those artists from receiving any spotlight.",
+      "Players immediately took to online forums to voice their discontent with the tracklist. Many pointed out that the playlist leans far too heavily into old-school choices, creating an unnecessary disconnect between the game's broader player base and the intended audience for the station.",
+      "Commenters highlighted that the resulting song selection feels alienating, noting that even metal fans find the rotation too dated. Some suggested that the host could have embraced the in-character role by talking trash about the bands on-air instead of cutting them entirely, which would have at least given the artists exposure.",
+      "The revelation has turned into a prominent topic of debate across social platforms, with fans questioning how creative decisions regarding the game's licensed soundtracks are handled. As discussion continues to grow, it highlights how much weight players place on GTA's iconic radio stations."
     ],
     "highlights": [
-      "Star Wars: Unlimited is releasing a new 260+ card set titled The Legacy of Skywalker.",
-      "The set officially launches on February 12, 2027.",
-      "Spotlight Decks feature Rey and Kylo Ren, introducing three new mechanics: Inherit, Bolster, and Purge."
+      "A GTA 6 radio host intentionally rejected bands for the in-game station due to personal dislike.",
+      "Fans complain that the resulting playlist is too old-school and alienates modern metal listeners.",
+      "Community members argue that including the tracks while trash-talking them on-air would have been a better compromise."
     ],
     "socialPulse": {
-      "sentiment": "Hyped",
+      "sentiment": "Backlash",
       "viralPlatforms": [
         "Reddit",
         "X / Twitter",
         "YouTube"
       ],
-      "summary": "Star Wars fans and trading card game enthusiasts are expressing immense excitement over the sequel trilogy finally receiving dedicated tabletop representation. Players are particularly intrigued by how the new mechanics—like Rey's Inherit and Kylo Ren's health-based attack system—faithfully mirror their movie storylines.",
+      "summary": "Players are heavily criticizing the radio host's decision to gatekeep the station based on personal musical preferences. While some understand creative curation, the majority feel it resulted in a stale, outdated playlist that misses the mark.",
       "viewpoints": [
         {
-          "stance": "Sequel Fans Rejoice",
-          "detail": "Many players are thrilled to see characters like Rey and Kylo Ren take center stage in a major card game release. Fans feel that the mechanics brilliantly capture iconic cinematic moments from the sequel films."
+          "stance": "Disappointed by Exclusions",
+          "detail": "Many players feel cheated out of a diverse soundtrack because a host let personal bias dictate the tracklist. They argue that excluding modern bands hurts the overall variety of the in-game radio."
         },
         {
-          "stance": "TCG Strategy Enthusiasts",
-          "detail": "Card game veterans are eager to test out the new mechanics in competitive play and see how the 10th main set shakes up the existing meta. The inclusion of three entirely new gameplay systems has sparked heavy theorycrafting online."
+          "stance": "Missed Roleplay Opportunity",
+          "detail": "Some fans note that the host could have simply played the music while trash-talking the bands on air for comedic effect. This approach would have satisfied the character's persona while still giving the bands exposure."
         }
       ]
     },
-    "category": "Console",
-    "gameTitle": "Star Wars: Unlimited",
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
-    "fanbaseScore": 9,
+    "fanbaseScore": 10,
     "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "February 12, 2027",
-    "isControversy": false,
-    "controversyAngle": "",
+    "releaseWindow": "Fall 2025",
+    "isControversy": true,
+    "controversyAngle": "Radio Tracklist Bias",
     "isTrending": false,
-    "importance": 7,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/star-wars-sequel-trilogy-returns-2027-the-legacy-of-skywalker",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-legacy-of-skywalker-rey-star-wars-unlimited.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp",
-    "publishedAt": "2026-12-19T13:00:17.000Z"
+    "importance": 8,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852",
+    "image": "https://kotaku.com/app/uploads/2026/08/large-1280x720.jpg",
+    "publishedAt": "2026-12-18T23:00:46.000Z"
   },
   {
     "id": "871974ca94005de1",
@@ -1074,56 +1326,6 @@
     "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-19th-december",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.1920x1080.jpg?t=1797001238",
     "publishedAt": "2026-12-19T10:00:00.000Z"
-  },
-  {
-    "id": "ded2e95d6648c75a",
-    "title": "GTA 6 Radio Host Admits Rejecting Bands He Hates, Sparking Fan Outrage",
-    "summary": "Fans are expressing major disappointment after a GTA 6 radio host revealed he rejected specific heavy metal and rock bands because he dislikes them. Community members are frustrated that personal biases have resulted in an outdated and narrow playlist.",
-    "content": [
-      "A live community discussion has shed light on a controversial design choice behind one of the in-game radio stations in GTA 6. According to recent reports, a radio host for the game outright rejected songs from certain bands simply because he personally hates them, preventing those artists from receiving any spotlight.",
-      "Players immediately took to online forums to voice their discontent with the tracklist. Many pointed out that the playlist leans far too heavily into old-school choices, creating an unnecessary disconnect between the game's broader player base and the intended audience for the station.",
-      "Commenters highlighted that the resulting song selection feels alienating, noting that even metal fans find the rotation too dated. Some suggested that the host could have embraced the in-character role by talking trash about the bands on-air instead of cutting them entirely, which would have at least given the artists exposure.",
-      "The revelation has turned into a prominent topic of debate across social platforms, with fans questioning how creative decisions regarding the game's licensed soundtracks are handled. As discussion continues to grow, it highlights how much weight players place on GTA's iconic radio stations."
-    ],
-    "highlights": [
-      "A GTA 6 radio host intentionally rejected bands for the in-game station due to personal dislike.",
-      "Fans complain that the resulting playlist is too old-school and alienates modern metal listeners.",
-      "Community members argue that including the tracks while trash-talking them on-air would have been a better compromise."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players are heavily criticizing the radio host's decision to gatekeep the station based on personal musical preferences. While some understand creative curation, the majority feel it resulted in a stale, outdated playlist that misses the mark.",
-      "viewpoints": [
-        {
-          "stance": "Disappointed by Exclusions",
-          "detail": "Many players feel cheated out of a diverse soundtrack because a host let personal bias dictate the tracklist. They argue that excluding modern bands hurts the overall variety of the in-game radio."
-        },
-        {
-          "stance": "Missed Roleplay Opportunity",
-          "detail": "Some fans note that the host could have simply played the music while trash-talking the bands on air for comedic effect. This approach would have satisfied the character's persona while still giving the bands exposure."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": true,
-    "controversyAngle": "Radio Tracklist Bias",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852",
-    "image": "https://kotaku.com/app/uploads/2026/08/large-1280x720.jpg",
-    "publishedAt": "2026-12-18T23:00:46.000Z"
   },
   {
     "id": "fecd629950de100b",
@@ -1638,58 +1840,6 @@
     "publishedAt": "2026-12-18T14:54:50.000Z"
   },
   {
-    "id": "83b25067f8abf9ac",
-    "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam with progress carryover",
-    "summary": "Ace Combat 8: Wings of Theve has released a brand-new free demo on Steam, allowing players to experience the first four missions of the critically acclaimed arcade flight game. Reviewers have praised the title as a masterpiece, highlighting its blend of high-octane dogfights and dramatic anime-style storytelling. For those convinced by the demo, the full game is currently discounted by 30% during the Steam Winter Sale.",
-    "content": [
-      "Ace Combat 8: Wings of Theve has earned high praise across the industry, securing an impressive 92% score in its September review and being hailed as a masterpiece of arcade flight action. For players who have been on the fence about stepping into the cockpit, a brand-new playable demo is now officially available on Steam.",
-      "The newly released demo gives players a generous taste of the campaign by including the first four missions of the full game. In these opening chapters, players assume the role of the legendary pilot known as the Wings of Theve, leading the Joker Flight squadron into intense aerial battles against the Federation of Central Usea.",
-      "One of the most convenient features of the Steam demo is that player progress will carry over directly into the full game for those who decide to make a purchase. However, players who want to re-experience the opening hours from a blank slate always have the option to start completely fresh.",
-      "Beyond the tight arcade mechanics, Ace Combat 8 distinguishes itself with a heavy dose of anime melodrama and chatty character interactions that elevate the campaign into a full-on soap opera. Reviewers have commended the surprising consistency and quality of the writing, culminating in a massive and dramatic third act.",
-      "Alongside the demo launch, the full version of Ace Combat 8: Wings of Theve is currently featured in the Steam Winter Sale with a 30% discount. The standard edition is available for $49/£38.49/€49, while the deluxe edition is priced at $63/£52.49/€63."
-    ],
-    "highlights": [
-      "A free demo for Ace Combat 8: Wings of Theve is now available on Steam.",
-      "The demo includes the first four missions, letting players face off against the Federation of Central Usea.",
-      "Any progress made in the demo carries over seamlessly into the full game.",
-      "The full game is currently 30% off as part of the ongoing Steam Winter Sale."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Players on Steam and community forums are expressing immense excitement over the surprise drop of the Ace Combat 8 demo. Many are praising the generous four-mission length and confirming that progress carryover makes trying the game risk-free. Veterans and newcomers alike are also debating the game's unique blend of arcade flight mechanics and over-the-top anime melodrama.",
-      "viewpoints": [
-        {
-          "stance": "Excited for the Demo",
-          "detail": "Fans love that developers are bringing back the tradition of substantial game demos with progress carryover. Being able to play the first four missions for free makes it an easy recommendation for anyone hesitant about the genre."
-        },
-        {
-          "stance": "Surprised by the Story",
-          "detail": "Community discussions are heavily focused on the game's soap-opera style narrative and dialogue. While some traditional flight sim purists find the chatty melodrama unusual, most players are thoroughly entertained by the high-stakes dramatic twists."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Ace Combat 8: Wings of Theve",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam",
-    "image": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-1920-80.png",
-    "publishedAt": "2026-12-18T20:04:21.000Z"
-  },
-  {
     "id": "33f7d99ce3ceabb3",
     "title": "Nexus Mods Warns Community to Chill on Unofficial GTA 6 PC Ports and Leaks",
     "summary": "Nexus Mods has officially urged its community to wait for an official PC release rather than downloading unofficial ports based on leaked console files. Cybersecurity experts are also warning that bad actors are using fake GTA 6 PC downloads to spread malware and infostealers.",
@@ -1790,6 +1940,58 @@
     "url": "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=1200",
     "publishedAt": "2026-12-18T14:41:34.000Z"
+  },
+  {
+    "id": "83b25067f8abf9ac",
+    "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam with progress carryover",
+    "summary": "Ace Combat 8: Wings of Theve has released a brand-new free demo on Steam, allowing players to experience the first four missions of the critically acclaimed arcade flight game. Reviewers have praised the title as a masterpiece, highlighting its blend of high-octane dogfights and dramatic anime-style storytelling. For those convinced by the demo, the full game is currently discounted by 30% during the Steam Winter Sale.",
+    "content": [
+      "Ace Combat 8: Wings of Theve has earned high praise across the industry, securing an impressive 92% score in its September review and being hailed as a masterpiece of arcade flight action. For players who have been on the fence about stepping into the cockpit, a brand-new playable demo is now officially available on Steam.",
+      "The newly released demo gives players a generous taste of the campaign by including the first four missions of the full game. In these opening chapters, players assume the role of the legendary pilot known as the Wings of Theve, leading the Joker Flight squadron into intense aerial battles against the Federation of Central Usea.",
+      "One of the most convenient features of the Steam demo is that player progress will carry over directly into the full game for those who decide to make a purchase. However, players who want to re-experience the opening hours from a blank slate always have the option to start completely fresh.",
+      "Beyond the tight arcade mechanics, Ace Combat 8 distinguishes itself with a heavy dose of anime melodrama and chatty character interactions that elevate the campaign into a full-on soap opera. Reviewers have commended the surprising consistency and quality of the writing, culminating in a massive and dramatic third act.",
+      "Alongside the demo launch, the full version of Ace Combat 8: Wings of Theve is currently featured in the Steam Winter Sale with a 30% discount. The standard edition is available for $49/£38.49/€49, while the deluxe edition is priced at $63/£52.49/€63."
+    ],
+    "highlights": [
+      "A free demo for Ace Combat 8: Wings of Theve is now available on Steam.",
+      "The demo includes the first four missions, letting players face off against the Federation of Central Usea.",
+      "Any progress made in the demo carries over seamlessly into the full game.",
+      "The full game is currently 30% off as part of the ongoing Steam Winter Sale."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Players on Steam and community forums are expressing immense excitement over the surprise drop of the Ace Combat 8 demo. Many are praising the generous four-mission length and confirming that progress carryover makes trying the game risk-free. Veterans and newcomers alike are also debating the game's unique blend of arcade flight mechanics and over-the-top anime melodrama.",
+      "viewpoints": [
+        {
+          "stance": "Excited for the Demo",
+          "detail": "Fans love that developers are bringing back the tradition of substantial game demos with progress carryover. Being able to play the first four missions for free makes it an easy recommendation for anyone hesitant about the genre."
+        },
+        {
+          "stance": "Surprised by the Story",
+          "detail": "Community discussions are heavily focused on the game's soap-opera style narrative and dialogue. While some traditional flight sim purists find the chatty melodrama unusual, most players are thoroughly entertained by the high-stakes dramatic twists."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Ace Combat 8: Wings of Theve",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam",
+    "image": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-1920-80.png",
+    "publishedAt": "2026-12-18T20:04:21.000Z"
   },
   {
     "id": "17a84c99a39a572c",
@@ -2200,57 +2402,6 @@
     "publishedAt": "2026-12-17T21:02:52.000Z"
   },
   {
-    "id": "b1d5be4a6b131e00",
-    "title": "Sony Tests Dirty PS5 Consoles Because They Know You Never Clean Them",
-    "summary": "Sony subjects the PlayStation 5 to extreme environmental tests featuring heavy dust buildup to ensure the hardware survives long-term player neglect. Engineers specifically study how console cooling systems handle neglected interiors where dust accumulates over years.",
-    "content": [
-      "When designing modern hardware, console manufacturers must anticipate how real players will actually treat their devices in the wild. According to Sony engineers discussing the intensive development process of the PlayStation 5, a significant amount of testing involves intentionally subjecting the console to extreme environmental conditions and heavy dust accumulations.",
-      "The hardware testing regimen is designed to simulate years of neglect, acknowledging the reality that many users rarely, if ever, dust behind their entertainment centers or clean out their console vents. By observing how dust gathers within the cooling architecture, Sony can refine thermal performance and prevent catastrophic overheating failures over the lifespan of the machine.",
-      "Cooling management has been a critical focus for the PlayStation 5, which utilizes a large fan and a custom liquid-metal thermal interface to dissipate heat efficiently. Testing with contaminated units ensures that these thermal solutions maintain stability even when airflow is severely restricted by particulate buildup in poorly ventilated living spaces.",
-      "While cleaning your console remains a recommended practice to extend its longevity, these behind-the-scenes engineering insights offer reassurance that the hardware is built with a heavy margin of safety. Sony's rigorous stress tests highlight the lengths to which manufacturers go to safeguard systems against typical domestic wear and tear."
-    ],
-    "highlights": [
-      "Sony engineers test PS5 consoles under extreme dust conditions to simulate real-world player neglect.",
-      "Testing accounts for the reality that many users never clean or dust their home entertainment setups.",
-      "Thermal management and cooling systems are heavily scrutinized to prevent overheating from particulate buildup.",
-      "Liquid metal and custom fan designs help the hardware survive restricted airflow environments."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers on social media have reacted with a mix of humor, relief, and validation upon learning about Sony's rigorous hardware dust testing. Many users jokingly admitted to never cleaning their consoles, while others praised the engineering foresight required to account for messy living rooms.",
-      "viewpoints": [
-        {
-          "stance": "Relieved Owners",
-          "detail": "Many players expressed immense relief knowing that the console was deliberately over-engineered to withstand years of accumulated dust. This realization provided peace of mind for users who rarely open their electronics for routine maintenance."
-        },
-        {
-          "stance": "Humorous Accountability",
-          "detail": "A large segment of the community made light-hearted jokes at their own expense regarding how dirty their entertainment setups actually are. Commenters shared funny anecdotes about the alarming amount of dust discovered the rare times they finally cleaned behind their units."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/sony-tests-very-dirty-ps5-consoles-because-it-knows-you-never-dust-back-there-2001010822",
-    "image": "https://kotaku.com/app/uploads/2026/12/Dirty-ps5-1280x720.jpg",
-    "publishedAt": "2026-12-18T20:00:43.000Z"
-  },
-  {
     "id": "40bf5258b2e39790",
     "title": "Injustice 3 Teased by NetherRealm Studios with January 2027 Reveal Date",
     "summary": "NetherRealm Studios has officially sparked excitement among fighting game fans by sharing a Brother Eye teaser for Injustice 3. The announcement confirms that the next transmission and full game details will arrive in January 2027.",
@@ -2301,55 +2452,55 @@
     "publishedAt": "2026-12-17T20:24:31.000Z"
   },
   {
-    "id": "c9358763aac4165f",
-    "title": "The First 10 GTA 6 Mods We Want When It Finally Arrives on PC",
-    "summary": "While a PC release date for Grand Theft Auto 6 remains unconfirmed, PC Gamer editors have already outlined their wishlist for the top ten mods they want to see. From removing restrictive cheat locks and liberating photo mode to adding camping and expanded makeup options, the community is eager to tinker with the blockbuster.",
+    "id": "b1d5be4a6b131e00",
+    "title": "Sony Tests Dirty PS5 Consoles Because They Know You Never Clean Them",
+    "summary": "Sony subjects the PlayStation 5 to extreme environmental tests featuring heavy dust buildup to ensure the hardware survives long-term player neglect. Engineers specifically study how console cooling systems handle neglected interiors where dust accumulates over years.",
     "content": [
-      "We still have no real idea when GTA 6 is coming to PC, but when it finally does, everyone knows mods won't be far behind. Official mod support or no, modders always find a way to tinker and tamper with games, and some enthusiasts are already figuring out ways to experiment even before the PC version is officially available. Just about everyone at PC Gamer who has played GTA 6 on console has enjoyed it immensely, but that still leaves plenty of room for creative improvements.",
-      "One major wishlist item targets the game's unusually restrictive cheat system. Rather than having immediate access, players must first finish the main story and then individually unlock cheats by completing specific challenges, such as doing 100 workouts for body armor or finding ten collectible watches to fast-forward time. Furthermore, cheats cannot be used on saves that haven't beaten the game, and activating any cheat disables saving for that session, prompting editors to hope for a mod that completely uncaps them.",
-      "Editors are also looking to redefine physical constants by bringing back wacky car physics and low-gravity chaos, similar to previous franchise entries. Another prominent desire is a camping mechanic akin to Red Dead Redemption 2, allowing Jason and Lucia to set up camp in the woods of Leonida, cook food, and sleep under the stars rather than being forced to travel across the entire map to a single safehouse.",
-      "Photo mode freedom and home customization are also high on the agenda. Editors want to blast the limits off the tightly leashed photo mode camera, enabling a full noclip freecam without frustrating environmental collisions. Additionally, writers are hoping for mods that let Lucia handle her makeup routines directly from home instead of trekking across the map or being limited to just three safehouse options."
+      "When designing modern hardware, console manufacturers must anticipate how real players will actually treat their devices in the wild. According to Sony engineers discussing the intensive development process of the PlayStation 5, a significant amount of testing involves intentionally subjecting the console to extreme environmental conditions and heavy dust accumulations.",
+      "The hardware testing regimen is designed to simulate years of neglect, acknowledging the reality that many users rarely, if ever, dust behind their entertainment centers or clean out their console vents. By observing how dust gathers within the cooling architecture, Sony can refine thermal performance and prevent catastrophic overheating failures over the lifespan of the machine.",
+      "Cooling management has been a critical focus for the PlayStation 5, which utilizes a large fan and a custom liquid-metal thermal interface to dissipate heat efficiently. Testing with contaminated units ensures that these thermal solutions maintain stability even when airflow is severely restricted by particulate buildup in poorly ventilated living spaces.",
+      "While cleaning your console remains a recommended practice to extend its longevity, these behind-the-scenes engineering insights offer reassurance that the hardware is built with a heavy margin of safety. Sony's rigorous stress tests highlight the lengths to which manufacturers go to safeguard systems against typical domestic wear and tear."
     ],
     "highlights": [
-      "Editors hope mods will remove the game's restrictive post-game challenges and save locks for cheats.",
-      "A dedicated camping mod is desired to bring Red Dead Redemption 2-style outdoor cooking and relaxing routines to Leonida.",
-      "Writers want a fully unlocked noclip freecam for Photo Mode to bypass tight camera leashes and environmental collisions.",
-      "A home makeup mod is requested to give Lucia more styling options right from her own bathroom."
+      "Sony engineers test PS5 consoles under extreme dust conditions to simulate real-world player neglect.",
+      "Testing accounts for the reality that many users never clean or dust their home entertainment setups.",
+      "Thermal management and cooling systems are heavily scrutinized to prevent overheating from particulate buildup.",
+      "Liquid metal and custom fan designs help the hardware survive restricted airflow environments."
     ],
     "socialPulse": {
-      "sentiment": "Mixed",
+      "sentiment": "Hyped",
       "viralPlatforms": [
-        "Reddit",
         "X / Twitter",
+        "Reddit",
         "YouTube"
       ],
-      "summary": "Community discussions around GTA 6 touch on everything from Rockstar's design choices to broader studio philosophy. While many players eagerly discuss gameplay details, side features, and hopes for PC modding, others engage in debates surrounding developer comments on mature storytelling and corporate policies.",
+      "summary": "Gamers on social media have reacted with a mix of humor, relief, and validation upon learning about Sony's rigorous hardware dust testing. Many users jokingly admitted to never cleaning their consoles, while others praised the engineering foresight required to account for messy living rooms.",
       "viewpoints": [
         {
-          "stance": "Excited for PC Modding Potential",
-          "detail": "Many veteran PC players are already planning out quality-of-life adjustments, physics overhauls, and camera tweaks to bypass restrictive console design choices. They view modding as an essential tradition that will ultimately elevate the sandbox experience to new heights."
+          "stance": "Relieved Owners",
+          "detail": "Many players expressed immense relief knowing that the console was deliberately over-engineered to withstand years of accumulated dust. This realization provided peace of mind for users who rarely open their electronics for routine maintenance."
         },
         {
-          "stance": "Critical of Restrictive Systems",
-          "detail": "Some fans agree with editors that locking simple cheats behind tedious post-game challenges and punishing saving restrictions feels unnecessarily restrictive. They argue that once players own the game, they should have the freedom to enjoy sandbox mechanics on their own terms."
+          "stance": "Humorous Accountability",
+          "detail": "A large segment of the community made light-hearted jokes at their own expense regarding how dirty their entertainment setups actually are. Commenters shared funny anecdotes about the alarming amount of dust discovered the rare times they finally cleaned behind their units."
         }
       ]
     },
-    "category": "PC",
-    "gameTitle": "Grand Theft Auto 6",
+    "category": "Console",
+    "gameTitle": "",
     "gameScale": "AAA",
     "fanbaseScore": 10,
-    "isUpcoming": true,
+    "isUpcoming": false,
     "isRumor": false,
-    "releaseWindow": "TBA",
+    "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 8,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods",
-    "image": "https://cdn.mos.cms.futurecdn.net/zBXjPfrsDijbDn8itHz9CE.jpg",
-    "publishedAt": "2026-12-17T19:28:13.000Z"
+    "importance": 5,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/sony-tests-very-dirty-ps5-consoles-because-it-knows-you-never-dust-back-there-2001010822",
+    "image": "https://kotaku.com/app/uploads/2026/12/Dirty-ps5-1280x720.jpg",
+    "publishedAt": "2026-12-18T20:00:43.000Z"
   },
   {
     "id": "5eaabb4c7b35106c",
@@ -2403,157 +2554,6 @@
     "publishedAt": "2026-12-18T18:52:05.000Z"
   },
   {
-    "id": "612e546568db6e66",
-    "title": "GTA 6 Homestead Mod Adds Major Fan-Requested Property Features Not Found in Base Game",
-    "summary": "A newly created GTA 6 mod dubbed the Homestead mod introduces purchasable properties, custom furniture, and pets, directly addressing fan complaints about limited spending options. However, because it runs on unauthorized PC ports and jailbroken consoles, most players cannot access it.",
-    "content": [
-      "Even though Grand Theft Auto 6 features hundreds of hours of content, some players who have beaten or progressed deep into the game have complained that there are not enough places to spend their accumulated wealth. Drawing comparisons to previous titles in the franchise, these fans suspect the lack of high-end real estate might be the result of cut content from development.",
-      "To solve this, a new modification called the Homestead mod has emerged. It introduces 13 properties ranging from cheap apartments to lavish mansions, which can be furnished using over 400 items found throughout the game world. The mod also features custom parking, garages, and even the ability to adopt, name, and customize cats or dogs.",
-      "Despite its appealing features, the mod comes with major restrictions. It requires an unauthorized PC port of the game—stemming from a notorious early leak of the GTA 6 executable—or a jailbroken PlayStation 5 console. Rockstar is currently expected to release an official PC port sometime in 2027, which could eventually open the door for sanctioned mods.",
-      "The absence of property ownership in the base game may be an intentional narrative choice rather than cut content. The story follows Jason and Lucia as fugitives staying in temporary housing while trying to avoid the law, making high-end property purchases unrealistic within the plot's constraints. While some players argue GTA is about criminal fantasy rather than strict realism, others must wait for official updates, future GTA Online integrations, or an official PC version to see if similar features arrive."
-    ],
-    "highlights": [
-      "The Homestead mod adds 13 purchasable properties and over 400 customizable items to GTA 6.",
-      "Players can also adopt, name, and customize the coats of cats and dogs using the mod.",
-      "The modification is limited to unauthorized PC ports and jailbroken PlayStation 5 consoles.",
-      "Rockstar has not officially included property ownership in the base game, reflecting the story's fugitive narrative."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Fans are heavily discussing the limitations of the base game's economy and luxury spending options compared to older Grand Theft Auto entries. While some admire the creativity of the Homestead mod creators, others caution against using unauthorized game builds and point out that the narrative justification for not buying mansions makes sense for Jason and Lucia's fugitive lifestyle.",
-      "viewpoints": [
-        {
-          "stance": "Desire for Sandbox Freedom",
-          "detail": "Many players feel that the core appeal of Grand Theft Auto is indulging in criminal excess and purchasing high-end properties, making the lack of spending options a notable disappointment. They argue that strict narrative realism should not get in the way of sandbox fun and luxury customization."
-        },
-        {
-          "stance": "Narrative Justification",
-          "detail": "Other fans point out that Jason and Lucia are running from the law and constantly trying to lie low, meaning buying grand mansions contradicts the story's survival stakes. They believe the current economic structure serves the plot well, even if it leaves players with fewer luxury outlets."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-homestead-mod-buy-apartment-houses-properties-adopt-pet-pc",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-lucia-holds-gun.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp",
-    "publishedAt": "2026-12-17T18:46:49.000Z"
-  },
-  {
-    "id": "a834db1c6628a2dc",
-    "title": "Vampire Survivors Creator Shadow Drops Brand-New Party Game Called Vampire Party",
-    "summary": "The developer behind Vampire Survivors, poncle, has shocked fans by shadow dropping an entirely new party game titled Vampire Party. The unexpected release brings the studio's signature chaotic energy into a brand-new multiplayer-focused genre.",
-    "content": [
-      "In a major surprise for the gaming community, poncle, the acclaimed studio behind the viral sensation Vampire Survivors, has officially shadow dropped a brand-new title. Titled Vampire Party, the game pivots away from the studio's traditional roguelike bullet-heaven formula into a fresh party game experience.",
-      "The sudden release caught fans completely off guard, as poncle offered no prior marketing campaign or prolonged beta testing phase before bringing the title to players. This stealth-launch strategy mirrors the independent and community-driven ethos that initially propelled Vampire Survivors to massive mainstream success.",
-      "While full mechanical details of Vampire Party are still emerging as players dive into the surprise release, the title promises to capture the whimsical charm and chaotic fun that fans have come to expect from poncle. The shift into the party game genre marks an exciting new direction for the developer.",
-      "Gamers across multiple platforms can now access and explore Vampire Party following its unannounced debut. As the community begins to unpack the hidden depths and multiplayer features of the game, poncle has once again proven its ability to captivate the industry with unexpected moves."
-    ],
-    "highlights": [
-      "Vampire Survivors developer poncle has officially shadow dropped Vampire Party.",
-      "The new game shifts genres into a chaotic party game experience.",
-      "No prior marketing or announcement preceded the surprise release."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Players across social media are expressing immense excitement and disbelief over the sudden shadow drop from poncle. Fans are praising the studio for keeping the release a complete secret while diving headfirst into the game to explore its multiplayer mechanics and party features.",
-      "viewpoints": [
-        {
-          "stance": "Excited for the Surprise",
-          "detail": "Many fans love the nostalgic stealth-drop approach and are eager to jump into a new multiplayer experience created by poncle. They feel that shadow dropping games adds a sense of pure excitement that traditional marketing campaigns lack."
-        },
-        {
-          "stance": "Curious About Gameplay",
-          "detail": "Other community members are closely examining how poncle's chaotic style translates into a party game format. They are sharing early impressions and organizing play sessions to test out the mechanics together."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Vampire Party",
-    "gameScale": "Indie",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/vampire-survivors-developer-shadow-drops-new-game-vampire-party",
-    "image": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-18T19:18:48.000Z"
-  },
-  {
-    "id": "dc44398583b44a5e",
-    "title": "How to Get Doctor Doom & Cyclops Skins in Fortnite: Release Date, Time, & Price",
-    "summary": "Find out all the essential details on securing the upcoming Doctor Doom and Cyclops skins in Fortnite as part of the Avengers: Doomsday Bundle. Discover release dates, timing, and pricing information for these iconic character outfits.",
-    "content": [
-      "Players looking to expand their cosmetic collection in Fortnite will soon have the chance to acquire the Doctor Doom and Cyclops skins. These highly anticipated character outfits are slated to drop as part of the upcoming Avengers: Doomsday Bundle, bringing major Marvel icons directly into the battle royale arena.",
-      "While specific pricing tiers and exact hour-by-hour release schedules can vary depending on regional item shop rotations, players can expect the bundle to arrive alongside scheduled game updates. The collaboration follows a long tradition of major Marvel crossovers within Epic Games' flagship title.",
-      "Fans eager to grab the skins should keep a close eye on the in-game item shop timer and ensure they have enough V-Bucks saved up. Bundles of this magnitude typically feature additional themed cosmetics, such as pickaxes, back blings, and gliders, which may be purchased together or separately.",
-      "As anticipation builds across the community, players are discussing the best ways to prepare their loadouts and V-Bucks balances ahead of the drop. Keep checking official Fortnite channels for the definitive confirmation on the exact release minute and bundle pricing."
-    ],
-    "highlights": [
-      "Doctor Doom and Cyclops skins are arriving as part of the Avengers: Doomsday Bundle.",
-      "Players can expect standard Fortnite item shop pricing rules to apply to the bundle contents.",
-      "The collaboration continues Fortnite's extensive history of Marvel universe crossovers."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans are expressing high levels of excitement across social media platforms regarding the upcoming Marvel crossover. Players are discussing which other characters might join the bundle and planning their V-Bucks purchases ahead of the official item shop release.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Marvel Crossovers",
-          "detail": "Many players believe that these Marvel skin additions are some of the best looking cosmetic designs to hit the game in months. Fans of both X-Men and Fantastic Four are eager to represent their favorite characters in matches."
-        },
-        {
-          "stance": "V-Bucks Economy Concerns",
-          "detail": "Some community members worry about the cumulative cost of acquiring multiple high-profile bundles in a short timeframe. Players emphasize the need to budget carefully given the frequency of major item shop drops."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Fortnite",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Upcoming",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/doctor-doom-cyclops-skin-fortnite",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/fortnite-infinite-ai-backlash.jpg",
-    "publishedAt": "2026-12-17T19:24:14.000Z"
-  },
-  {
     "id": "37c30a8df2356693",
     "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
     "summary": "Sideshow Collectibles has revealed a new official partnership with Rockstar Games to produce high-end sixth-scale collectible figures for Grand Theft Auto 6. Fans on social media are already discussing the partnership alongside recent commentary from Rockstar leadership regarding the game's earnest love story.",
@@ -2604,55 +2604,54 @@
     "publishedAt": "2026-12-17T21:02:00.000Z"
   },
   {
-    "id": "3a5c04d23e846f2c",
-    "title": "Should Lucia Accept Steroids in Grand Theft Auto 6? Here is What Happens",
-    "summary": "During the Making Gainz mission in Grand Theft Auto 6, players must choose whether Lucia accepts or refuses steroids from Nate. Testing shows that your decision does not lock you out of maxing out your strength, changing only minor details in your character's final physique.",
+    "id": "a834db1c6628a2dc",
+    "title": "Vampire Survivors Creator Shadow Drops Brand-New Party Game Called Vampire Party",
+    "summary": "The developer behind Vampire Survivors, poncle, has shocked fans by shadow dropping an entirely new party game titled Vampire Party. The unexpected release brings the studio's signature chaotic energy into a brand-new multiplayer-focused genre.",
     "content": [
-      "Whether Lucia accepts or refuses the steroids during the Making Gainz training sessions in Grand Theft Auto 6 is a pressing dilemma for players worried about locking themselves out of reaching strength level 5. Taking place near the start of Chapter 4, Raul asks Lucia to infiltrate Kordell's gymbro crew after completing the Party Hard missions. During a long training sequence filled with quicktime events, Nate will offer Lucia steroids twice, forcing a split-second decision.",
-      "Testing reveals that it does not matter whether Lucia accepts or refuses the steroids, as she will still end the training sequence with a strength level of 5, a bodybuilder physique, and max enhanced muscle regardless. Even if you start with a low strength level like level 2, refusing the steroids still successfully leads to max strength.",
-      "The only notable difference tied to this choice is a slight variation in Lucia's final appearance. While both versions achieve a very buff look, the steroid-using Lucia displays marginally more defined arm and shoulder muscles alongside slightly stronger visible veins.",
-      "Taking or refusing the steroids leaves the cutscenes unchanged, creates no noticeable difference in quicktime event difficulty, and results in Kordell's crew treating a natty Lucia the same way, with Nate continuing to call her Juice. However, players must still maintain a workout schedule post-mission to ensure Lucia does not lose her hard-earned muscle levels over time."
+      "In a major surprise for the gaming community, poncle, the acclaimed studio behind the viral sensation Vampire Survivors, has officially shadow dropped a brand-new title. Titled Vampire Party, the game pivots away from the studio's traditional roguelike bullet-heaven formula into a fresh party game experience.",
+      "The sudden release caught fans completely off guard, as poncle offered no prior marketing campaign or prolonged beta testing phase before bringing the title to players. This stealth-launch strategy mirrors the independent and community-driven ethos that initially propelled Vampire Survivors to massive mainstream success.",
+      "While full mechanical details of Vampire Party are still emerging as players dive into the surprise release, the title promises to capture the whimsical charm and chaotic fun that fans have come to expect from poncle. The shift into the party game genre marks an exciting new direction for the developer.",
+      "Gamers across multiple platforms can now access and explore Vampire Party following its unannounced debut. As the community begins to unpack the hidden depths and multiplayer features of the game, poncle has once again proven its ability to captivate the industry with unexpected moves."
     ],
     "highlights": [
-      "Choosing to accept or refuse steroids both result in Lucia reaching strength level 5.",
-      "Refusing steroids still allows players to max out strength even starting from level 2.",
-      "The only consequence of the choice is a slight difference in muscle definition and vein appearance.",
-      "Players must still maintain regular workouts after the mission to prevent Lucia from losing muscle."
+      "Vampire Survivors developer poncle has officially shadow dropped Vampire Party.",
+      "The new game shifts genres into a chaotic party game experience.",
+      "No prior marketing or announcement preceded the surprise release."
     ],
     "socialPulse": {
-      "sentiment": "Divided",
+      "sentiment": "Hyped",
       "viralPlatforms": [
-        "Reddit",
         "X / Twitter",
-        "YouTube"
+        "Reddit",
+        "Discord"
       ],
-      "summary": "Players on social media have been discussing both the gameplay implications of the mission choices and broader commentary surrounding Rockstar's narrative design. While some fans debate the mechanical consequences of the steroid choice, others have focused on online discourse and studio policies.",
+      "summary": "Players across social media are expressing immense excitement and disbelief over the sudden shadow drop from poncle. Fans are praising the studio for keeping the release a complete secret while diving headfirst into the game to explore its multiplayer mechanics and party features.",
       "viewpoints": [
         {
-          "stance": "Mechanical Curiosity",
-          "detail": "Players were initially worried that refusing the steroids would permanently hinder character progression or max strength stats. Finding out it is purely a visual cosmetic difference has relieved many completionists."
+          "stance": "Excited for the Surprise",
+          "detail": "Many fans love the nostalgic stealth-drop approach and are eager to jump into a new multiplayer experience created by poncle. They feel that shadow dropping games adds a sense of pure excitement that traditional marketing campaigns lack."
         },
         {
-          "stance": "Broader Industry Commentary",
-          "detail": "Community threads quickly veered away from just gameplay tips to debate broader online reactions and Rockstar management history. Commenters brought up everything from satirical relationship dynamics to corporate labor practices."
+          "stance": "Curious About Gameplay",
+          "detail": "Other community members are closely examining how poncle's chaotic style translates into a party game format. They are sharing early impressions and organizing play sessions to test out the mechanics together."
         }
       ]
     },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
+    "category": "Industry",
+    "gameTitle": "Vampire Party",
+    "gameScale": "Indie",
+    "fanbaseScore": 8,
     "isUpcoming": false,
     "isRumor": false,
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 6,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-making-gainz-steroids-accept-or-refuse",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-take-steroids-decline-decision-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-17T18:36:32.000Z"
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/vampire-survivors-developer-shadow-drops-new-game-vampire-party",
+    "image": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-18T19:18:48.000Z"
   },
   {
     "id": "5629a73c071aaa92",
