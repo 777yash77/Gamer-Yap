@@ -1,4 +1,10 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/2026-02-24-12_38_50-4-fortnite-chapter-2-the-end-event-cinematic-cutscene-with-_the-rock_-youtub.png?w=1200&h=675&fit=crop&fm=webp&q=85::fortnite": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an in-game cinematic shot of The Foundation (The Rock) from Fortnite, which correctly connects to the primary game Fortnite, making it topically relevant despite",
+    "checkedAt": "2026-12-21T00:02:28.695Z"
+  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/007-First-Light-Sequel_12-18-26.jpg::007 first light": {
     "ok": true,
     "score": 8,
@@ -1325,12 +1331,6 @@
     "reason": "The image features official key art / cutscene imagery from Grand Theft Auto 6 showing the main protagonists, Lucia and her partner, in a club setting. It is visually striking, vib",
     "checkedAt": "2026-12-12T02:02:26.741Z"
   },
-  "https://kotaku.com/app/uploads/2026/08/gta-6-top-art-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official-style key art for Grand Theft Auto 6 depicting the main protagonists, making it highly relevant and visually appealing as a thumbnail for an in-game gui",
-    "checkedAt": "2026-12-12T02:01:56.949Z"
-  },
   "https://assetsio.gnwcdn.com/clutch-header.jpg?width=1200&quality=85&format=jpg&auto=webp::clutch": {
     "ok": true,
     "score": 9,
@@ -1474,12 +1474,6 @@
     "score": 9,
     "reason": "The image clearly depicts Tifa from Final Fantasy in a style fitting a crossover announcement with Street Fighter 6, matching the headline's release date context and featuring cris",
     "checkedAt": "2026-12-11T02:01:45.571Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/BcwyFmKigZkQzv2yXvXxPS-1920-80.jpg::bioshock": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image features iconic, high-quality key art from BioShock showing a Big Daddy and a Little Sister, perfectly fitting an article about the BioShock Legacy Editions update.",
-    "checkedAt": "2026-12-11T00:02:31.768Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-discord-respond-potential-subpoena-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -2339,6 +2333,12 @@
     "reason": "The image features an iconic spaceship (resembling the Ebon Hawk from Star Wars: Knights of the Old Republic) flying in space with a planet backdrop, making it extremely relevant a",
     "checkedAt": "2026-12-12T02:02:01.488Z"
   },
+  "https://kotaku.com/app/uploads/2026/08/gta-6-top-art-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official-style key art for Grand Theft Auto 6 depicting the main protagonists, making it highly relevant and visually appealing as a thumbnail for an in-game gui",
+    "checkedAt": "2026-12-12T02:01:56.949Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1796997076::the witcher 4": {
     "ok": true,
     "score": 9,
@@ -2470,6 +2470,12 @@
     "score": 3,
     "reason": "The image features characters from Crossfire, but the article is about Grand Theft Auto 6. Therefore, it is irrelevant despite being visually clear.",
     "checkedAt": "2026-12-11T10:02:39.756Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/BcwyFmKigZkQzv2yXvXxPS-1920-80.jpg::bioshock": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image features iconic, high-quality key art from BioShock showing a Big Daddy and a Little Sister, perfectly fitting an article about the BioShock Legacy Editions update.",
+    "checkedAt": "2026-12-11T00:02:31.768Z"
   },
   "https://cdn.mos.cms.futurecdn.net/wW5BHACDRceAm38wZ94cEH-1920-80.jpg::grand theft auto 6": {
     "ok": true,
@@ -3214,29 +3220,5 @@
     "score": 9,
     "reason": "The image clearly features Fortnite characters and styling, directly matching the game and article context. It is sharp, vibrant, and visually compelling with great composition.",
     "checkedAt": "2026-12-07T00:02:36.126Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/06/bethesda-helps-terminally-ill-fan-1796595102179.png?width=1280&format=jpg&auto=webp&quality=80::the elder scrolls 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly relates to the touching news story about Bethesda inviting a sick fan to play The Elder Scrolls 6 early, showing the fan alongside Todd Howard at the studio. It ",
-    "checkedAt": "2026-12-07T00:02:27.302Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/39210/ss_a70cbc9141d47a6e97f03da381a05bda44ceb847.1920x1080.jpg?t=1796009269::final fantasy xiv": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an official in-game cinematic screenshot from Final Fantasy XIV showing characters clearly, fitting the article about character transformations and updates. The ",
-    "checkedAt": "2026-12-07T00:02:17.759Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/ff14-evercold-live-letter-94-summary-character-customization-details-mmorpg-final-fantasy-xiv-776x436.jpg::final fantasy xiv": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image is relevant to Final Fantasy XIV and character customization, but it suffers from an awkward, unflattering extreme close-up head crop that cuts off the top of the head an",
-    "checkedAt": "2026-12-07T00:02:12.923Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/ff14-evercold-live-letter-94-summary-character-customization-details-mmorpg-final-fantasy-xiv.jpg::final fantasy xiv": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image clearly shows a character from Final Fantasy XIV, making it topically relevant to the article. However, it suffers from a very tight, awkward head crop, low fidelity, and",
-    "checkedAt": "2026-12-07T00:02:08.386Z"
   }
 }

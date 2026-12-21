@@ -1,5 +1,105 @@
 [
   {
+    "id": "3bf9c698312c60b9",
+    "title": "Epic Games Sets Ban on AI Training for Its Products in Ironic New Terms of Service",
+    "summary": "Epic Games has announced controversial changes to its Terms of Service, explicitly prohibiting the use of its games like Fortnite and Rocket League as training input for generative AI. The move has sparked fierce online debate due to CEO Tim Sweeney and other executives frequently advocating for and utilizing AI tools within the company's business model.",
+    "content": [
+      "Epic Games has begun sending out email notices regarding upcoming changes to its Terms of Service, which are set to take effect on January 21, 2027. These new terms will apply broadly across all of its major titles, including Fortnite, Rocket League, and Fall Guys. While terms of service updates are typically ignored by the general player base, this particular revision caught the attention of gamers due to its specific focus on artificial intelligence.",
+      "Beginning January 21, 2027, the updated terms will prohibit the use of Epic Games' code and content as training input for any generative AI program, machine learning, deep learning, or neural networks. Article 3 of the preview strictly forbids extracting code or content from licensed products for prompt-based input where a generative AI program trains on the data. Additionally, the updated rules stipulate that parents and legal guardians will be held entirely responsible for all minor account activity, including all purchases and redemptions.",
+      "The inclusion of these anti-AI training clauses has generated substantial community backlash because Epic Games has openly and aggressively integrated artificial intelligence into its operations. CEO Tim Sweeney has previously stated that the company will use AI for anything they can make better and faster, and executives have frequently advocated for the technology on social media despite damaging relations with fans. Players have criticized the company for hypocrisy, noting that its own launcher features AI elements and games like Fortnite have faced scrutiny over AI art generation.",
+      "The policy updates also serve as a protective measure following past legal hurdles, such as the Federal Trade Commission case in 2022. However, the disconnect between Epic Games protecting its own intellectual property from AI scraping while simultaneously championing AI tools internally has become a major focal point for discussion across platforms like X, Twitter, and Reddit, where community members continue to voice their frustrations."
+    ],
+    "highlights": [
+      "Epic Games' new Terms of Service will prohibit using its games as training input for generative AI starting January 21, 2027.",
+      "The policy applies across major titles like Fortnite, Rocket League, and Fall Guys.",
+      "Fans have criticized the move as hypocritical because CEO Tim Sweeney and Epic executives openly advocate for and utilize AI in their products.",
+      "Parents and legal guardians will also be held strictly responsible for all account usage and purchases made by minors."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Gamers across social media have reacted with heavy criticism and mockery toward Epic Games, calling out the company's hypocrisy regarding artificial intelligence. While executives defend internal AI usage, players are slamming the decision to block AI training on Epic's products while simultaneously pushing AI art and tools in games like Fortnite. Furthermore, community members are frustrated by senior staff engaging in online arguments with users over the ongoing AI controversy.",
+      "viewpoints": [
+        {
+          "stance": "Hypocrisy and Backlash",
+          "detail": "Many players argue that it is deeply hypocritical for Epic Games to shield its own code from AI training while aggressively pushing AI-generated art and tools into their games and launcher. Community members feel the company wants the benefits of generative AI without respecting the broader creative ecosystem."
+        },
+        {
+          "stance": "Corporate Tone-Deafness",
+          "detail": "Commenters on Reddit and X have expressed frustration with Epic's leadership, noting that senior staff attempting to run damage control by fighting with random social media users only worsens public relations. Fans feel alienated by what they view as an increasingly corporate and anti-consumer direction."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Fortnite",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "January 21, 2027",
+    "isControversy": true,
+    "controversyAngle": "AI Training Backlash",
+    "isTrending": true,
+    "importance": 8,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/2026-02-24-12_38_50-4-fortnite-chapter-2-the-end-event-cinematic-cutscene-with-_the-rock_-youtub.png?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-20T21:03:51.000Z"
+  },
+  {
+    "id": "f657753b68604013",
+    "title": "Lady Gaga Won't Sing in The Witcher 4, Director Confirms",
+    "summary": "Director Sebastian Kalemba has confirmed that pop superstar Lady Gaga will not be singing in The Witcher 4. However, he has assured fans that her upcoming performance will still deliver and not disappoint.",
+    "content": [
+      "Rumors and speculation have swirled regarding Lady Gaga's involvement in the upcoming blockbuster The Witcher 4, particularly concerning whether she would contribute a musical track to the game.",
+      "However, game director Sebastian Kalemba has officially cleared up the confusion during a recent interview by confirming that she will not be singing in the title.",
+      "Despite the absence of her vocals on the soundtrack, Kalemba explicitly promised that her performance in the game will still meet expectations and will not disappoint eager fans.",
+      "As CD Projekt Red continues development on the next major installment in the beloved fantasy franchise, further details regarding the full voice cast and soundtrack contributions are expected to emerge closer to launch."
+    ],
+    "highlights": [
+      "Director Sebastian Kalemba confirms Lady Gaga will not sing in The Witcher 4.",
+      "Despite no musical contribution, developers promise her performance will not disappoint.",
+      "Official confirmation puts an end to recent fan speculation and rumors."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "The community has expressed a mix of relief and mild curiosity following the confirmation. While some purists are glad the franchise is sticking to its traditional musical style, others who were hoping for a major pop crossover are slightly let down despite the director's assurances.",
+      "viewpoints": [
+        {
+          "stance": "Traditionalist Relief",
+          "detail": "Many long-time fans feel that avoiding massive celebrity pop features helps maintain the immersive medieval fantasy atmosphere of the franchise."
+        },
+        {
+          "stance": "Curious Optimism",
+          "detail": "Other players remain intrigued by her involvement in the project and are trusting the director's promise that her performance will still be impressive."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "The Witcher 4",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1797610662",
+    "publishedAt": "2026-12-20T21:53:52.000Z"
+  },
+  {
     "id": "0bd3a5ac6cc570b7",
     "title": "Lady Gaga Praises The Witcher 4 Motion Capture as 'So Freeing' Without Makeup",
     "summary": "Pop superstar Lady Gaga has opened up about her experience doing motion capture for The Witcher 4, describing the process as uniquely freeing because it required no heavy makeup or high fashion. She emphasized her desire to fully respect and honor the dedicated fanbase of the franchise.",
@@ -152,56 +252,6 @@
     "publishedAt": "2026-12-20T19:19:15.000Z"
   },
   {
-    "id": "e86cf57490c3e46a",
-    "title": "Former Destiny Designer Advises Developers To Ignore Reddit",
-    "summary": "Former Destiny designer Max Nichols has advised fellow game developers to ignore Reddit when building multiplayer games. Nichols revealed that teams frequently checked the platform multiple times a week, highlighting the challenge of balancing real player data with noisy community perceptions.",
-    "content": [
-      "Former Destiny designer Max Nichols has offered a candid piece of advice to other video game developers: ignore Reddit entirely. Speaking about the delicate art of crafting a successful multiplayer experience, Nichols pointed out the psychological trap that online forums can present for development teams striving to understand their player base.",
-      "According to Nichols, keeping a pulse on the community is notoriously difficult because forums tend to amplify a loud, niche vocal minority rather than the silent majority of players. Despite this recognized risk, he openly admitted that developers were frequently guilty of checking platforms like Reddit at least a few times a week during active development cycles.",
-      "The core challenge for studios, as Nichols frames it, lies in delicately balancing hard telemetry and reality against subjective community perception. When developers allow online feedback loops to heavily dictate design choices, it can sometimes distort the broader vision of what the actual player population is experiencing in-game.",
-      "While online discussion boards remain a primary hub for player sentiment, Nichols' insights shed light on the complicated relationship between game creators and digital communities. As multiplayer live-service games continue to evolve, the debate over how much attention developers should pay to public forums remains an ongoing topic within the industry."
-    ],
-    "highlights": [
-      "Former Destiny designer Max Nichols advises developers to ignore Reddit.",
-      "Nichols admits that development teams frequently checked Reddit multiple times a week.",
-      "Balancing hard reality against subjective community perception is a major challenge.",
-      "Online forums often amplify loud vocal minorities over the silent majority."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players and developers are discussing the eternal tug-of-war between community feedback and creative vision. Some gamers argue that listening to forums helps developers catch critical flaws and balance issues quickly, while others agree that online echo chambers often breed toxic negativity and unrealistic demands.",
-      "viewpoints": [
-        {
-          "stance": "Pro-Feedback",
-          "detail": "Many players believe developers need to stay connected to forums because communities often identify broken mechanics and quality-of-life needs much faster than internal testing teams. Ignoring player hubs entirely risks completely alienating the most dedicated segment of the player base."
-        },
-        {
-          "stance": "Anti-Echo Chamber",
-          "detail": "Other community members support Nichols' advice, noting that subreddits frequently turn into toxic echo chambers that do not represent the vast majority of casual players. Developers trying to appease every vocal complaint online often end up ruining the core experience for everyone else."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Destiny",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419",
-    "image": "https://kotaku.com/app/uploads/2025/09/2025_Behemoth_Reveal_Press_Kit_Mission_COMPRESSED_13-1280x720.jpg",
-    "publishedAt": "2026-12-20T19:47:08.000Z"
-  },
-  {
     "id": "cd1205d327cf72ec",
     "title": "Steam Replay 2026 Shows Just 10 Percent of Playtime Went to New Releases",
     "summary": "Data from Steam Replay 2026 reveals that only 10 percent of total platform playtime went to games released this year. Meanwhile, older titles continue to dominate, with games over eight years old accounting for nearly half of all playtime.",
@@ -251,6 +301,56 @@
     "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
     "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-20T17:18:10.000Z"
+  },
+  {
+    "id": "e86cf57490c3e46a",
+    "title": "Former Destiny Designer Advises Developers To Ignore Reddit",
+    "summary": "Former Destiny designer Max Nichols has advised fellow game developers to ignore Reddit when building multiplayer games. Nichols revealed that teams frequently checked the platform multiple times a week, highlighting the challenge of balancing real player data with noisy community perceptions.",
+    "content": [
+      "Former Destiny designer Max Nichols has offered a candid piece of advice to other video game developers: ignore Reddit entirely. Speaking about the delicate art of crafting a successful multiplayer experience, Nichols pointed out the psychological trap that online forums can present for development teams striving to understand their player base.",
+      "According to Nichols, keeping a pulse on the community is notoriously difficult because forums tend to amplify a loud, niche vocal minority rather than the silent majority of players. Despite this recognized risk, he openly admitted that developers were frequently guilty of checking platforms like Reddit at least a few times a week during active development cycles.",
+      "The core challenge for studios, as Nichols frames it, lies in delicately balancing hard telemetry and reality against subjective community perception. When developers allow online feedback loops to heavily dictate design choices, it can sometimes distort the broader vision of what the actual player population is experiencing in-game.",
+      "While online discussion boards remain a primary hub for player sentiment, Nichols' insights shed light on the complicated relationship between game creators and digital communities. As multiplayer live-service games continue to evolve, the debate over how much attention developers should pay to public forums remains an ongoing topic within the industry."
+    ],
+    "highlights": [
+      "Former Destiny designer Max Nichols advises developers to ignore Reddit.",
+      "Nichols admits that development teams frequently checked Reddit multiple times a week.",
+      "Balancing hard reality against subjective community perception is a major challenge.",
+      "Online forums often amplify loud vocal minorities over the silent majority."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players and developers are discussing the eternal tug-of-war between community feedback and creative vision. Some gamers argue that listening to forums helps developers catch critical flaws and balance issues quickly, while others agree that online echo chambers often breed toxic negativity and unrealistic demands.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Feedback",
+          "detail": "Many players believe developers need to stay connected to forums because communities often identify broken mechanics and quality-of-life needs much faster than internal testing teams. Ignoring player hubs entirely risks completely alienating the most dedicated segment of the player base."
+        },
+        {
+          "stance": "Anti-Echo Chamber",
+          "detail": "Other community members support Nichols' advice, noting that subreddits frequently turn into toxic echo chambers that do not represent the vast majority of casual players. Developers trying to appease every vocal complaint online often end up ruining the core experience for everyone else."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Destiny",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419",
+    "image": "https://kotaku.com/app/uploads/2025/09/2025_Behemoth_Reveal_Press_Kit_Mission_COMPRESSED_13-1280x720.jpg",
+    "publishedAt": "2026-12-20T19:47:08.000Z"
   },
   {
     "id": "312748fbb99a6e1c",
@@ -304,57 +404,6 @@
     "publishedAt": "2026-12-20T15:00:00.000Z"
   },
   {
-    "id": "65db02e82f45611b",
-    "title": "What was your favorite video game track of 2026? PC Gamer wants to know",
-    "summary": "PC Gamer is reflecting on the incredible video game music, audio design, and memorable soundtracks that defined 2026. Staff and readers alike are sharing their top musical picks from a year that saw releases like Crimson Desert, Resident Evil Requiem, Mewgenics, and Queen's Domain.",
-    "content": [
-      "Welcome to Critical Hit, where the PC Gamer team celebrates and laments all things videogame music, audio design, and the ways our favorite games make our ears tingle. It is hard to believe that 2026 is almost finished, having simultaneously felt like both the longest and shortest year yet. Big titles like Crimson Desert and Resident Evil Requiem feel like a distant memory, or in the case of Crimson Desert, a bit of a fever dream.",
-      "The approach of the new year provides a great opportunity to reflect on the months that came before it. Although the latter half of the year experienced a relatively quiet launch period—especially for PC players waiting on Rockstar—there have still been plenty of fantastic games featuring banger soundtracks that pleasantly tickle our ears.",
-      "The publication is currently asking readers about their personal videogame music picks for 2026. Players are invited to consider whether they were endeared to Mewgenics' cat-themed cacophony, if Highguard's soundtrack stuck with them despite its brief 45-day existence, or if they are obsessed with the music of Queen's Domain.",
-      "Looking through the 2026 PC games release calendar reveals numerous cracking games and plenty of excellent musical numbers tucked amongst titles players might have missed. Fans can either vote in the provided poll featuring options from games released this year or drop a comment to share their favorite track or song, while keeping an eye out for PC Gamer's official staff selections."
-    ],
-    "highlights": [
-      "Reflecting on the best video game music and audio design of 2026",
-      "Mentioning notable 2026 releases including Crimson Desert, Resident Evil Requiem, and Mewgenics",
-      "PC Gamer is asking readers to vote in a poll and share their favorite tracks in the comments",
-      "Upcoming staff picks from the PC Gamer team will be shared in the coming weeks"
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Gamers are actively debating their favorite soundtracks of the year, highlighting standout compositions from both major blockbusters and smaller indie titles. While some players are fondly remembering brief experiences like Highguard or quirky releases like Mewgenics, others are heavily praising deeper atmospheric scores from games like Queen's Domain.",
-      "viewpoints": [
-        {
-          "stance": "Indie Soundtracks Stand Out",
-          "detail": "Many players argue that smaller indie titles and quirky releases like Mewgenics delivered much more memorable and creative audio experiences this year than major blockbusters. Fans love discussing how unique stylistic choices in indie games translate into earworms that stick around long after finishing the game."
-        },
-        {
-          "stance": "Blockbuster Immersion",
-          "detail": "Other community members focus on the cinematic impact of orchestral scores and audio design found in major 2026 releases like Crimson Desert and Resident Evil Requiem. These players emphasize how high-budget soundscapes elevate tension and make the world feel genuinely alive."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 4,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026",
-    "image": "https://cdn.mos.cms.futurecdn.net/vREjgDxAK7JJiPEYFq5bD7-1920-80.jpg",
-    "publishedAt": "2026-12-20T18:00:00.000Z"
-  },
-  {
     "id": "a32f8b3e7f211a1f",
     "title": "Like a Dragon Boss Issues Apology For Comments On Female Players, Reaffirms Focus On 'Grown Men'",
     "summary": "RGG Studio head Masayoshi Yokoyama has issued an apology after his recent remarks regarding the Like a Dragon franchise's female player base caused a stir online. While clarifying his statements, Yokoyama simultaneously reaffirmed that the long-running series will continue to target its core demographic of adult men.",
@@ -404,6 +453,57 @@
     "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
     "image": "https://assetsio.gnwcdn.com/like-a-dragon-infinite-wealth-ichiban-celebrating-passing-exam.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-20T11:57:30.000Z"
+  },
+  {
+    "id": "65db02e82f45611b",
+    "title": "What was your favorite video game track of 2026? PC Gamer wants to know",
+    "summary": "PC Gamer is reflecting on the incredible video game music, audio design, and memorable soundtracks that defined 2026. Staff and readers alike are sharing their top musical picks from a year that saw releases like Crimson Desert, Resident Evil Requiem, Mewgenics, and Queen's Domain.",
+    "content": [
+      "Welcome to Critical Hit, where the PC Gamer team celebrates and laments all things videogame music, audio design, and the ways our favorite games make our ears tingle. It is hard to believe that 2026 is almost finished, having simultaneously felt like both the longest and shortest year yet. Big titles like Crimson Desert and Resident Evil Requiem feel like a distant memory, or in the case of Crimson Desert, a bit of a fever dream.",
+      "The approach of the new year provides a great opportunity to reflect on the months that came before it. Although the latter half of the year experienced a relatively quiet launch period—especially for PC players waiting on Rockstar—there have still been plenty of fantastic games featuring banger soundtracks that pleasantly tickle our ears.",
+      "The publication is currently asking readers about their personal videogame music picks for 2026. Players are invited to consider whether they were endeared to Mewgenics' cat-themed cacophony, if Highguard's soundtrack stuck with them despite its brief 45-day existence, or if they are obsessed with the music of Queen's Domain.",
+      "Looking through the 2026 PC games release calendar reveals numerous cracking games and plenty of excellent musical numbers tucked amongst titles players might have missed. Fans can either vote in the provided poll featuring options from games released this year or drop a comment to share their favorite track or song, while keeping an eye out for PC Gamer's official staff selections."
+    ],
+    "highlights": [
+      "Reflecting on the best video game music and audio design of 2026",
+      "Mentioning notable 2026 releases including Crimson Desert, Resident Evil Requiem, and Mewgenics",
+      "PC Gamer is asking readers to vote in a poll and share their favorite tracks in the comments",
+      "Upcoming staff picks from the PC Gamer team will be shared in the coming weeks"
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Gamers are actively debating their favorite soundtracks of the year, highlighting standout compositions from both major blockbusters and smaller indie titles. While some players are fondly remembering brief experiences like Highguard or quirky releases like Mewgenics, others are heavily praising deeper atmospheric scores from games like Queen's Domain.",
+      "viewpoints": [
+        {
+          "stance": "Indie Soundtracks Stand Out",
+          "detail": "Many players argue that smaller indie titles and quirky releases like Mewgenics delivered much more memorable and creative audio experiences this year than major blockbusters. Fans love discussing how unique stylistic choices in indie games translate into earworms that stick around long after finishing the game."
+        },
+        {
+          "stance": "Blockbuster Immersion",
+          "detail": "Other community members focus on the cinematic impact of orchestral scores and audio design found in major 2026 releases like Crimson Desert and Resident Evil Requiem. These players emphasize how high-budget soundscapes elevate tension and make the world feel genuinely alive."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 4,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026",
+    "image": "https://cdn.mos.cms.futurecdn.net/vREjgDxAK7JJiPEYFq5bD7-1920-80.jpg",
+    "publishedAt": "2026-12-20T18:00:00.000Z"
   },
   {
     "id": "0ca8644b211d9a85",
@@ -561,57 +661,6 @@
     "publishedAt": "2026-12-20T12:41:58.000Z"
   },
   {
-    "id": "feee50de561a57e8",
-    "title": "Nighthawks Is A 30-Hour Vampire RPG That Masters Horror, Mystery, And Tone",
-    "summary": "Nighthawks is a text-based vampire RPG that delivers surprising tonal variety, shifting from political squabbles between factions to bizarre side quests and terrifying self-contained stories. Running for over 30 hours, the game combines horror, comedy, and mystery into a memorable narrative experience.",
-    "content": [
-      "Horror games are often quite short, but Nighthawks breaks the mold as a text-based vampire RPG that players can easily spend over 30 hours exploring. Set in a world where humanity has only recently discovered the existence of blood-drinkers, fledgling vampires must navigate a fractured society where mortal fanatics and undead factions alike are all fighting for dominance.",
-      "Factions on the vampire side range from peaceful integrationists who drink ethically sourced bottled blood to ruthless elites looking to rule the night. Despite this grand political backdrop, the game's standout moments often come from its self-contained stories. A prime example is the 'Broken Toys' questline involving a haunted dollhouse, which proved so deeply disturbing that developers had to patch in an option for players to opt out.",
-      "Beyond its horror roots, Nighthawks excels at tonal variety by effortlessly weaving in comedy, mystery, and romance. Players can investigate high-society crimes in 'Madness in the Blood,' befriend naive vampire hunters to play a parody of Vampire: The Masquerade, or help a chirpy orphan girl who talks to rats settle disputes between rodent gangs.",
-      "The game draws comparisons to short-story anthologies, transitioning seamlessly from political intrigue and grand arcs to intimate moments like delivering a moving eulogy or assisting a stage magician. This eclectic mix of haunting horrors and lighthearted diversions makes it one of the most uniquely engaging narrative games of the year."
-    ],
-    "highlights": [
-      "A 30-hour text-based vampire RPG featuring deep political factionalism between undead and mortals.",
-      "Includes the infamous 'Broken Toys' haunted house quest, which required a patch to let players skip it if it became too terrifying.",
-      "Features wide tonal variety, shifting from dark horror to comedy, mysteries, and parodies of Vampire: The Masquerade.",
-      "Highlighted as a standout personal favorite by the PC Gamer team for its memorable storytelling and side quests."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Steam"
-      ],
-      "summary": "Players on social media frequently point to the haunting 'Broken Toys' questline as a standout, terrifying experience that leaves a lasting impression. Others praise the game's impressive tonal whiplash, balancing genuinely creepy horror scenarios with lighthearted comedy, detective work, and bizarre side activities.",
-      "viewpoints": [
-        {
-          "stance": "Praise for Horror and Tonal Variety",
-          "detail": "Fans love how the game seamlessly shifts between high-stakes political intrigue, comedy, and genuinely unsettling horror elements like the dollhouse quest. The variety prevents the narrative fatigue often found in strictly linear horror games."
-        },
-        {
-          "stance": "Intimidation by Content Intensity",
-          "detail": "Some players found specific self-contained horror arcs, such as the haunted house storyline, to be intensely scary and distressing. This led to widespread discussions about the necessity of the patch that allowed players to bypass the terrifying segment."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Nighthawks",
-    "gameScale": "Indie",
-    "fanbaseScore": 4,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1221950/0d37810b2cdcef6669fc9a472e23aad5da2c1536/ss_0d37810b2cdcef6669fc9a472e23aad5da2c1536.1920x1080.jpg?t=1790085705",
-    "publishedAt": "2026-12-20T18:00:00.000Z"
-  },
-  {
     "id": "5dd2a5510cdc9842",
     "title": "Ken Levine clarifies he is 'not meaningfully involved' with upcoming BioShock remake",
     "summary": "Ken Levine has clarified that he has no meaningful involvement in the newly announced ground-up BioShock remake being developed by Certain Affinity and Lightkeeper. Although consulted briefly by 2K about potential improvements, Levine remains supportive and excited to see the final product as a consumer.",
@@ -714,6 +763,57 @@
     "publishedAt": "2026-12-20T02:15:16.000Z"
   },
   {
+    "id": "feee50de561a57e8",
+    "title": "Nighthawks Is A 30-Hour Vampire RPG That Masters Horror, Mystery, And Tone",
+    "summary": "Nighthawks is a text-based vampire RPG that delivers surprising tonal variety, shifting from political squabbles between factions to bizarre side quests and terrifying self-contained stories. Running for over 30 hours, the game combines horror, comedy, and mystery into a memorable narrative experience.",
+    "content": [
+      "Horror games are often quite short, but Nighthawks breaks the mold as a text-based vampire RPG that players can easily spend over 30 hours exploring. Set in a world where humanity has only recently discovered the existence of blood-drinkers, fledgling vampires must navigate a fractured society where mortal fanatics and undead factions alike are all fighting for dominance.",
+      "Factions on the vampire side range from peaceful integrationists who drink ethically sourced bottled blood to ruthless elites looking to rule the night. Despite this grand political backdrop, the game's standout moments often come from its self-contained stories. A prime example is the 'Broken Toys' questline involving a haunted dollhouse, which proved so deeply disturbing that developers had to patch in an option for players to opt out.",
+      "Beyond its horror roots, Nighthawks excels at tonal variety by effortlessly weaving in comedy, mystery, and romance. Players can investigate high-society crimes in 'Madness in the Blood,' befriend naive vampire hunters to play a parody of Vampire: The Masquerade, or help a chirpy orphan girl who talks to rats settle disputes between rodent gangs.",
+      "The game draws comparisons to short-story anthologies, transitioning seamlessly from political intrigue and grand arcs to intimate moments like delivering a moving eulogy or assisting a stage magician. This eclectic mix of haunting horrors and lighthearted diversions makes it one of the most uniquely engaging narrative games of the year."
+    ],
+    "highlights": [
+      "A 30-hour text-based vampire RPG featuring deep political factionalism between undead and mortals.",
+      "Includes the infamous 'Broken Toys' haunted house quest, which required a patch to let players skip it if it became too terrifying.",
+      "Features wide tonal variety, shifting from dark horror to comedy, mysteries, and parodies of Vampire: The Masquerade.",
+      "Highlighted as a standout personal favorite by the PC Gamer team for its memorable storytelling and side quests."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "Steam"
+      ],
+      "summary": "Players on social media frequently point to the haunting 'Broken Toys' questline as a standout, terrifying experience that leaves a lasting impression. Others praise the game's impressive tonal whiplash, balancing genuinely creepy horror scenarios with lighthearted comedy, detective work, and bizarre side activities.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Horror and Tonal Variety",
+          "detail": "Fans love how the game seamlessly shifts between high-stakes political intrigue, comedy, and genuinely unsettling horror elements like the dollhouse quest. The variety prevents the narrative fatigue often found in strictly linear horror games."
+        },
+        {
+          "stance": "Intimidation by Content Intensity",
+          "detail": "Some players found specific self-contained horror arcs, such as the haunted house storyline, to be intensely scary and distressing. This led to widespread discussions about the necessity of the patch that allowed players to bypass the terrifying segment."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Nighthawks",
+    "gameScale": "Indie",
+    "fanbaseScore": 4,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1221950/0d37810b2cdcef6669fc9a472e23aad5da2c1536/ss_0d37810b2cdcef6669fc9a472e23aad5da2c1536.1920x1080.jpg?t=1790085705",
+    "publishedAt": "2026-12-20T18:00:00.000Z"
+  },
+  {
     "id": "83da261d37b7c78c",
     "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
     "summary": "A viral clip has revealed a clever glitch involving an SUV and a pile of tires that allows players to register a military war machine just like a normal vehicle. Meanwhile, industry executives are sparking heavy debate over whether AI could replicate a GTA-tier blockbuster by 2027.",
@@ -808,7 +908,7 @@
     "releaseWindow": "February 18, next year",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware",
@@ -1321,7 +1421,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "Rock Paper Shotgun",
     "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
@@ -2350,57 +2450,6 @@
     "publishedAt": "2026-12-18T18:00:48.000Z"
   },
   {
-    "id": "71e0f0a65ef5ab5d",
-    "title": "Four Years After Leaving Early Access, Survival Sim Raft Announces Its First Major Expansion The Deep",
-    "summary": "Popular survival crafting game Raft is finally receiving its first expansion, titled Raft: The Deep, more than four years after its 1.0 launch. Developed by Redbeet Interactive, the DLC will focus heavily on underwater exploration and sunken facilities, with a release window set for early 2027.",
-    "content": [
-      "Over four years since it launched out of Steam early access, popular survival sim Raft is getting an expansion. Simply titled Raft: The Deep, the DLC will see players venture further beneath the waves, exploring the ocean floor and strange underwater facilities in Raft's post-apocalyptic world.",
-      "Developer Redbeet Interactive announced the expansion with a short trailer, showing a group of survivors descending into the depths inside a diving bell and exploring new subaquatic biomes. The studio teased that the waters will be filled with untold tales, perilous puzzles, and sunken ruins.",
-      "Redbeet has been largely quiet since the 1.0 launch of Raft in 2022, making The Deep the studio's first major announcement in years. Despite the radio silence, the game maintains a solid player base, pulling in over 14,000 concurrent players on Steam according to SteamDB data.",
-      "Raft is celebrated for letting players take their base with them on the ocean, solving a common backtracking issue in the survival genre. For players looking to jump in ahead of the expansion, the base game is currently discounted during Steam's winter sale, while The Deep is slated to launch in early 2027."
-    ],
-    "highlights": [
-      "Raft's first expansion is officially titled Raft: The Deep.",
-      "The DLC centers around deep-sea exploration, diving bells, and underwater facilities.",
-      "Redbeet Interactive plans to release the expansion in early 2027.",
-      "The base game currently maintains over 14,000 concurrent players on Steam."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Fans of Raft are expressing genuine surprise and excitement over the unexpected announcement of new content after years of developer silence. Many are discussing how the diving bell mechanic and underwater biomes will compare to other dedicated subaquatic survival titles like Subnautica.",
-      "viewpoints": [
-        {
-          "stance": "Excited for New Content",
-          "detail": "Many veteran players are thrilled that Redbeet is returning to the game with a substantial expansion after years of no major updates. They are particularly eager to see how the base-building mechanics interact with deep-sea environments."
-        },
-        {
-          "stance": "Curious About Depth",
-          "detail": "Some community members are wondering if the underwater mechanics will be robust enough to rival dedicated subaquatic games. They hope the perilous puzzles and sunken ruins offer a distinct challenge compared to surface-level survival."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Raft",
-    "gameScale": "Indie",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Early 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion",
-    "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg",
-    "publishedAt": "2026-12-19T12:16:41.000Z"
-  },
-  {
     "id": "fd45acec26b1478b",
     "title": "Guild Wars 3 Unveils Its Fourth And Final Launch Species: The Magic-Sprung Vahti",
     "summary": "ArenaNet has revealed the Vahti as the fourth and final playable species coming to Guild Wars 3 at launch. Descended from the magic spirits of Orr, the Vahti join humans, Asura, and Kodan as players prepare for the upcoming MMO.",
@@ -2451,6 +2500,57 @@
     "url": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
     "image": "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-18T09:17:10.000Z"
+  },
+  {
+    "id": "71e0f0a65ef5ab5d",
+    "title": "Four Years After Leaving Early Access, Survival Sim Raft Announces Its First Major Expansion The Deep",
+    "summary": "Popular survival crafting game Raft is finally receiving its first expansion, titled Raft: The Deep, more than four years after its 1.0 launch. Developed by Redbeet Interactive, the DLC will focus heavily on underwater exploration and sunken facilities, with a release window set for early 2027.",
+    "content": [
+      "Over four years since it launched out of Steam early access, popular survival sim Raft is getting an expansion. Simply titled Raft: The Deep, the DLC will see players venture further beneath the waves, exploring the ocean floor and strange underwater facilities in Raft's post-apocalyptic world.",
+      "Developer Redbeet Interactive announced the expansion with a short trailer, showing a group of survivors descending into the depths inside a diving bell and exploring new subaquatic biomes. The studio teased that the waters will be filled with untold tales, perilous puzzles, and sunken ruins.",
+      "Redbeet has been largely quiet since the 1.0 launch of Raft in 2022, making The Deep the studio's first major announcement in years. Despite the radio silence, the game maintains a solid player base, pulling in over 14,000 concurrent players on Steam according to SteamDB data.",
+      "Raft is celebrated for letting players take their base with them on the ocean, solving a common backtracking issue in the survival genre. For players looking to jump in ahead of the expansion, the base game is currently discounted during Steam's winter sale, while The Deep is slated to launch in early 2027."
+    ],
+    "highlights": [
+      "Raft's first expansion is officially titled Raft: The Deep.",
+      "The DLC centers around deep-sea exploration, diving bells, and underwater facilities.",
+      "Redbeet Interactive plans to release the expansion in early 2027.",
+      "The base game currently maintains over 14,000 concurrent players on Steam."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Fans of Raft are expressing genuine surprise and excitement over the unexpected announcement of new content after years of developer silence. Many are discussing how the diving bell mechanic and underwater biomes will compare to other dedicated subaquatic survival titles like Subnautica.",
+      "viewpoints": [
+        {
+          "stance": "Excited for New Content",
+          "detail": "Many veteran players are thrilled that Redbeet is returning to the game with a substantial expansion after years of no major updates. They are particularly eager to see how the base-building mechanics interact with deep-sea environments."
+        },
+        {
+          "stance": "Curious About Depth",
+          "detail": "Some community members are wondering if the underwater mechanics will be robust enough to rival dedicated subaquatic games. They hope the perilous puzzles and sunken ruins offer a distinct challenge compared to surface-level survival."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Raft",
+    "gameScale": "Indie",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Early 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion",
+    "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg",
+    "publishedAt": "2026-12-19T12:16:41.000Z"
   },
   {
     "id": "441312d1403caa98",
@@ -2758,6 +2858,55 @@
     "publishedAt": "2026-12-18T17:01:25.000Z"
   },
   {
+    "id": "2dc0dad2a3d5be48",
+    "title": "Fanatical Winter Sale Expands With New Discounts Including Star Wars Galactic Racer",
+    "summary": "Fanatical has updated its ongoing Winter Sale with a fresh wave of discounts across major publishers, featuring nearly 40% off Star Wars Galactic Racer. The new additions include titles from prominent industry names such as Bethesda, Bandai Namco, Xbox, Sega, and PlayStation.",
+    "content": [
+      "Digital storefront Fanatical has expanded its current Winter Sale lineup by introducing a substantial batch of fresh price cuts. Among the headlining new deals is a nearly 40% discount on Star Wars Galactic Racer, making it one of the more notable bargains in this latest update.",
+      "The expanded sale encompasses software and titles originating from several major industry giants. According to the storefront updates, participating publishers now feature games from Bethesda, Bandai Namco, Xbox, Sega, and PlayStation.",
+      "While digital storefront promotions frequently cycle through various promotional windows, Fanatical's latest push aims to capture consumer interest amidst a busy period for PC game discounts. These ongoing winter promotional events often run parallel to massive platform-wide sales like those hosted on Steam.",
+      "Shoppers looking to pick up titles from these major publishers can access the updated catalog directly on the Fanatical platform. The inclusion of multi-platform publisher catalogs broadens the appeal for PC gamers seeking deals across different franchises."
+    ],
+    "highlights": [
+      "Fanatical adds new publisher discounts to its ongoing Winter Sale.",
+      "Star Wars Galactic Racer receives a nearly 40% price reduction.",
+      "Participating publishers include Bethesda, Bandai Namco, Xbox, Sega, and PlayStation."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "Lemmy"
+      ],
+      "summary": "Community discussions around winter sales often highlight a mixture of excitement for deep discounts and humorous commiseration over accumulating unplayed game libraries. Users frequently joke about purchasing games during sales with every intention of playing them later, only for daily life and responsibilities to intervene.",
+      "viewpoints": [
+        {
+          "stance": "Bargain Hunter",
+          "detail": "Many players enthusiastically track digital storefront sales to grab steep discounts on major publisher titles. These shoppers view events like Fanatical's Winter Sale as the ideal time to expand their digital libraries at a fraction of the cost."
+        },
+        {
+          "stance": "Backlog Realist",
+          "detail": "Other community members take a more self-deprecating approach, joking about buying games they may never actually find the time to play. This lighthearted perspective reflects the universal gamer experience of accumulating massive backlogs during major sale seasons."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Star Wars Galactic Racer",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1797531228",
+    "publishedAt": "2026-12-18T12:59:34.000Z"
+  },
+  {
     "id": "6d27bdd22f9ad2fc",
     "title": "Queen's Domain Sells 500,000 Copies and Crowned 2026's Best Metroidvania",
     "summary": "Queen's Domain, a lo-fi RPG throwback developed by just two people at Freshly Baked Games, has officially sold 500,000 copies on Steam after launching unexpectedly late last October. Despite arriving right before the massive wave of Grand Theft Auto 6 coverage, the indie hit captured players' imaginations and earned PC Gamer's best metroidvania of 2026 award.",
@@ -2808,54 +2957,5 @@
     "url": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies",
     "image": "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg",
     "publishedAt": "2026-12-18T16:11:57.000Z"
-  },
-  {
-    "id": "2dc0dad2a3d5be48",
-    "title": "Fanatical Winter Sale Expands With New Discounts Including Star Wars Galactic Racer",
-    "summary": "Fanatical has updated its ongoing Winter Sale with a fresh wave of discounts across major publishers, featuring nearly 40% off Star Wars Galactic Racer. The new additions include titles from prominent industry names such as Bethesda, Bandai Namco, Xbox, Sega, and PlayStation.",
-    "content": [
-      "Digital storefront Fanatical has expanded its current Winter Sale lineup by introducing a substantial batch of fresh price cuts. Among the headlining new deals is a nearly 40% discount on Star Wars Galactic Racer, making it one of the more notable bargains in this latest update.",
-      "The expanded sale encompasses software and titles originating from several major industry giants. According to the storefront updates, participating publishers now feature games from Bethesda, Bandai Namco, Xbox, Sega, and PlayStation.",
-      "While digital storefront promotions frequently cycle through various promotional windows, Fanatical's latest push aims to capture consumer interest amidst a busy period for PC game discounts. These ongoing winter promotional events often run parallel to massive platform-wide sales like those hosted on Steam.",
-      "Shoppers looking to pick up titles from these major publishers can access the updated catalog directly on the Fanatical platform. The inclusion of multi-platform publisher catalogs broadens the appeal for PC gamers seeking deals across different franchises."
-    ],
-    "highlights": [
-      "Fanatical adds new publisher discounts to its ongoing Winter Sale.",
-      "Star Wars Galactic Racer receives a nearly 40% price reduction.",
-      "Participating publishers include Bethesda, Bandai Namco, Xbox, Sega, and PlayStation."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "Lemmy"
-      ],
-      "summary": "Community discussions around winter sales often highlight a mixture of excitement for deep discounts and humorous commiseration over accumulating unplayed game libraries. Users frequently joke about purchasing games during sales with every intention of playing them later, only for daily life and responsibilities to intervene.",
-      "viewpoints": [
-        {
-          "stance": "Bargain Hunter",
-          "detail": "Many players enthusiastically track digital storefront sales to grab steep discounts on major publisher titles. These shoppers view events like Fanatical's Winter Sale as the ideal time to expand their digital libraries at a fraction of the cost."
-        },
-        {
-          "stance": "Backlog Realist",
-          "detail": "Other community members take a more self-deprecating approach, joking about buying games they may never actually find the time to play. This lighthearted perspective reflects the universal gamer experience of accumulating massive backlogs during major sale seasons."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Star Wars Galactic Racer",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.1920x1080.jpg?t=1797531228",
-    "publishedAt": "2026-12-18T12:59:34.000Z"
   }
 ]
