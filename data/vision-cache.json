@@ -1,4 +1,10 @@
 {
+  "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=1200&quality=85&format=jpg&auto=webp::queen's domain": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an in-game screenshot from the indie game Queen's Domain, displaying a distinct retro-styled skeletal character in a detailed environment that works well as a co",
+    "checkedAt": "2026-12-21T14:05:30.458Z"
+  },
   "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=1200&quality=85&format=jpg&auto=webp::fortnite": {
     "ok": true,
     "score": 9,
@@ -3286,53 +3292,5 @@
     "score": 3,
     "reason": "The image features a live-action actor from a movie/television context, which violates the rule against using live-action TV show or actor photos for general gaming industry news a",
     "checkedAt": "2026-12-07T16:06:47.353Z"
-  },
-  "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::star wars galactic racer": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly shows a character from Star Wars podracing in front of a podracer, directly corresponding to the update featuring characters from Episode One. While the lighting ",
-    "checkedAt": "2026-12-07T14:02:47.965Z"
-  },
-  "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::star wars galactic racer": {
-    "ok": false,
-    "score": 4,
-    "reason": "The image clearly shows the newly added character Sebulba and his podracer from Star Wars Galactic Racer, making it topically relevant. However, the lighting is extremely muddy, da",
-    "checkedAt": "2026-12-07T14:02:43.824Z"
-  },
-  "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
-    "ok": false,
-    "score": 4,
-    "reason": "The image clearly shows a character resembling Sebulba alongside a podracer from Star Wars Galactic Racer, making it topically relevant. However, the lighting is extremely dark, mu",
-    "checkedAt": "2026-12-07T14:02:38.797Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/M468cwcQutVSyhiQd5AcBA-1920-80.png::world of warcraft": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an in-game screenshot from World of Warcraft showing a glitchy or malformed model, which fits the humorous tone of the article discussing removed and bugged tale",
-    "checkedAt": "2026-12-07T14:02:20.266Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/11/Marvel-Rivals-Nightcrawler-.jpg::marvel rivals": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features vibrant, high-quality key art of a character fitting for Marvel Rivals, directly supporting the article about a new hero update.",
-    "checkedAt": "2026-12-07T14:02:07.046Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::rayman legends retold": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features vibrant and official-looking key art/gameplay artwork depicting Rayman and other characters from Rayman Legends, making it highly relevant and visually appealing",
-    "checkedAt": "2026-12-07T14:01:47.065Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cliff-booth.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:furth-mis-adven-cliff": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image features a live-action actor (Brad Pitt as Cliff Booth from Once Upon a Time in Hollywood), which violates the rule against using live-action TV show or actor photos for ",
-    "checkedAt": "2026-12-07T12:05:27.548Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cliff-booth.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:furth-mis-adven-cliff": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image features a live-action actor (Brad Pitt) from a film context, which violates the rule against using live-action TV show or actor photos for gaming industry news articles.",
-    "checkedAt": "2026-12-07T12:05:21.305Z"
   }
 }
