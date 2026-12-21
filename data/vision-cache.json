@@ -1,4 +1,16 @@
 {
+  "https://kotaku.com/app/uploads/2026/10/meuniverse-1280x720.jpg::mass effect universe": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image shows an in-engine cutscene or development footage from the Mass Effect Universe featuring a character in sci-fi attire with atmospheric red and blue lighting, making it ",
+    "checkedAt": "2026-12-21T22:01:56.663Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg::topic:sony-beats-lawsu-seeki": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly shows a PlayStation 5 console and controller on display in a Sony environment, which fits the hardware and industry topic of the headline regarding PlayStation pr",
+    "checkedAt": "2026-12-21T22:01:50.696Z"
+  },
   "https://assetsio.gnwcdn.com/destiny-2-cayde-6-dead.jpg?width=1200&quality=85&format=jpg&auto=webp::destiny: rising": {
     "ok": true,
     "score": 8,
@@ -520,12 +532,6 @@
     "score": 3,
     "reason": "The image features sci-fi characters and neon green aesthetics which look visually sharp, but it belongs to a completely different franchise and game (likely a cyberpunk or shooter",
     "checkedAt": "2026-12-18T22:04:16.287Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/ss_7a83a64967a06edbf0d43821153a0188471d596a.1920x1080.jpg?t=1793774936::final fantasy vii": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Sephiroth and Cloud from Final Fantasy VII in a striking, cinematic in-game screenshot that is visually compelling and directly relevant to the article's subject",
-    "checkedAt": "2026-12-18T22:03:41.754Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/KOTOR-Remake.jpg?w=1200::star wars knights of the old republic remake": {
     "ok": true,
@@ -1337,12 +1343,6 @@
     "reason": "The image features Batman in what appears to be high-quality in-game character art fitting for Injustice 3. It is visually striking, sharp, dynamic, and perfectly matches the headl",
     "checkedAt": "2026-12-12T08:02:17.899Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg::hollow knight: silksong": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an in-game screenshot of Hollow Knight: Silksong showing Hornet using her grapple/tool, making it highly relevant and visually striking for an article about the ",
-    "checkedAt": "2026-12-12T06:02:29.714Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/fortnite-infinite-ai-backlash.jpg::fortnite": {
     "ok": true,
     "score": 9,
@@ -1744,6 +1744,12 @@
     "score": 1,
     "reason": "The image features Rockstar Games and union logos, which is completely unrelated to the Star Wars: Knights of the Old Republic Remake article.",
     "checkedAt": "2026-12-18T22:04:05.810Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/ss_7a83a64967a06edbf0d43821153a0188471d596a.1920x1080.jpg?t=1793774936::final fantasy vii": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Sephiroth and Cloud from Final Fantasy VII in a striking, cinematic in-game screenshot that is visually compelling and directly relevant to the article's subject",
+    "checkedAt": "2026-12-18T22:03:41.754Z"
   },
   "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=1200&quality=85&format=jpg&auto=webp::injustice 3": {
     "ok": false,
@@ -2350,6 +2356,12 @@
     "score": 3,
     "reason": "The image is actually from Injustice: Gods Among Us, featuring Superman and Solomon Grundy, making it inaccurate for an Injustice 3 article. Additionally, the graphical fidelity lo",
     "checkedAt": "2026-12-12T08:02:13.953Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg::hollow knight: silksong": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an in-game screenshot of Hollow Knight: Silksong showing Hornet using her grapple/tool, making it highly relevant and visually striking for an article about the ",
+    "checkedAt": "2026-12-12T06:02:29.714Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/Echoes-of-Spencer.jpg?w=1200::resident evil requiem": {
     "ok": true,
@@ -3304,11 +3316,5 @@
     "score": 4,
     "reason": "The image shows the actor Inde Navarrette at an event, but the rules explicitly state to reject live-action TV show/actor photos in favor of game-related imagery.",
     "checkedAt": "2026-12-07T22:01:59.744Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Inde-Large.jpeg?w=1200::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image shows the actress from the television show, not Grand Theft Auto 6 gameplay or key art. Per the rules, live-action TV show/actor photos must be rejected for game-related ",
-    "checkedAt": "2026-12-07T22:01:43.584Z"
   }
 }

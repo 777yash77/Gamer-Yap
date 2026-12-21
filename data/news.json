@@ -1,5 +1,107 @@
 [
   {
+    "id": "950799b5e84e940c",
+    "title": "Judge dismisses lawsuit against Sony over keeping over $500 million in tariff refunds",
+    "summary": "A federal judge has dismissed a lawsuit that sought to force Sony to return over $500 million in tariff refunds to consumers who purchased PlayStation 5 consoles. The court ruled that buyers received the exact product they paid for at an agreed-upon price, though plaintiffs were given 45 days to amend and refile their claims.",
+    "content": [
+      "A lawsuit filed against Sony over its decision to keep more than $500 million in tariff refunds rather than returning the money to customers has been dismissed by judge Charles R. Breyer. The judge ruled that plaintiffs paid Sony for PlayStations and received those PlayStations, rejecting the complaint on multiple points. While Sony had requested the complaint be dismissed with prejudice, the judge chose not to go that far, instead giving the plaintiffs 45 days to amend and refile their claim.",
+      "The legal action against Sony began in May, following a US Supreme Court ruling that found tariffs imposed by the Trump administration were unconstitutional. While many companies sought refunds on the higher costs they were forced to pay and chose to pass those savings back to customers, Sony decided not to issue consumer-level refunds. This prompted the lawsuit seeking monetary relief for anyone who purchased PlayStation 5 consoles while those tariffs were active.",
+      "Judge Breyer's December 19 ruling rejected the complaint by noting there was no misrepresentation by Sony, that the consoles were not defective or worth objectively less than what was paid, and that price increases could not be explicitly attributed to tariffs. Sony successfully argued that a later price increase in April 2026 occurred after tariffs were already halted, which undermined any direct causal link in the complaint. The judge further noted that customers knew the price they were paying and what they were getting at the time of purchase.",
+      "Despite dismissing the complaint entirely, the judge granted plaintiffs 45 days to refile, though he expressed skepticism by pointing out that they did not identify any additional facts they could plead. Meanwhile, a similar lawsuit filed against Microsoft over Xbox price hikes was voluntarily dismissed by the plaintiff, while a separate legal challenge against Nintendo remains ongoing."
+    ],
+    "highlights": [
+      "A federal judge dismissed a lawsuit seeking to force Sony to distribute over $500 million in tariff refunds to consumers.",
+      "The court ruled that buyers knowingly paid an agreed price for their PlayStation 5 consoles and suffered no misrepresentation.",
+      "Plaintiffs were given 45 days to amend and refile their claims, though the judge expressed doubt over new factual evidence.",
+      "A similar lawsuit against Microsoft over Xbox price hikes was recently dropped, while a suit against Nintendo continues."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players across social media have expressed widespread frustration and heavy criticism toward hardware manufacturers over pricing strategies and shifting industry practices. Recent community discussions have highlighted anger regarding physical media cutoffs, rising console costs, and the feeling that consumers shoulder the burden of corporate decisions. Many users have drawn parallels between pricing controversies and broader industry trends away from physical game ownership.",
+      "viewpoints": [
+        {
+          "stance": "Anti-Sony Consumer Advocacy",
+          "detail": "Many players feel cheated that companies kept massive tariff refunds instead of passing savings down to the consumer who ultimately absorbed the hiked costs. Critics argue that these legal dismissals ignore the financial pressure placed on everyday buyers."
+        },
+        {
+          "stance": "Console Fatigue",
+          "detail": "Frustrated gamers point out that rising hardware prices combined with a lack of exclusive generational titles make continuing with modern consoles unappealing. Some community members have stated they are done buying home consoles entirely due to these mounting costs and practices."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Tariff Refund Lawsuit",
+    "isTrending": true,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases",
+    "image": "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg",
+    "publishedAt": "2026-12-21T20:37:14.000Z"
+  },
+  {
+    "id": "447dfe43f0d2a9e6",
+    "title": "Unseen Footage of Cancelled Mass Effect Universe Project Surfaces Online",
+    "summary": "Newly leaked development footage has appeared online, offering gamers a rare look at the gameplay for a cancelled Mass Effect Universe project. The discovery has quickly sparked curiosity across the gaming community regarding what could have been.",
+    "content": [
+      "New in-development footage for Mass Effect Universe has recently surfaced online, giving fans an unexpected glimpse into a cancelled title within the beloved franchise. The leaked video showcases early gameplay elements from the project, though details surrounding its original scope remain scarce.",
+      "The emergence of this footage highlights the often turbulent behind-the-scenes nature of game development, where ambitious spin-offs and side projects are frequently scrapped by major studios before ever seeing the light of day. Fans of the franchise have long been eager for any new content set in the Mass Effect universe, making this leak a major point of interest.",
+      "As the footage continues to circulate across various gaming forums and social media platforms, questions are being raised about what specific stage of development the project reached before its cancellation. However, neither the publisher nor the development team has officially commented on the newly surfaced material.",
+      "This discovery serves as another reminder of the vast amounts of unreleased content that occasionally escape from internal studio archives. For longtime fans of the sci-fi RPG series, it provides a bittersweet look at a path the franchise ultimately chose not to pursue."
+    ],
+    "highlights": [
+      "Development footage for a cancelled Mass Effect Universe project leaked online.",
+      "The video provides a rare look at early gameplay and project concepts.",
+      "Fans have reacted with strong curiosity and nostalgia across social media platforms.",
+      "No official statements have been released by the studio regarding the leak."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Community reaction is split between intense fascination over seeing lost game footage and disappointment that the project was never completed. Many fans are dissecting every second of the video for clues about the game's mechanics, while others question the ethics of sharing leaked internal development files.",
+      "viewpoints": [
+        {
+          "stance": "Fascinated Archeology",
+          "detail": "Many players are thrilled to get any window into cancelled BioWare projects, comparing it to historical gaming artifacts. They argue that seeing raw development builds helps the community appreciate the realities of game design."
+        },
+        {
+          "stance": "Skeptical Caution",
+          "detail": "Other community members warn against reading too much into early prototypes that were clearly abandoned for valid reasons. They believe focusing on leaked scraps only stirs up unnecessary speculation about games that were never meant to be released."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Mass Effect Universe",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/new-mass-effect-universe-development-footage-surfaces-online",
+    "image": "https://kotaku.com/app/uploads/2026/10/meuniverse-1280x720.jpg",
+    "publishedAt": "2026-12-21T20:41:12.000Z"
+  },
+  {
     "id": "ca29e1107b1e9f8f",
     "title": "Destiny: Rising Mobile Spin-Off Shutting Down Next Year as NetEase Pulls the Plug",
     "summary": "Publisher NetEase has announced that the mobile spin-off Destiny: Rising will officially shut down on February 21, 2027. The sudden closure comes alongside Destiny 2's final update, marking a bleak period for new content in the franchise.",
@@ -498,7 +600,7 @@
     "releaseWindow": "January 21, 2027",
     "isControversy": true,
     "controversyAngle": "AI Training Backlash",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 8,
     "source": "Polygon",
     "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training",
@@ -549,7 +651,7 @@
     "releaseWindow": "TBA",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 8,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role",
@@ -701,7 +803,7 @@
     "releaseWindow": "TBA",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4",
@@ -753,7 +855,7 @@
     "releaseWindow": "2028",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window",
@@ -862,6 +964,57 @@
     "publishedAt": "2026-12-20T17:18:10.000Z"
   },
   {
+    "id": "a32f8b3e7f211a1f",
+    "title": "Like a Dragon Boss Issues Apology For Comments On Female Players, Reaffirms Focus On 'Grown Men'",
+    "summary": "RGG Studio head Masayoshi Yokoyama has issued an apology after his recent remarks regarding the Like a Dragon franchise's female player base caused a stir online. While clarifying his statements, Yokoyama simultaneously reaffirmed that the long-running series will continue to target its core demographic of adult men.",
+    "content": [
+      "RGG Studio head Masayoshi Yokoyama has formally apologised to fans who were left upset by his recent remarks concerning the Like a Dragon franchise's female player base. The controversy stems from an appearance on the Japanese streaming service ABEMA Prime in November, where Yokoyama stated via a translation commissioned by Kotaku that women now comprise roughly 40 percent of the series' audience, adding that it would be acceptable if they left as long as male players replaced them.",
+      "Following the backlash, Yokoyama took to Twitter/X to address the situation while expressing gratitude after Yakuza Kiwami 3 & Dark Ties secured first place at the PlayStation Game Music Awards 2026. In his statement, translated via machine, he explained that a portion of his comments on the program had unintentionally stirred up controversy and caused upset among existing fans.",
+      "Despite offering a sincere apology to those affected, Yokoyama stood firm on the identity and foundational concept of the franchise. He emphasized that for the past two decades, the Like a Dragon series has strictly adhered to its guiding philosophy of catering to adults who have grown tired of conventional games and those who truly love gaming, vowing to keep producing titles that resonate with grown men.",
+      "At the same time, the studio head attempted to smooth over relations with the broader community, insisting that he values every fan regardless of their gender or age. He concluded by telling supporters that he considers all players valued members of the community and hopes they will continue to follow the studio's releases at their own comfortable pace."
+    ],
+    "highlights": [
+      "RGG Studio head Masayoshi Yokoyama apologised for recent remarks about female players on a streaming program.",
+      "Yokoyama previously stated that women make up 40 percent of the franchise's player base.",
+      "The studio head reaffirmed that future Like a Dragon games will continue focusing on grown men.",
+      "Yokoyama stressed that he values all fans regardless of gender or age despite the controversial framing."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Social media platforms have seen heated discussions regarding RGG Studio's approach to its expanding demographic. While some players expressed severe disappointment and alienation over the studio head's willingness to dismiss a large portion of the audience, others defended the developers by arguing that the franchise has always targeted a specific niche audience and mature themes.",
+      "viewpoints": [
+        {
+          "stance": "Alienated and Critical",
+          "detail": "Many players on social media felt deeply disrespected by the suggestion that female fans are expendable to the franchise's success. Critics argued that alienating a growing segment of the community runs counter to modern industry inclusivity and harms long-term growth."
+        },
+        {
+          "stance": "Defensive of Artistic Vision",
+          "detail": "Conversely, some community members defended Yokoyama's right to maintain the specific gritty, adult-oriented tone that built the franchise over the last two decades. Supporters believe the comments were blown out of proportion and merely reflected the series' longstanding target demographic."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Like a Dragon",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Developer Comments Backlash",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+    "image": "https://assetsio.gnwcdn.com/like-a-dragon-infinite-wealth-ichiban-celebrating-passing-exam.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-20T11:57:30.000Z"
+  },
+  {
     "id": "d2d3378665a03ec6",
     "title": "Classic PS1 Ports on Steam Spark Backlash Over Missing Creators and Dubious Quality",
     "summary": "Classic PlayStation 1 games like Team Buddies and Alundra have surfaced on Steam under mysterious development credits, omitting original creators like Psygnosis and Matrix Software. Players have flagged suspicious quality issues, including AI-upscaled textures, replaced cutscenes, and broken hit detection.",
@@ -912,57 +1065,6 @@
     "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports",
     "image": "https://cdn.mos.cms.futurecdn.net/UoEzWoavREo9zwpFLKCqC.jpg",
     "publishedAt": "2026-12-21T01:05:14.000Z"
-  },
-  {
-    "id": "a32f8b3e7f211a1f",
-    "title": "Like a Dragon Boss Issues Apology For Comments On Female Players, Reaffirms Focus On 'Grown Men'",
-    "summary": "RGG Studio head Masayoshi Yokoyama has issued an apology after his recent remarks regarding the Like a Dragon franchise's female player base caused a stir online. While clarifying his statements, Yokoyama simultaneously reaffirmed that the long-running series will continue to target its core demographic of adult men.",
-    "content": [
-      "RGG Studio head Masayoshi Yokoyama has formally apologised to fans who were left upset by his recent remarks concerning the Like a Dragon franchise's female player base. The controversy stems from an appearance on the Japanese streaming service ABEMA Prime in November, where Yokoyama stated via a translation commissioned by Kotaku that women now comprise roughly 40 percent of the series' audience, adding that it would be acceptable if they left as long as male players replaced them.",
-      "Following the backlash, Yokoyama took to Twitter/X to address the situation while expressing gratitude after Yakuza Kiwami 3 & Dark Ties secured first place at the PlayStation Game Music Awards 2026. In his statement, translated via machine, he explained that a portion of his comments on the program had unintentionally stirred up controversy and caused upset among existing fans.",
-      "Despite offering a sincere apology to those affected, Yokoyama stood firm on the identity and foundational concept of the franchise. He emphasized that for the past two decades, the Like a Dragon series has strictly adhered to its guiding philosophy of catering to adults who have grown tired of conventional games and those who truly love gaming, vowing to keep producing titles that resonate with grown men.",
-      "At the same time, the studio head attempted to smooth over relations with the broader community, insisting that he values every fan regardless of their gender or age. He concluded by telling supporters that he considers all players valued members of the community and hopes they will continue to follow the studio's releases at their own comfortable pace."
-    ],
-    "highlights": [
-      "RGG Studio head Masayoshi Yokoyama apologised for recent remarks about female players on a streaming program.",
-      "Yokoyama previously stated that women make up 40 percent of the franchise's player base.",
-      "The studio head reaffirmed that future Like a Dragon games will continue focusing on grown men.",
-      "Yokoyama stressed that he values all fans regardless of gender or age despite the controversial framing."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Social media platforms have seen heated discussions regarding RGG Studio's approach to its expanding demographic. While some players expressed severe disappointment and alienation over the studio head's willingness to dismiss a large portion of the audience, others defended the developers by arguing that the franchise has always targeted a specific niche audience and mature themes.",
-      "viewpoints": [
-        {
-          "stance": "Alienated and Critical",
-          "detail": "Many players on social media felt deeply disrespected by the suggestion that female fans are expendable to the franchise's success. Critics argued that alienating a growing segment of the community runs counter to modern industry inclusivity and harms long-term growth."
-        },
-        {
-          "stance": "Defensive of Artistic Vision",
-          "detail": "Conversely, some community members defended Yokoyama's right to maintain the specific gritty, adult-oriented tone that built the franchise over the last two decades. Supporters believe the comments were blown out of proportion and merely reflected the series' longstanding target demographic."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Like a Dragon",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Developer Comments Backlash",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
-    "image": "https://assetsio.gnwcdn.com/like-a-dragon-infinite-wealth-ichiban-celebrating-passing-exam.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-20T11:57:30.000Z"
   },
   {
     "id": "312748fbb99a6e1c",
@@ -1059,7 +1161,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 6,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals",
@@ -1109,7 +1211,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 5,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/gentle-mates-win-project-blender-2026-phase-3",
@@ -1218,57 +1320,6 @@
     "publishedAt": "2026-12-20T19:47:08.000Z"
   },
   {
-    "id": "2ad53698152104a7",
-    "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
-    "summary": "Doki Doki Literature Club Plus has officially arrived on Xbox Game Pass Ultimate, Premium, and PC. The expanded version of the psychological horror dating sim brings its unsettling twists and narrative deconstructions to a brand-new subscriber base.",
-    "content": [
-      "More often than not, video games with dating mechanics present a buffet of romantic options, allowing players to charm multiple characters without severe consequences. Games ranging from classic titles to massive RPGs like Baldur's Gate 3 let players explore romance freely. However, few titles have seriously questioned the emotional impact of playing with fictional people's feelings quite like Doki Doki Literature Club.",
-      "The expanded and enhanced version of the game, Doki Doki Literature Club Plus, came to Xbox Game Pass Ultimate, Premium, and PC on December 15. For fans of meta-narratives who possess a strong tolerance for psychological horror, the title offers a deeply memorable experience. On its face, it masquerades as a standard anime-inspired dating sim where players join a high-school literature club.",
-      "Players spend their time writing poems and romancing four distinct characters: self-deprecating childhood friend Sayori, sassy and childlike Natsuki, dreamy goth Yuri, and tightly wound club president Monika. Using a simple word-choice mechanic, players craft poems that appeal to specific characters' personalities and preferences. Reviewing the girls' own writing provides further insight into their backstories.",
-      "Soon, however, distortions and glitches begin appearing in the bright pastel art, while the user interface and menus become corrupted. The narrative takes dark and shocking turns that explore heavy psychological themes, supported by an initial content warning that players are strongly advised to heed. Those with the stomach for horror will find an experience that alters how they view video game relationships."
-    ],
-    "highlights": [
-      "Doki Doki Literature Club Plus launched on Xbox Game Pass and PC on December 15.",
-      "The game disguises itself as a cheerful anime dating simulator before descending into psychological horror.",
-      "Players compose poems through word-choice mechanics to win the affection of four club members.",
-      "The experience features severe glitches, UI corruption, and dark subject matter requiring content warnings."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are celebrating the game's arrival on a major subscription service, welcoming new players into the psychological horror experience. Veterans of the community are enjoying watching fresh streams and blind reactions, while cautioning unsuspecting newcomers about the game's deceptive nature and heavy content.",
-      "viewpoints": [
-        {
-          "stance": "Masterpiece of Psychological Horror",
-          "detail": "Longtime fans argue that the game is a brilliant subversion of visual novel tropes that leaves a lasting emotional impact. They praise its meta-narrative elements and are thrilled it is now accessible to a much wider audience on Game Pass."
-        },
-        {
-          "stance": "Warning for Unsuspecting Players",
-          "detail": "Community members emphasize the necessity of heeding the game's content warnings due to its genuinely disturbing themes. They warn that players looking for a lighthearted dating sim will be deeply caught off guard by the tonal shift."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Doki Doki Literature Club",
-    "gameScale": "Indie",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9505613/screen2.png?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp",
-    "publishedAt": "2026-12-20T19:00:17.000Z"
-  },
-  {
     "id": "5dd2a5510cdc9842",
     "title": "Ken Levine clarifies he is 'not meaningfully involved' with upcoming BioShock remake",
     "summary": "Ken Levine has clarified that he has no meaningful involvement in the newly announced ground-up BioShock remake being developed by Certain Affinity and Lightkeeper. Although consulted briefly by 2K about potential improvements, Levine remains supportive and excited to see the final product as a consumer.",
@@ -1369,6 +1420,57 @@
     "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
     "image": "https://kotaku.com/app/uploads/2026/11/gta-6-1-1280x720.jpg",
     "publishedAt": "2026-12-19T20:30:31.000Z"
+  },
+  {
+    "id": "2ad53698152104a7",
+    "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
+    "summary": "Doki Doki Literature Club Plus has officially arrived on Xbox Game Pass Ultimate, Premium, and PC. The expanded version of the psychological horror dating sim brings its unsettling twists and narrative deconstructions to a brand-new subscriber base.",
+    "content": [
+      "More often than not, video games with dating mechanics present a buffet of romantic options, allowing players to charm multiple characters without severe consequences. Games ranging from classic titles to massive RPGs like Baldur's Gate 3 let players explore romance freely. However, few titles have seriously questioned the emotional impact of playing with fictional people's feelings quite like Doki Doki Literature Club.",
+      "The expanded and enhanced version of the game, Doki Doki Literature Club Plus, came to Xbox Game Pass Ultimate, Premium, and PC on December 15. For fans of meta-narratives who possess a strong tolerance for psychological horror, the title offers a deeply memorable experience. On its face, it masquerades as a standard anime-inspired dating sim where players join a high-school literature club.",
+      "Players spend their time writing poems and romancing four distinct characters: self-deprecating childhood friend Sayori, sassy and childlike Natsuki, dreamy goth Yuri, and tightly wound club president Monika. Using a simple word-choice mechanic, players craft poems that appeal to specific characters' personalities and preferences. Reviewing the girls' own writing provides further insight into their backstories.",
+      "Soon, however, distortions and glitches begin appearing in the bright pastel art, while the user interface and menus become corrupted. The narrative takes dark and shocking turns that explore heavy psychological themes, supported by an initial content warning that players are strongly advised to heed. Those with the stomach for horror will find an experience that alters how they view video game relationships."
+    ],
+    "highlights": [
+      "Doki Doki Literature Club Plus launched on Xbox Game Pass and PC on December 15.",
+      "The game disguises itself as a cheerful anime dating simulator before descending into psychological horror.",
+      "Players compose poems through word-choice mechanics to win the affection of four club members.",
+      "The experience features severe glitches, UI corruption, and dark subject matter requiring content warnings."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are celebrating the game's arrival on a major subscription service, welcoming new players into the psychological horror experience. Veterans of the community are enjoying watching fresh streams and blind reactions, while cautioning unsuspecting newcomers about the game's deceptive nature and heavy content.",
+      "viewpoints": [
+        {
+          "stance": "Masterpiece of Psychological Horror",
+          "detail": "Longtime fans argue that the game is a brilliant subversion of visual novel tropes that leaves a lasting emotional impact. They praise its meta-narrative elements and are thrilled it is now accessible to a much wider audience on Game Pass."
+        },
+        {
+          "stance": "Warning for Unsuspecting Players",
+          "detail": "Community members emphasize the necessity of heeding the game's content warnings due to its genuinely disturbing themes. They warn that players looking for a lighthearted dating sim will be deeply caught off guard by the tonal shift."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Doki Doki Literature Club",
+    "gameScale": "Indie",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9505613/screen2.png?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp",
+    "publishedAt": "2026-12-20T19:00:17.000Z"
   },
   {
     "id": "bd60adde75179832",
@@ -1728,6 +1830,57 @@
     "publishedAt": "2026-12-19T22:41:42.000Z"
   },
   {
+    "id": "7433dfade6bb8b5b",
+    "title": "Jujutsu Kaisen Season 4 Teases The Culling Game Part 2 With Flashy October 2027 Trailer",
+    "summary": "Jump Festa 2027 brought a massive wave of anime news, including a brand-new trailer for Jujutsu Kaisen Season 4 confirming a premier window of next October. The footage has already generated immense excitement online, racking up over 5 million views in under 12 hours.",
+    "content": [
+      "Jump Festa 2027 is taking place in Japan this weekend, bringing with it a torrent of major anime announcements. Among the biggest reveals is a flashy new trailer for Jujutsu Kaisen Season 4, which officially confirmed that The Culling Game Part 2 will premiere next October. Fans have responded with overwhelming enthusiasm, pushing the trailer past 5 million views in less than 12 hours.",
+      "Jujutsu Kaisen season 3 aired earlier this year, successfully launching the anime's intense adaptation of The Culling Game arc. This storyline plunges the show's main characters into a sprawling battle royale where they must fight one another using powerful magical abilities. Jujutsu Kaisen Season 4, formally dubbed The Culling Game Part 2, will continue and potentially conclude this massive storyline.",
+      "While Toho Animation is keeping specific plot details tightly under wraps for now, an official post on the franchise website notes that 'after the fierce battle in the Sendai Colony, the story takes a new turn.' The newly released trailer treats viewers to fresh music composed by Yoshimasa Terui and remixed by Mouse on the Key, all while showcasing incredible, over-the-top action sequences.",
+      "As expected, studio MAPPA's signature animation is on full display, delivering the striking visual quality that has become synonymous with the Jujutsu Kaisen franchise. The end of the trailer locks in an October 2027 Japanese premiere window, though an exact calendar date has not yet been announced. Details regarding the English dub are also pending, though historical release patterns suggest it will not lag too far behind the initial Japanese broadcast."
+    ],
+    "highlights": [
+      "Jujutsu Kaisen Season 4 officially titled The Culling Game Part 2.",
+      "Trailer amassed over 5 million views in less than 12 hours.",
+      "Studio MAPPA returns with stunning animation and new musical compositions.",
+      "Scheduled to premiere in Japan in October 2027."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "YouTube",
+        "Reddit"
+      ],
+      "summary": "Fans across social media are overwhelmingly ecstatic following the drop of the Jujutsu Kaisen Season 4 trailer at Jump Festa 2027. Viewers are heavily praising studio MAPPA's gorgeous animation quality and the high-energy musical track featured in the preview. Much of the online discussion centers around theorizing how the Culling Game arc will progress and expressing excitement for the October 2027 release window.",
+      "viewpoints": [
+        {
+          "stance": "Animation Praise",
+          "detail": "Many fans on social media are celebrating MAPPA's visual fidelity, arguing that the studio continues to raise the bar for action-heavy shonen anime adaptations. Commenters noted that the choreography and pacing shown in the trailer live up to the highest standards of the series."
+        },
+        {
+          "stance": "Anticipation for the Arc",
+          "detail": "Manga readers and anime-only viewers alike are buzzing on Reddit and X about how the narrative will handle the next phase of the Culling Game. The cryptic tease about the story taking a new turn after the Sendai Colony battle has sparked intense speculation."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Jujutsu Kaisen",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "October 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/panda-jujutsu-kaisen.png?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-19T15:13:19.000Z"
+  },
+  {
     "id": "9ead8134eb6ed6f2",
     "title": "Secretive Megabonk Creator Revealed as Popular YouTuber DaniDev After Wild Experiment",
     "summary": "The mastermind behind the viral Steam sensation Megabonk has been unmasked as YouTuber DaniDev, who created the action roguelike under an alias to prove his games succeed on merit rather than his subscriber count. The developer went to great lengths to hide his identity, even using a voice modulator, before finally revealing the truth in a new documentary-style video.",
@@ -1780,57 +1933,6 @@
     "publishedAt": "2026-12-20T12:41:58.000Z"
   },
   {
-    "id": "7433dfade6bb8b5b",
-    "title": "Jujutsu Kaisen Season 4 Teases The Culling Game Part 2 With Flashy October 2027 Trailer",
-    "summary": "Jump Festa 2027 brought a massive wave of anime news, including a brand-new trailer for Jujutsu Kaisen Season 4 confirming a premier window of next October. The footage has already generated immense excitement online, racking up over 5 million views in under 12 hours.",
-    "content": [
-      "Jump Festa 2027 is taking place in Japan this weekend, bringing with it a torrent of major anime announcements. Among the biggest reveals is a flashy new trailer for Jujutsu Kaisen Season 4, which officially confirmed that The Culling Game Part 2 will premiere next October. Fans have responded with overwhelming enthusiasm, pushing the trailer past 5 million views in less than 12 hours.",
-      "Jujutsu Kaisen season 3 aired earlier this year, successfully launching the anime's intense adaptation of The Culling Game arc. This storyline plunges the show's main characters into a sprawling battle royale where they must fight one another using powerful magical abilities. Jujutsu Kaisen Season 4, formally dubbed The Culling Game Part 2, will continue and potentially conclude this massive storyline.",
-      "While Toho Animation is keeping specific plot details tightly under wraps for now, an official post on the franchise website notes that 'after the fierce battle in the Sendai Colony, the story takes a new turn.' The newly released trailer treats viewers to fresh music composed by Yoshimasa Terui and remixed by Mouse on the Key, all while showcasing incredible, over-the-top action sequences.",
-      "As expected, studio MAPPA's signature animation is on full display, delivering the striking visual quality that has become synonymous with the Jujutsu Kaisen franchise. The end of the trailer locks in an October 2027 Japanese premiere window, though an exact calendar date has not yet been announced. Details regarding the English dub are also pending, though historical release patterns suggest it will not lag too far behind the initial Japanese broadcast."
-    ],
-    "highlights": [
-      "Jujutsu Kaisen Season 4 officially titled The Culling Game Part 2.",
-      "Trailer amassed over 5 million views in less than 12 hours.",
-      "Studio MAPPA returns with stunning animation and new musical compositions.",
-      "Scheduled to premiere in Japan in October 2027."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "YouTube",
-        "Reddit"
-      ],
-      "summary": "Fans across social media are overwhelmingly ecstatic following the drop of the Jujutsu Kaisen Season 4 trailer at Jump Festa 2027. Viewers are heavily praising studio MAPPA's gorgeous animation quality and the high-energy musical track featured in the preview. Much of the online discussion centers around theorizing how the Culling Game arc will progress and expressing excitement for the October 2027 release window.",
-      "viewpoints": [
-        {
-          "stance": "Animation Praise",
-          "detail": "Many fans on social media are celebrating MAPPA's visual fidelity, arguing that the studio continues to raise the bar for action-heavy shonen anime adaptations. Commenters noted that the choreography and pacing shown in the trailer live up to the highest standards of the series."
-        },
-        {
-          "stance": "Anticipation for the Arc",
-          "detail": "Manga readers and anime-only viewers alike are buzzing on Reddit and X about how the narrative will handle the next phase of the Culling Game. The cryptic tease about the story taking a new turn after the Sendai Colony battle has sparked intense speculation."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Jujutsu Kaisen",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "October 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/panda-jujutsu-kaisen.png?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-19T15:13:19.000Z"
-  },
-  {
     "id": "48ce2caed8f99d17",
     "title": "Why CD Projekt Red Should Cast Chappell Roan in the Cyberpunk Sequel",
     "summary": "Following Lady Gaga's surprising appearance in The Witcher 4 trailer at The Game Awards, fans are speculating about which pop stars might join future CDPR titles. An editorial piece argues that pop star Chappell Roan would be a perfect fit for the Cyberpunk franchise, potentially leading the infamous Bozos gang.",
@@ -1880,57 +1982,6 @@
     "url": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/gettyimages-2171423235.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-19T21:00:17.000Z"
-  },
-  {
-    "id": "74f711330ccd3279",
-    "title": "Two-Person Indie Hit Queen's Domain Sells 500,000 Copies in Under Two Months",
-    "summary": "Queen's Domain, a retro-fantasy action RPG developed by just two people at Freshly Baked Games, has reached 500,000 copies sold in less than two months. The title launched on October 30 across PC, PS5, Xbox Series X/S, and Switch 2 to massive critical acclaim.",
-    "content": [
-      "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has achieved a massive sales milestone by selling 500,000 copies in less than two months after its launch. The developer proudly announced the milestone in a Steam post on December 17, thanking fans for their overwhelming support alongside the release of a brand-new accolades trailer. Publisher Future Friends Games confirmed that the game has successfully climbed onto the bestseller charts on both Steam and the Nintendo Switch 2.",
-      "The indie hit originally launched on October 30 across PC, PS5, Xbox Series X/S, and Switch 2, experiencing rapid commercial momentum right out of the gate. It initially surpassed 100,000 copies sold in less than five days before climbing to 300,000 copies sold by November, as reported by RPG Site. To celebrate its ongoing success, Queen's Domain is currently available at a 20 percent discount on Steam.",
-      "Developed by Eric and Bradley—who previously released the ambient exploration game The New Flesh in the summer of 2025—Queen's Domain draws heavy inspiration from FromSoftware's classic King's Field series. Future Friends Games describes the title as a retro-fantasy action RPG featuring brutal combat and traversal-focused exploration. Players embark on a desperate quest to find their missing father on the mysterious Isle of Neasied, a treacherous location where sinister forces gather and the sleeping Queen has begun to stir.",
-      "The game's phenomenal sales success has been backed by exceptional critical reception across the industry. Eurogamer awarded Queen's Domain a rare five-star review, praising it as a fascinating and richly rewarding action-RPG whose extraordinary island setting functions as a vastly intricate traversal puzzle full of secrets and discoveries that inspire real wonder."
-    ],
-    "highlights": [
-      "Queen's Domain sold 500,000 copies in less than two months after launching on October 30.",
-      "The game is developed by Freshly Baked Games, a two-person indie studio consisting of Eric and Bradley.",
-      "It has secured bestseller chart positions on both Steam and the Nintendo Switch 2.",
-      "Eurogamer awarded the title a rare five-star review, calling its island setting a brilliant traversal puzzle."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Gamers and community members are overwhelmingly celebrating the massive success of a two-person indie team achieving blockbuster-level milestones. Players frequently praise the game's brutal combat, intricate exploration design, and faithful dedication to retro dungeon crawler aesthetics. Many discussions highlight how refreshing it is to see a passion project outperform larger industry titles through sheer quality alone.",
-      "viewpoints": [
-        {
-          "stance": "Praise for Indie Success",
-          "detail": "Community members express immense joy seeing a tiny two-person development team achieve half a million sales. Fans note that it proves compelling gameplay and unique art design can triumph over massive corporate budgets."
-        },
-        {
-          "stance": "Design Appreciation",
-          "detail": "Players diving into the Isle of Neasied frequently discuss the deep sense of discovery and rewarding traversal mechanics. Fans of classic dungeon crawlers appreciate how closely the game captures the spirit of older retro RPGs while modernizing the experience."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Queen's Domain",
-    "gameScale": "Indie",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
-    "image": "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-20T12:31:00.000Z"
   },
   {
     "id": "9a78c124ae498cf6",
@@ -2036,55 +2087,55 @@
     "publishedAt": "2026-12-19T16:00:17.000Z"
   },
   {
-    "id": "956b0b57310f62c2",
-    "title": "How a 1990s Dial-Up Doom Service Grew Into a Multibillion-Dollar Japanese Gaming Empire",
-    "summary": "This retrospective feature explores the bizarre history of Dwango, an early dial-up online gaming network born out of a 1990s obsession with Doom. Co-founded by Bob Huntley and Kee Kimbrell, the service eventually expanded globally and evolved into a massive corporate entity in Japan.",
+    "id": "74f711330ccd3279",
+    "title": "Two-Person Indie Hit Queen's Domain Sells 500,000 Copies in Under Two Months",
+    "summary": "Queen's Domain, a retro-fantasy action RPG developed by just two people at Freshly Baked Games, has reached 500,000 copies sold in less than two months. The title launched on October 30 across PC, PS5, Xbox Series X/S, and Switch 2 to massive critical acclaim.",
     "content": [
-      "Dwango, which stands for Dial-up Wide-Area Network Game Operation, has roots stretching back to the 1990s PC gaming boom. The company was founded by Texan businessman Bob Huntley and his partner Kee Kimbrell after Kimbrell became intensely obsessed with id Software's landmark first-person shooter, Doom. When Huntley ordered Kimbrell to clear the game off all office computers, Kimbrell merely renamed the file to keep playing, leading to a fateful realization about the profound passion players had for the game.",
-      "Recognizing the potential of allowing players to battle via the internet before Doom had native online support, Kimbrell spent five weeks coding a dial-up deathmatch system. To get id Software's attention, Huntley and Kimbrell attended a Doom 2 press event in New York, where they were entered into a tournament and easily defeated. Following the event, they managed to hand a disk containing Dwango to co-creator John Romero, who tested it in a spontaneous game between Dallas and Houston and immediately declared it the future of gaming.",
-      "Id Software struck a deal taking 20 percent of Dwango's revenue, while Romero rewrote the client software to launch in time for Raven Software's fantasy FPS Heretic, which used the Doom engine. Upon release, Dwango exploded in popularity. By January 1995, a single server earned nearly $90,000, and the creators quickly expanded into a franchise business selling servers across the United States for $35,000 each.",
-      "Over the next three years, Dwango expanded internationally, establishing servers in Japan, South Korea, and Singapore by 1996 and operating in 23 cities worldwide by 1997. However, as competitors began entering the market with alternative online services, the original American venture faced severe market pressures and eventually began to collapse, setting the stage for its surprising later evolution into the multibillion-dollar Japanese giant it is today."
+      "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has achieved a massive sales milestone by selling 500,000 copies in less than two months after its launch. The developer proudly announced the milestone in a Steam post on December 17, thanking fans for their overwhelming support alongside the release of a brand-new accolades trailer. Publisher Future Friends Games confirmed that the game has successfully climbed onto the bestseller charts on both Steam and the Nintendo Switch 2.",
+      "The indie hit originally launched on October 30 across PC, PS5, Xbox Series X/S, and Switch 2, experiencing rapid commercial momentum right out of the gate. It initially surpassed 100,000 copies sold in less than five days before climbing to 300,000 copies sold by November, as reported by RPG Site. To celebrate its ongoing success, Queen's Domain is currently available at a 20 percent discount on Steam.",
+      "Developed by Eric and Bradley—who previously released the ambient exploration game The New Flesh in the summer of 2025—Queen's Domain draws heavy inspiration from FromSoftware's classic King's Field series. Future Friends Games describes the title as a retro-fantasy action RPG featuring brutal combat and traversal-focused exploration. Players embark on a desperate quest to find their missing father on the mysterious Isle of Neasied, a treacherous location where sinister forces gather and the sleeping Queen has begun to stir.",
+      "The game's phenomenal sales success has been backed by exceptional critical reception across the industry. Eurogamer awarded Queen's Domain a rare five-star review, praising it as a fascinating and richly rewarding action-RPG whose extraordinary island setting functions as a vastly intricate traversal puzzle full of secrets and discoveries that inspire real wonder."
     ],
     "highlights": [
-      "Dwango was created in the 1990s after its founders became obsessed with id Software's Doom.",
-      "Co-founder Kee Kimbrell spent five weeks coding a custom dial-up system to facilitate online deathmatches.",
-      "A chance encounter with John Romero at a New York press event secured id Software's backing and a 20 percent revenue-sharing deal.",
-      "The service rapidly expanded across the US and internationally to Japan, South Korea, and Singapore by 1996."
+      "Queen's Domain sold 500,000 copies in less than two months after launching on October 30.",
+      "The game is developed by Freshly Baked Games, a two-person indie studio consisting of Eric and Bradley.",
+      "It has secured bestseller chart positions on both Steam and the Nintendo Switch 2.",
+      "Eurogamer awarded the title a rare five-star review, calling its island setting a brilliant traversal puzzle."
     ],
     "socialPulse": {
-      "sentiment": "Mixed",
+      "sentiment": "Hyped",
       "viralPlatforms": [
+        "Steam",
         "X / Twitter",
-        "Reddit",
-        "YouTube"
+        "Reddit"
       ],
-      "summary": "Gamers on social media are expressing nostalgia for the wild west era of 1990s PC networking while debating the fascinating corporate butterfly effect that turned a dial-up Doom server into a massive Japanese media and tech conglomerate.",
+      "summary": "Gamers and community members are overwhelmingly celebrating the massive success of a two-person indie team achieving blockbuster-level milestones. Players frequently praise the game's brutal combat, intricate exploration design, and faithful dedication to retro dungeon crawler aesthetics. Many discussions highlight how refreshing it is to see a passion project outperform larger industry titles through sheer quality alone.",
       "viewpoints": [
         {
-          "stance": "Retro Gaming Historians",
-          "detail": "Fans of retro gaming lore are fascinated by the chaotic early days of PC networking and the colorful anecdotes detailed in books like Masters of Doom. Many are sharing disbelief at how informal business meetings with id Software founders launched a global enterprise."
+          "stance": "Praise for Indie Success",
+          "detail": "Community members express immense joy seeing a tiny two-person development team achieve half a million sales. Fans note that it proves compelling gameplay and unique art design can triumph over massive corporate budgets."
         },
         {
-          "stance": "Corporate Evolution Skeptics",
-          "detail": "Some community members express astonishment at the bizarre corporate trajectory of Dwango, finding it surreal that a startup rooted in dial-up deathmatches eventually morphed into a massive modern Japanese corporation."
+          "stance": "Design Appreciation",
+          "detail": "Players diving into the Isle of Neasied frequently discuss the deep sense of discovery and rewarding traversal mechanics. Fans of classic dungeon crawlers appreciate how closely the game captures the spirit of older retro RPGs while modernizing the experience."
         }
       ]
     },
-    "category": "Industry",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
+    "category": "Reviews",
+    "gameTitle": "Queen's Domain",
+    "gameScale": "Indie",
+    "fanbaseScore": 7,
     "isUpcoming": false,
     "isRumor": false,
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 6,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers",
-    "image": "https://cdn.mos.cms.futurecdn.net/qLPx2oUXGMtiS7tpZwsSMk.jpg",
-    "publishedAt": "2026-12-19T18:00:00.000Z"
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+    "image": "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-20T12:31:00.000Z"
   },
   {
     "id": "98e64a0387906a44",
@@ -2137,6 +2188,57 @@
     "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six",
     "image": "https://cdn.mos.cms.futurecdn.net/AboqE2UJ2ybU9QWLZ2za6W-1920-80.jpg",
     "publishedAt": "2026-12-19T13:52:23.000Z"
+  },
+  {
+    "id": "956b0b57310f62c2",
+    "title": "How a 1990s Dial-Up Doom Service Grew Into a Multibillion-Dollar Japanese Gaming Empire",
+    "summary": "This retrospective feature explores the bizarre history of Dwango, an early dial-up online gaming network born out of a 1990s obsession with Doom. Co-founded by Bob Huntley and Kee Kimbrell, the service eventually expanded globally and evolved into a massive corporate entity in Japan.",
+    "content": [
+      "Dwango, which stands for Dial-up Wide-Area Network Game Operation, has roots stretching back to the 1990s PC gaming boom. The company was founded by Texan businessman Bob Huntley and his partner Kee Kimbrell after Kimbrell became intensely obsessed with id Software's landmark first-person shooter, Doom. When Huntley ordered Kimbrell to clear the game off all office computers, Kimbrell merely renamed the file to keep playing, leading to a fateful realization about the profound passion players had for the game.",
+      "Recognizing the potential of allowing players to battle via the internet before Doom had native online support, Kimbrell spent five weeks coding a dial-up deathmatch system. To get id Software's attention, Huntley and Kimbrell attended a Doom 2 press event in New York, where they were entered into a tournament and easily defeated. Following the event, they managed to hand a disk containing Dwango to co-creator John Romero, who tested it in a spontaneous game between Dallas and Houston and immediately declared it the future of gaming.",
+      "Id Software struck a deal taking 20 percent of Dwango's revenue, while Romero rewrote the client software to launch in time for Raven Software's fantasy FPS Heretic, which used the Doom engine. Upon release, Dwango exploded in popularity. By January 1995, a single server earned nearly $90,000, and the creators quickly expanded into a franchise business selling servers across the United States for $35,000 each.",
+      "Over the next three years, Dwango expanded internationally, establishing servers in Japan, South Korea, and Singapore by 1996 and operating in 23 cities worldwide by 1997. However, as competitors began entering the market with alternative online services, the original American venture faced severe market pressures and eventually began to collapse, setting the stage for its surprising later evolution into the multibillion-dollar Japanese giant it is today."
+    ],
+    "highlights": [
+      "Dwango was created in the 1990s after its founders became obsessed with id Software's Doom.",
+      "Co-founder Kee Kimbrell spent five weeks coding a custom dial-up system to facilitate online deathmatches.",
+      "A chance encounter with John Romero at a New York press event secured id Software's backing and a 20 percent revenue-sharing deal.",
+      "The service rapidly expanded across the US and internationally to Japan, South Korea, and Singapore by 1996."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers on social media are expressing nostalgia for the wild west era of 1990s PC networking while debating the fascinating corporate butterfly effect that turned a dial-up Doom server into a massive Japanese media and tech conglomerate.",
+      "viewpoints": [
+        {
+          "stance": "Retro Gaming Historians",
+          "detail": "Fans of retro gaming lore are fascinated by the chaotic early days of PC networking and the colorful anecdotes detailed in books like Masters of Doom. Many are sharing disbelief at how informal business meetings with id Software founders launched a global enterprise."
+        },
+        {
+          "stance": "Corporate Evolution Skeptics",
+          "detail": "Some community members express astonishment at the bizarre corporate trajectory of Dwango, finding it surreal that a startup rooted in dial-up deathmatches eventually morphed into a massive modern Japanese corporation."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers",
+    "image": "https://cdn.mos.cms.futurecdn.net/qLPx2oUXGMtiS7tpZwsSMk.jpg",
+    "publishedAt": "2026-12-19T18:00:00.000Z"
   },
   {
     "id": "973a75b4427b0995",
@@ -2495,58 +2597,6 @@
     "url": "https://kotaku.com/warhammer-40000-dawn-of-war-4-is-the-best-at-forcing-you-out-of-your-strategy-comfort-zone-2001010829",
     "image": "https://kotaku.com/app/uploads/2026/12/daw4kotakureview-1280x720.jpg",
     "publishedAt": "2026-12-18T22:45:22.000Z"
-  },
-  {
-    "id": "83b25067f8abf9ac",
-    "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam with progress carryover",
-    "summary": "Ace Combat 8: Wings of Theve has released a brand-new free demo on Steam, allowing players to experience the first four missions of the critically acclaimed arcade flight game. Reviewers have praised the title as a masterpiece, highlighting its blend of high-octane dogfights and dramatic anime-style storytelling. For those convinced by the demo, the full game is currently discounted by 30% during the Steam Winter Sale.",
-    "content": [
-      "Ace Combat 8: Wings of Theve has earned high praise across the industry, securing an impressive 92% score in its September review and being hailed as a masterpiece of arcade flight action. For players who have been on the fence about stepping into the cockpit, a brand-new playable demo is now officially available on Steam.",
-      "The newly released demo gives players a generous taste of the campaign by including the first four missions of the full game. In these opening chapters, players assume the role of the legendary pilot known as the Wings of Theve, leading the Joker Flight squadron into intense aerial battles against the Federation of Central Usea.",
-      "One of the most convenient features of the Steam demo is that player progress will carry over directly into the full game for those who decide to make a purchase. However, players who want to re-experience the opening hours from a blank slate always have the option to start completely fresh.",
-      "Beyond the tight arcade mechanics, Ace Combat 8 distinguishes itself with a heavy dose of anime melodrama and chatty character interactions that elevate the campaign into a full-on soap opera. Reviewers have commended the surprising consistency and quality of the writing, culminating in a massive and dramatic third act.",
-      "Alongside the demo launch, the full version of Ace Combat 8: Wings of Theve is currently featured in the Steam Winter Sale with a 30% discount. The standard edition is available for $49/£38.49/€49, while the deluxe edition is priced at $63/£52.49/€63."
-    ],
-    "highlights": [
-      "A free demo for Ace Combat 8: Wings of Theve is now available on Steam.",
-      "The demo includes the first four missions, letting players face off against the Federation of Central Usea.",
-      "Any progress made in the demo carries over seamlessly into the full game.",
-      "The full game is currently 30% off as part of the ongoing Steam Winter Sale."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Players on Steam and community forums are expressing immense excitement over the surprise drop of the Ace Combat 8 demo. Many are praising the generous four-mission length and confirming that progress carryover makes trying the game risk-free. Veterans and newcomers alike are also debating the game's unique blend of arcade flight mechanics and over-the-top anime melodrama.",
-      "viewpoints": [
-        {
-          "stance": "Excited for the Demo",
-          "detail": "Fans love that developers are bringing back the tradition of substantial game demos with progress carryover. Being able to play the first four missions for free makes it an easy recommendation for anyone hesitant about the genre."
-        },
-        {
-          "stance": "Surprised by the Story",
-          "detail": "Community discussions are heavily focused on the game's soap-opera style narrative and dialogue. While some traditional flight sim purists find the chatty melodrama unusual, most players are thoroughly entertained by the high-stakes dramatic twists."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Ace Combat 8: Wings of Theve",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam",
-    "image": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-1920-80.png",
-    "publishedAt": "2026-12-18T20:04:21.000Z"
   },
   {
     "id": "feee50de561a57e8",
