@@ -653,7 +653,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 6,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm",
@@ -1017,57 +1017,6 @@
     "publishedAt": "2026-12-20T00:19:38.000Z"
   },
   {
-    "id": "65db02e82f45611b",
-    "title": "What was your favorite video game track of 2026? PC Gamer wants to know",
-    "summary": "PC Gamer is reflecting on the incredible video game music, audio design, and memorable soundtracks that defined 2026. Staff and readers alike are sharing their top musical picks from a year that saw releases like Crimson Desert, Resident Evil Requiem, Mewgenics, and Queen's Domain.",
-    "content": [
-      "Welcome to Critical Hit, where the PC Gamer team celebrates and laments all things videogame music, audio design, and the ways our favorite games make our ears tingle. It is hard to believe that 2026 is almost finished, having simultaneously felt like both the longest and shortest year yet. Big titles like Crimson Desert and Resident Evil Requiem feel like a distant memory, or in the case of Crimson Desert, a bit of a fever dream.",
-      "The approach of the new year provides a great opportunity to reflect on the months that came before it. Although the latter half of the year experienced a relatively quiet launch period—especially for PC players waiting on Rockstar—there have still been plenty of fantastic games featuring banger soundtracks that pleasantly tickle our ears.",
-      "The publication is currently asking readers about their personal videogame music picks for 2026. Players are invited to consider whether they were endeared to Mewgenics' cat-themed cacophony, if Highguard's soundtrack stuck with them despite its brief 45-day existence, or if they are obsessed with the music of Queen's Domain.",
-      "Looking through the 2026 PC games release calendar reveals numerous cracking games and plenty of excellent musical numbers tucked amongst titles players might have missed. Fans can either vote in the provided poll featuring options from games released this year or drop a comment to share their favorite track or song, while keeping an eye out for PC Gamer's official staff selections."
-    ],
-    "highlights": [
-      "Reflecting on the best video game music and audio design of 2026",
-      "Mentioning notable 2026 releases including Crimson Desert, Resident Evil Requiem, and Mewgenics",
-      "PC Gamer is asking readers to vote in a poll and share their favorite tracks in the comments",
-      "Upcoming staff picks from the PC Gamer team will be shared in the coming weeks"
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Gamers are actively debating their favorite soundtracks of the year, highlighting standout compositions from both major blockbusters and smaller indie titles. While some players are fondly remembering brief experiences like Highguard or quirky releases like Mewgenics, others are heavily praising deeper atmospheric scores from games like Queen's Domain.",
-      "viewpoints": [
-        {
-          "stance": "Indie Soundtracks Stand Out",
-          "detail": "Many players argue that smaller indie titles and quirky releases like Mewgenics delivered much more memorable and creative audio experiences this year than major blockbusters. Fans love discussing how unique stylistic choices in indie games translate into earworms that stick around long after finishing the game."
-        },
-        {
-          "stance": "Blockbuster Immersion",
-          "detail": "Other community members focus on the cinematic impact of orchestral scores and audio design found in major 2026 releases like Crimson Desert and Resident Evil Requiem. These players emphasize how high-budget soundscapes elevate tension and make the world feel genuinely alive."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 4,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026",
-    "image": "https://cdn.mos.cms.futurecdn.net/vREjgDxAK7JJiPEYFq5bD7-1920-80.jpg",
-    "publishedAt": "2026-12-20T18:00:00.000Z"
-  },
-  {
     "id": "83da261d37b7c78c",
     "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
     "summary": "A viral clip has revealed a clever glitch involving an SUV and a pile of tires that allows players to register a military war machine just like a normal vehicle. Meanwhile, industry executives are sparking heavy debate over whether AI could replicate a GTA-tier blockbuster by 2027.",
@@ -1117,6 +1066,57 @@
     "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
     "image": "https://kotaku.com/app/uploads/2026/11/gta-6-1-1280x720.jpg",
     "publishedAt": "2026-12-19T20:30:31.000Z"
+  },
+  {
+    "id": "65db02e82f45611b",
+    "title": "What was your favorite video game track of 2026? PC Gamer wants to know",
+    "summary": "PC Gamer is reflecting on the incredible video game music, audio design, and memorable soundtracks that defined 2026. Staff and readers alike are sharing their top musical picks from a year that saw releases like Crimson Desert, Resident Evil Requiem, Mewgenics, and Queen's Domain.",
+    "content": [
+      "Welcome to Critical Hit, where the PC Gamer team celebrates and laments all things videogame music, audio design, and the ways our favorite games make our ears tingle. It is hard to believe that 2026 is almost finished, having simultaneously felt like both the longest and shortest year yet. Big titles like Crimson Desert and Resident Evil Requiem feel like a distant memory, or in the case of Crimson Desert, a bit of a fever dream.",
+      "The approach of the new year provides a great opportunity to reflect on the months that came before it. Although the latter half of the year experienced a relatively quiet launch period—especially for PC players waiting on Rockstar—there have still been plenty of fantastic games featuring banger soundtracks that pleasantly tickle our ears.",
+      "The publication is currently asking readers about their personal videogame music picks for 2026. Players are invited to consider whether they were endeared to Mewgenics' cat-themed cacophony, if Highguard's soundtrack stuck with them despite its brief 45-day existence, or if they are obsessed with the music of Queen's Domain.",
+      "Looking through the 2026 PC games release calendar reveals numerous cracking games and plenty of excellent musical numbers tucked amongst titles players might have missed. Fans can either vote in the provided poll featuring options from games released this year or drop a comment to share their favorite track or song, while keeping an eye out for PC Gamer's official staff selections."
+    ],
+    "highlights": [
+      "Reflecting on the best video game music and audio design of 2026",
+      "Mentioning notable 2026 releases including Crimson Desert, Resident Evil Requiem, and Mewgenics",
+      "PC Gamer is asking readers to vote in a poll and share their favorite tracks in the comments",
+      "Upcoming staff picks from the PC Gamer team will be shared in the coming weeks"
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Gamers are actively debating their favorite soundtracks of the year, highlighting standout compositions from both major blockbusters and smaller indie titles. While some players are fondly remembering brief experiences like Highguard or quirky releases like Mewgenics, others are heavily praising deeper atmospheric scores from games like Queen's Domain.",
+      "viewpoints": [
+        {
+          "stance": "Indie Soundtracks Stand Out",
+          "detail": "Many players argue that smaller indie titles and quirky releases like Mewgenics delivered much more memorable and creative audio experiences this year than major blockbusters. Fans love discussing how unique stylistic choices in indie games translate into earworms that stick around long after finishing the game."
+        },
+        {
+          "stance": "Blockbuster Immersion",
+          "detail": "Other community members focus on the cinematic impact of orchestral scores and audio design found in major 2026 releases like Crimson Desert and Resident Evil Requiem. These players emphasize how high-budget soundscapes elevate tension and make the world feel genuinely alive."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 4,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026",
+    "image": "https://cdn.mos.cms.futurecdn.net/vREjgDxAK7JJiPEYFq5bD7-1920-80.jpg",
+    "publishedAt": "2026-12-20T18:00:00.000Z"
   },
   {
     "id": "425f24114244e358",
@@ -1221,6 +1221,56 @@
     "publishedAt": "2026-12-19T22:41:17.000Z"
   },
   {
+    "id": "7493717c5eac365d",
+    "title": "The Witcher 4 Will Elevate Side Quests with Meaningful Investigation Choices and Reactivity",
+    "summary": "CD Projekt Red narrative director Philipp Weber revealed that The Witcher 4 will maintain a heavy focus on high-quality side quests with greater player agency and interpretive investigations. The design team aims to move away from linear clue-clicking to let players' deductions genuinely alter quest outcomes.",
+    "content": [
+      "Speaking with PCG US editor-in-chief Tyler Wilde at The Game Awards, The Witcher 4 narrative director Philipp Weber discussed the studio's philosophy surrounding side content and how they plan to meet the high standards set by The Witcher 3. Weber emphasized that side quests provide a unique creative freedom to explore self-contained genre stories like horror, romance, and thrillers while maintaining the signature Witcher tone.",
+      "A major area of focus for the upcoming sequel involves reworking the investigation mechanics. Weber noted that a core pillar of being a Witcher is conducting research, identifying threats, and using special abilities to track down clues. Instead of the traditional formula of simply clicking on every available clue until a character spells out the answer, CD Projekt Red wants player interpretation and choices to directly shape how quests conclude.",
+      "This design evolution echoes standout narrative moments from past titles, such as The Witcher 3's Carnal Sins quest, where mistaking a secondary serial killer for the main target changes the entire trajectory of the investigation and allows the real culprit to escape. While CD Projekt Red games are widely celebrated for overall story reactivity, individual quests have often relied on simple binary choices at the very end.",
+      "By introducing deeper systemic reactivity into the heart of side quests, the development team is opening up new avenues for player agency. Fans of the franchise have long praised CDPR's side content as some of the finest in the industry, and these upcoming design changes suggest that the next installment will push those narrative boundaries even further."
+    ],
+    "highlights": [
+      "The Witcher 4 narrative director Philipp Weber confirmed that side quests will remain a core focus for the studio.",
+      "Developers are moving away from passive clue-clicking to ensure player interpretations dictate quest outcomes.",
+      "The design philosophy draws inspiration from complex multi-layered investigative quests like The Witcher 3's Carnal Sins."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans across social media are expressing immense excitement over CD Projekt Red's commitment to narrative-driven side content. Many users are reminiscing about their favorite complex quests from The Witcher 3 and Cyberpunk 2077 while debating how advanced investigation mechanics could improve immersion.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Deeper Agency",
+          "detail": "Many players believe that moving away from linear objective markers will make investigations feel much more rewarding and immersive. Fans are eager to see how player deduction will change quest outcomes without hand-holding."
+        },
+        {
+          "stance": "Cautious Optimism",
+          "detail": "Some community members point out that while CDPR writes fantastic stories, true systemic reactivity within individual quests is difficult to execute consistently. They hope the studio can deliver on these ambitious promises without sacrificing pacing."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "The Witcher 4",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games",
+    "image": "https://cdn.mos.cms.futurecdn.net/qC25EMQMhVatGEy8CA7uHW.jpg",
+    "publishedAt": "2026-12-19T18:43:29.000Z"
+  },
+  {
     "id": "9ead8134eb6ed6f2",
     "title": "Secretive Megabonk Creator Revealed as Popular YouTuber DaniDev After Wild Experiment",
     "summary": "The mastermind behind the viral Steam sensation Megabonk has been unmasked as YouTuber DaniDev, who created the action roguelike under an alias to prove his games succeed on merit rather than his subscriber count. The developer went to great lengths to hide his identity, even using a voice modulator, before finally revealing the truth in a new documentary-style video.",
@@ -1271,56 +1321,6 @@
     "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is",
     "image": "https://cdn.mos.cms.futurecdn.net/48BpkAiiiMwcokqnQauHvN-1920-80.jpg",
     "publishedAt": "2026-12-20T12:41:58.000Z"
-  },
-  {
-    "id": "7493717c5eac365d",
-    "title": "The Witcher 4 Will Elevate Side Quests with Meaningful Investigation Choices and Reactivity",
-    "summary": "CD Projekt Red narrative director Philipp Weber revealed that The Witcher 4 will maintain a heavy focus on high-quality side quests with greater player agency and interpretive investigations. The design team aims to move away from linear clue-clicking to let players' deductions genuinely alter quest outcomes.",
-    "content": [
-      "Speaking with PCG US editor-in-chief Tyler Wilde at The Game Awards, The Witcher 4 narrative director Philipp Weber discussed the studio's philosophy surrounding side content and how they plan to meet the high standards set by The Witcher 3. Weber emphasized that side quests provide a unique creative freedom to explore self-contained genre stories like horror, romance, and thrillers while maintaining the signature Witcher tone.",
-      "A major area of focus for the upcoming sequel involves reworking the investigation mechanics. Weber noted that a core pillar of being a Witcher is conducting research, identifying threats, and using special abilities to track down clues. Instead of the traditional formula of simply clicking on every available clue until a character spells out the answer, CD Projekt Red wants player interpretation and choices to directly shape how quests conclude.",
-      "This design evolution echoes standout narrative moments from past titles, such as The Witcher 3's Carnal Sins quest, where mistaking a secondary serial killer for the main target changes the entire trajectory of the investigation and allows the real culprit to escape. While CD Projekt Red games are widely celebrated for overall story reactivity, individual quests have often relied on simple binary choices at the very end.",
-      "By introducing deeper systemic reactivity into the heart of side quests, the development team is opening up new avenues for player agency. Fans of the franchise have long praised CDPR's side content as some of the finest in the industry, and these upcoming design changes suggest that the next installment will push those narrative boundaries even further."
-    ],
-    "highlights": [
-      "The Witcher 4 narrative director Philipp Weber confirmed that side quests will remain a core focus for the studio.",
-      "Developers are moving away from passive clue-clicking to ensure player interpretations dictate quest outcomes.",
-      "The design philosophy draws inspiration from complex multi-layered investigative quests like The Witcher 3's Carnal Sins."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans across social media are expressing immense excitement over CD Projekt Red's commitment to narrative-driven side content. Many users are reminiscing about their favorite complex quests from The Witcher 3 and Cyberpunk 2077 while debating how advanced investigation mechanics could improve immersion.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Deeper Agency",
-          "detail": "Many players believe that moving away from linear objective markers will make investigations feel much more rewarding and immersive. Fans are eager to see how player deduction will change quest outcomes without hand-holding."
-        },
-        {
-          "stance": "Cautious Optimism",
-          "detail": "Some community members point out that while CDPR writes fantastic stories, true systemic reactivity within individual quests is difficult to execute consistently. They hope the studio can deliver on these ambitious promises without sacrificing pacing."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "The Witcher 4",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games",
-    "image": "https://cdn.mos.cms.futurecdn.net/qC25EMQMhVatGEy8CA7uHW.jpg",
-    "publishedAt": "2026-12-19T18:43:29.000Z"
   },
   {
     "id": "73b0ec8433df8d1c",
@@ -1476,57 +1476,6 @@
     "publishedAt": "2026-12-20T12:31:00.000Z"
   },
   {
-    "id": "48ce2caed8f99d17",
-    "title": "Why CD Projekt Red Should Cast Chappell Roan in the Cyberpunk Sequel",
-    "summary": "Following Lady Gaga's surprising appearance in The Witcher 4 trailer at The Game Awards, fans are speculating about which pop stars might join future CDPR titles. An editorial piece argues that pop star Chappell Roan would be a perfect fit for the Cyberpunk franchise, potentially leading the infamous Bozos gang.",
-    "content": [
-      "The Game Awards delivered plenty of surprises, including a major reveal at the end of The Witcher 4 trailer featuring Lady Gaga. This follows CD Projekt Red's history of enlisting major celebrities like Keanu Reeves, who portrayed Johnny Silverhand in Cyberpunk 2077. With star-studded cameos becoming a staple of CDPR games, speculation has naturally turned toward other artists who might appear in future projects, such as the upcoming Cyberpunk sequel.",
-      "Pop star Chappell Roan, who achieved massive mainstream success in 2024 with her hit song 'Good Luck, Babe!,' has been suggested as an ideal candidate for Night City. Cyberpunk is no stranger to musical talent, having previously featured artists like Grimes as Lizzy Wizzy and actor Idris Elba as Solomon Reed in the Phantom Liberty expansion. Roan's distinct theatrical style and striking aesthetic would make her feel right at home in the dystopian universe.",
-      "Roan's bold fashion choices—such as her rodeo clown-themed red carpet appearance and performances—lean heavily into theatrical silhouettes and dramatic, whimsical styling. These visual elements align surprisingly well with the lore of the Cyberpunk universe, specifically the Bozos, a notoriously eccentric gang of pranksters who modified their bodies with clown features before seemingly vanishing from Night City.",
-      "Beyond her aesthetic, Roan has explained that her use of white face paint is a deliberate reclamation of an insult from her youth, where homphobic classmates called gay people loud and attention-seeking clowns. Embracing that label became a powerful form of self-expression and pride. Introducing a character inspired by or voiced by Roan could give CDPR an opportunity to reintroduce the Bozos faction under a formidable new leadership in the Cyberpunk sequel."
-    ],
-    "highlights": [
-      "Lady Gaga appeared in a trailer reveal for The Witcher 4 at The Game Awards.",
-      "CD Projekt Red has a history of high-profile celebrity cameos, including Keanu Reeves, Idris Elba, and Grimes.",
-      "Pop star Chappell Roan's theatrical styling and use of clown imagery mirror elements of the Cyberpunk universe.",
-      "An editorial proposal suggests Roan could lead a reimagined version of the infamous Bozos gang in the Cyberpunk sequel."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Community discussions highlight ongoing admiration for CD Projekt Red's studio practices, particularly following positive community sentiment regarding their treatment of modders. Fans are actively debating potential celebrity cameos and praising the studio's connection with its player base compared to other industry developers.",
-      "viewpoints": [
-        {
-          "stance": "Appreciation for CDPR",
-          "detail": "Fans on Reddit praised CD Projekt Red for actively crediting modders who contributed to the foundations and tooling of their games. Commenters noted that CDPR stands out as a studio that understands how to maintain goodwill with a massive global community."
-        },
-        {
-          "stance": "Excitement for Future Cameos",
-          "detail": "Social media users expressed enthusiasm over recent high-profile reveals and celebrity appearances in CDPR trailers. Many are eagerly discussing potential pop culture crossovers and fan-castings for upcoming projects like the Cyberpunk sequel."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Cyberpunk 2077",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/gettyimages-2171423235.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-19T21:00:17.000Z"
-  },
-  {
     "id": "7433dfade6bb8b5b",
     "title": "Jujutsu Kaisen Season 4 Teases The Culling Game Part 2 With Flashy October 2027 Trailer",
     "summary": "Jump Festa 2027 brought a massive wave of anime news, including a brand-new trailer for Jujutsu Kaisen Season 4 confirming a premier window of next October. The footage has already generated immense excitement online, racking up over 5 million views in under 12 hours.",
@@ -1576,6 +1525,57 @@
     "url": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/panda-jujutsu-kaisen.png?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-19T15:13:19.000Z"
+  },
+  {
+    "id": "48ce2caed8f99d17",
+    "title": "Why CD Projekt Red Should Cast Chappell Roan in the Cyberpunk Sequel",
+    "summary": "Following Lady Gaga's surprising appearance in The Witcher 4 trailer at The Game Awards, fans are speculating about which pop stars might join future CDPR titles. An editorial piece argues that pop star Chappell Roan would be a perfect fit for the Cyberpunk franchise, potentially leading the infamous Bozos gang.",
+    "content": [
+      "The Game Awards delivered plenty of surprises, including a major reveal at the end of The Witcher 4 trailer featuring Lady Gaga. This follows CD Projekt Red's history of enlisting major celebrities like Keanu Reeves, who portrayed Johnny Silverhand in Cyberpunk 2077. With star-studded cameos becoming a staple of CDPR games, speculation has naturally turned toward other artists who might appear in future projects, such as the upcoming Cyberpunk sequel.",
+      "Pop star Chappell Roan, who achieved massive mainstream success in 2024 with her hit song 'Good Luck, Babe!,' has been suggested as an ideal candidate for Night City. Cyberpunk is no stranger to musical talent, having previously featured artists like Grimes as Lizzy Wizzy and actor Idris Elba as Solomon Reed in the Phantom Liberty expansion. Roan's distinct theatrical style and striking aesthetic would make her feel right at home in the dystopian universe.",
+      "Roan's bold fashion choices—such as her rodeo clown-themed red carpet appearance and performances—lean heavily into theatrical silhouettes and dramatic, whimsical styling. These visual elements align surprisingly well with the lore of the Cyberpunk universe, specifically the Bozos, a notoriously eccentric gang of pranksters who modified their bodies with clown features before seemingly vanishing from Night City.",
+      "Beyond her aesthetic, Roan has explained that her use of white face paint is a deliberate reclamation of an insult from her youth, where homphobic classmates called gay people loud and attention-seeking clowns. Embracing that label became a powerful form of self-expression and pride. Introducing a character inspired by or voiced by Roan could give CDPR an opportunity to reintroduce the Bozos faction under a formidable new leadership in the Cyberpunk sequel."
+    ],
+    "highlights": [
+      "Lady Gaga appeared in a trailer reveal for The Witcher 4 at The Game Awards.",
+      "CD Projekt Red has a history of high-profile celebrity cameos, including Keanu Reeves, Idris Elba, and Grimes.",
+      "Pop star Chappell Roan's theatrical styling and use of clown imagery mirror elements of the Cyberpunk universe.",
+      "An editorial proposal suggests Roan could lead a reimagined version of the infamous Bozos gang in the Cyberpunk sequel."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Community discussions highlight ongoing admiration for CD Projekt Red's studio practices, particularly following positive community sentiment regarding their treatment of modders. Fans are actively debating potential celebrity cameos and praising the studio's connection with its player base compared to other industry developers.",
+      "viewpoints": [
+        {
+          "stance": "Appreciation for CDPR",
+          "detail": "Fans on Reddit praised CD Projekt Red for actively crediting modders who contributed to the foundations and tooling of their games. Commenters noted that CDPR stands out as a studio that understands how to maintain goodwill with a massive global community."
+        },
+        {
+          "stance": "Excitement for Future Cameos",
+          "detail": "Social media users expressed enthusiasm over recent high-profile reveals and celebrity appearances in CDPR trailers. Many are eagerly discussing potential pop culture crossovers and fan-castings for upcoming projects like the Cyberpunk sequel."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Cyberpunk 2077",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/gettyimages-2171423235.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-19T21:00:17.000Z"
   },
   {
     "id": "9a78c124ae498cf6",
@@ -1989,57 +1989,6 @@
     "publishedAt": "2026-12-18T16:52:20.000Z"
   },
   {
-    "id": "871974ca94005de1",
-    "title": "Nintendo Announces Directs And New eShop Rules Ahead Of Christmas Weekend",
-    "summary": "As the final weekend before Christmas arrives, Nintendo has announced upcoming Metroid and Zelda presentations alongside fresh eShop guidelines to combat copycat titles. Meanwhile, the gaming community gathers to discuss their weekend gaming plans during the festive break.",
-    "content": [
-      "It is the final weekend before Christmas, marking a slightly quieter period across the industry following the recent excitement of the Game Awards. Despite the slower news cycle, Nintendo has kept players engaged by announcing a Metroid Ravenous Direct scheduled for next month, as well as a Zelda movie presentation happening next week.",
-      "In addition to upcoming presentation announcements, the Nintendo Today! app received a significant refresh this week. Nintendo also published new eShop guidelines aimed directly at cracking down on copycat games flooding the digital marketplace, addressing a long-standing developer and consumer concern.",
-      "The review desk featured several notable evaluations, including a glowing 9 out of 10 score for Hollow Knight: Silksong - Sea of Sorrow. Other reviews covered Professor Layton and The New World of Steam scoring a 7 out of 10, Yooka-Laylee and the Impossible Lair on Switch 2 earning a 9 out of 10, and Raider Kid and the Ruby Chest receiving an 8 out of 10.",
-      "With the Christmas break finally here, players across the community are sharing what titles they intend to dive into over the holidays. Fans are using the weekly community check-in to compare holiday gaming queues and discuss their favorite recent releases."
-    ],
-    "highlights": [
-      "Nintendo announces a Metroid Ravenous Direct for next month and a Zelda movie presentation for next week.",
-      "New eShop guidelines have been published to crack down on copycat games.",
-      "Recent reviews highlight Hollow Knight: Silksong - Sea of Sorrow and Yooka-Laylee and the Impossible Lair on Switch 2.",
-      "Players share their weekend gaming plans ahead of the Christmas break."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Community members are buzzing with excitement over the upcoming Nintendo presentations and sharing their massive holiday gaming playlists. Many users are debating which Metroidvania and platformer titles deserve priority during the Christmas break, while others celebrate the crackdown on eShop copycats.",
-      "viewpoints": [
-        {
-          "stance": "Holiday Gaming Excitement",
-          "detail": "Many players are thrilled to finally have uninterrupted time off to tackle massive backlogs and recently reviewed titles like Silksong. The Christmas break provides the perfect opportunity to dive deep into long RPGs and platformers."
-        },
-        {
-          "stance": "Direct Anticipation",
-          "detail": "Fans are eagerly speculating about what announcements will be made during the upcoming Metroid and Zelda presentations. The sudden news drop has revitalized community discussions and theory-crafting heading into the new year."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Hollow Knight: Silksong",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Next month",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-19th-december",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.1920x1080.jpg?t=1797001238",
-    "publishedAt": "2026-12-19T10:00:00.000Z"
-  },
-  {
     "id": "fecd629950de100b",
     "title": "Steam blocks third-party demo events following Next Fest cancellation backlog",
     "summary": "Valve has updated its policies for third-party events on Steam, explicitly barring demo-focused events meant to fill the gap left by the cancelled February Next Fest. The platform cites the exact same build review process and backlog issues that forced the original cancellation.",
@@ -2092,55 +2041,55 @@
     "publishedAt": "2026-12-18T22:18:01.000Z"
   },
   {
-    "id": "b615d4d8a1defc1f",
-    "title": "Vampire Survivors Devs Surprise Drop Vampire Party, A Free PS1 Homage",
-    "summary": "The creators of Vampire Survivors have surprised fans with Vampire Party, a local multiplayer party game heavily inspired by the obscure PS1 classic Poy Poy. The title features familiar characters tossing rocks at each other and is currently free to keep on Steam for a limited time.",
+    "id": "871974ca94005de1",
+    "title": "Nintendo Announces Directs And New eShop Rules Ahead Of Christmas Weekend",
+    "summary": "As the final weekend before Christmas arrives, Nintendo has announced upcoming Metroid and Zelda presentations alongside fresh eShop guidelines to combat copycat titles. Meanwhile, the gaming community gathers to discuss their weekend gaming plans during the festive break.",
     "content": [
-      "The prolific developers behind Vampire Survivors have returned with a brand new spin-off project titled Vampire Party, which serves as an unexpected homage to Konami's niche PlayStation 1 party game Poy Poy. Known for embracing quirky concepts, developer poncle has crafted a couch-style multiplayer game where up to four players hurl rocks, missiles, and even each other across frantic arenas.",
-      "According to the official Steam page description, the gameplay loop is wonderfully straightforward: players grab objects and throw them at their opponents while utilizing special weapons. The game features recognizable characters straight from Vampire Survivors, including Antonio, Arca, Mortaccio, and Poe. Each character possesses distinct stats, adding a minor strategic layer to the otherwise chaotic rock-throwing action.",
-      "Despite being designed primarily as a couch co-op experience for friends, Vampire Party also supports solo play with CPU-controlled bots for those who want to jump in alone. The developers describe it as a true tribute to local multiplayer games of days gone by, complete with coffins, special weapons, and plenty of laughs. Fans can even play solo or test their skills against computerized opponents.",
-      "In a generous move that has delighted the community, poncle made Vampire Party completely free to keep on Steam for a limited 48-hour weekend window. After the promotional period ends, the game will permanently retail at the remarkably low price of just two euros. Players and fans have flooded community boards to praise the developers for their continued consumer-friendly pricing and constant stream of creative side projects."
+      "It is the final weekend before Christmas, marking a slightly quieter period across the industry following the recent excitement of the Game Awards. Despite the slower news cycle, Nintendo has kept players engaged by announcing a Metroid Ravenous Direct scheduled for next month, as well as a Zelda movie presentation happening next week.",
+      "In addition to upcoming presentation announcements, the Nintendo Today! app received a significant refresh this week. Nintendo also published new eShop guidelines aimed directly at cracking down on copycat games flooding the digital marketplace, addressing a long-standing developer and consumer concern.",
+      "The review desk featured several notable evaluations, including a glowing 9 out of 10 score for Hollow Knight: Silksong - Sea of Sorrow. Other reviews covered Professor Layton and The New World of Steam scoring a 7 out of 10, Yooka-Laylee and the Impossible Lair on Switch 2 earning a 9 out of 10, and Raider Kid and the Ruby Chest receiving an 8 out of 10.",
+      "With the Christmas break finally here, players across the community are sharing what titles they intend to dive into over the holidays. Fans are using the weekly community check-in to compare holiday gaming queues and discuss their favorite recent releases."
     ],
     "highlights": [
-      "Vampire Party is a brand new local multiplayer spin-off from the creators of Vampire Survivors.",
-      "The game is heavily inspired by Konami's obscure PS1 party game Poy Poy.",
-      "Players can choose from familiar Vampire Survivors characters like Antonio and Poe.",
-      "The game was launched as a free-to-keep promotion on Steam for the weekend before pricing at just two euros."
+      "Nintendo announces a Metroid Ravenous Direct for next month and a Zelda movie presentation for next week.",
+      "New eShop guidelines have been published to crack down on copycat games.",
+      "Recent reviews highlight Hollow Knight: Silksong - Sea of Sorrow and Yooka-Laylee and the Impossible Lair on Switch 2.",
+      "Players share their weekend gaming plans ahead of the Christmas break."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
-        "Steam",
+        "X / Twitter",
         "Reddit",
-        "X / Twitter"
+        "Discord"
       ],
-      "summary": "The community is overwhelmingly thrilled and amused by poncle's latest surprise release, praising the developers for their lighthearted approach and extremely consumer-friendly pricing. Many fans expressed a desire to voluntarily pay for the game just to support the studio, highlighting the immense goodwill the team has built up with their player base.",
+      "summary": "Community members are buzzing with excitement over the upcoming Nintendo presentations and sharing their massive holiday gaming playlists. Many users are debating which Metroidvania and platformer titles deserve priority during the Christmas break, while others celebrate the crackdown on eShop copycats.",
       "viewpoints": [
         {
-          "stance": "Supportive Fans",
-          "detail": "Many players noted that they would gladly pay for the game despite it being free, simply because they want to financially support poncle for their dedication and fair pricing. The community feels that these developers deserve every euro they earn for consistently putting out fun, inexpensive games."
+          "stance": "Holiday Gaming Excitement",
+          "detail": "Many players are thrilled to finally have uninterrupted time off to tackle massive backlogs and recently reviewed titles like Silksong. The Christmas break provides the perfect opportunity to dive deep into long RPGs and platformers."
         },
         {
-          "stance": "Casual Chaos Enjoyers",
-          "detail": "Gamers are excited to dive into the chaotic couch multiplayer format with friends over the weekend. Some joked about how hardcore players might try to turn the silly rock-throwing party game into a needlessly competitive esports title."
+          "stance": "Direct Anticipation",
+          "detail": "Fans are eagerly speculating about what announcements will be made during the upcoming Metroid and Zelda presentations. The sudden news drop has revitalized community discussions and theory-crafting heading into the new year."
         }
       ]
     },
-    "category": "PC",
-    "gameTitle": "Vampire Party",
-    "gameScale": "Indie",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
+    "category": "Social Opinions",
+    "gameTitle": "Hollow Knight: Silksong",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "",
+    "releaseWindow": "Next month",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 7,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
-    "image": "https://assetsio.gnwcdn.com/vampire-party.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-19T22:55:00.000Z"
+    "importance": 5,
+    "source": "Nintendo Life",
+    "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-19th-december",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.1920x1080.jpg?t=1797001238",
+    "publishedAt": "2026-12-19T10:00:00.000Z"
   },
   {
     "id": "914a8e7965fbb42d",
@@ -2191,6 +2140,57 @@
     "url": "https://insider-gaming.com/fortnite-palworld-canceled-indefinitely",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.1920x1080.jpg?t=1797307552",
     "publishedAt": "2026-12-18T16:23:04.000Z"
+  },
+  {
+    "id": "b615d4d8a1defc1f",
+    "title": "Vampire Survivors Devs Surprise Drop Vampire Party, A Free PS1 Homage",
+    "summary": "The creators of Vampire Survivors have surprised fans with Vampire Party, a local multiplayer party game heavily inspired by the obscure PS1 classic Poy Poy. The title features familiar characters tossing rocks at each other and is currently free to keep on Steam for a limited time.",
+    "content": [
+      "The prolific developers behind Vampire Survivors have returned with a brand new spin-off project titled Vampire Party, which serves as an unexpected homage to Konami's niche PlayStation 1 party game Poy Poy. Known for embracing quirky concepts, developer poncle has crafted a couch-style multiplayer game where up to four players hurl rocks, missiles, and even each other across frantic arenas.",
+      "According to the official Steam page description, the gameplay loop is wonderfully straightforward: players grab objects and throw them at their opponents while utilizing special weapons. The game features recognizable characters straight from Vampire Survivors, including Antonio, Arca, Mortaccio, and Poe. Each character possesses distinct stats, adding a minor strategic layer to the otherwise chaotic rock-throwing action.",
+      "Despite being designed primarily as a couch co-op experience for friends, Vampire Party also supports solo play with CPU-controlled bots for those who want to jump in alone. The developers describe it as a true tribute to local multiplayer games of days gone by, complete with coffins, special weapons, and plenty of laughs. Fans can even play solo or test their skills against computerized opponents.",
+      "In a generous move that has delighted the community, poncle made Vampire Party completely free to keep on Steam for a limited 48-hour weekend window. After the promotional period ends, the game will permanently retail at the remarkably low price of just two euros. Players and fans have flooded community boards to praise the developers for their continued consumer-friendly pricing and constant stream of creative side projects."
+    ],
+    "highlights": [
+      "Vampire Party is a brand new local multiplayer spin-off from the creators of Vampire Survivors.",
+      "The game is heavily inspired by Konami's obscure PS1 party game Poy Poy.",
+      "Players can choose from familiar Vampire Survivors characters like Antonio and Poe.",
+      "The game was launched as a free-to-keep promotion on Steam for the weekend before pricing at just two euros."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "The community is overwhelmingly thrilled and amused by poncle's latest surprise release, praising the developers for their lighthearted approach and extremely consumer-friendly pricing. Many fans expressed a desire to voluntarily pay for the game just to support the studio, highlighting the immense goodwill the team has built up with their player base.",
+      "viewpoints": [
+        {
+          "stance": "Supportive Fans",
+          "detail": "Many players noted that they would gladly pay for the game despite it being free, simply because they want to financially support poncle for their dedication and fair pricing. The community feels that these developers deserve every euro they earn for consistently putting out fun, inexpensive games."
+        },
+        {
+          "stance": "Casual Chaos Enjoyers",
+          "detail": "Gamers are excited to dive into the chaotic couch multiplayer format with friends over the weekend. Some joked about how hardcore players might try to turn the silly rock-throwing party game into a needlessly competitive esports title."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Vampire Party",
+    "gameScale": "Indie",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+    "image": "https://assetsio.gnwcdn.com/vampire-party.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-19T22:55:00.000Z"
   },
   {
     "id": "830b5c10405e8cc4",
@@ -2297,108 +2297,6 @@
     "publishedAt": "2026-12-18T17:11:37.000Z"
   },
   {
-    "id": "4edc440ed83757b2",
-    "title": "GTA 5 Sales Surged During GTA 6 Launch Month Due To Lower Price",
-    "summary": "Grand Theft Auto 5 experienced a notable sales surge during the launch month of Grand Theft Auto 6, climbing from No. 18 to No. 9 in November 2026 charts. Industry analysts suggest the spike was driven by its lower average selling price of $23 as fans weighed their options amidst heavy blockbuster hype.",
-    "content": [
-      "Rockstar's Grand Theft Auto 6 made history as the biggest video game launch in US history, claiming the No. 1 best-selling spot in November 2026. Alongside this massive blockbuster debut, its predecessor, Grand Theft Auto 5, also enjoyed a significant resurgence on the sales charts.",
-      "Data from Circana revealed that GTA 5 climbed from No. 18 in October 2026 up to No. 9 in November. Mat Piscatella noted that the game's average selling price during that month sat at $23, making it an alluring option for consumers swept up in franchise hype who were hesitant to immediately purchase GTA 6 at its $80 starting price point.",
-      "Grand Theft Auto 5 has now sold more than 235 million copies worldwide, a staggering figure that continues to climb. Meanwhile, GTA 6 secured 32.5 million units via pre-purchases, with research firms estimating total sales have already surpassed 60 million units.",
-      "Despite the stellar performances of GTA 6 and The Legend of Zelda: Ocarina of Time's Switch 2 remake, analysts urge caution against viewing these hits as a cure-all for broader industry struggles. Experts like Joost van Dreunen warn that massive single-title highs will not reverse ongoing industry challenges such as mass layoffs, studio cuts, and rising development costs."
-    ],
-    "highlights": [
-      "GTA 5 climbed from No. 18 to No. 9 on the sales charts in November 2026.",
-      "The surge was likely driven by an accessible $23 average selling price during the GTA 6 launch month.",
-      "GTA 5 lifetime sales have officially surpassed 235 million copies.",
-      "Analysts warn that blockbuster launches will not solve deeper structural issues across the video game industry."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players across social media are expressing a mixture of astonishment at GTA 5's relentless staying power and debate over whether high-profile releases can genuinely rescue a struggling industry. Community discussions have also branched out into franchise radio critiques, highlighting diverse fan opinions on musical selections and artist curation within the game worlds.",
-      "viewpoints": [
-        {
-          "stance": "Enduring Legacy",
-          "detail": "Many fans find it incredible that a game released over a decade ago can still surge into the top ten simply due to cheaper pricing and lingering brand hype. It proves that the sandbox design of GTA 5 continues to resonate with newcomers who missed out on earlier generations."
-        },
-        {
-          "stance": "Industry Skepticism",
-          "detail": "Other community members echo analysts by warning that a single record-breaking blockbuster cannot fix widespread industry layoffs, studio closures, and escalating budgets. They argue that celebrating temporary market highs blinds stakeholders to ongoing systemic vulnerabilities."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 5",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=1200",
-    "publishedAt": "2026-12-18T14:54:50.000Z"
-  },
-  {
-    "id": "feee50de561a57e8",
-    "title": "Nighthawks Is A 30-Hour Vampire RPG That Masters Horror, Mystery, And Tone",
-    "summary": "Nighthawks is a text-based vampire RPG that delivers surprising tonal variety, shifting from political squabbles between factions to bizarre side quests and terrifying self-contained stories. Running for over 30 hours, the game combines horror, comedy, and mystery into a memorable narrative experience.",
-    "content": [
-      "Horror games are often quite short, but Nighthawks breaks the mold as a text-based vampire RPG that players can easily spend over 30 hours exploring. Set in a world where humanity has only recently discovered the existence of blood-drinkers, fledgling vampires must navigate a fractured society where mortal fanatics and undead factions alike are all fighting for dominance.",
-      "Factions on the vampire side range from peaceful integrationists who drink ethically sourced bottled blood to ruthless elites looking to rule the night. Despite this grand political backdrop, the game's standout moments often come from its self-contained stories. A prime example is the 'Broken Toys' questline involving a haunted dollhouse, which proved so deeply disturbing that developers had to patch in an option for players to opt out.",
-      "Beyond its horror roots, Nighthawks excels at tonal variety by effortlessly weaving in comedy, mystery, and romance. Players can investigate high-society crimes in 'Madness in the Blood,' befriend naive vampire hunters to play a parody of Vampire: The Masquerade, or help a chirpy orphan girl who talks to rats settle disputes between rodent gangs.",
-      "The game draws comparisons to short-story anthologies, transitioning seamlessly from political intrigue and grand arcs to intimate moments like delivering a moving eulogy or assisting a stage magician. This eclectic mix of haunting horrors and lighthearted diversions makes it one of the most uniquely engaging narrative games of the year."
-    ],
-    "highlights": [
-      "A 30-hour text-based vampire RPG featuring deep political factionalism between undead and mortals.",
-      "Includes the infamous 'Broken Toys' haunted house quest, which required a patch to let players skip it if it became too terrifying.",
-      "Features wide tonal variety, shifting from dark horror to comedy, mysteries, and parodies of Vampire: The Masquerade.",
-      "Highlighted as a standout personal favorite by the PC Gamer team for its memorable storytelling and side quests."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Steam"
-      ],
-      "summary": "Players on social media frequently point to the haunting 'Broken Toys' questline as a standout, terrifying experience that leaves a lasting impression. Others praise the game's impressive tonal whiplash, balancing genuinely creepy horror scenarios with lighthearted comedy, detective work, and bizarre side activities.",
-      "viewpoints": [
-        {
-          "stance": "Praise for Horror and Tonal Variety",
-          "detail": "Fans love how the game seamlessly shifts between high-stakes political intrigue, comedy, and genuinely unsettling horror elements like the dollhouse quest. The variety prevents the narrative fatigue often found in strictly linear horror games."
-        },
-        {
-          "stance": "Intimidation by Content Intensity",
-          "detail": "Some players found specific self-contained horror arcs, such as the haunted house storyline, to be intensely scary and distressing. This led to widespread discussions about the necessity of the patch that allowed players to bypass the terrifying segment."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Nighthawks",
-    "gameScale": "Indie",
-    "fanbaseScore": 4,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1221950/0d37810b2cdcef6669fc9a472e23aad5da2c1536/ss_0d37810b2cdcef6669fc9a472e23aad5da2c1536.1920x1080.jpg?t=1790085705",
-    "publishedAt": "2026-12-20T18:00:00.000Z"
-  },
-  {
     "id": "ee687c19dd9a5e9b",
     "title": "Sony Explains Why It Is in No Rush to Release the PS6 Just Yet",
     "summary": "Sony CEO Hiroki Totoki has revealed that the company is in no rush to aggressively push a generational transition to a PS6 while the PS5 continues to post strong sales figures. Despite fluctuating memory prices and AI data centre booms impacting components, Sony has already secured the necessary memory for the next fiscal year.",
@@ -2448,56 +2346,6 @@
     "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
     "image": "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-18T17:55:10.000Z"
-  },
-  {
-    "id": "1b11bdb0e4677ec2",
-    "title": "GTA 5's Story Not As Good As GTA 6's, According to Michael's Actor",
-    "summary": "Ned Luke, the actor who brought Michael De Santa to life in Grand Theft Auto 5, has weighed in on the narrative scope of the upcoming sequel. His comments suggest that the storytelling in Grand Theft Auto 6 surpasses its predecessor, heightening anticipation for the blockbuster title.",
-    "content": [
-      "The ongoing conversation surrounding the massive anticipation for Rockstar Games' next blockbuster took an interesting turn when Ned Luke, the actor behind Michael De Santa in Grand Theft Auto 5, offered his perspective. According to Luke, the story featured in the upcoming Grand Theft Auto 6 is not matched by the narrative of the fifth installment, signaling high praise for the studio's writing direction in the new game.",
-      "While details regarding Grand Theft Auto 6's plot remain heavily guarded by Rockstar Games, industry figures and community members continue to dissect every piece of available information. Luke's remarks provide a rare insider comparison between the two monumental open-world projects, bridging the gap between the beloved characters of Los Santos and the upcoming journey in Vice City.",
-      "Meanwhile, the community has also been buzzing over other aspects of the franchise, including recent discussions regarding in-game radio stations and song selections. Live community threads have highlighted fan debates over music curation and artist inclusion within the sprawling virtual radio landscape that defines the series' iconic atmosphere.",
-      "As fans await further official trailers and deep dives from Rockstar Games, statements from veteran cast members help maintain intense momentum across the fanbase. Grand Theft Auto 6 remains one of the most highly anticipated releases in entertainment history, with expectations set at an all-time high for both its narrative depth and technical fidelity."
-    ],
-    "highlights": [
-      "Ned Luke claims Grand Theft Auto 6 features a superior story to Grand Theft Auto 5.",
-      "Comments from the original cast member fuel excitement for Rockstar's upcoming sequel.",
-      "Community discussions also focus on in-game radio curation and song choices."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans are intensely excited by any insider commentary comparing the stories of GTA 5 and GTA 6, while simultaneously debating other details like in-game radio curation. While some players praise the veteran actor's openness and insights, others use the discourse to critique and discuss minor immersion elements like music selection.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Narrative Leap",
-          "detail": "Many fans believe that if a main cast member from the previous game admits the new story is better, it bodes exceptionally well for the writing and character dynamics in Vice City. This endorsement adds tangible weight to expectations for the blockbuster release."
-        },
-        {
-          "stance": "Skeptical of Radio Curations",
-          "detail": "Simultaneously, community members debate specific in-game features like radio station playlists, arguing about which bands deserve a spotlight. Players often voice strong opinions on how music shapes the quintessential open-world experience."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=1200",
-    "publishedAt": "2026-12-18T14:41:34.000Z"
   },
   {
     "id": "5703cf958be954b0",
@@ -2603,155 +2451,55 @@
     "publishedAt": "2026-12-18T20:04:21.000Z"
   },
   {
-    "id": "06dade040b42d1ef",
-    "title": "007 First Light is officially getting a sequel before the first game even drops",
-    "summary": "IO Interactive and Amazon MGM have confirmed that a sequel, 007 First Light 2, is already in development. This early announcement arrives even before the initial title has hit store shelves.",
+    "id": "feee50de561a57e8",
+    "title": "Nighthawks Is A 30-Hour Vampire RPG That Masters Horror, Mystery, And Tone",
+    "summary": "Nighthawks is a text-based vampire RPG that delivers surprising tonal variety, shifting from political squabbles between factions to bizarre side quests and terrifying self-contained stories. Running for over 30 hours, the game combines horror, comedy, and mystery into a memorable narrative experience.",
     "content": [
-      "IO Interactive and Amazon MGM have officially surprised the gaming community by confirming that 007 First Light 2 is already in development. The announcement establishes long-term plans for the espionage franchise well ahead of the original game's launch schedule.",
-      "Details regarding the plot, gameplay mechanics, and release window for the sequel remain entirely under wraps as developers focus on the production of the first entry. However, the early greenlighting signals a massive vote of confidence from Amazon MGM in IO Interactive's vision for the iconic spy franchise.",
-      "Fans of the developer's previous work on the Hitman series have expressed excitement over the extended commitment to a dedicated 007 universe. IO Interactive's signature stealth and assassination mechanics are widely anticipated to form the backbone of this new espionage sandbox.",
-      "As development continues on both fronts, further official updates are expected from IO Interactive regarding the production timeline of the initial release and its newly confirmed follow-up."
+      "Horror games are often quite short, but Nighthawks breaks the mold as a text-based vampire RPG that players can easily spend over 30 hours exploring. Set in a world where humanity has only recently discovered the existence of blood-drinkers, fledgling vampires must navigate a fractured society where mortal fanatics and undead factions alike are all fighting for dominance.",
+      "Factions on the vampire side range from peaceful integrationists who drink ethically sourced bottled blood to ruthless elites looking to rule the night. Despite this grand political backdrop, the game's standout moments often come from its self-contained stories. A prime example is the 'Broken Toys' questline involving a haunted dollhouse, which proved so deeply disturbing that developers had to patch in an option for players to opt out.",
+      "Beyond its horror roots, Nighthawks excels at tonal variety by effortlessly weaving in comedy, mystery, and romance. Players can investigate high-society crimes in 'Madness in the Blood,' befriend naive vampire hunters to play a parody of Vampire: The Masquerade, or help a chirpy orphan girl who talks to rats settle disputes between rodent gangs.",
+      "The game draws comparisons to short-story anthologies, transitioning seamlessly from political intrigue and grand arcs to intimate moments like delivering a moving eulogy or assisting a stage magician. This eclectic mix of haunting horrors and lighthearted diversions makes it one of the most uniquely engaging narrative games of the year."
     ],
     "highlights": [
-      "IO Interactive and Amazon MGM confirm 007 First Light 2 is in development",
-      "Sequel announcement arrives before the first game's release",
-      "Signals strong publisher confidence in the upcoming franchise",
-      "Details and release windows for the sequel remain unannounced"
+      "A 30-hour text-based vampire RPG featuring deep political factionalism between undead and mortals.",
+      "Includes the infamous 'Broken Toys' haunted house quest, which required a patch to let players skip it if it became too terrifying.",
+      "Features wide tonal variety, shifting from dark horror to comedy, mysteries, and parodies of Vampire: The Masquerade.",
+      "Highlighted as a standout personal favorite by the PC Gamer team for its memorable storytelling and side quests."
     ],
     "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing immense excitement and mild surprise at a sequel being greenlit so early. Many are praising IO Interactive's growing partnership with Amazon MGM while discussing what stealth mechanics might carry over from the Hitman series.",
-      "viewpoints": [
-        {
-          "stance": "Excited for the Franchise",
-          "detail": "Supporters believe that confirming a sequel early proves the studio has a grand, confident multi-game vision for James Bond. They are eager to see how IO Interactive applies its signature gameplay style to the spy genre."
-        },
-        {
-          "stance": "Cautiously Optimistic",
-          "detail": "Some community members feel it is too early to celebrate a sequel when the original game has not yet shown substantial gameplay. They prefer to wait and see how the first title performs before looking too far ahead."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "007 First Light",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel",
-    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/007-First-Light-Sequel_12-18-26.jpg",
-    "publishedAt": "2026-12-18T14:20:15.000Z"
-  },
-  {
-    "id": "17a84c99a39a572c",
-    "title": "Grand Theft Auto 6 Walkthrough: Where to Find the Gallivanter Baller ST-D Vehicle",
-    "summary": "Looking to track down the Gallivanter Baller ST-D in Grand Theft Auto 6? This quick walkthrough guide details the exact location where players can find this specific vehicle in the game world.",
-    "content": [
-      "Players diving into Grand Theft Auto 6 often hunt down high-end luxury vehicles and specific models to add to their personal garages or use for cruising around the open world. Among the sought-after rides is the Gallivanter Baller ST-D, which has caught the attention of vehicle collectors and completionists alike.",
-      "Finding this specific SUV requires knowing where to look in the sprawling map design provided by Rockstar Games. While many vehicles spawn dynamically depending on the player's current neighborhood or mission progression, certain models tend to concentrate in upscale districts, commercial hubs, or specific parking zones.",
-      "Our community and gameplay tracking indicates that checking high-end residential areas and major thoroughfares during daylight hours yields the highest chance of a spawn. Players can also keep an eye out for parked variants outside luxury storefronts or country club zones depending on the current regional traffic cycle.",
-      "If the vehicle fails to appear on the first pass, driving away a short distance to reset the local asset spawn grid and returning can force the model to render. Be sure to check back for additional Grand Theft Auto 6 vehicle locations, hidden collectibles, and comprehensive mission walkthroughs as more of the map is fully explored."
-    ],
-    "highlights": [
-      "Locate the Gallivanter Baller ST-D in Grand Theft Auto 6",
-      "Target upscale residential areas and commercial zones for high spawn rates",
-      "Reset local spawn grids by driving away and returning if the vehicle is missing"
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
+      "sentiment": "Mixed",
       "viralPlatforms": [
         "Reddit",
         "X / Twitter",
-        "YouTube"
+        "Steam"
       ],
-      "summary": "The broader community remains intensely focused on any and all gameplay details emerging about Grand Theft Auto 6. While players hunt for vehicle locations and map secrets, discussions frequently pivot to anticipation for the upcoming blockbuster release.",
+      "summary": "Players on social media frequently point to the haunting 'Broken Toys' questline as a standout, terrifying experience that leaves a lasting impression. Others praise the game's impressive tonal whiplash, balancing genuinely creepy horror scenarios with lighthearted comedy, detective work, and bizarre side activities.",
       "viewpoints": [
         {
-          "stance": "Vehicle Hunters",
-          "detail": "Players love scouring early guides and map details to find rare or luxury cars before anyone else. Tracking down models like the Gallivanter Baller ST-D adds an extra layer of fun to open-world exploration."
+          "stance": "Praise for Horror and Tonal Variety",
+          "detail": "Fans love how the game seamlessly shifts between high-stakes political intrigue, comedy, and genuinely unsettling horror elements like the dollhouse quest. The variety prevents the narrative fatigue often found in strictly linear horror games."
         },
         {
-          "stance": "General Anticipation",
-          "detail": "The community is scrutinizing every piece of available media and guide content to piece together how the game's economy and vehicle spawning systems will function. Hype remains at an absolute fever pitch across all social channels."
+          "stance": "Intimidation by Content Intensity",
+          "detail": "Some players found specific self-contained horror arcs, such as the haunted house storyline, to be intensely scary and distressing. This led to widespread discussions about the necessity of the patch that allowed players to bypass the terrifying segment."
         }
       ]
     },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
+    "category": "Reviews",
+    "gameTitle": "Nighthawks",
+    "gameScale": "Indie",
+    "fanbaseScore": 4,
+    "isUpcoming": false,
     "isRumor": false,
-    "releaseWindow": "Fall 2025",
+    "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-18T14:55:53.000Z"
-  },
-  {
-    "id": "ca07d059bf54b2f7",
-    "title": "IO Interactive Confirms Sequel to James Bond Game 007 First Light",
-    "summary": "IO Interactive has officially announced a sequel to their James Bond game, 007 First Light, promising a globe-trotting cinematic story, memorable characters, and more gadgets. The announcement follows months of teasing from Amazon MGM and comes as the studio looks to build on the first game's success.",
-    "content": [
-      "IO Interactive, the creators behind the Hitman series and 007 First Light, are officially making another James Bond game. According to a press release, the upcoming sequel will expand on everything players loved about Bond's initial adventure.",
-      "The developers promise a continuation of the globe-trotting cinematic story, memorable characters, action set-pieces, gadgets, and a creative approach at the heart of the gameplay. The announcement confirms what Amazon MGM executives have been dangling as a prospect for months.",
-      "Critical reception for the first game was generally positive, with reviewers calling it a thoroughly enjoyable romp recommended to any fan of the Bond films, games, or IO's previous work on Hitman. However, critics noted it lacked the deep replayability of Hitman's sandbox levels, relying instead on a more linear action world tour.",
-      "To address some of those criticisms, IO previously introduced DLC packs featuring a roguelite mode and campaign permadeath options. Fans now look forward to seeing how the studio will evolve these gameplay loops in the newly confirmed sequel."
-    ],
-    "highlights": [
-      "IO Interactive announces a sequel to 007 First Light",
-      "Developers promise a globe-trotting cinematic story and more gadgets",
-      "Amazon MGM previously teased the prospect of a sequel for months",
-      "First game praised for its cinematic romp but noted for lacking sandbox replayability"
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans online are expressing excitement over the official confirmation of a sequel, discussing what improvements they want to see from the first game. Many are eager to see how IO Interactive incorporates feedback regarding the linearity of the first outing into the next project.",
-      "viewpoints": [
-        {
-          "stance": "Excited for More Action",
-          "detail": "Many community members are thrilled to get another globe-trotting adventure from the studio behind Hitman. They are particularly looking forward to seeing how the narrative and gadget mechanics expand in the sequel."
-        },
-        {
-          "stance": "Desiring Sandbox Freedom",
-          "detail": "Other players hope the developers lean closer to the open-ended design of the Hitman series rather than the linear campaign style of the first game. They want more replayable levels and systemic freedom in the next title."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "007 First Light",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Coming Soon",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson",
-    "image": "https://assetsio.gnwcdn.com/007-first-light-sequels-amazon-boss-says-more-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-18T15:27:50.000Z"
+    "isTrending": true,
+    "importance": 5,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1221950/0d37810b2cdcef6669fc9a472e23aad5da2c1536/ss_0d37810b2cdcef6669fc9a472e23aad5da2c1536.1920x1080.jpg?t=1790085705",
+    "publishedAt": "2026-12-20T18:00:00.000Z"
   },
   {
     "id": "6b8b1c25215fab1d",
