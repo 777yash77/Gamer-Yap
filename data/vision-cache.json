@@ -1,4 +1,34 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/UoEzWoavREo9zwpFLKCqC.jpg::team buddies": {
+    "ok": true,
+    "score": 7,
+    "reason": "The image features the Steam logo prominently, which directly relates to the article about PS1 classics appearing on Steam. While it is a generic platform background rather than sp",
+    "checkedAt": "2026-12-21T18:06:01.866Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/original/1597/15976769/4557781-destiny-rising_2024_10-14-24_001.jpg?w=1200::destiny: rising": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art for Destiny: Rising, making it directly relevant to the headline and highly polished, sharp, and visually appealing as a widescreen thumbnail.",
+    "checkedAt": "2026-12-21T18:04:26.306Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/destiny-rising.jpg::destiny: rising": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art for Destiny: Rising, showing characters and setting that directly match the headline topic. It is sharp, vibrant, and visually compelling.",
+    "checkedAt": "2026-12-21T18:03:50.256Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261220202722.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-quality, cinematic in-game/cutscene screenshot directly related to Grand Theft Auto 6, showing a character walking away from an explosion with great light",
+    "checkedAt": "2026-12-21T18:03:09.378Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_14.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official-looking cutscene art from Grand Theft Auto 6 depicting characters in a vibrant club setting, fitting the game perfectly and offering high visual appeal ",
+    "checkedAt": "2026-12-21T18:02:04.234Z"
+  },
   "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=1200&quality=85&format=jpg&auto=webp::queen's domain": {
     "ok": true,
     "score": 8,
@@ -1175,12 +1205,6 @@
     "reason": "The image features the iconic original key art for Doom, which is perfectly relevant to an article discussing the history, creation, and technical aspects of the original game. The",
     "checkedAt": "2026-12-14T02:02:29.713Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/KH4_TGA_4K_3.jpg?w=1200::kingdom hearts 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Vincent Valentine as he appears in Kingdom Hearts 4, perfectly matching the headline and the primary game. It is a sharp, high-quality, and visually striking cut",
-    "checkedAt": "2026-12-14T02:02:15.557Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/oSkZFntjoJSp2WERSC49od-1920-80.jpg::marathon": {
     "ok": true,
     "score": 9,
@@ -1234,12 +1258,6 @@
     "score": 9,
     "reason": "The image features Tifa performing a dynamic kicking move surrounded by vibrant fiery effects, perfectly matching the headline about Ehrgeiz and Street Fighter 6.",
     "checkedAt": "2026-12-13T12:02:34.200Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/SwitchDuskBloods.png?w=1200::the duskbloods": {
-    "ok": true,
-    "score": 9,
-    "reason": "The headline specifically discusses the game getting a console release, and the image features a clean, high-quality promotional render of the special edition Switch 2 console, per",
-    "checkedAt": "2026-12-13T10:02:09.227Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg::grand theft auto 6": {
     "ok": true,
@@ -1349,12 +1367,6 @@
     "reason": "The image features official key art for Grand Theft Auto 6, perfectly matching the headline about the game's award nominations. It is vibrant, high-resolution, and visually strikin",
     "checkedAt": "2026-12-12T02:02:31.460Z"
   },
-  "https://kotaku.com/app/uploads/2026/12/gta-6-dancing-1280x731.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art / cutscene imagery from Grand Theft Auto 6 showing the main protagonists, Lucia and her partner, in a club setting. It is visually striking, vib",
-    "checkedAt": "2026-12-12T02:02:26.741Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11534731/skull_and_bones_ship_classes_3840.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::skull and bones": {
     "ok": true,
     "score": 9,
@@ -1408,6 +1420,30 @@
     "score": 9,
     "reason": "The image is an official, high-quality in-game screenshot from Grand Theft Auto 6 featuring the protagonists Lucia and Jason in a cinematic sunset scene. It is visually striking, v",
     "checkedAt": "2026-12-08T08:02:17.136Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/uhCgoU847LsYr8VPuoSiRb.jpg::team buddies": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features Ryan Gosling from Blade Runner 2049, which is completely unrelated to PS1 classic ports or Team Buddies on Steam. It falls under the rule to reject live-action a",
+    "checkedAt": "2026-12-21T18:05:55.900Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/qWagYHzSXRvDqGfNjL4Ju5.png::team buddies": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features classic retro game art and screenshots, but it does not depict Team Buddies or anything related to the specific PS1 port controversy mentioned in the headline.",
+    "checkedAt": "2026-12-21T18:05:39.945Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/LZX2V4XU2JeBrTpea6juFZ.jpg::team buddies": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is visually clean key art, it depicts an entirely different retro franchise (Alundra) rather than the primary game mentioned in the headline (Team Buddies), maki",
+    "checkedAt": "2026-12-21T18:05:37.919Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/LZX2V4XU2JeBrTpea6juFZ-1920-80.jpg::team buddies": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features classic anime-style RPG key art (resembling Alundra or a similar title) rather than Team Buddies, making it topically irrelevant to the article's specific focus.",
+    "checkedAt": "2026-12-21T18:05:16.190Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/09/fortnite-tag-page-cover-art.jpg?q=85&fit=crop&w=1200&h=675&dpr=1.5&fm=webp::fortnite": {
     "ok": false,
@@ -2099,6 +2135,12 @@
     "reason": "The image directly depicts the subject of the headline regarding protests against Microsoft's involvement in political issues, making it topically relevant. Visually, the outdoor p",
     "checkedAt": "2026-12-14T04:02:22.192Z"
   },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/KH4_TGA_4K_3.jpg?w=1200::kingdom hearts 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Vincent Valentine as he appears in Kingdom Hearts 4, perfectly matching the headline and the primary game. It is a sharp, high-quality, and visually striking cut",
+    "checkedAt": "2026-12-14T02:02:15.557Z"
+  },
   "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2146,6 +2188,12 @@
     "score": 3,
     "reason": "The image features Lady Gaga from a music video or external media, not The Witcher 4, making it topically irrelevant despite being visually clear.",
     "checkedAt": "2026-12-13T12:01:50.999Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/SwitchDuskBloods.png?w=1200::the duskbloods": {
+    "ok": true,
+    "score": 9,
+    "reason": "The headline specifically discusses the game getting a console release, and the image features a clean, high-quality promotional render of the special edition Switch 2 console, per",
+    "checkedAt": "2026-12-13T10:02:09.227Z"
   },
   "https://cdn.mos.cms.futurecdn.net/cWQtsePKMixyJeFwH4MJ5X-2560-80.jpg::grand theft auto 6": {
     "ok": true,
@@ -2356,6 +2404,12 @@
     "score": 8,
     "reason": "The image is an in-game screenshot from Grand Theft Auto 6 featuring the in-game camera UI, fitting the game's setting and the article topic well.",
     "checkedAt": "2026-12-12T02:02:48.143Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/gta-6-dancing-1280x731.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art / cutscene imagery from Grand Theft Auto 6 showing the main protagonists, Lucia and her partner, in a club setting. It is visually striking, vib",
+    "checkedAt": "2026-12-12T02:02:26.741Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2025/12/Jason_and_Lucia_11.jpg?w=1200::grand theft auto 6": {
     "ok": true,
@@ -3268,29 +3322,5 @@
     "score": 9,
     "reason": "The image features The Game Awards statuette silhouette against a striking colored backdrop, making it perfectly relevant and visually striking for an article covering The Game Awa",
     "checkedAt": "2026-12-07T18:06:35.028Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/kalaga_af266d.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a high-quality, scenic landscape shot featuring a highway winding through canyons and forests, matching the visual style of Grand Theft Auto 6. It is visually appealin",
-    "checkedAt": "2026-12-07T18:05:20.209Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Outifit-Change-scaled.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official-looking, high-quality promotional shot from Grand Theft Auto 6, featuring characters outside a vehicle, fitting the game and aesthetic well.",
-    "checkedAt": "2026-12-07T18:03:24.860Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80::fortnite": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art of Fortnite characters against a vibrant sky backdrop, making it visually appealing and directly relevant to an article about Fortnite.",
-    "checkedAt": "2026-12-07T18:02:28.875Z"
-  },
-  "https://kotaku.com/app/uploads/2026/07/steve-rogers-1280x720.jpg::topic:marve-there-ai-used": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features a live-action actor from a movie/television context, which violates the rule against using live-action TV show or actor photos for general gaming industry news a",
-    "checkedAt": "2026-12-07T16:06:47.353Z"
   }
 }
