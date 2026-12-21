@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/dDWXVeXZKJVY5ViFMpjQX.jpg::the witcher 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Commander Shepard representing BioWare alongside Geralt from The Witcher, directly addressing the article's theme about the director grieving BioWare's legacy. I",
+    "checkedAt": "2026-12-21T08:03:05.225Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9505613/screen2.png?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp::doki doki literature club": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from Doki Doki Literature Club showing the poetry minigame featuring the character chibi stickers, making it topically relevant and visually clea",
+    "checkedAt": "2026-12-21T08:02:31.862Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Co-op-games-2026-Metacritic.jpg?w=1200::topic:best-2026-accor-metac": {
     "ok": true,
     "score": 8,
@@ -1187,12 +1199,6 @@
     "reason": "The image clearly shows a voting screen featuring various classic Sega franchises directly related to the article about the Sega Universe 2027 Lineup poll. The visual quality is cl",
     "checkedAt": "2026-12-13T16:01:37.704Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/FQofS4w9o95QSrhuscMkLA-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 7,
-    "reason": "The image features an in-game screenshot related to Grand Theft Auto 6, showcasing a custom-wrapped muscle car that fits the context of vehicle customization and items. The composi",
-    "checkedAt": "2026-12-13T14:02:23.747Z"
-  },
   "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=1200&quality=85&format=jpg&auto=webp::topic:sega-wants-you-vote": {
     "ok": true,
     "score": 8,
@@ -1402,6 +1408,30 @@
     "score": 9,
     "reason": "The image is a high-quality, vibrant in-game screenshot/still from Grand Theft Auto 6, perfectly matching the article's focus on the game and its missions while featuring stunning ",
     "checkedAt": "2026-12-07T10:01:56.973Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/AkFacW76y85sYo8Pq9Br5.jpg::the witcher 4": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Mass Effect and Dragon Age characters, which are BioWare franchises, but the primary game of the article is The Witcher 4. While BioWare is discussed in the head",
+    "checkedAt": "2026-12-21T08:03:01.058Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/AkFacW76y85sYo8Pq9Br5-1920-80.jpg::the witcher 4": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features characters from Mass Effect and Dragon Age, representing BioWare, which relates to the topic of BioWare discussed in the article. However, the primary game for t",
+    "checkedAt": "2026-12-21T08:02:59.107Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_1tb-digital-edition_16x9_02_notext-2.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::doki doki literature club": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows an Xbox Series X console and controller, which violates the rule against using hardware photos for software/game additions like Doki Doki Literature Club on Game Pa",
+    "checkedAt": "2026-12-21T08:02:25.276Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_1tb-digital-edition_16x9_02_notext-2.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::doki doki literature club": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows an Xbox console and controller against a stylized backdrop, which violates the rule to reject hardware/console photos when the story is about a specific game releas",
+    "checkedAt": "2026-12-21T08:02:20.525Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/13481761/anna_and_the_apocalypse_AATA_6_Ella_Hunt_Anna_hasnt_spotted_the_zombie_apocalypse_happening_behind_her_yet_in_Turning_My_Life_Around_rgb.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::tomodachi life: living the dream": {
     "ok": false,
@@ -2020,6 +2050,12 @@
     "score": 8,
     "reason": "The image clearly features promotional artwork and the logo for Persona 6, making it topically relevant and visually striking for an article discussing its appearance at The Game A",
     "checkedAt": "2026-12-13T18:01:51.683Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/FQofS4w9o95QSrhuscMkLA-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 7,
+    "reason": "The image features an in-game screenshot related to Grand Theft Auto 6, showcasing a custom-wrapped muscle car that fits the context of vehicle customization and items. The composi",
+    "checkedAt": "2026-12-13T14:02:23.747Z"
   },
   "https://assetsio.gnwcdn.com/gta6-dancing-on-car.jpeg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -3220,17 +3256,5 @@
     "score": 9,
     "reason": "The image is a direct in-game screenshot or cutscene from Dispatch, featuring a character, a choice prompt fitting the narrative, and clean animation art style that works well for ",
     "checkedAt": "2026-12-07T10:02:11.521Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/bfKvMQgk5kkiG7Y9AHw7VY-1920-80.jpg::stardew valley": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly shows the interior of Pierre's General Store (or a shop setting) in Stardew Valley, perfectly fitting the article topic discussing the JojaMart route and in-game ",
-    "checkedAt": "2026-12-07T08:02:11.494Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/65bx2jmZHJ6ibaxNKfwxFX-1920-80.png::dispatch": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality animated art directly related to the game Dispatch, depicting a scene from the title, making it both topically relevant and visually appealing for a",
-    "checkedAt": "2026-12-07T08:01:50.114Z"
   }
 }
