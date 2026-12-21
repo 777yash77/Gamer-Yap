@@ -1,4 +1,10 @@
 {
+  "https://assetsio.gnwcdn.com/destiny-2-cayde-6-dead.jpg?width=1200&quality=85&format=jpg&auto=webp::destiny: rising": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a character closely associated with the Destiny universe, making it relevant to Destiny: Rising. Visually, it is sharp, dramatic, and well-composed with striking",
+    "checkedAt": "2026-12-21T20:02:02.381Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/UoEzWoavREo9zwpFLKCqC.jpg::team buddies": {
     "ok": true,
     "score": 7,
@@ -1235,12 +1241,6 @@
     "reason": "The image clearly shows an in-game boss fight from Armored Core VI, matching the article's topic about a streamer fighting a boss. It is a sharp, well-composed, and dynamic screens",
     "checkedAt": "2026-12-13T18:02:00.577Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/dQcQxtUhjK7tpNhFNpfj2T-1920-80.png::hollow knight: silksong": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an authentic, high-quality in-game screenshot from Hollow Knight: Silksong featuring Hornet. It directly fits the guide headline and maintains the game's distinctive a",
-    "checkedAt": "2026-12-13T16:02:39.948Z"
-  },
   "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=1200&quality=85&format=jpg&auto=webp::topic:sega-asks-vote-class": {
     "ok": true,
     "score": 8,
@@ -1252,12 +1252,6 @@
     "score": 8,
     "reason": "The image directly illustrates Sega's classic franchise voting poll mentioned in the article, featuring recognizable classic games like Ecco the Dolphin, Gunstar Heroes, and Comix ",
     "checkedAt": "2026-12-13T14:02:09.203Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Tifa-SF6.jpg?w=1200::street fighter 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Tifa performing a dynamic kicking move surrounded by vibrant fiery effects, perfectly matching the headline about Ehrgeiz and Street Fighter 6.",
-    "checkedAt": "2026-12-13T12:02:34.200Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg::grand theft auto 6": {
     "ok": true,
@@ -1337,12 +1331,6 @@
     "reason": "The image features a high-fidelity, atmospheric in-game screenshot depicting a Splicer character in an art deco setting that strongly evokes the updated visual style of Rapture for",
     "checkedAt": "2026-12-12T12:02:25.928Z"
   },
-  "https://kotaku.com/app/uploads/2026/12/kotorr-1280x721.jpg::bioshock": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Darth Malak from Knights Of The Old Republic, which is explicitly mentioned in the article headline. The visual quality is sharp, high-resolution, and features s",
-    "checkedAt": "2026-12-12T12:02:12.140Z"
-  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg?t=1797015369::injustice 3": {
     "ok": true,
     "score": 9,
@@ -1372,18 +1360,6 @@
     "score": 9,
     "reason": "The image features high-quality key art from Skull and Bones showing pirate ships in action, making it topically relevant and visually striking for a gaming article thumbnail.",
     "checkedAt": "2026-12-12T00:02:23.610Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jasonlucia2.JPG?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows the real-life actors portraying Jason and Lucia in Grand Theft Auto 6 sitting together at an awards show, perfectly aligning with the article's headline about datin",
-    "checkedAt": "2026-12-11T20:02:42.429Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-ciri-1796986236753.jpg?width=1280&format=jpg&auto=webp&quality=80::the witcher 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Ciri from The Witcher series holding a sword in a dramatic, high-fidelity cinematic shot that perfectly aligns with an article discussing The Witcher 4's visual ",
-    "checkedAt": "2026-12-11T20:02:11.228Z"
   },
   "https://assetsio.gnwcdn.com/kotor-revan.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
     "ok": true,
@@ -2171,11 +2147,23 @@
     "reason": "The image clearly features promotional artwork and the logo for Persona 6, making it topically relevant and visually striking for an article discussing its appearance at The Game A",
     "checkedAt": "2026-12-13T18:01:51.683Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/dQcQxtUhjK7tpNhFNpfj2T-1920-80.png::hollow knight: silksong": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an authentic, high-quality in-game screenshot from Hollow Knight: Silksong featuring Hornet. It directly fits the guide headline and maintains the game's distinctive a",
+    "checkedAt": "2026-12-13T16:02:39.948Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/FQofS4w9o95QSrhuscMkLA-1920-80.jpg::grand theft auto 6": {
     "ok": true,
     "score": 7,
     "reason": "The image features an in-game screenshot related to Grand Theft Auto 6, showcasing a custom-wrapped muscle car that fits the context of vehicle customization and items. The composi",
     "checkedAt": "2026-12-13T14:02:23.747Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Tifa-SF6.jpg?w=1200::street fighter 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Tifa performing a dynamic kicking move surrounded by vibrant fiery effects, perfectly matching the headline about Ehrgeiz and Street Fighter 6.",
+    "checkedAt": "2026-12-13T12:02:34.200Z"
   },
   "https://assetsio.gnwcdn.com/gta6-dancing-on-car.jpeg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -2332,6 +2320,12 @@
     "score": 4,
     "reason": "The image depicts a Splicer character from BioShock, but the visual style and facial features look like fan-made render art or from a different game rather than official BioShock r",
     "checkedAt": "2026-12-12T12:02:21.455Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/kotorr-1280x721.jpg::bioshock": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Darth Malak from Knights Of The Old Republic, which is explicitly mentioned in the article headline. The visual quality is sharp, high-resolution, and features s",
+    "checkedAt": "2026-12-12T12:02:12.140Z"
   },
   "https://assetsio.gnwcdn.com/lady-gaga-witcher-4.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::the witcher 4": {
     "ok": false,
@@ -2518,6 +2512,18 @@
     "score": 9,
     "reason": "The image features a high-quality in-game or promotional screenshot of a droid in a desert environment, perfectly fitting the Star Wars: Knights of the Old Republic Remake aestheti",
     "checkedAt": "2026-12-11T20:03:00.136Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jasonlucia2.JPG?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows the real-life actors portraying Jason and Lucia in Grand Theft Auto 6 sitting together at an awards show, perfectly aligning with the article's headline about datin",
+    "checkedAt": "2026-12-11T20:02:42.429Z"
+  },
+  "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-ciri-1796986236753.jpg?width=1280&format=jpg&auto=webp&quality=80::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Ciri from The Witcher series holding a sword in a dramatic, high-fidelity cinematic shot that perfectly aligns with an article discussing The Witcher 4's visual ",
+    "checkedAt": "2026-12-11T20:02:11.228Z"
   },
   "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-cintra-wide-1796991006727.jpg?width=1280&format=jpg&auto=webp&quality=80::the witcher 4": {
     "ok": false,
@@ -3304,23 +3310,5 @@
     "score": 3,
     "reason": "The image shows the actress from the television show, not Grand Theft Auto 6 gameplay or key art. Per the rules, live-action TV show/actor photos must be rejected for game-related ",
     "checkedAt": "2026-12-07T22:01:43.584Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Parlor-Apartments-scaled.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality in-game cutscene artwork from Grand Theft Auto 6, depicting a character and dog in a vibrant, engaging scene that fits the article theme perfectly.",
-    "checkedAt": "2026-12-07T20:02:04.942Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-how-to-rob-banks-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image directly depicts a character inside a bank vault surrounded by safety deposit boxes and cash carts, perfectly fitting the guide about robbing banks in GTA 6. The visual q",
-    "checkedAt": "2026-12-07T20:01:38.064Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21904001/TGA2020_RedRoom_SUNMOON_Statue_Center_01.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:award-2026-confi-annou": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features The Game Awards statuette silhouette against a striking colored backdrop, making it perfectly relevant and visually striking for an article covering The Game Awa",
-    "checkedAt": "2026-12-07T18:06:35.028Z"
   }
 }
