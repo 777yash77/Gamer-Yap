@@ -1,4 +1,28 @@
 {
+  "https://kotaku.com/app/uploads/2026/12/discs-1280x699.jpg::topic:plays-delet-chris-tweet": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a collection of physical PlayStation game cases and discs, which is directly relevant to the article's headline about physical games and Sony's disc controversy.",
+    "checkedAt": "2026-12-22T00:02:59.151Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_lombank_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an official in-game screenshot from Grand Theft Auto 6 showing the protagonist Lucia walking in front of a Lombank building, making it relevant to the game. It i",
+    "checkedAt": "2026-12-22T00:02:41.549Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/gta-plane-4-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an official in-game screenshot from Grand Theft Auto 6 showing an underwater scene, which fits the game and is visually striking, even though it does not specifically ",
+    "checkedAt": "2026-12-22T00:02:21.892Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg::topic:judge-dismi-lawsu-again": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a PS5 console and controller on display at a Sony location, perfectly fitting a business and industry news headline about Sony's finances and legal matters regar",
+    "checkedAt": "2026-12-22T00:01:55.329Z"
+  },
   "https://kotaku.com/app/uploads/2026/10/meuniverse-1280x720.jpg::mass effect universe": {
     "ok": true,
     "score": 9,
@@ -1331,12 +1355,6 @@
     "reason": "The image is an official-looking, high-quality in-game screenshot/cutscene from Grand Theft Auto 6, featuring the protagonists Jason and Lucia, making it highly relevant to the hea",
     "checkedAt": "2026-12-12T16:01:57.287Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj.jpg::bioshock": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-fidelity, atmospheric in-game screenshot depicting a Splicer character in an art deco setting that strongly evokes the updated visual style of Rapture for",
-    "checkedAt": "2026-12-12T12:02:25.928Z"
-  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg?t=1797015369::injustice 3": {
     "ok": true,
     "score": 9,
@@ -1354,12 +1372,6 @@
     "score": 10,
     "reason": "The image features official key art for Grand Theft Auto 6, perfectly matching the headline about the game's award nominations. It is vibrant, high-resolution, and visually strikin",
     "checkedAt": "2026-12-12T02:02:31.460Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11534731/skull_and_bones_ship_classes_3840.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::skull and bones": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art from Skull and Bones showing pirate ships in action, making it topically relevant and visually striking for a gaming article thumbnail.",
-    "checkedAt": "2026-12-12T00:02:23.610Z"
   },
   "https://assetsio.gnwcdn.com/kotor-revan.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
     "ok": true,
@@ -1385,6 +1397,12 @@
     "reason": "The image is a high-quality in-game cutscene screenshot from Grand Theft Auto 6, perfectly matching the article headline about the game. It is visually engaging, sharp, well-compos",
     "checkedAt": "2026-12-09T20:02:00.389Z"
   },
+  "https://kotaku.com/app/uploads/2026/12/discs-1280x699.jpg::topic:sony-march-forwa-killi": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows a collection of physical PlayStation game cases and discs, which directly matches the industry news article about Sony phasing out physical PlayStation discs.",
+    "checkedAt": "2026-12-09T08:02:08.172Z"
+  },
   "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1396,6 +1414,12 @@
     "score": 9,
     "reason": "The image is an official, high-quality in-game screenshot from Grand Theft Auto 6 featuring the protagonists Lucia and Jason in a cinematic sunset scene. It is visually striking, v",
     "checkedAt": "2026-12-08T08:02:17.136Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-la-cascara-safe-code.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image is ostensibly from Grand Theft Auto 6, making it topically relevant to the franchise, but it shows a generic, muddy, and empty room with a safe and graffiti rather than a",
+    "checkedAt": "2026-12-22T00:02:31.923Z"
   },
   "https://cdn.mos.cms.futurecdn.net/uhCgoU847LsYr8VPuoSiRb.jpg::team buddies": {
     "ok": false,
@@ -2321,6 +2345,12 @@
     "reason": "The image features a close-up character render likely from Witchfire, making it topically relevant, but it is extremely dark, poorly lit, and features an awkward low-angle head cro",
     "checkedAt": "2026-12-12T14:04:40.516Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj.jpg::bioshock": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-fidelity, atmospheric in-game screenshot depicting a Splicer character in an art deco setting that strongly evokes the updated visual style of Rapture for",
+    "checkedAt": "2026-12-12T12:02:25.928Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj-1920-80.jpg::bioshock": {
     "ok": false,
     "score": 4,
@@ -2476,6 +2506,12 @@
     "score": 9,
     "reason": "The image features high-quality cinematic in-game key art depicting characters alongside a sports car, fitting the story-led racing game Clutch developed by Forza Horizon veterans.",
     "checkedAt": "2026-12-12T00:02:32.496Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11534731/skull_and_bones_ship_classes_3840.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::skull and bones": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art from Skull and Bones showing pirate ships in action, making it topically relevant and visually striking for a gaming article thumbnail.",
+    "checkedAt": "2026-12-12T00:02:23.610Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/s-box.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::skull and bones": {
     "ok": false,
@@ -3017,12 +3053,6 @@
     "reason": "The image features high-quality key art or an in-game cinematic shot from The Witcher 4 showing Ciri, fitting the headline and providing a sharp, visually striking thumbnail.",
     "checkedAt": "2026-12-09T10:03:04.427Z"
   },
-  "https://kotaku.com/app/uploads/2026/12/discs-1280x699.jpg::topic:sony-march-forwa-killi": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows a collection of physical PlayStation game cases and discs, which directly matches the industry news article about Sony phasing out physical PlayStation discs.",
-    "checkedAt": "2026-12-09T08:02:08.172Z"
-  },
   "https://kotaku.com/app/uploads/2026/09/rayman-legends-1280x720.jpg::rayman legends": {
     "ok": true,
     "score": 9,
@@ -3262,59 +3292,5 @@
     "score": 9,
     "reason": "The image is sharp, vibrant, and visually compelling, featuring high-quality promotional artwork or a cinematic cutscene from Grand Theft Auto 6, perfectly matching the article top",
     "checkedAt": "2026-12-08T02:02:53.263Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/rhuWMCZiWhUCDEv3HKeu7a-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly shows the vehicle mentioned in the headline within a game environment matching Grand Theft Auto 6, and it is sharp, well-composed, and visually appealing.",
-    "checkedAt": "2026-12-08T00:02:01.382Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/07/gta-6-jason-field-1796683395829.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows a character screenshot from Grand Theft Auto 6, making it topically relevant to the article about GTA 6. The visual composition, lighting, and clarity are solid, ma",
-    "checkedAt": "2026-12-08T00:01:51.951Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/09/12/blizzcon2026-blogroll-1789240267075.jpg?width=1280&format=jpg&auto=webp&quality=80::topic:blizz-skips-2027-perso": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features iconic characters representing Blizzard franchises (Diablo, StarCraft, Warcraft, Overwatch), making it highly relevant for an article discussing BlizzCon event s",
-    "checkedAt": "2026-12-08T00:01:42.351Z"
-  },
-  "https://assetsio.gnwcdn.com/Overwatch-Hudson.png?width=1200&quality=85&format=jpg&auto=webp::overwatch": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an in-game Overwatch hero in a detective-style outfit fitting the theme of the article, presented in a dynamic monochrome noir style.",
-    "checkedAt": "2026-12-07T22:03:21.288Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-clothing-stores.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly shows Grand Theft Auto 6 characters in an in-game setting, featuring distinct clothing choices which makes it very relevant to a clothing store and options guide.",
-    "checkedAt": "2026-12-07T22:02:49.066Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/09/12/blizzcon2026-blogroll-1789240267075.jpg?width=1280&format=jpg&auto=webp&quality=80::topic:blizz-skipp-2027-retur": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features iconic characters representing major Blizzard franchises (World of Warcraft, Diablo, StarCraft, Hearthstone/Overwatch), making it extremely relevant for an artic",
-    "checkedAt": "2026-12-07T22:02:39.419Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Lucia-bullet-resistant-car.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a character in front of a custom car, fitting the Grand Theft Auto 6 aesthetic perfectly and serving as an attractive visual for a walkthrough guide.",
-    "checkedAt": "2026-12-07T22:02:18.188Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_09.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image is official, high-quality key art from Grand Theft Auto 6 depicting the main protagonists Lucia and Jason on a motorcycle escaping police, making it perfectly relevant an",
-    "checkedAt": "2026-12-07T22:02:04.931Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/07/inde-navarrette-gta-6-1796673359047.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
-    "ok": false,
-    "score": 4,
-    "reason": "The image shows the actor Inde Navarrette at an event, but the rules explicitly state to reject live-action TV show/actor photos in favor of game-related imagery.",
-    "checkedAt": "2026-12-07T22:01:59.744Z"
   }
 }
