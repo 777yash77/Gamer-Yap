@@ -1,4 +1,28 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/PPeUgPLyMSJCkf7eAxhwhZ-1920-80.jpg::topic:reddi-build-5-board": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly features a Steam Controller, which is the exact hardware discussed in the article about building a DIY wake board. The shot is clear and well-composed on a textu",
+    "checkedAt": "2026-12-22T16:03:27.199Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556::counter-strike": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an in-game screenshot from Counter-Strike 2, making it topically relevant to the article about an esports player departing Astralis. The composition is sharp, vi",
+    "checkedAt": "2026-12-22T16:03:15.721Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-1010-murals-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a high-quality in-game screenshot related to Grand Theft Auto 6, perfectly matching the primary game mentioned in the headline.",
+    "checkedAt": "2026-12-22T16:03:08.324Z"
+  },
+  "https://assetsio.gnwcdn.com/crusader-kings-3-by-god-alone-key-art.jpg?width=1200&quality=85&format=jpg&auto=webp::crusader kings 3": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art from Crusader Kings 3, perfectly matching the game and story context about the game's development and modding community. It is visually striking",
+    "checkedAt": "2026-12-22T16:02:52.950Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556::counter-strike 2": {
     "ok": true,
     "score": 8,
@@ -1271,12 +1295,6 @@
     "reason": "The image features an official in-game screenshot/cutscene from Armed Fantasia, showing the protagonist wielding a weapon, which is directly relevant to the article and visually st",
     "checkedAt": "2026-12-14T08:02:09.013Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/QRtkHyqE2jDm6nwbNrUkbV-1920-80.jpg::state of decay 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "This is an official, high-quality in-game screenshot/key art from State of Decay 3 showing a survivor facing off against zombies, fitting the game and article topic perfectly while",
-    "checkedAt": "2026-12-14T06:02:27.187Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dr-doom-avengers-fortnite.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::fortnite": {
     "ok": true,
     "score": 9,
@@ -1391,12 +1409,6 @@
     "reason": "The image clearly depicts an in-game scene or key art from Lost Order showing dramatic character and monster design with strong visual appeal and thematic relevance.",
     "checkedAt": "2026-12-12T22:02:12.243Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK.png::resident evil fragments": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features high-quality animated key art depicting a character from Resident Evil Fragments, making it visually appealing and directly relevant to the article's subject.",
-    "checkedAt": "2026-12-12T20:02:41.749Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/signet-city.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:6-upcom-steam-wishl": {
     "ok": true,
     "score": 8,
@@ -1414,12 +1426,6 @@
     "score": 8,
     "reason": "The image features a classic Resident Evil zombie in profile, perfectly matching the headline about an iconic zombie's origin story. The lighting is dramatic and fits the horror to",
     "checkedAt": "2026-12-12T18:02:46.726Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official-looking, high-quality in-game screenshot/cutscene from Grand Theft Auto 6, featuring the protagonists Jason and Lucia, making it highly relevant to the hea",
-    "checkedAt": "2026-12-12T16:01:57.287Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/fortnite-infinite-ai-backlash.jpg::fortnite": {
     "ok": true,
@@ -1468,6 +1474,12 @@
     "score": 8,
     "reason": "The image features an in-game cinematic screenshot related to Grand Theft Auto 6, showing characters in a detailed setting. It is visually clear, well-composed, and directly releva",
     "checkedAt": "2026-12-08T16:04:12.121Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/xbox-red-ring3-1280x720.jpg::topic:xbox-live-down-right": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image is relevant as it features the Xbox logo with a red prohibition/error symbol indicating downtime, fitting an article about Xbox Live being down. However, it is not visual",
+    "checkedAt": "2026-12-22T16:02:24.299Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-la-cascara-safe-code.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": false,
@@ -2171,6 +2183,12 @@
     "reason": "The image features high-quality promotional artwork or in-game key art depicting dark fantasy armor, gothic architecture, and dynamic combat fitting for Lords of the Fallen 2. It i",
     "checkedAt": "2026-12-14T12:02:07.180Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/QRtkHyqE2jDm6nwbNrUkbV-1920-80.jpg::state of decay 3": {
+    "ok": true,
+    "score": 9,
+    "reason": "This is an official, high-quality in-game screenshot/key art from State of Decay 3 showing a survivor facing off against zombies, fitting the game and article topic perfectly while",
+    "checkedAt": "2026-12-14T06:02:27.187Z"
+  },
   "https://assetsio.gnwcdn.com/MSFT-blood-2_TA2utcq.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:micro-defen-human-right": {
     "ok": true,
     "score": 8,
@@ -2351,11 +2369,23 @@
     "reason": "The image features the iconic Ebon Hawk spaceship from Star Wars: Knights of the Old Republic in a stunning, high-quality render set against a planet and deep space. It is extremel",
     "checkedAt": "2026-12-13T02:02:29.917Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK.png::resident evil fragments": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features high-quality animated key art depicting a character from Resident Evil Fragments, making it visually appealing and directly relevant to the article's subject.",
+    "checkedAt": "2026-12-12T20:02:41.749Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK-1920-80.png::resident evil fragments": {
     "ok": false,
     "score": 4,
     "reason": "The image shows an anime-style character which does not fit the Resident Evil franchise aesthetic or the specific Resident Evil Fragments anthology topic, making it irrelevant desp",
     "checkedAt": "2026-12-12T20:02:36.983Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official-looking, high-quality in-game screenshot/cutscene from Grand Theft Auto 6, featuring the protagonists Jason and Lucia, making it highly relevant to the hea",
+    "checkedAt": "2026-12-12T16:01:57.287Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/12881931/Veevee_Volley.png?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
     "ok": false,
@@ -3262,41 +3292,5 @@
     "score": 3,
     "reason": "The image features Mark Wahlberg and other actors from a live-action movie (Pain and Gain), which violates the rule against using live-action TV show or actor photos for a game art",
     "checkedAt": "2026-12-08T16:03:34.304Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/Every-Way-to-Spend-Money-in-GTA-6—Best-Things-to-Buy-in-GTA-6.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, high-quality promotional screenshot from Grand Theft Auto 6 depicting a bank robbery, perfectly fitting the theme of spending and making money in the game",
-    "checkedAt": "2026-12-08T16:03:19.097Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/rlr_conceptart_macarena5.png?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp::rayman legends retold": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features dynamic concept or storyboard art related to Rayman, fitting the article headline about Rayman and Daft Punk. The visual composition is vibrant and clear, making",
-    "checkedAt": "2026-12-08T16:02:33.159Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/rlr_scr_musicallevel_wipversion_onemoretime1.png?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp::rayman legends retold": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image is topically relevant as it features Rayman gameplay, but it is visually too dark, muddy, and mostly composed of pitch-black shadows making it unattractive as a website t",
-    "checkedAt": "2026-12-08T16:02:27.448Z"
-  },
-  "https://static0.polygonimages.com/wordpress%2Fwp-content%2Fuploads%2F2024%2F08%2FOli-Welsh-Green-Purple-1.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::rayman legends retold": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image shows a heavily filtered, stylized portrait of a person who is not related to the article topic about Daft Punk and Rayman, making it irrelevant and visually inappropriat",
-    "checkedAt": "2026-12-08T16:02:01.335Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Sticky-Bombs-scaled.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality promotional artwork for Grand Theft Auto 6, showing the two main protagonists in front of an explosion, perfectly fitting an in-game guide thumbnail",
-    "checkedAt": "2026-12-08T16:01:41.949Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/11/9d3bab81-f14a-47e5-934e-209973780dda-1024x576.png::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an authentic, high-quality cutscene screenshot from Grand Theft Auto 6 depicting characters Lucia and Jason with their hands up, which is a perfect visual fit for an a",
-    "checkedAt": "2026-12-08T14:02:54.961Z"
   }
 }
