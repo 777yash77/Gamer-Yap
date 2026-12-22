@@ -1,5 +1,57 @@
 [
   {
+    "id": "a54e2a0b3286cc8e",
+    "title": "Streamer xQc AI-Clones Indie Game Live, Sparking Major Fears Over Public Demos",
+    "summary": "Streamer xQc recently streamed himself attempting to clone the indie rocket game Basement to the Sky using AI, reigniting intense debates about the risks indie developers face when releasing public demos. This comes as the flood of AI-generated content on Steam forces developers to stay silent and prompts Valve to cancel a major Next Fest event due to review delays.",
+    "content": [
+      "During a recent stream, popular content creator xQc browsed the Steam page for the upcoming rocket engineering indie game Basement to the Sky, remarking that he enjoyed its public demo. Responding to a viewer in chat, xQc decided it would be acceptable to copy the game using AI as long as he did not publicly release it, and proceeded to attempt to prompt out his own version of the game.",
+      "The developer of Basement to the Sky took to Reddit to voice their discouragement over the incident, stating that while they are well aware game ideas cannot be copyrighted, it highlights the terrifying risk of putting out a public demo to build an audience only for someone with millions of viewers to instantly clone the concept with AI before launch.",
+      "This high-profile incident touches on a much wider industry crisis regarding the explosive growth of AI-developed clones on Steam. Over 35,000 games have been released on the platform, compared to 21,000 the previous year, leading many developers to ditch public demos entirely or avoid discussing projects publicly before launch to prevent their concepts from being slurped up by AI.",
+      "The influx of AI-generated games and associated content has also severely impacted Valve's operational capacity, forcing the platform holder to cancel a planned Next Fest demo event due to overwhelming delays in the review process. Valve has stated it is working on structural changes, including hiring new staff, to better support future events amid the unprecedented volume of submissions."
+    ],
+    "highlights": [
+      "Streamer xQc attempted to use AI to clone the indie game Basement to the Sky live on stream.",
+      "Indie developers warn that releasing public demos now risks immediate AI cloning by high-profile creators.",
+      "The surge of AI-generated clones on Steam has caused prominent creators like Lucas Pope to advise against discussing unreleased projects.",
+      "Valve cancelled a planned Next Fest demo event because review submission queues became completely overwhelmed."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube",
+        "Steam"
+      ],
+      "summary": "Social media is heavily divided over the ethics of AI cloning and the casual manner in which popular streamers dismiss indie developers' hard work. While some defenders argue that ideas cannot be legally protected and experimenting with prompts is harmless, the overwhelming majority of community members and indie developers are expressing outrage over the blatant exploitation of public demos.",
+      "viewpoints": [
+        {
+          "stance": "Indie Protectionist",
+          "detail": "Many players and developers argue that streamers with massive platforms leveraging AI to copy indie concepts destroys the motivation to release public demos. They believe that larger creators have a responsibility not to trivialize the years of effort independent developers pour into their projects."
+        },
+        {
+          "stance": "Legal Realist",
+          "detail": "Other community members point out that game mechanics and general ideas cannot be copyrighted under current laws, meaning AI-assisted prototyping or cloning is entirely legal. They suggest that the industry must adapt to a new reality where public playtests carry inherent risks."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "AI Cloning Backlash",
+    "isTrending": true,
+    "importance": 9,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos",
+    "image": "https://cdn.mos.cms.futurecdn.net/UoEzWoavREo9zwpFLKCqC.jpg",
+    "publishedAt": "2026-12-22T18:40:04.000Z"
+  },
+  {
     "id": "c7513400315c3020",
     "title": "The Witcher 4 Puts Deep Nonlinearity and Choice at the Heart of Cintra and Kovir Arcs",
     "summary": "CD Projekt Red has revealed fresh story details for The Witcher 4, highlighting how Ciri's journeys through Cintra and Kovir will offer high levels of player freedom and intertwined narrative threads. Game director Sebastian Kalemba confirmed that players won't be forced into a strict quest order, aiming for a more fluid experience than The Witcher 3.",
@@ -154,6 +206,58 @@
     "publishedAt": "2026-12-22T16:00:00.000Z"
   },
   {
+    "id": "e1174dde9e5d82ec",
+    "title": "Drunken Goddess Reflux Sells 3 Million Copies in 2 Weeks After AI Clone Fear Demo Cancellation",
+    "summary": "Demon-themed Russian roulette drinking game Drunken Goddess Reflux has achieved massive success on Steam, selling over three million copies in just two weeks. This milestone follows an unconventional launch strategy where developers cancelled their public demo to protect against potential AI cloning.",
+    "content": [
+      "It has been an extraordinary journey for Drunken Goddess Reflux, the demonic Russian roulette drinking game that launched on Steam earlier this month. Developer Fuyuki Hayashi announced via a Steam update that cumulative sales have officially surpassed three million copies just two weeks after release.",
+      "This incredible commercial success is especially notable due to the pre-launch hurdles faced by the team. Alliance Arts had originally planned to release a public demo on October 19, but scrapped it at the last minute over fears that unethical actors would use generative AI to clone the game and flood storefronts ahead of the actual release.",
+      "To mitigate this risk, the developers pivoted to closed playtests with strict participation requirements to limit public exposure prior to launch. The strategy appears to have paid off brilliantly, as the game made a massive splash on Steam, quickly peaking at over 128,000 concurrent players and landing firmly on the platform's most-played charts.",
+      "Superficially, the title presents a straightforward premise involving a cute, murderous demonic bartender pouring infernal liquor where players must guess the lowest alcohol content to avoid losing. However, beneath the silly virtual drinking game surface lie deeper mechanics, cards, souls, and dark undertones that have captivated players worldwide.",
+      "Even two weeks after its explosive debut, Drunken Goddess Reflux continues to maintain strong momentum, remaining inside Steam's top 100 list with over 21,000 concurrent players still active. The developer expressed deep gratitude to the global community for embracing the game, streams, and fan creations."
+    ],
+    "highlights": [
+      "Drunken Goddess Reflux surpasses three million copies sold in its first two weeks on Steam.",
+      "Developers cancelled the original public demo to protect against potential AI cloning operations.",
+      "The game peaked at over 128,000 concurrent players during its initial launch window.",
+      "Gameplay combines demonic Russian roulette mechanics with strategic card use and hidden depths."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players on Steam and social media are heavily praising the game's unique blend of simple drinking mechanics and hidden depth, while expressing support for the developer's decision to protect the project from AI cloning. Discussions are filled with praise for the quirky character designs, streaming clips of tense matches, and community fascination with the game's darker underlying secrets.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Developer Strategy",
+          "detail": "Many fans defended the last-minute demo cancellation, arguing that taking proactive steps against predatory AI asset flippers was a smart move for an indie studio. The massive sales numbers ultimately proved that skipping the traditional public demo did not hurt consumer enthusiasm."
+        },
+        {
+          "stance": "Captivated by Depth",
+          "detail": "Community members frequently highlight that the game is much more than a shallow meme title, pointing out the engaging mechanics and surprising lore. Players are eager to share their experiences and discover all the hidden secrets tucked away behind the bar."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Drunken Goddess Reflux",
+    "gameScale": "Indie",
+    "fanbaseScore": 6,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "AI Cloning Fears",
+    "isTrending": true,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks",
+    "image": "https://cdn.mos.cms.futurecdn.net/G85b2Jnz7HEX5JKQ75RkuD-1920-80.png",
+    "publishedAt": "2026-12-22T17:32:35.000Z"
+  },
+  {
     "id": "b08b5d116cecb33d",
     "title": "Staehr to Depart Astralis After PGL Bucharest 2027",
     "summary": "Astralis has officially announced that Victor 'Staehr' Staehr will be leaving its Counter-Strike roster, with his departure scheduled to take place after PGL Bucharest 2027. Fans are tracking the upcoming roster changes as the team prepares for the tournament.",
@@ -256,56 +360,6 @@
     "publishedAt": "2026-12-22T10:48:29.000Z"
   },
   {
-    "id": "d9819e45510415e0",
-    "title": "FaZe Clan Unveils Revamped FaZe Up Next CS2 Academy Roster",
-    "summary": "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster. This update is part of the ongoing FaZe Up Next academy project aimed at nurturing fresh talent.",
-    "content": [
-      "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster, marking a significant update for the organization's developmental pipeline. The fresh talent additions are part of the ongoing FaZe Up Next academy project, which focuses on identifying and cultivating rising players in the competitive scene.",
-      "Academy rosters serve as crucial stepping stones for aspiring esports athletes looking to break into the tier-one competitive circuit. By expanding and revamping their developmental lineup, FaZe Clan continues to invest in the grassroots level of Counter-Strike 2 esports.",
-      "The announcement highlights the organization's commitment to maintaining a competitive edge through both elite main rosters and structured talent pipelines. Fans and industry observers have closely monitored academy projects as major organizations increasingly look to homegrown talent for future success.",
-      "Further details regarding the exact player roster, coaching staff, and upcoming tournament schedules for the revamped academy team are expected to be revealed by the organization as the competitive season progresses."
-    ],
-    "highlights": [
-      "FaZe Clan signs four new players to its Counter-Strike academy roster.",
-      "The signings are part of the FaZe Up Next academy project.",
-      "The initiative focuses on nurturing and scouting fresh talent for competitive CS2."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing excitement over FaZe Clan's continued investment in grassroots esports talent. Many community members are eager to see how the new academy players will perform in upcoming developmental tournaments.",
-      "viewpoints": [
-        {
-          "stance": "Talent Development Support",
-          "detail": "Fans praise the organization for investing in young, up-and-coming players rather than solely relying on established star transfers. Many believe robust academy systems are essential for the long-term health of the competitive scene."
-        },
-        {
-          "stance": "Curiosity on Performance",
-          "detail": "Some community members are eager to see how quickly this newly formed academy lineup can gel against other tier-two developmental teams. Observers are watching closely to see if any of these prospects will eventually transition to the main roster."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Counter-Strike 2",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/faze-unveil-revamped-faze-up-next-cs2-academy-roster",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
-    "publishedAt": "2026-12-22T13:50:26.000Z"
-  },
-  {
     "id": "52c48f330a0d8925",
     "title": "Japanese Industry Figures Choose Ocarina Of Time Over GTA 6 As Game Of The Year",
     "summary": "In Famitsu's yearly ballot of the Japanese games industry, Rockstar's epic secured second place behind a beloved classic. Meanwhile, online gaming communities are discussing personal tastes and why it is completely fine if a massive blockbuster just isn't for you.",
@@ -357,44 +411,43 @@
     "publishedAt": "2026-12-22T11:00:29.000Z"
   },
   {
-    "id": "4b58eb1cb3925c59",
-    "title": "Ingenious Redditor Builds $5 DIY Board to Wake PC and TV Using Just a Steam Controller",
-    "summary": "A resourceful community member has engineered a clever $5 hardware workaround that replicates the classic Steam Machine wake-up feature using a Steam Controller. By configuring an inexpensive nRF52840 board alongside a Home Assistant, users can boot up both their television and gaming rig with a single button press.",
+    "id": "d9819e45510415e0",
+    "title": "FaZe Clan Unveils Revamped FaZe Up Next CS2 Academy Roster",
+    "summary": "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster. This update is part of the ongoing FaZe Up Next academy project aimed at nurturing fresh talent.",
     "content": [
-      "Convenience is often highlighted as a major selling point for console gaming, but a dedicated PC setup can occasionally lack that seamless plug-and-play feel. Emulating one of the smartest features found in the historical Steam Machine, a Reddit user named lxk98 has successfully developed a budget-friendly workaround for just $5. Shared on the Steam Controller subreddit, a video demonstrates how simply pressing the Steam button on the controller wakes up both the host PC and the connected TV simultaneously.",
-      "To achieve this functionality, the creator programmed an nRF52840 board to act as a fake Steam Controller puck. The device bridges communication between the controller and a Bluetooth-enabled Home Assistant, which in turn transmits the wake commands to the hardware before stepping aside to let the actual controller connect natively. According to the developer, the custom board does not introduce noticeable latency or interference, ensuring the real controller links up seamlessly by the time the PC has finished booting.",
-      "For hobbyists interested in replicating the setup, the project requires purchasing a cheap nRF52840 development board, flashing it with the creator's custom wake setup available via GitHub, and integrating it with a Home Assistant setup that supports Bluetooth. Users must also configure specific prerequisites on their host machines, including enabling Wake-on-LAN within the BIOS and disabling Fast Startup inside Windows to ensure the PC can process the wake signal properly via Ethernet.",
-      "Despite its ingenuity, the community project does come with a few notable limitations. The current prototype is restricted by Bluetooth range and requires continuous USB power, though the creator has indicated that a low-power battery mode is currently in development. Furthermore, compatibility with motherboards that retain constant USB power while shut down has not yet been thoroughly tested, as it could potentially interfere with how the real puck transitions to the fake one."
+      "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster, marking a significant update for the organization's developmental pipeline. The fresh talent additions are part of the ongoing FaZe Up Next academy project, which focuses on identifying and cultivating rising players in the competitive scene.",
+      "Academy rosters serve as crucial stepping stones for aspiring esports athletes looking to break into the tier-one competitive circuit. By expanding and revamping their developmental lineup, FaZe Clan continues to invest in the grassroots level of Counter-Strike 2 esports.",
+      "The announcement highlights the organization's commitment to maintaining a competitive edge through both elite main rosters and structured talent pipelines. Fans and industry observers have closely monitored academy projects as major organizations increasingly look to homegrown talent for future success.",
+      "Further details regarding the exact player roster, coaching staff, and upcoming tournament schedules for the revamped academy team are expected to be revealed by the organization as the competitive season progresses."
     ],
     "highlights": [
-      "A Reddit user created a $5 DIY hardware board that wakes up a PC and television using a Steam Controller.",
-      "The setup uses an nRF52840 board masquerading as a fake Steam puck to communicate with a Bluetooth Home Assistant.",
-      "Enabling Wake-on-LAN in the BIOS and turning off Windows Fast Startup are required prerequisites for the project.",
-      "Current limitations include Bluetooth range restrictions and the requirement for continuous USB power during operation."
+      "FaZe Clan signs four new players to its Counter-Strike academy roster.",
+      "The signings are part of the FaZe Up Next academy project.",
+      "The initiative focuses on nurturing and scouting fresh talent for competitive CS2."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
-        "Reddit",
         "X / Twitter",
+        "Reddit",
         "YouTube"
       ],
-      "summary": "Community members on the Steam Controller subreddit have reacted with immense enthusiasm and praise for the creator's technical ingenuity. Many hardware hobbyists are calling it a brilliant callback to the original Steam Machine era that solves one of the biggest friction points of using a PC in the living room.",
+      "summary": "Fans on social media are expressing excitement over FaZe Clan's continued investment in grassroots esports talent. Many community members are eager to see how the new academy players will perform in upcoming developmental tournaments.",
       "viewpoints": [
         {
-          "stance": "Brilliant Innovation",
-          "detail": "Many users praised the clever use of affordable hardware like the nRF52840 board to emulate features that official ecosystems often overlook. Supporters noted that it successfully bridges the gap between PC flexibility and console-like convenience."
+          "stance": "Talent Development Support",
+          "detail": "Fans praise the organization for investing in young, up-and-coming players rather than solely relying on established star transfers. Many believe robust academy systems are essential for the long-term health of the competitive scene."
         },
         {
-          "stance": "Practical Limitations",
-          "detail": "Some technical enthusiasts pointed out potential hurdles regarding range constraints and motherboards that keep USB ports powered down states. However, most agreed that for a five-dollar project, the troubleshooting effort is well worth the payoff."
+          "stance": "Curiosity on Performance",
+          "detail": "Some community members are eager to see how quickly this newly formed academy lineup can gel against other tier-two developmental teams. Observers are watching closely to see if any of these prospects will eventually transition to the main roster."
         }
       ]
     },
-    "category": "PC",
-    "gameTitle": "",
+    "category": "Industry",
+    "gameTitle": "Counter-Strike 2",
     "gameScale": "AAA",
-    "fanbaseScore": 7,
+    "fanbaseScore": 9,
     "isUpcoming": false,
     "isRumor": false,
     "releaseWindow": "",
@@ -402,10 +455,10 @@
     "controversyAngle": "",
     "isTrending": true,
     "importance": 5,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too",
-    "image": "https://cdn.mos.cms.futurecdn.net/PPeUgPLyMSJCkf7eAxhwhZ-1920-80.jpg",
-    "publishedAt": "2026-12-22T13:44:09.000Z"
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/faze-unveil-revamped-faze-up-next-cs2-academy-roster",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
+    "publishedAt": "2026-12-22T13:50:26.000Z"
   },
   {
     "id": "4f37008a5e711294",
@@ -509,6 +562,57 @@
     "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
     "image": "https://assetsio.gnwcdn.com/Alundra-Kaeru-Interactive-version.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-22T10:35:20.000Z"
+  },
+  {
+    "id": "4b58eb1cb3925c59",
+    "title": "Ingenious Redditor Builds $5 DIY Board to Wake PC and TV Using Just a Steam Controller",
+    "summary": "A resourceful community member has engineered a clever $5 hardware workaround that replicates the classic Steam Machine wake-up feature using a Steam Controller. By configuring an inexpensive nRF52840 board alongside a Home Assistant, users can boot up both their television and gaming rig with a single button press.",
+    "content": [
+      "Convenience is often highlighted as a major selling point for console gaming, but a dedicated PC setup can occasionally lack that seamless plug-and-play feel. Emulating one of the smartest features found in the historical Steam Machine, a Reddit user named lxk98 has successfully developed a budget-friendly workaround for just $5. Shared on the Steam Controller subreddit, a video demonstrates how simply pressing the Steam button on the controller wakes up both the host PC and the connected TV simultaneously.",
+      "To achieve this functionality, the creator programmed an nRF52840 board to act as a fake Steam Controller puck. The device bridges communication between the controller and a Bluetooth-enabled Home Assistant, which in turn transmits the wake commands to the hardware before stepping aside to let the actual controller connect natively. According to the developer, the custom board does not introduce noticeable latency or interference, ensuring the real controller links up seamlessly by the time the PC has finished booting.",
+      "For hobbyists interested in replicating the setup, the project requires purchasing a cheap nRF52840 development board, flashing it with the creator's custom wake setup available via GitHub, and integrating it with a Home Assistant setup that supports Bluetooth. Users must also configure specific prerequisites on their host machines, including enabling Wake-on-LAN within the BIOS and disabling Fast Startup inside Windows to ensure the PC can process the wake signal properly via Ethernet.",
+      "Despite its ingenuity, the community project does come with a few notable limitations. The current prototype is restricted by Bluetooth range and requires continuous USB power, though the creator has indicated that a low-power battery mode is currently in development. Furthermore, compatibility with motherboards that retain constant USB power while shut down has not yet been thoroughly tested, as it could potentially interfere with how the real puck transitions to the fake one."
+    ],
+    "highlights": [
+      "A Reddit user created a $5 DIY hardware board that wakes up a PC and television using a Steam Controller.",
+      "The setup uses an nRF52840 board masquerading as a fake Steam puck to communicate with a Bluetooth Home Assistant.",
+      "Enabling Wake-on-LAN in the BIOS and turning off Windows Fast Startup are required prerequisites for the project.",
+      "Current limitations include Bluetooth range restrictions and the requirement for continuous USB power during operation."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Community members on the Steam Controller subreddit have reacted with immense enthusiasm and praise for the creator's technical ingenuity. Many hardware hobbyists are calling it a brilliant callback to the original Steam Machine era that solves one of the biggest friction points of using a PC in the living room.",
+      "viewpoints": [
+        {
+          "stance": "Brilliant Innovation",
+          "detail": "Many users praised the clever use of affordable hardware like the nRF52840 board to emulate features that official ecosystems often overlook. Supporters noted that it successfully bridges the gap between PC flexibility and console-like convenience."
+        },
+        {
+          "stance": "Practical Limitations",
+          "detail": "Some technical enthusiasts pointed out potential hurdles regarding range constraints and motherboards that keep USB ports powered down states. However, most agreed that for a five-dollar project, the troubleshooting effort is well worth the payoff."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too",
+    "image": "https://cdn.mos.cms.futurecdn.net/PPeUgPLyMSJCkf7eAxhwhZ-1920-80.jpg",
+    "publishedAt": "2026-12-22T13:44:09.000Z"
   },
   {
     "id": "ce4c68968eac8fe2",
@@ -656,7 +760,7 @@
     "releaseWindow": "",
     "isControversy": true,
     "controversyAngle": "Studio Shutdown Backlash",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
@@ -857,7 +961,7 @@
     "releaseWindow": "February 21, 2027",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
@@ -908,7 +1012,7 @@
     "releaseWindow": "TBA",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/007-first-light-sequel-to-have-its-own-story",
@@ -1374,58 +1478,6 @@
     "publishedAt": "2026-12-21T14:12:56.000Z"
   },
   {
-    "id": "f774e1963b92198c",
-    "title": "Grand Theft Auto 6 La Cascara Motel Safe Code and Loot Walkthrough",
-    "summary": "This walkthrough guide covers the location of the La Cascara Motel safe code in Grand Theft Auto 6, along with tips on acquiring valuable weapons and the Firebug Dominator vehicle. Players can either crack the safe quietly using the code found nearby or use explosives to blast it open.",
-    "content": [
-      "Grand Theft Auto 6 features the La Cascara Motel safe, which can be a tough obstacle to crack unless players choose to use explosives. Sticky bombs can be found nearby on the top floor of the motel for players opting for brute force. However, doing it quietly without attracting Kolt and Associates and the police requires the correct code, which is located away from the motel entirely.",
-      "The La Cascara Motel safe code is actually found in the Brooks Boathouse about a half mile northeast of the motel, specifically inside an office trailer situated southeast of the main building. A single guard is posted outside facing away from the trailer, allowing players to deal with him quietly before heading inside. Inside the trailer, players will find a trauma kit, a water cooler to boost focus and stamina, and a whiteboard where the safe code is scrawled on the map next to it.",
-      "Players who prefer to bypass the trip to the boathouse can simply use the code 6969 to open the motel safe. Opening the heavily guarded safe yields two stacks of cash totaling around $6,000, alongside various pills that players in Chapter 2 can offload to Tyrone later for higher prices than Dunk can afford. Storing goods in a registered car trunk helps maximize profits before selling.",
-      "The top floor of the La Cascara Motel also holds the Scrapper VF5C standout weapon in a room near the television, alongside a rocket launcher and sticky bombs. Additionally, the Firebug Dominator vehicle is parked in front of the motel surrounded by Kolt members. Players can steal the car by fighting through the guards or using adrenaline to make a quick getaway.",
-      "For players getting started in Leonida, additional guides cover beginner tips, fast money-making methods, and how to keep stolen weapons and vehicles. Other available guides detail specific missions and side activities, such as stealing the Phoenix, robbing the Exotic Animal Front, and finding tree effigies for the Skunk Ape mission."
-    ],
-    "highlights": [
-      "Find the La Cascara Motel safe code at the Brooks Boathouse office trailer northeast of the motel.",
-      "The quick manual safe code for the La Cascara Motel is 6969 if you skip the trip.",
-      "Loot includes roughly $6,000 in cash, the Scrapper VF5C weapon, and the Firebug Dominator vehicle.",
-      "Wait until Chapter 2 to offload narcotics to Tyrone instead of Dunk to get higher payouts."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Community discussions highlight varied personal experiences with the game, with some players reflecting on how their expectations clash with open-world design philosophies. While some users appreciate deep exploration and challenging gameplay loops, others prefer immediate action or choose to move on from titles that do not fit their personal tastes.",
-      "viewpoints": [
-        {
-          "stance": "Accepting Personal Taste",
-          "detail": "Some players believe that recognizing a game is not meant for you is a healthy approach rather than demanding developers change their vision. Moving on from titles that do not match your preferences makes gaming a much more enjoyable experience."
-        },
-        {
-          "stance": "Pacing and Accessibility",
-          "detail": "Other gamers emphasize the value of instant pick-up-and-play accessibility where you can launch a session and immediately enjoy the action. Different players look for contrasting entry curves when diving into massive open-world titles."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-la-cascara-safe-code-standout-vehicle-weapon-location",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-la-cascara-safe-code.jpg?fit=crop&w=1200&h=675&fm=webp&q=85",
-    "publishedAt": "2026-12-21T22:06:43.000Z"
-  },
-  {
     "id": "ed9be5bb8651fd9b",
     "title": "Capcom Wants More Onimusha and Hopes Future Sequels Will Avoid Six-Year Waits",
     "summary": "Following the massive success of Onimusha: Way of the Sword, Capcom has expressed a strong desire to keep the dormant franchise active with more regular releases. Producer Akihito Kadowaki revealed that while nothing is currently in development, future entries would hopefully not require a six-year production cycle.",
@@ -1478,35 +1530,38 @@
     "publishedAt": "2026-12-21T13:59:10.000Z"
   },
   {
-    "id": "96c257179e061c98",
-    "title": "What is BOB RU in GTA 6? License Plate Bug, Explained",
-    "summary": "Players exploring Grand Theft Auto 6 have noticed a strange license plate bug causing 'BOB RU' to appear on nearly every vehicle imaginable. This Insider Gaming breakdown covers what this widespread visual glitch is and why it has caught the attention of the community.",
+    "id": "f774e1963b92198c",
+    "title": "Grand Theft Auto 6 La Cascara Motel Safe Code and Loot Walkthrough",
+    "summary": "This walkthrough guide covers the location of the La Cascara Motel safe code in Grand Theft Auto 6, along with tips on acquiring valuable weapons and the Firebug Dominator vehicle. Players can either crack the safe quietly using the code found nearby or use explosives to blast it open.",
     "content": [
-      "Grand Theft Auto 6 players diving into the massive open world have quickly encountered a persistent and amusing visual glitch involving vehicle license plates. Across various cars and trucks in the game, a specific plate reading 'BOB RU' seems to appear on almost every vehicle imaginable.",
-      "This oddity has sparked immediate curiosity among players trying to determine if it is an intentional Easter egg, a developer placeholder text left over from testing, or a straightforward bug within the vehicle generation systems.",
-      "As players continue to share their encounters with the omnipresent 'BOB RU' plate online, it has quickly become one of the most talked-about minor technical quirks discovered in the early days of the title.",
-      "While Rockstar Games has not yet issued a formal statement or patch note addressing the specific license plate anomaly, such minor texture and asset streaming bugs are common in massive-scale open-world titles and are typically resolved in subsequent post-launch updates."
+      "Grand Theft Auto 6 features the La Cascara Motel safe, which can be a tough obstacle to crack unless players choose to use explosives. Sticky bombs can be found nearby on the top floor of the motel for players opting for brute force. However, doing it quietly without attracting Kolt and Associates and the police requires the correct code, which is located away from the motel entirely.",
+      "The La Cascara Motel safe code is actually found in the Brooks Boathouse about a half mile northeast of the motel, specifically inside an office trailer situated southeast of the main building. A single guard is posted outside facing away from the trailer, allowing players to deal with him quietly before heading inside. Inside the trailer, players will find a trauma kit, a water cooler to boost focus and stamina, and a whiteboard where the safe code is scrawled on the map next to it.",
+      "Players who prefer to bypass the trip to the boathouse can simply use the code 6969 to open the motel safe. Opening the heavily guarded safe yields two stacks of cash totaling around $6,000, alongside various pills that players in Chapter 2 can offload to Tyrone later for higher prices than Dunk can afford. Storing goods in a registered car trunk helps maximize profits before selling.",
+      "The top floor of the La Cascara Motel also holds the Scrapper VF5C standout weapon in a room near the television, alongside a rocket launcher and sticky bombs. Additionally, the Firebug Dominator vehicle is parked in front of the motel surrounded by Kolt members. Players can steal the car by fighting through the guards or using adrenaline to make a quick getaway.",
+      "For players getting started in Leonida, additional guides cover beginner tips, fast money-making methods, and how to keep stolen weapons and vehicles. Other available guides detail specific missions and side activities, such as stealing the Phoenix, robbing the Exotic Animal Front, and finding tree effigies for the Skunk Ape mission."
     ],
     "highlights": [
-      "Widespread license plate bug causes 'BOB RU' to appear on almost every vehicle.",
-      "Players are actively debating whether it is a testing placeholder or an Easter egg.",
-      "Rockstar Games has yet to officially patch or comment on the visual glitch."
+      "Find the La Cascara Motel safe code at the Brooks Boathouse office trailer northeast of the motel.",
+      "The quick manual safe code for the La Cascara Motel is 6969 if you skip the trip.",
+      "Loot includes roughly $6,000 in cash, the Scrapper VF5C weapon, and the Firebug Dominator vehicle.",
+      "Wait until Chapter 2 to offload narcotics to Tyrone instead of Dunk to get higher payouts."
     ],
     "socialPulse": {
       "sentiment": "Mixed",
       "viralPlatforms": [
+        "Reddit",
         "X / Twitter",
-        "Reddit"
+        "YouTube"
       ],
-      "summary": "Community members are amused by the sheer ubiquity of the 'BOB RU' license plates, sharing screenshots across social platforms while debating whether it stems from a lazy asset placeholder or an accidental procedural generation quirk. While some find the repetition immersion-breaking, others embrace it as a hilarious hallmark of launch-day gaming chaos.",
+      "summary": "Community discussions highlight varied personal experiences with the game, with some players reflecting on how their expectations clash with open-world design philosophies. While some users appreciate deep exploration and challenging gameplay loops, others prefer immediate action or choose to move on from titles that do not fit their personal tastes.",
       "viewpoints": [
         {
-          "stance": "Placeholder oversight",
-          "detail": "Many players believe the text is a leftover developer placeholder from testing that accidentally slipped into the final vehicle generation pool. It highlights how minor asset errors can slip past QA during the crunch of launching a massive open-world project."
+          "stance": "Accepting Personal Taste",
+          "detail": "Some players believe that recognizing a game is not meant for you is a healthy approach rather than demanding developers change their vision. Moving on from titles that do not match your preferences makes gaming a much more enjoyable experience."
         },
         {
-          "stance": "Harmless launch quirk",
-          "detail": "Other users view the meme-worthy bug with amusement rather than anger, comparing it to classic vehicle glitches from past Rockstar titles. They expect it to be patched quietly alongside other minor performance tweaks in the coming weeks."
+          "stance": "Pacing and Accessibility",
+          "detail": "Other gamers emphasize the value of instant pick-up-and-play accessibility where you can launch a session and immediately enjoy the action. Different players look for contrasting entry curves when diving into massive open-world titles."
         }
       ]
     },
@@ -1521,10 +1576,10 @@
     "controversyAngle": "",
     "isTrending": true,
     "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/what-is-bob-ru-in-gta-6-license-plate-bug-explained",
-    "image": "https://kotaku.com/app/uploads/2026/12/gta-plane-4-1280x720.jpg",
-    "publishedAt": "2026-12-21T21:08:24.000Z"
+    "source": "Polygon",
+    "url": "https://www.polygon.com/gta-6-la-cascara-safe-code-standout-vehicle-weapon-location",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-la-cascara-safe-code.jpg?fit=crop&w=1200&h=675&fm=webp&q=85",
+    "publishedAt": "2026-12-21T22:06:43.000Z"
   },
   {
     "id": "e02d23c1e8f58b59",
@@ -1576,6 +1631,55 @@
     "url": "https://www.polygon.com/fortnite-family-guy-classic-peter-griffin-skin",
     "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-21T10:46:54.000Z"
+  },
+  {
+    "id": "96c257179e061c98",
+    "title": "What is BOB RU in GTA 6? License Plate Bug, Explained",
+    "summary": "Players exploring Grand Theft Auto 6 have noticed a strange license plate bug causing 'BOB RU' to appear on nearly every vehicle imaginable. This Insider Gaming breakdown covers what this widespread visual glitch is and why it has caught the attention of the community.",
+    "content": [
+      "Grand Theft Auto 6 players diving into the massive open world have quickly encountered a persistent and amusing visual glitch involving vehicle license plates. Across various cars and trucks in the game, a specific plate reading 'BOB RU' seems to appear on almost every vehicle imaginable.",
+      "This oddity has sparked immediate curiosity among players trying to determine if it is an intentional Easter egg, a developer placeholder text left over from testing, or a straightforward bug within the vehicle generation systems.",
+      "As players continue to share their encounters with the omnipresent 'BOB RU' plate online, it has quickly become one of the most talked-about minor technical quirks discovered in the early days of the title.",
+      "While Rockstar Games has not yet issued a formal statement or patch note addressing the specific license plate anomaly, such minor texture and asset streaming bugs are common in massive-scale open-world titles and are typically resolved in subsequent post-launch updates."
+    ],
+    "highlights": [
+      "Widespread license plate bug causes 'BOB RU' to appear on almost every vehicle.",
+      "Players are actively debating whether it is a testing placeholder or an Easter egg.",
+      "Rockstar Games has yet to officially patch or comment on the visual glitch."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Community members are amused by the sheer ubiquity of the 'BOB RU' license plates, sharing screenshots across social platforms while debating whether it stems from a lazy asset placeholder or an accidental procedural generation quirk. While some find the repetition immersion-breaking, others embrace it as a hilarious hallmark of launch-day gaming chaos.",
+      "viewpoints": [
+        {
+          "stance": "Placeholder oversight",
+          "detail": "Many players believe the text is a leftover developer placeholder from testing that accidentally slipped into the final vehicle generation pool. It highlights how minor asset errors can slip past QA during the crunch of launching a massive open-world project."
+        },
+        {
+          "stance": "Harmless launch quirk",
+          "detail": "Other users view the meme-worthy bug with amusement rather than anger, comparing it to classic vehicle glitches from past Rockstar titles. They expect it to be patched quietly alongside other minor performance tweaks in the coming weeks."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/what-is-bob-ru-in-gta-6-license-plate-bug-explained",
+    "image": "https://kotaku.com/app/uploads/2026/12/gta-plane-4-1280x720.jpg",
+    "publishedAt": "2026-12-21T21:08:24.000Z"
   },
   {
     "id": "b371ff918552ceab",
@@ -2342,107 +2446,6 @@
     "publishedAt": "2026-12-20T00:19:38.000Z"
   },
   {
-    "id": "98f36d7b5bf2e17a",
-    "title": "Hooded Horse Execs Explain Why Strategy Game Rivals Actually Help Each Other Succeed",
-    "summary": "Hooded Horse executives recently discussed the publisher's unique philosophy regarding market competition in the strategy genre. CMO Abhishek Chaudhry and CCO James Gardiner argued that success for any strategy game ultimately benefits the entire ecosystem.",
-    "content": [
-      "If you like strategy games, you are likely familiar with Hooded Horse, a prominent midrange publisher known for putting out well-received titles on Steam such as Corsair Cove, Manor Lords, and Against the Storm, typically priced around $30 to $40. While outside observers might view larger companies like Paradox as major rivals, senior executives at Hooded Horse see the dynamic quite differently.",
-      "In an interview with Automaton Media during Tokyo Game Show 2026, Hooded Horse CMO Abhishek Chaudhry explained that competition is beneficial in such a niche genre because the market desperately needs fresh players. Chaudhry stated that even competing publishers work together indirectly, noting that if another company's game does well and brings new players into the genre, those players will often check out Hooded Horse games next, embodying the adage that a rising tide lifts all boats.",
-      "CCO James Gardiner echoed this sentiment during the same interview, pointing out that if someone plays a 4X game from a different publisher, Steam is more likely to recommend titles like Terra Invicta or Endless Legend 2 to that user. Gardiner described a natural interplay where casual interest, such as trying out Crusader Kings 3 during a free weekend, can eventually lead players to invest hundreds of hours into complex digital sandbox experiences.",
-      "Chaudhry also noted that strategy fans are notably willing to invest both substantial time and money into rewarding, systems-heavy titles. Because these games offer extensive playtime, Hooded Horse does not feel pressured to lower its $40 price tags, believing that strong player trust and clear value for money are central to their ongoing sales success."
-    ],
-    "highlights": [
-      "Hooded Horse executives view other strategy publishers as collaborative rather than adversarial rivals.",
-      "The publisher believes that any success bringing new players into the strategy genre benefits all companies involved.",
-      "Algorithmic recommendations on platforms like Steam help funnel players from one complex strategy game to another.",
-      "Strong consumer trust allows Hooded Horse to maintain fair pricing for systems-heavy, long-form titles."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Steam"
-      ],
-      "summary": "Strategy game fans on social media have been overwhelmingly positive regarding Hooded Horse's collaborative approach to the genre. Players are praising the publisher's consumer-friendly mindset and high-quality strategy catalog, contrasting it with anti-competitive practices seen elsewhere in the industry. Many forum users are debating the addictive nature of deep 4X and management sims, sharing stories of how trying one entry led them down a massive rabbit hole of strategy gaming.",
-      "viewpoints": [
-        {
-          "stance": "Pro-Consumer Philosophy",
-          "detail": "Fans on Reddit and Steam are heavily praising Hooded Horse for refusing to view other developers as enemies, calling it a refreshing attitude in modern gaming. Players note that this philosophy directly translates into better support and respect for strategy enthusiasts."
-        },
-        {
-          "stance": "Genre Growth",
-          "detail": "Community members highlight that a rising tide lifting all boats is genuinely working in the strategy niche. Many users admitted that playing one major franchise directly led them to discover and purchase multiple Hooded Horse titles."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals",
-    "image": "https://cdn.mos.cms.futurecdn.net/39RV38Swd4km7KFgto3EUE-1920-80.jpg",
-    "publishedAt": "2026-12-20T21:27:12.000Z"
-  },
-  {
-    "id": "bcb2616e457564b9",
-    "title": "Gentle Mates Triumphs in Project Blender 2026 Phase 3 Pre-Season",
-    "summary": "Gentle Mates has claimed victory in Phase 3 of Project Blender 2026, setting a strong pre-season marker for their Valorant roster. Fans and analysts are taking note of this early success as the competitive scene prepares for the upcoming season.",
-    "content": [
-      "Gentle Mates' Valorant roster has made a definitive statement ahead of the competitive season by winning Project Blender 2026 Phase 3. The victory serves as a powerful pre-season marker for the team as they look to establish dominance in the broader esports ecosystem.",
-      "Project Blender has consistently served as a vital testing ground for competitive Valorant teams looking to fine-tune their strategies and roster compositions. By securing this phase win, Gentle Mates demonstrates effective early-season form and tactical cohesion against high-tier opposition.",
-      "While pre-season tournaments do not carry VCT points, they provide crucial momentum and psychological advantages for organizations heading into official regional circuits. The performance of Gentle Mates indicates that their off-season preparations and player integrations are yielding positive competitive results.",
-      "Esports enthusiasts and followers of the Valorant scene have been closely monitoring these developmental matches to gauge which rosters might break out when the official leagues commence. Gentle Mates will undoubtedly look to carry this winning momentum forward into their upcoming official fixtures."
-    ],
-    "highlights": [
-      "Gentle Mates won Project Blender 2026 Phase 3.",
-      "The victory serves as an important pre-season marker for the Valorant roster.",
-      "Phase wins in Project Blender help teams build crucial early-season momentum."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Fans of Gentle Mates are expressing excitement and optimism across social media following the team's decisive pre-season tournament win. Community discussions highlight the impressive teamwork displayed throughout Phase 3 and debate how this early form will translate into the official VCT circuits.",
-      "viewpoints": [
-        {
-          "stance": "Optimistic Supporter",
-          "detail": "Supporters believe this pre-season victory proves Gentle Mates has addressed past roster issues and is ready to compete at the highest level. Many are praising the individual clutch plays and the overall strategic depth shown during Phase 3."
-        },
-        {
-          "stance": "Cautious Analyst",
-          "detail": "Some community members urge caution, reminding others that pre-season events often feature teams experimenting with compositions rather than playing at peak form. However, they still acknowledge that winning is better for team morale than early losses."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Valorant",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gentle-mates-win-project-blender-2026-phase-3",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/valorant-short-film-january-2027-fade.jpg",
-    "publishedAt": "2026-12-20T21:24:43.000Z"
-  },
-  {
     "id": "425f24114244e358",
     "title": "Pokémon Unite Officially Shutting Down Permanently After Five Years",
     "summary": "The popular free-to-play MOBA spin-off Pokémon Unite is officially shutting down its servers on March 22, 2027. Ahead of the closure, microtransactions have been halted and refunds will be issued for unused purchased Gems.",
@@ -2545,105 +2548,105 @@
     "publishedAt": "2026-12-19T22:41:17.000Z"
   },
   {
-    "id": "7493717c5eac365d",
-    "title": "The Witcher 4 Will Elevate Side Quests with Meaningful Investigation Choices and Reactivity",
-    "summary": "CD Projekt Red narrative director Philipp Weber revealed that The Witcher 4 will maintain a heavy focus on high-quality side quests with greater player agency and interpretive investigations. The design team aims to move away from linear clue-clicking to let players' deductions genuinely alter quest outcomes.",
+    "id": "98f36d7b5bf2e17a",
+    "title": "Hooded Horse Execs Explain Why Strategy Game Rivals Actually Help Each Other Succeed",
+    "summary": "Hooded Horse executives recently discussed the publisher's unique philosophy regarding market competition in the strategy genre. CMO Abhishek Chaudhry and CCO James Gardiner argued that success for any strategy game ultimately benefits the entire ecosystem.",
     "content": [
-      "Speaking with PCG US editor-in-chief Tyler Wilde at The Game Awards, The Witcher 4 narrative director Philipp Weber discussed the studio's philosophy surrounding side content and how they plan to meet the high standards set by The Witcher 3. Weber emphasized that side quests provide a unique creative freedom to explore self-contained genre stories like horror, romance, and thrillers while maintaining the signature Witcher tone.",
-      "A major area of focus for the upcoming sequel involves reworking the investigation mechanics. Weber noted that a core pillar of being a Witcher is conducting research, identifying threats, and using special abilities to track down clues. Instead of the traditional formula of simply clicking on every available clue until a character spells out the answer, CD Projekt Red wants player interpretation and choices to directly shape how quests conclude.",
-      "This design evolution echoes standout narrative moments from past titles, such as The Witcher 3's Carnal Sins quest, where mistaking a secondary serial killer for the main target changes the entire trajectory of the investigation and allows the real culprit to escape. While CD Projekt Red games are widely celebrated for overall story reactivity, individual quests have often relied on simple binary choices at the very end.",
-      "By introducing deeper systemic reactivity into the heart of side quests, the development team is opening up new avenues for player agency. Fans of the franchise have long praised CDPR's side content as some of the finest in the industry, and these upcoming design changes suggest that the next installment will push those narrative boundaries even further."
+      "If you like strategy games, you are likely familiar with Hooded Horse, a prominent midrange publisher known for putting out well-received titles on Steam such as Corsair Cove, Manor Lords, and Against the Storm, typically priced around $30 to $40. While outside observers might view larger companies like Paradox as major rivals, senior executives at Hooded Horse see the dynamic quite differently.",
+      "In an interview with Automaton Media during Tokyo Game Show 2026, Hooded Horse CMO Abhishek Chaudhry explained that competition is beneficial in such a niche genre because the market desperately needs fresh players. Chaudhry stated that even competing publishers work together indirectly, noting that if another company's game does well and brings new players into the genre, those players will often check out Hooded Horse games next, embodying the adage that a rising tide lifts all boats.",
+      "CCO James Gardiner echoed this sentiment during the same interview, pointing out that if someone plays a 4X game from a different publisher, Steam is more likely to recommend titles like Terra Invicta or Endless Legend 2 to that user. Gardiner described a natural interplay where casual interest, such as trying out Crusader Kings 3 during a free weekend, can eventually lead players to invest hundreds of hours into complex digital sandbox experiences.",
+      "Chaudhry also noted that strategy fans are notably willing to invest both substantial time and money into rewarding, systems-heavy titles. Because these games offer extensive playtime, Hooded Horse does not feel pressured to lower its $40 price tags, believing that strong player trust and clear value for money are central to their ongoing sales success."
     ],
     "highlights": [
-      "The Witcher 4 narrative director Philipp Weber confirmed that side quests will remain a core focus for the studio.",
-      "Developers are moving away from passive clue-clicking to ensure player interpretations dictate quest outcomes.",
-      "The design philosophy draws inspiration from complex multi-layered investigative quests like The Witcher 3's Carnal Sins."
+      "Hooded Horse executives view other strategy publishers as collaborative rather than adversarial rivals.",
+      "The publisher believes that any success bringing new players into the strategy genre benefits all companies involved.",
+      "Algorithmic recommendations on platforms like Steam help funnel players from one complex strategy game to another.",
+      "Strong consumer trust allows Hooded Horse to maintain fair pricing for systems-heavy, long-form titles."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
         "X / Twitter",
         "Reddit",
-        "YouTube"
+        "Steam"
       ],
-      "summary": "Fans across social media are expressing immense excitement over CD Projekt Red's commitment to narrative-driven side content. Many users are reminiscing about their favorite complex quests from The Witcher 3 and Cyberpunk 2077 while debating how advanced investigation mechanics could improve immersion.",
+      "summary": "Strategy game fans on social media have been overwhelmingly positive regarding Hooded Horse's collaborative approach to the genre. Players are praising the publisher's consumer-friendly mindset and high-quality strategy catalog, contrasting it with anti-competitive practices seen elsewhere in the industry. Many forum users are debating the addictive nature of deep 4X and management sims, sharing stories of how trying one entry led them down a massive rabbit hole of strategy gaming.",
       "viewpoints": [
         {
-          "stance": "Excited for Deeper Agency",
-          "detail": "Many players believe that moving away from linear objective markers will make investigations feel much more rewarding and immersive. Fans are eager to see how player deduction will change quest outcomes without hand-holding."
+          "stance": "Pro-Consumer Philosophy",
+          "detail": "Fans on Reddit and Steam are heavily praising Hooded Horse for refusing to view other developers as enemies, calling it a refreshing attitude in modern gaming. Players note that this philosophy directly translates into better support and respect for strategy enthusiasts."
         },
         {
-          "stance": "Cautious Optimism",
-          "detail": "Some community members point out that while CDPR writes fantastic stories, true systemic reactivity within individual quests is difficult to execute consistently. They hope the studio can deliver on these ambitious promises without sacrificing pacing."
+          "stance": "Genre Growth",
+          "detail": "Community members highlight that a rising tide lifting all boats is genuinely working in the strategy niche. Many users admitted that playing one major franchise directly led them to discover and purchase multiple Hooded Horse titles."
         }
       ]
     },
     "category": "Industry",
-    "gameTitle": "The Witcher 4",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
+    "gameTitle": "",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
     "isRumor": false,
-    "releaseWindow": "2027",
+    "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 8,
+    "importance": 6,
     "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games",
-    "image": "https://cdn.mos.cms.futurecdn.net/qC25EMQMhVatGEy8CA7uHW.jpg",
-    "publishedAt": "2026-12-19T18:43:29.000Z"
+    "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals",
+    "image": "https://cdn.mos.cms.futurecdn.net/39RV38Swd4km7KFgto3EUE-1920-80.jpg",
+    "publishedAt": "2026-12-20T21:27:12.000Z"
   },
   {
-    "id": "97b1ed513c9ba91f",
-    "title": "The Witcher 4 Will Feature Hidden Narrative Teases For Future Trilogy Sequels",
-    "summary": "CD Projekt Red narrative director Philipp Weber has confirmed that The Witcher 4 will include subtle story seeds that set up future sequels. Fans are already buzzing about how these long-term narrative threads will shape the next era of the franchise.",
+    "id": "bcb2616e457564b9",
+    "title": "Gentle Mates Triumphs in Project Blender 2026 Phase 3 Pre-Season",
+    "summary": "Gentle Mates has claimed victory in Phase 3 of Project Blender 2026, setting a strong pre-season marker for their Valorant roster. Fans and analysts are taking note of this early success as the competitive scene prepares for the upcoming season.",
     "content": [
-      "CD Projekt Red is laying the groundwork for a massive narrative arc that extends far beyond a single release. According to narrative director Philipp Weber, The Witcher 4 will feature carefully planted story teases for future sequels in the planned new trilogy.",
-      "Weber revealed that some of these narrative clues might be subtle enough that players will only truly appreciate them down the line once subsequent installments launch. This structural approach suggests that the studio is taking a deeply interconnected, long-term view of the upcoming saga's storyline.",
-      "While full plot details remain heavily under wraps, the confirmation of planned sequels within a new trilogy gives fans a clearer picture of CD Projekt Red's future ambitions. The studio has been gradually shifting its focus back toward its flagship fantasy intellectual property following the ongoing development of other high-profile projects.",
-      "As anticipation builds for more official updates from CD Projekt Red, the community has begun dissecting what these narrative setups could mean for the series' iconic universe. Players are eager to see how the studio handles continuity and character arcs across the upcoming multi-game release."
+      "Gentle Mates' Valorant roster has made a definitive statement ahead of the competitive season by winning Project Blender 2026 Phase 3. The victory serves as a powerful pre-season marker for the team as they look to establish dominance in the broader esports ecosystem.",
+      "Project Blender has consistently served as a vital testing ground for competitive Valorant teams looking to fine-tune their strategies and roster compositions. By securing this phase win, Gentle Mates demonstrates effective early-season form and tactical cohesion against high-tier opposition.",
+      "While pre-season tournaments do not carry VCT points, they provide crucial momentum and psychological advantages for organizations heading into official regional circuits. The performance of Gentle Mates indicates that their off-season preparations and player integrations are yielding positive competitive results.",
+      "Esports enthusiasts and followers of the Valorant scene have been closely monitoring these developmental matches to gauge which rosters might break out when the official leagues commence. Gentle Mates will undoubtedly look to carry this winning momentum forward into their upcoming official fixtures."
     ],
     "highlights": [
-      "The Witcher 4 will include subtle story teases for future sequels in a new trilogy.",
-      "Narrative director Philipp Weber notes some clues will only make sense in hindsight.",
-      "CD Projekt Red is planning a deeply interconnected multi-game narrative arc.",
-      "Fans are eagerly anticipating further details regarding the franchise's next saga."
+      "Gentle Mates won Project Blender 2026 Phase 3.",
+      "The victory serves as an important pre-season marker for the Valorant roster.",
+      "Phase wins in Project Blender help teams build crucial early-season momentum."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
         "X / Twitter",
         "Reddit",
-        "YouTube"
+        "Discord"
       ],
-      "summary": "The community is reacting with intense excitement to the confirmation of planned trilogy sequels and hidden story seeds. Many players are discussing potential narrative theories and praising CD Projekt Red for taking a long-term approach to world-building.",
+      "summary": "Fans of Gentle Mates are expressing excitement and optimism across social media following the team's decisive pre-season tournament win. Community discussions highlight the impressive teamwork displayed throughout Phase 3 and debate how this early form will translate into the official VCT circuits.",
       "viewpoints": [
         {
-          "stance": "Excited for Lore",
-          "detail": "Fans love hunting for subtle lore hints and appreciate when developers plan an overarching narrative across multiple entries. This news gives dedicated players plenty of speculative fuel for years to come."
+          "stance": "Optimistic Supporter",
+          "detail": "Supporters believe this pre-season victory proves Gentle Mates has addressed past roster issues and is ready to compete at the highest level. Many are praising the individual clutch plays and the overall strategic depth shown during Phase 3."
         },
         {
-          "stance": "Cautiously Optimistic",
-          "detail": "Some community members prefer to wait and see actual gameplay and release details before getting too carried away by narrative promises. However, the overarching enthusiasm for a new Witcher trilogy remains exceptionally high."
+          "stance": "Cautious Analyst",
+          "detail": "Some community members urge caution, reminding others that pre-season events often feature teams experimenting with compositions rather than playing at peak form. However, they still acknowledge that winning is better for team morale than early losses."
         }
       ]
     },
     "category": "Industry",
-    "gameTitle": "The Witcher 4",
+    "gameTitle": "Valorant",
     "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
+    "fanbaseScore": 9,
+    "isUpcoming": false,
     "isRumor": false,
-    "releaseWindow": "TBA",
+    "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 8,
+    "importance": 5,
     "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/the-witcher-4-teases-future-sequels-in-new-trilogy",
-    "image": "https://assetsio.gnwcdn.com/geralt-ciri.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-19T18:07:21.000Z"
+    "url": "https://insider-gaming.com/gentle-mates-win-project-blender-2026-phase-3",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/valorant-short-film-january-2027-fade.jpg",
+    "publishedAt": "2026-12-20T21:24:43.000Z"
   },
   {
     "id": "bd60adde75179832",
@@ -2799,57 +2802,6 @@
     "publishedAt": "2026-12-20T19:47:08.000Z"
   },
   {
-    "id": "2ad53698152104a7",
-    "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
-    "summary": "Doki Doki Literature Club Plus has officially arrived on Xbox Game Pass Ultimate, Premium, and PC. The expanded version of the psychological horror dating sim brings its unsettling twists and narrative deconstructions to a brand-new subscriber base.",
-    "content": [
-      "More often than not, video games with dating mechanics present a buffet of romantic options, allowing players to charm multiple characters without severe consequences. Games ranging from classic titles to massive RPGs like Baldur's Gate 3 let players explore romance freely. However, few titles have seriously questioned the emotional impact of playing with fictional people's feelings quite like Doki Doki Literature Club.",
-      "The expanded and enhanced version of the game, Doki Doki Literature Club Plus, came to Xbox Game Pass Ultimate, Premium, and PC on December 15. For fans of meta-narratives who possess a strong tolerance for psychological horror, the title offers a deeply memorable experience. On its face, it masquerades as a standard anime-inspired dating sim where players join a high-school literature club.",
-      "Players spend their time writing poems and romancing four distinct characters: self-deprecating childhood friend Sayori, sassy and childlike Natsuki, dreamy goth Yuri, and tightly wound club president Monika. Using a simple word-choice mechanic, players craft poems that appeal to specific characters' personalities and preferences. Reviewing the girls' own writing provides further insight into their backstories.",
-      "Soon, however, distortions and glitches begin appearing in the bright pastel art, while the user interface and menus become corrupted. The narrative takes dark and shocking turns that explore heavy psychological themes, supported by an initial content warning that players are strongly advised to heed. Those with the stomach for horror will find an experience that alters how they view video game relationships."
-    ],
-    "highlights": [
-      "Doki Doki Literature Club Plus launched on Xbox Game Pass and PC on December 15.",
-      "The game disguises itself as a cheerful anime dating simulator before descending into psychological horror.",
-      "Players compose poems through word-choice mechanics to win the affection of four club members.",
-      "The experience features severe glitches, UI corruption, and dark subject matter requiring content warnings."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are celebrating the game's arrival on a major subscription service, welcoming new players into the psychological horror experience. Veterans of the community are enjoying watching fresh streams and blind reactions, while cautioning unsuspecting newcomers about the game's deceptive nature and heavy content.",
-      "viewpoints": [
-        {
-          "stance": "Masterpiece of Psychological Horror",
-          "detail": "Longtime fans argue that the game is a brilliant subversion of visual novel tropes that leaves a lasting emotional impact. They praise its meta-narrative elements and are thrilled it is now accessible to a much wider audience on Game Pass."
-        },
-        {
-          "stance": "Warning for Unsuspecting Players",
-          "detail": "Community members emphasize the necessity of heeding the game's content warnings due to its genuinely disturbing themes. They warn that players looking for a lighthearted dating sim will be deeply caught off guard by the tonal shift."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Doki Doki Literature Club",
-    "gameScale": "Indie",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9505613/screen2.png?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp",
-    "publishedAt": "2026-12-20T19:00:17.000Z"
-  },
-  {
     "id": "48ce2caed8f99d17",
     "title": "Why CD Projekt Red Should Cast Chappell Roan in the Cyberpunk Sequel",
     "summary": "Following Lady Gaga's surprising appearance in The Witcher 4 trailer at The Game Awards, fans are speculating about which pop stars might join future CDPR titles. An editorial piece argues that pop star Chappell Roan would be a perfect fit for the Cyberpunk franchise, potentially leading the infamous Bozos gang.",
@@ -2899,6 +2851,57 @@
     "url": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/gettyimages-2171423235.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-19T21:00:17.000Z"
+  },
+  {
+    "id": "2ad53698152104a7",
+    "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
+    "summary": "Doki Doki Literature Club Plus has officially arrived on Xbox Game Pass Ultimate, Premium, and PC. The expanded version of the psychological horror dating sim brings its unsettling twists and narrative deconstructions to a brand-new subscriber base.",
+    "content": [
+      "More often than not, video games with dating mechanics present a buffet of romantic options, allowing players to charm multiple characters without severe consequences. Games ranging from classic titles to massive RPGs like Baldur's Gate 3 let players explore romance freely. However, few titles have seriously questioned the emotional impact of playing with fictional people's feelings quite like Doki Doki Literature Club.",
+      "The expanded and enhanced version of the game, Doki Doki Literature Club Plus, came to Xbox Game Pass Ultimate, Premium, and PC on December 15. For fans of meta-narratives who possess a strong tolerance for psychological horror, the title offers a deeply memorable experience. On its face, it masquerades as a standard anime-inspired dating sim where players join a high-school literature club.",
+      "Players spend their time writing poems and romancing four distinct characters: self-deprecating childhood friend Sayori, sassy and childlike Natsuki, dreamy goth Yuri, and tightly wound club president Monika. Using a simple word-choice mechanic, players craft poems that appeal to specific characters' personalities and preferences. Reviewing the girls' own writing provides further insight into their backstories.",
+      "Soon, however, distortions and glitches begin appearing in the bright pastel art, while the user interface and menus become corrupted. The narrative takes dark and shocking turns that explore heavy psychological themes, supported by an initial content warning that players are strongly advised to heed. Those with the stomach for horror will find an experience that alters how they view video game relationships."
+    ],
+    "highlights": [
+      "Doki Doki Literature Club Plus launched on Xbox Game Pass and PC on December 15.",
+      "The game disguises itself as a cheerful anime dating simulator before descending into psychological horror.",
+      "Players compose poems through word-choice mechanics to win the affection of four club members.",
+      "The experience features severe glitches, UI corruption, and dark subject matter requiring content warnings."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are celebrating the game's arrival on a major subscription service, welcoming new players into the psychological horror experience. Veterans of the community are enjoying watching fresh streams and blind reactions, while cautioning unsuspecting newcomers about the game's deceptive nature and heavy content.",
+      "viewpoints": [
+        {
+          "stance": "Masterpiece of Psychological Horror",
+          "detail": "Longtime fans argue that the game is a brilliant subversion of visual novel tropes that leaves a lasting emotional impact. They praise its meta-narrative elements and are thrilled it is now accessible to a much wider audience on Game Pass."
+        },
+        {
+          "stance": "Warning for Unsuspecting Players",
+          "detail": "Community members emphasize the necessity of heeding the game's content warnings due to its genuinely disturbing themes. They warn that players looking for a lighthearted dating sim will be deeply caught off guard by the tonal shift."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Doki Doki Literature Club",
+    "gameScale": "Indie",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9505613/screen2.png?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp",
+    "publishedAt": "2026-12-20T19:00:17.000Z"
   },
   {
     "id": "65db02e82f45611b",

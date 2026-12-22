@@ -1,4 +1,28 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/UoEzWoavREo9zwpFLKCqC.jpg::topic:xqc-strea-himse-cloni": {
+    "ok": true,
+    "score": 7,
+    "reason": "The image shows the Steam logo pattern, which fits an article about indie games and game development on PC/Steam, and has a clean, professional aesthetic.",
+    "checkedAt": "2026-12-22T20:02:46.828Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/G85b2Jnz7HEX5JKQ75RkuD-1920-80.png::drunken goddess reflux": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features distinct, stylish key art depicting a pink-haired character drinking, matching the theme and title 'Drunken Goddess Reflux'. It has clean lines, vibrant characte",
+    "checkedAt": "2026-12-22T20:02:28.369Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Witcher4LadyGaga.png?w=1200::the witcher 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly features Lady Gaga in front of The Witcher 4 branding, matching the headline topic of her casting, and has clear composition and good visual quality.",
+    "checkedAt": "2026-12-22T20:01:58.522Z"
+  },
+  "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an in-game cinematic cutscene screenshot from Grand Theft Auto 6, perfectly fitting the mission guide article. It is sharp, well-composed, and visually appealing",
+    "checkedAt": "2026-12-22T20:01:54.461Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/08/onimusha.webp?w=1200::onimusha: way of the sword": {
     "ok": true,
     "score": 10,
@@ -1163,12 +1187,6 @@
     "reason": "The image features the official Nintendo Switch logo and branding, which is directly relevant to a story about Nintendo's eShop policies. Visually, it is clean, vibrant, and recogn",
     "checkedAt": "2026-12-15T12:01:41.786Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/E8bY4gZmrGBt6YyBv7f8wc-1920-80.jpg::cyberpunk 2077": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from Cyberpunk 2077 showing a custom photo mode selfie, which fits the context of player-created content and modding. It is bright, clear, and vi",
-    "checkedAt": "2026-12-15T10:03:34.545Z"
-  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/eshop.png?w=1200::topic:ninte-copyc-eshop-gtfo": {
     "ok": true,
     "score": 8,
@@ -1307,23 +1325,11 @@
     "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character with subtitles matching the headline exactly, making it extremely relevant and visually",
     "checkedAt": "2026-12-14T10:01:57.207Z"
   },
-  "https://assetsio.gnwcdn.com/armed-fantasia_7RU1wFs.jpg?width=1200&quality=85&format=jpg&auto=webp::armed fantasia": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an official in-game screenshot/cutscene from Armed Fantasia, showing the protagonist wielding a weapon, which is directly relevant to the article and visually st",
-    "checkedAt": "2026-12-14T08:02:09.013Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dr-doom-avengers-fortnite.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::fortnite": {
     "ok": true,
     "score": 9,
     "reason": "The image clearly features Fortnite characters and Doctor Doom, perfectly tying into the Avengers collaboration theme of the article with high visual appeal.",
     "checkedAt": "2026-12-14T04:02:49.880Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/Halo-Firefight_12-12-26.jpg::halo: campaign evolved": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is high-quality key art featuring multiple Spartans in combat, perfectly fitting a Halo update story like Firefight. It is vibrant, dynamic, and visually engaging.",
-    "checkedAt": "2026-12-14T04:02:31.274Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::rainbow six mobile": {
     "ok": true,
@@ -1427,12 +1433,6 @@
     "reason": "The image clearly depicts an in-game scene or key art from Lost Order showing dramatic character and monster design with strong visual appeal and thematic relevance.",
     "checkedAt": "2026-12-12T22:02:12.243Z"
   },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/signet-city.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:6-upcom-steam-wishl": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features striking black-and-white game art that fits a general gaming news article about upcoming Steam reveals well, offering strong composition and contrast.",
-    "checkedAt": "2026-12-12T20:02:14.604Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/valorant-short-film-january-2027-fade.jpg::valorant": {
     "ok": true,
     "score": 8,
@@ -1480,6 +1480,12 @@
     "score": 8,
     "reason": "The image shows a collection of physical PlayStation game cases and discs, which directly matches the industry news article about Sony phasing out physical PlayStation discs.",
     "checkedAt": "2026-12-09T08:02:08.172Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/EseeswoR9VzDrHJkKe8LmU-1920-80.jpg::topic:xqc-strea-himse-cloni": {
+    "ok": false,
+    "score": 3,
+    "reason": "The article is about xQc cloning an indie game using AI and the impact on game demos, whereas the image is an unrelated gameplay screenshot of a space rocket simulation like Kerbal",
+    "checkedAt": "2026-12-22T20:02:37.257Z"
   },
   "https://kotaku.com/app/uploads/2026/12/xbox-red-ring3-1280x720.jpg::topic:xbox-live-down-right": {
     "ok": false,
@@ -2147,6 +2153,12 @@
     "reason": "The image features Doctor Doom from Marvel, which is completely unrelated to the Final Fantasy 7 franchise and the article's topic about file sizes.",
     "checkedAt": "2026-12-15T12:02:58.467Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/E8bY4gZmrGBt6YyBv7f8wc-1920-80.jpg::cyberpunk 2077": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot from Cyberpunk 2077 showing a custom photo mode selfie, which fits the context of player-created content and modding. It is bright, clear, and vi",
+    "checkedAt": "2026-12-15T10:03:34.545Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/witcher-4-tankred-1280x720.jpg::the witcher 4": {
     "ok": false,
     "score": 3,
@@ -2189,6 +2201,12 @@
     "reason": "The image features high-quality promotional artwork or in-game key art depicting dark fantasy armor, gothic architecture, and dynamic combat fitting for Lords of the Fallen 2. It i",
     "checkedAt": "2026-12-14T12:02:07.180Z"
   },
+  "https://assetsio.gnwcdn.com/armed-fantasia_7RU1wFs.jpg?width=1200&quality=85&format=jpg&auto=webp::armed fantasia": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an official in-game screenshot/cutscene from Armed Fantasia, showing the protagonist wielding a weapon, which is directly relevant to the article and visually st",
+    "checkedAt": "2026-12-14T08:02:09.013Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/QRtkHyqE2jDm6nwbNrUkbV-1920-80.jpg::state of decay 3": {
     "ok": true,
     "score": 9,
@@ -2212,6 +2230,12 @@
     "score": 1,
     "reason": "The image features an actor (Ian McKellen) from an unrelated franchise rather than anything related to Fortnite or Avengers: Doomsday gameplay/collaboration.",
     "checkedAt": "2026-12-14T04:02:40.747Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Halo-Firefight_12-12-26.jpg::halo: campaign evolved": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is high-quality key art featuring multiple Spartans in combat, perfectly fitting a Halo update story like Firefight. It is vibrant, dynamic, and visually engaging.",
+    "checkedAt": "2026-12-14T04:02:31.274Z"
   },
   "https://assetsio.gnwcdn.com/MSFT-blood-2_TA2utcq.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:take-human-right-serio": {
     "ok": true,
@@ -2386,6 +2410,12 @@
     "score": 4,
     "reason": "The image shows an anime-style character which does not fit the Resident Evil franchise aesthetic or the specific Resident Evil Fragments anthology topic, making it irrelevant desp",
     "checkedAt": "2026-12-12T20:02:36.983Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/signet-city.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:6-upcom-steam-wishl": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features striking black-and-white game art that fits a general gaming news article about upcoming Steam reveals well, offering strong composition and contrast.",
+    "checkedAt": "2026-12-12T20:02:14.604Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/resident-evil-taz-screenshot.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85::resident evil fragments": {
     "ok": true,
@@ -3244,11 +3274,5 @@
     "score": 9,
     "reason": "The image is an in-game screenshot directly matching the headline topic featuring the Black Eagle warehouse location in Grand Theft Auto 6. It is sharp, visually engaging, well-com",
     "checkedAt": "2026-12-08T20:03:00.475Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/11/GTA-6-45-MILLION-COPIES-scaled.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image features official, vibrant, and high-quality key art and promotional panels from Grand Theft Auto VI, perfectly matching the game and story topic with excellent visual ap",
-    "checkedAt": "2026-12-08T20:02:32.910Z"
   }
 }
