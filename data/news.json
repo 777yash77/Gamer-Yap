@@ -1,5 +1,107 @@
 [
   {
+    "id": "29dfc8c1f53f8eb4",
+    "title": "Rockstar Discusses GTA 6 Ending and GTA 4 Influences in Part Two of Spoiler Interview",
+    "summary": "Rockstar concludes its in-depth discussion about Grand Theft Auto 6, breaking down the game's ending, its inspirations from GTA 4, and broader development choices. Meanwhile, community reactions on social media reflect on personal gaming preferences and the realization that massive blockbusters simply will not appeal to everyone.",
+    "content": [
+      "In the second part of an extensive hour-long interview, the leadership at Rockstar Games has pulled back the curtain even further on Grand Theft Auto 6. Following massive anticipation and a historic launch cycle, the studio addressed specific narrative beats, including the game's ending and how those creative decisions shape the overarching journey of the protagonists.",
+      "A major focus of the latest discussion centered around the design philosophies inherited from past entries in the franchise. Specifically, the team detailed the heavy influences drawn from Grand Theft Auto 4, highlighting how that gritty, grounded entry continues to shape the atmosphere, physics, and storytelling ambitions found within the sprawling world of GTA 6.",
+      "Beyond the developer insights, the game continues to generate significant conversation across community hubs and player forums. A recent live community thread highlighted varied player experiences, with users debating the realization that even the biggest blockbusters might not click with every individual gamer, prompting broader discussions about personal tastes and moving on from titles that fail to resonate.",
+      "As the dust settles on these developer reveals and ongoing community debates, Grand Theft Auto 6 remains a central pillar of industry discourse. Rockstar's willingness to unpack the creative mechanics and narrative influences behind their crowning achievement offers a rare glimpse into the complex machinery driving modern AAA blockbuster development."
+    ],
+    "highlights": [
+      "Rockstar Games drops part two of its exclusive spoiler interview covering GTA 6.",
+      "The studio explains the narrative reasoning behind the game's ending.",
+      "Developers discuss how GTA 4 heavily influenced design choices in GTA 6.",
+      "Community members debate personal gaming preferences and blockbuster appeal."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players across social platforms are currently divided between digesting Rockstar's behind-the-scenes revelations and reflecting on their own personal experiences with the game. While some fans praise the deep dive into development choices and GTA 4 callbacks, others are having philosophical discussions about accepting that not every blockbuster title will suit everyone's personal gaming palate.",
+      "viewpoints": [
+        {
+          "stance": "Appreciative of Developer Transparency",
+          "detail": "Many hardcore fans love hearing directly from Rockstar about the narrative choices, endings, and classic influences that shaped the final product. It provides a fascinating window into the creative direction of a generational blockbuster."
+        },
+        {
+          "stance": "Pragmatic Acceptance of Personal Tastes",
+          "detail": "Some community members emphasize that it is completely healthy to dislike or bounce off a massively hyped game without needing to force developers to change their vision. Life is simpler when players just move on to titles that better match their personal preferences."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 8,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending",
+    "image": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-22T10:48:29.000Z"
+  },
+  {
+    "id": "7a78d8cc096184eb",
+    "title": "Alundra Devs Threaten Legal Action Over Shady Unauthorised Steam Remaster",
+    "summary": "Matrix Corporation, the original developers of the classic PS1 RPG Alundra, have confirmed they had no involvement with a dubious Steam remaster that recently surfaced on the platform. The listing drew immediate community backlash and suspicion over alleged AI asset generation, shifting studio names, and questionable copyright ownership.",
+    "content": [
+      "Matrix Corporation, the original developers of the classic PS1 action-RPG Alundra, have officially confirmed that they had nothing to do with a supposedly updated version that recently appeared on Steam. According to a machine translation of the studio's statement, the Japanese company is currently investigating the unauthorised port alongside original publishers Sony Interactive Entertainment.",
+      "The Steam listing immediately sparked skepticism due to several glaring red flags. The developer name shifted from 'Matrix Software' to 'Kaeru Interactive,' while promotional trailers credited yet another entity named Kawasaki Studios. This confusing web of studio names, combined with visual wonkiness in promotional materials, led to widespread community accusations of generative AI use and intellectual property theft on the Steam forums.",
+      "Responses from accounts identified as Kaeru or Kawasaki staff ranged from furious denials to boastful defiance when confronted by suspicious players. One defensive response argued that consumers shouldn't have to worry about rights ownership and that such checks should be handled entirely by Valve. However, the real developers are unlikely to find safety in that argument as they mount their formal response.",
+      "In their official statement, Matrix Corporation clarified that they are operating under their exact name on Steam and have no affiliation with the entities currently exploiting the franchise. They confirmed they are coordinating with Sony to thoroughly investigate the situation and intend to take firm action, including all necessary legal measures.",
+      "While Matrix's US trademark for Alundra lapsed nearly a decade ago, they maintain an active trademark registration in Japan, which will likely be pivotal in getting the questionable port removed from Valve's storefront. Nevertheless, industry observers note that combating the rising tide of AI-outsourced and unofficial ports remains a persistent challenge for rights holders."
+    ],
+    "highlights": [
+      "Matrix Corporation confirms zero involvement in the newly surfaced Steam version of Alundra.",
+      "The listing changed developer names multiple times, triggering widespread accusations of AI asset use and IP theft.",
+      "Original developers are investigating the issue alongside Sony Interactive Entertainment and plan to take firm legal action.",
+      "The game's US trademark lapsed years ago, though active Japanese trademark registrations remain in place."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit"
+      ],
+      "summary": "Gamers on Steam and Reddit have reacted with heavy criticism and mockery toward the suspicious Alundra remaster. Players are expressing outrage over shady asset-flipping practices and alleged generative AI usage, while condemning attempts to profit off classic IPs without proper authorization.",
+      "viewpoints": [
+        {
+          "stance": "Scummy Profit-Seeking",
+          "detail": "Many community members argue that while unofficial fan projects can be acceptable, trying to sell a dubious port for profit without the original creators' knowledge is outright fraudulent. Players feel strongly that storefronts need better safeguards to protect classic franchises from opportunistic actors."
+        },
+        {
+          "stance": "Skepticism of Storefront Oversight",
+          "detail": "Some users point out that ambiguous corporate ownership and lapsed trademarks make it far too easy for bad actors to exploit forgotten IP. Critics question how easily such titles can bypass initial checks and flood digital storefronts."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Alundra",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Unauthorized Port Backlash",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
+    "image": "https://assetsio.gnwcdn.com/Alundra-Kaeru-Interactive-version.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-22T10:35:20.000Z"
+  },
+  {
     "id": "4f37008a5e711294",
     "title": "Where Are Players in GTA 6? Trophy Data Reveals Most Are Stuck in Chapter 3",
     "summary": "Grand Theft Auto 6 has been out for a little over a month, but trophy and achievement data shows that only a fraction of players have actually finished the campaign. While millions bought the game, the majority of players are currently stalled out around Chapter 3.",
@@ -102,55 +204,6 @@
     "publishedAt": "2026-12-21T23:19:03.000Z"
   },
   {
-    "id": "5f00c4b9227f9211",
-    "title": "Doom Developer id Software Explored Creating a Perfect Dark Reboot",
-    "summary": "id Software explored the possibility of developing a reboot for the classic franchise Perfect Dark. The revelation confirms long-standing industry rumors regarding the iconic studio's past projects.",
-    "content": [
-      "Rumors that have circulated within the gaming community for years have finally been given some official weight. id Software, the legendary studio behind the Doom and Quake franchises, reportedly explored the possibility of developing a Perfect Dark reboot at one point in its history.",
-      "The confirmation sheds light on the behind-the-scenes explorations of major game studios under the umbrella of Xbox and Bethesda. Perfect Dark remains a beloved franchise among classic shooter fans, originally brought to fame by Rare on the Nintendo 64.",
-      "While an id Software-led Perfect Dark game never made it past the conceptual or exploratory stages into full production, the idea alone has sparked intense curiosity among fans of classic first-person shooters.",
-      "The project ultimately did not move forward with id Software at the helm, leaving fans to wonder what a fast-paced, id-style take on agent Joanna Dark's adventures might have looked like compared to other franchise entries."
-    ],
-    "highlights": [
-      "id Software explored making a Perfect Dark reboot in the past",
-      "News confirms long-standing industry rumors and community speculation",
-      "The project never advanced past early exploration phases"
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans on social media are expressing a mix of excitement and fascination over what could have been. Many are discussing how id Software's signature fast-paced gameplay mechanics would have completely altered the classic stealth-action formula of the original Perfect Dark.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Potential",
-          "detail": "Many players believe id Software's expertise in first-person shooters would have resulted in an incredible, high-octane reboot for Joanna Dark."
-        },
-        {
-          "stance": "Curious About Direction",
-          "detail": "Others wonder how the studio's action-heavy design philosophy would have meshed with Perfect Dark's traditional emphasis on gadgets and espionage."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Perfect Dark",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804",
-    "image": "https://kotaku.com/app/uploads/2025/09/Perfect-Dark-1280x720.jpg",
-    "publishedAt": "2026-12-21T23:45:02.000Z"
-  },
-  {
     "id": "950799b5e84e940c",
     "title": "Judge dismisses lawsuit against Sony over keeping over $500 million in tariff refunds",
     "summary": "A federal judge has dismissed a lawsuit that sought to force Sony to return over $500 million in tariff refunds to consumers who purchased PlayStation 5 consoles. The court ruled that buyers received the exact product they paid for at an agreed-upon price, though plaintiffs were given 45 days to amend and refile their claims.",
@@ -200,6 +253,55 @@
     "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases",
     "image": "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg",
     "publishedAt": "2026-12-21T20:37:14.000Z"
+  },
+  {
+    "id": "5f00c4b9227f9211",
+    "title": "Doom Developer id Software Explored Creating a Perfect Dark Reboot",
+    "summary": "id Software explored the possibility of developing a reboot for the classic franchise Perfect Dark. The revelation confirms long-standing industry rumors regarding the iconic studio's past projects.",
+    "content": [
+      "Rumors that have circulated within the gaming community for years have finally been given some official weight. id Software, the legendary studio behind the Doom and Quake franchises, reportedly explored the possibility of developing a Perfect Dark reboot at one point in its history.",
+      "The confirmation sheds light on the behind-the-scenes explorations of major game studios under the umbrella of Xbox and Bethesda. Perfect Dark remains a beloved franchise among classic shooter fans, originally brought to fame by Rare on the Nintendo 64.",
+      "While an id Software-led Perfect Dark game never made it past the conceptual or exploratory stages into full production, the idea alone has sparked intense curiosity among fans of classic first-person shooters.",
+      "The project ultimately did not move forward with id Software at the helm, leaving fans to wonder what a fast-paced, id-style take on agent Joanna Dark's adventures might have looked like compared to other franchise entries."
+    ],
+    "highlights": [
+      "id Software explored making a Perfect Dark reboot in the past",
+      "News confirms long-standing industry rumors and community speculation",
+      "The project never advanced past early exploration phases"
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans on social media are expressing a mix of excitement and fascination over what could have been. Many are discussing how id Software's signature fast-paced gameplay mechanics would have completely altered the classic stealth-action formula of the original Perfect Dark.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Potential",
+          "detail": "Many players believe id Software's expertise in first-person shooters would have resulted in an incredible, high-octane reboot for Joanna Dark."
+        },
+        {
+          "stance": "Curious About Direction",
+          "detail": "Others wonder how the studio's action-heavy design philosophy would have meshed with Perfect Dark's traditional emphasis on gadgets and espionage."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Perfect Dark",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804",
+    "image": "https://kotaku.com/app/uploads/2025/09/Perfect-Dark-1280x720.jpg",
+    "publishedAt": "2026-12-21T23:45:02.000Z"
   },
   {
     "id": "6152560532980ccb",
@@ -407,6 +509,56 @@
     "publishedAt": "2026-12-21T19:29:42.000Z"
   },
   {
+    "id": "ca29e1107b1e9f8f",
+    "title": "Destiny: Rising Mobile Spin-Off Shutting Down Next Year as NetEase Pulls the Plug",
+    "summary": "Publisher NetEase has announced that the mobile spin-off Destiny: Rising will officially shut down on February 21, 2027. The sudden closure comes alongside Destiny 2's final update, marking a bleak period for new content in the franchise.",
+    "content": [
+      "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update, the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future.",
+      "An end-of-service memo on the game's home page stated that Destiny: Rising will officially cease operations on February 21, 2027 at 23:00 PST. From that date forward, all online servers will be shut down after taking players through locations like Haven, Jiangshi Metro, and the Red Sea Rift.",
+      "The MMO FPS free-to-play spin-off has already been removed from digital storefronts, and NetEase has disabled new user registrations. In-game top-ups and microtransactions have also been disabled ahead of its imminent demise.",
+      "Destiny: Rising first came out in August 2025, taking players to an alternate timeline version of Bungie's popular sci-fi universe with a shared world and gacha elements. Meanwhile, Bungie gave its mainline live-service shooter a final hurrah this summer, though Sony and Bungie subsequently laid off most of the Destiny team despite player resurgences."
+    ],
+    "highlights": [
+      "Destiny: Rising will shut down its online servers on February 21, 2027.",
+      "The mobile game has already been removed from digital storefronts with registrations and microtransactions disabled.",
+      "The spin-off originally launched in August 2025 as an alternate-timeline gacha looter shooter."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players and fans are expressing deep frustration over the rapid shutdown of Destiny: Rising and the broader state of the franchise following massive studio layoffs. Many are criticizing the fragile nature of live-service and mobile titles, while others feel disheartened that alternate-timeline stories are being erased so quickly.",
+      "viewpoints": [
+        {
+          "stance": "Mobile Game Frustration",
+          "detail": "Fans who enjoyed the alternate-timeline spin-off are upset that the game is disappearing entirely after such a short lifespan. Many point out how digital storefront removals and server shutdowns completely erase consumer purchases."
+        },
+        {
+          "stance": "Broader Franchise Anxiety",
+          "detail": "Community members are heavily worried about the future of the entire Destiny universe amid recent studio layoffs and Destiny 2 entering its final update phase. Players feel that management decisions continue to undermine the dedication of the fanbase."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Destiny: Rising",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "February 21, 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
+    "image": "https://assetsio.gnwcdn.com/destiny-2-cayde-6-dead.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-21T19:00:20.000Z"
+  },
+  {
     "id": "447dfe43f0d2a9e6",
     "title": "Unseen Footage of Cancelled Mass Effect Universe Project Surfaces Online",
     "summary": "Newly leaked development footage has appeared online, offering gamers a rare look at the gameplay for a cancelled Mass Effect Universe project. The discovery has quickly sparked curiosity across the gaming community regarding what could have been.",
@@ -456,56 +608,6 @@
     "url": "https://insider-gaming.com/new-mass-effect-universe-development-footage-surfaces-online",
     "image": "https://kotaku.com/app/uploads/2026/10/meuniverse-1280x720.jpg",
     "publishedAt": "2026-12-21T20:41:12.000Z"
-  },
-  {
-    "id": "ca29e1107b1e9f8f",
-    "title": "Destiny: Rising Mobile Spin-Off Shutting Down Next Year as NetEase Pulls the Plug",
-    "summary": "Publisher NetEase has announced that the mobile spin-off Destiny: Rising will officially shut down on February 21, 2027. The sudden closure comes alongside Destiny 2's final update, marking a bleak period for new content in the franchise.",
-    "content": [
-      "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update, the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future.",
-      "An end-of-service memo on the game's home page stated that Destiny: Rising will officially cease operations on February 21, 2027 at 23:00 PST. From that date forward, all online servers will be shut down after taking players through locations like Haven, Jiangshi Metro, and the Red Sea Rift.",
-      "The MMO FPS free-to-play spin-off has already been removed from digital storefronts, and NetEase has disabled new user registrations. In-game top-ups and microtransactions have also been disabled ahead of its imminent demise.",
-      "Destiny: Rising first came out in August 2025, taking players to an alternate timeline version of Bungie's popular sci-fi universe with a shared world and gacha elements. Meanwhile, Bungie gave its mainline live-service shooter a final hurrah this summer, though Sony and Bungie subsequently laid off most of the Destiny team despite player resurgences."
-    ],
-    "highlights": [
-      "Destiny: Rising will shut down its online servers on February 21, 2027.",
-      "The mobile game has already been removed from digital storefronts with registrations and microtransactions disabled.",
-      "The spin-off originally launched in August 2025 as an alternate-timeline gacha looter shooter."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players and fans are expressing deep frustration over the rapid shutdown of Destiny: Rising and the broader state of the franchise following massive studio layoffs. Many are criticizing the fragile nature of live-service and mobile titles, while others feel disheartened that alternate-timeline stories are being erased so quickly.",
-      "viewpoints": [
-        {
-          "stance": "Mobile Game Frustration",
-          "detail": "Fans who enjoyed the alternate-timeline spin-off are upset that the game is disappearing entirely after such a short lifespan. Many point out how digital storefront removals and server shutdowns completely erase consumer purchases."
-        },
-        {
-          "stance": "Broader Franchise Anxiety",
-          "detail": "Community members are heavily worried about the future of the entire Destiny universe amid recent studio layoffs and Destiny 2 entering its final update phase. Players feel that management decisions continue to undermine the dedication of the fanbase."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Destiny: Rising",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "February 21, 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
-    "image": "https://assetsio.gnwcdn.com/destiny-2-cayde-6-dead.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-21T19:00:20.000Z"
   },
   {
     "id": "d84acf7b7b06269c",
@@ -610,58 +712,6 @@
     "publishedAt": "2026-12-21T16:09:46.000Z"
   },
   {
-    "id": "f774e1963b92198c",
-    "title": "Grand Theft Auto 6 La Cascara Motel Safe Code and Loot Walkthrough",
-    "summary": "This walkthrough guide covers the location of the La Cascara Motel safe code in Grand Theft Auto 6, along with tips on acquiring valuable weapons and the Firebug Dominator vehicle. Players can either crack the safe quietly using the code found nearby or use explosives to blast it open.",
-    "content": [
-      "Grand Theft Auto 6 features the La Cascara Motel safe, which can be a tough obstacle to crack unless players choose to use explosives. Sticky bombs can be found nearby on the top floor of the motel for players opting for brute force. However, doing it quietly without attracting Kolt and Associates and the police requires the correct code, which is located away from the motel entirely.",
-      "The La Cascara Motel safe code is actually found in the Brooks Boathouse about a half mile northeast of the motel, specifically inside an office trailer situated southeast of the main building. A single guard is posted outside facing away from the trailer, allowing players to deal with him quietly before heading inside. Inside the trailer, players will find a trauma kit, a water cooler to boost focus and stamina, and a whiteboard where the safe code is scrawled on the map next to it.",
-      "Players who prefer to bypass the trip to the boathouse can simply use the code 6969 to open the motel safe. Opening the heavily guarded safe yields two stacks of cash totaling around $6,000, alongside various pills that players in Chapter 2 can offload to Tyrone later for higher prices than Dunk can afford. Storing goods in a registered car trunk helps maximize profits before selling.",
-      "The top floor of the La Cascara Motel also holds the Scrapper VF5C standout weapon in a room near the television, alongside a rocket launcher and sticky bombs. Additionally, the Firebug Dominator vehicle is parked in front of the motel surrounded by Kolt members. Players can steal the car by fighting through the guards or using adrenaline to make a quick getaway.",
-      "For players getting started in Leonida, additional guides cover beginner tips, fast money-making methods, and how to keep stolen weapons and vehicles. Other available guides detail specific missions and side activities, such as stealing the Phoenix, robbing the Exotic Animal Front, and finding tree effigies for the Skunk Ape mission."
-    ],
-    "highlights": [
-      "Find the La Cascara Motel safe code at the Brooks Boathouse office trailer northeast of the motel.",
-      "The quick manual safe code for the La Cascara Motel is 6969 if you skip the trip.",
-      "Loot includes roughly $6,000 in cash, the Scrapper VF5C weapon, and the Firebug Dominator vehicle.",
-      "Wait until Chapter 2 to offload narcotics to Tyrone instead of Dunk to get higher payouts."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Community discussions highlight varied personal experiences with the game, with some players reflecting on how their expectations clash with open-world design philosophies. While some users appreciate deep exploration and challenging gameplay loops, others prefer immediate action or choose to move on from titles that do not fit their personal tastes.",
-      "viewpoints": [
-        {
-          "stance": "Accepting Personal Taste",
-          "detail": "Some players believe that recognizing a game is not meant for you is a healthy approach rather than demanding developers change their vision. Moving on from titles that do not match your preferences makes gaming a much more enjoyable experience."
-        },
-        {
-          "stance": "Pacing and Accessibility",
-          "detail": "Other gamers emphasize the value of instant pick-up-and-play accessibility where you can launch a session and immediately enjoy the action. Different players look for contrasting entry curves when diving into massive open-world titles."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-la-cascara-safe-code-standout-vehicle-weapon-location",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-la-cascara-safe-code.jpg?fit=crop&w=1200&h=675&fm=webp&q=85",
-    "publishedAt": "2026-12-21T22:06:43.000Z"
-  },
-  {
     "id": "1c448985ffaa8db1",
     "title": "BioShock Creator Ken Levine Says GTA 6 Is The Only Game This Gen To Feel Truly Next-Gen",
     "summary": "BioShock creator Ken Levine recently praised Rockstar's GTA 6 for injecting a much-needed spark into the gaming industry. Levine noted that while most current-generation titles struggle to feel innovative, Rockstar successfully pushed the boundaries of immersion.",
@@ -712,6 +762,58 @@
     "url": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_14.jpg?w=1200",
     "publishedAt": "2026-12-21T14:37:13.000Z"
+  },
+  {
+    "id": "f774e1963b92198c",
+    "title": "Grand Theft Auto 6 La Cascara Motel Safe Code and Loot Walkthrough",
+    "summary": "This walkthrough guide covers the location of the La Cascara Motel safe code in Grand Theft Auto 6, along with tips on acquiring valuable weapons and the Firebug Dominator vehicle. Players can either crack the safe quietly using the code found nearby or use explosives to blast it open.",
+    "content": [
+      "Grand Theft Auto 6 features the La Cascara Motel safe, which can be a tough obstacle to crack unless players choose to use explosives. Sticky bombs can be found nearby on the top floor of the motel for players opting for brute force. However, doing it quietly without attracting Kolt and Associates and the police requires the correct code, which is located away from the motel entirely.",
+      "The La Cascara Motel safe code is actually found in the Brooks Boathouse about a half mile northeast of the motel, specifically inside an office trailer situated southeast of the main building. A single guard is posted outside facing away from the trailer, allowing players to deal with him quietly before heading inside. Inside the trailer, players will find a trauma kit, a water cooler to boost focus and stamina, and a whiteboard where the safe code is scrawled on the map next to it.",
+      "Players who prefer to bypass the trip to the boathouse can simply use the code 6969 to open the motel safe. Opening the heavily guarded safe yields two stacks of cash totaling around $6,000, alongside various pills that players in Chapter 2 can offload to Tyrone later for higher prices than Dunk can afford. Storing goods in a registered car trunk helps maximize profits before selling.",
+      "The top floor of the La Cascara Motel also holds the Scrapper VF5C standout weapon in a room near the television, alongside a rocket launcher and sticky bombs. Additionally, the Firebug Dominator vehicle is parked in front of the motel surrounded by Kolt members. Players can steal the car by fighting through the guards or using adrenaline to make a quick getaway.",
+      "For players getting started in Leonida, additional guides cover beginner tips, fast money-making methods, and how to keep stolen weapons and vehicles. Other available guides detail specific missions and side activities, such as stealing the Phoenix, robbing the Exotic Animal Front, and finding tree effigies for the Skunk Ape mission."
+    ],
+    "highlights": [
+      "Find the La Cascara Motel safe code at the Brooks Boathouse office trailer northeast of the motel.",
+      "The quick manual safe code for the La Cascara Motel is 6969 if you skip the trip.",
+      "Loot includes roughly $6,000 in cash, the Scrapper VF5C weapon, and the Firebug Dominator vehicle.",
+      "Wait until Chapter 2 to offload narcotics to Tyrone instead of Dunk to get higher payouts."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Community discussions highlight varied personal experiences with the game, with some players reflecting on how their expectations clash with open-world design philosophies. While some users appreciate deep exploration and challenging gameplay loops, others prefer immediate action or choose to move on from titles that do not fit their personal tastes.",
+      "viewpoints": [
+        {
+          "stance": "Accepting Personal Taste",
+          "detail": "Some players believe that recognizing a game is not meant for you is a healthy approach rather than demanding developers change their vision. Moving on from titles that do not match your preferences makes gaming a much more enjoyable experience."
+        },
+        {
+          "stance": "Pacing and Accessibility",
+          "detail": "Other gamers emphasize the value of instant pick-up-and-play accessibility where you can launch a session and immediately enjoy the action. Different players look for contrasting entry curves when diving into massive open-world titles."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/gta-6-la-cascara-safe-code-standout-vehicle-weapon-location",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-la-cascara-safe-code.jpg?fit=crop&w=1200&h=675&fm=webp&q=85",
+    "publishedAt": "2026-12-21T22:06:43.000Z"
   },
   {
     "id": "96c257179e061c98",
@@ -807,7 +909,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died",
@@ -857,12 +959,63 @@
     "releaseWindow": "",
     "isControversy": true,
     "controversyAngle": "Rapid Game Shutdown",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/destiny-rising-being-shut-down-2027",
     "image": "https://www.gamespot.com/wp-content/uploads/original/1597/15976769/4557781-destiny-rising_2024_10-14-24_001.jpg?w=1200",
     "publishedAt": "2026-12-21T10:28:20.000Z"
+  },
+  {
+    "id": "02b8b0f4930b0733",
+    "title": "Xbox's Fable and Forza Horizon 6 Dominate PS5 2027 Pre-Order Charts",
+    "summary": "Market analysis data reveals that Xbox titles Fable and Forza Horizon 6 are ranking near the top of pre-order lists for PlayStation 5 in 2027. This high demand on a rival platform could significantly influence Microsoft's future console exclusivity strategy.",
+    "content": [
+      "Xbox is bringing two of its biggest upcoming releases to PlayStation 5 in 2027, and Sony console owners are already placing heavy pre-orders. According to estimates by market analysis firm Alinea Analytics, Forza Horizon 6 ranked at number two and Fable placed at number five on a list of the most pre-ordered games for 2027 on PS5.",
+      "The rankings are determined by estimated pre-order revenue rather than raw copies sold. This revenue-based metric explains why titles like the free-to-play anime-inspired game Ananta occupy spots like number ten due to early spending on in-game items and cosmetics ahead of its January launch.",
+      "Analyst Rhys Elliott noted that how these multi-platform releases perform could dictate Microsoft's long-term hardware approach. Generating massive revenue on a platform with a larger installed base could eliminate traditional console exclusivity in future boardroom decisions, especially following recent cost-cutting restructuring campaigns under Xbox leadership.",
+      "Meanwhile, the number one spot on the pre-order chart belongs to a PlayStation first-party single-player title, God of War Laufey, which has already pulled in an estimated $20 million in pre-orders five months before release. The top 10 list also features other high-profile 2027 projects such as Final Fantasy 7 Revelation, Tomb Raider: Legacy of Atlantis, Metro 2039, Stranger than Heaven, and Persona 4 Revival, with eight of the ten games scheduled to release by the end of February.",
+      "Eurogamer previously previewed Fable behind closed doors during the summer, leaving critics enthusiastic about its potential to recapture the charm of the original franchise."
+    ],
+    "highlights": [
+      "Forza Horizon 6 and Fable rank at numbers two and five respectively on PS5 2027 pre-order revenue lists.",
+      "Market analysts suggest high sales on PlayStation could permanently alter Microsoft's multi-platform and exclusivity strategies.",
+      "God of War Laufey holds the top pre-order spot for PS5, generating $20 million months ahead of its launch."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers across social media are discussing the shifting landscape of console exclusivity as traditional Xbox heavy-hitters appear prominently on PlayStation pre-order charts. While many players are excited about the prospect of playing games like Fable and Forza Horizon 6 regardless of hardware, others debate what this means for the future of Xbox as a dedicated console ecosystem.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Multiplatform",
+          "detail": "Many players believe bringing major first-party games to rival platforms is a win for accessibility and player choice. They argue that healthy software sales benefit developers and ensure franchises continue to thrive."
+        },
+        {
+          "stance": "Exclusivity Concern",
+          "detail": "Some long-time fans worry that abandoning console exclusivity devalues the Xbox hardware ecosystem. They fear that a lack of unique hardware selling points could harm the brand's long-term hardware viability."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Fable",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+    "image": "https://assetsio.gnwcdn.com/2027-ps5-most-pre-ordered-games-alinea-1.jpeg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-21T11:45:00.000Z"
   },
   {
     "id": "7cee8a67a79d8930",
@@ -912,57 +1065,6 @@
     "url": "https://kotaku.com/gacha-spin-off-destiny-rising-will-officially-go-offline-less-than-three-years-after-launching-2001011651",
     "image": "https://kotaku.com/app/uploads/2026/12/destiny-rising.jpg",
     "publishedAt": "2026-12-21T14:12:56.000Z"
-  },
-  {
-    "id": "02b8b0f4930b0733",
-    "title": "Xbox's Fable and Forza Horizon 6 Dominate PS5 2027 Pre-Order Charts",
-    "summary": "Market analysis data reveals that Xbox titles Fable and Forza Horizon 6 are ranking near the top of pre-order lists for PlayStation 5 in 2027. This high demand on a rival platform could significantly influence Microsoft's future console exclusivity strategy.",
-    "content": [
-      "Xbox is bringing two of its biggest upcoming releases to PlayStation 5 in 2027, and Sony console owners are already placing heavy pre-orders. According to estimates by market analysis firm Alinea Analytics, Forza Horizon 6 ranked at number two and Fable placed at number five on a list of the most pre-ordered games for 2027 on PS5.",
-      "The rankings are determined by estimated pre-order revenue rather than raw copies sold. This revenue-based metric explains why titles like the free-to-play anime-inspired game Ananta occupy spots like number ten due to early spending on in-game items and cosmetics ahead of its January launch.",
-      "Analyst Rhys Elliott noted that how these multi-platform releases perform could dictate Microsoft's long-term hardware approach. Generating massive revenue on a platform with a larger installed base could eliminate traditional console exclusivity in future boardroom decisions, especially following recent cost-cutting restructuring campaigns under Xbox leadership.",
-      "Meanwhile, the number one spot on the pre-order chart belongs to a PlayStation first-party single-player title, God of War Laufey, which has already pulled in an estimated $20 million in pre-orders five months before release. The top 10 list also features other high-profile 2027 projects such as Final Fantasy 7 Revelation, Tomb Raider: Legacy of Atlantis, Metro 2039, Stranger than Heaven, and Persona 4 Revival, with eight of the ten games scheduled to release by the end of February.",
-      "Eurogamer previously previewed Fable behind closed doors during the summer, leaving critics enthusiastic about its potential to recapture the charm of the original franchise."
-    ],
-    "highlights": [
-      "Forza Horizon 6 and Fable rank at numbers two and five respectively on PS5 2027 pre-order revenue lists.",
-      "Market analysts suggest high sales on PlayStation could permanently alter Microsoft's multi-platform and exclusivity strategies.",
-      "God of War Laufey holds the top pre-order spot for PS5, generating $20 million months ahead of its launch."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers across social media are discussing the shifting landscape of console exclusivity as traditional Xbox heavy-hitters appear prominently on PlayStation pre-order charts. While many players are excited about the prospect of playing games like Fable and Forza Horizon 6 regardless of hardware, others debate what this means for the future of Xbox as a dedicated console ecosystem.",
-      "viewpoints": [
-        {
-          "stance": "Pro-Multiplatform",
-          "detail": "Many players believe bringing major first-party games to rival platforms is a win for accessibility and player choice. They argue that healthy software sales benefit developers and ensure franchises continue to thrive."
-        },
-        {
-          "stance": "Exclusivity Concern",
-          "detail": "Some long-time fans worry that abandoning console exclusivity devalues the Xbox hardware ecosystem. They fear that a lack of unique hardware selling points could harm the brand's long-term hardware viability."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Fable",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 8,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
-    "image": "https://assetsio.gnwcdn.com/2027-ps5-most-pre-ordered-games-alinea-1.jpeg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-21T11:45:00.000Z"
   },
   {
     "id": "ed9be5bb8651fd9b",
@@ -1060,7 +1162,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "Polygon",
     "url": "https://www.polygon.com/fortnite-family-guy-classic-peter-griffin-skin",
@@ -1220,57 +1322,6 @@
     "publishedAt": "2026-12-20T19:59:36.000Z"
   },
   {
-    "id": "0bd3a5ac6cc570b7",
-    "title": "Lady Gaga Praises The Witcher 4 Motion Capture as 'So Freeing' Without Makeup",
-    "summary": "Pop superstar Lady Gaga has opened up about her experience doing motion capture for The Witcher 4, describing the process as uniquely freeing because it required no heavy makeup or high fashion. She emphasized her desire to fully respect and honor the dedicated fanbase of the franchise.",
-    "content": [
-      "Pop superstar Lady Gaga recently shared her thoughts on stepping into the gaming world through The Witcher 4, highlighting her unique experience working on the title's motion capture. According to the artist, the process of performing motion capture felt immensely freeing since it allowed her to work without the burden of heavy makeup or elaborate fashion.",
-      "During her statements, Gaga also addressed the passionate community surrounding CD Projekt Red's sprawling fantasy franchise, making it clear that her primary goal is to respect and honor the long-time Witcher fans who hold the universe so dear. While details regarding her specific role or character in the upcoming game remain tightly under wraps, her involvement has immediately captured the attention of both the entertainment and gaming industries.",
-      "The Witcher 4 currently stands as one of the most highly anticipated upcoming AAA blockbusters in development, acting as the flagship project for CD Projekt Red's future roadmap. Studio executives have previously noted that the game will usher in a new saga for the franchise, leveraging advanced technology to bring its dark fantasy world to life.",
-      "As development continues, community reactions to celebrity casting in major video games continue to be a hot topic of discussion across social platforms. Fans are eager to see how Gaga's performance translates into the final in-game models and whether her presence will enhance the narrative depth of the next chapter in the series."
-    ],
-    "highlights": [
-      "Lady Gaga described The Witcher 4 motion capture sessions as freeing and unburdened by makeup.",
-      "The artist expressed a strong desire to respect and honor the passionate Witcher fan base.",
-      "CD Projekt Red's upcoming title represents a major AAA milestone for the studio.",
-      "Specific details about her role and character remain unannounced."
-    ],
-    "socialPulse": {
-      "sentiment": "Divided",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Social media users are heavily split following the revelation of Lady Gaga's involvement in The Witcher 4 motion capture. While some fans are thrilled by the star power and intrigued by how her performance will shape the game, others express skepticism regarding celebrity casting in beloved fantasy RPG franchises.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Star Power",
-          "detail": "Many supporters believe that bringing in an icon like Lady Gaga will elevate the game's production value and emotional delivery. They argue that her artistic range makes her a great fit for a dramatic narrative."
-        },
-        {
-          "stance": "Skeptical of Celebrity Casting",
-          "detail": "On the other hand, some purists worry that high-profile celebrity involvement might pull players out of the immersion. They prefer traditional voice actors who are deeply established in the gaming industry."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "The Witcher 4",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1797610662",
-    "publishedAt": "2026-12-20T21:30:18.000Z"
-  },
-  {
     "id": "6adbae0913595499",
     "title": "Ubisoft Axes Millions from Rainbow Six Siege Esports Prize Pools",
     "summary": "Ubisoft has announced massive structural changes to the Rainbow Six Siege esports ecosystem, slashing millions of dollars from upcoming prize pools. The unexpected cuts have sent shockwaves through the competitive community and raised questions about the long-term viability of the professional scene.",
@@ -1320,6 +1371,57 @@
     "url": "https://insider-gaming.com/ubisoft-cut-rainbow-six-budget-millions",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/95f0d691f313ccd1b913c1e9c016ffaf89bcd8af/ss_95f0d691f313ccd1b913c1e9c016ffaf89bcd8af.1920x1080.jpg?t=1797341176",
     "publishedAt": "2026-12-20T19:46:18.000Z"
+  },
+  {
+    "id": "0bd3a5ac6cc570b7",
+    "title": "Lady Gaga Praises The Witcher 4 Motion Capture as 'So Freeing' Without Makeup",
+    "summary": "Pop superstar Lady Gaga has opened up about her experience doing motion capture for The Witcher 4, describing the process as uniquely freeing because it required no heavy makeup or high fashion. She emphasized her desire to fully respect and honor the dedicated fanbase of the franchise.",
+    "content": [
+      "Pop superstar Lady Gaga recently shared her thoughts on stepping into the gaming world through The Witcher 4, highlighting her unique experience working on the title's motion capture. According to the artist, the process of performing motion capture felt immensely freeing since it allowed her to work without the burden of heavy makeup or elaborate fashion.",
+      "During her statements, Gaga also addressed the passionate community surrounding CD Projekt Red's sprawling fantasy franchise, making it clear that her primary goal is to respect and honor the long-time Witcher fans who hold the universe so dear. While details regarding her specific role or character in the upcoming game remain tightly under wraps, her involvement has immediately captured the attention of both the entertainment and gaming industries.",
+      "The Witcher 4 currently stands as one of the most highly anticipated upcoming AAA blockbusters in development, acting as the flagship project for CD Projekt Red's future roadmap. Studio executives have previously noted that the game will usher in a new saga for the franchise, leveraging advanced technology to bring its dark fantasy world to life.",
+      "As development continues, community reactions to celebrity casting in major video games continue to be a hot topic of discussion across social platforms. Fans are eager to see how Gaga's performance translates into the final in-game models and whether her presence will enhance the narrative depth of the next chapter in the series."
+    ],
+    "highlights": [
+      "Lady Gaga described The Witcher 4 motion capture sessions as freeing and unburdened by makeup.",
+      "The artist expressed a strong desire to respect and honor the passionate Witcher fan base.",
+      "CD Projekt Red's upcoming title represents a major AAA milestone for the studio.",
+      "Specific details about her role and character remain unannounced."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Social media users are heavily split following the revelation of Lady Gaga's involvement in The Witcher 4 motion capture. While some fans are thrilled by the star power and intrigued by how her performance will shape the game, others express skepticism regarding celebrity casting in beloved fantasy RPG franchises.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Star Power",
+          "detail": "Many supporters believe that bringing in an icon like Lady Gaga will elevate the game's production value and emotional delivery. They argue that her artistic range makes her a great fit for a dramatic narrative."
+        },
+        {
+          "stance": "Skeptical of Celebrity Casting",
+          "detail": "On the other hand, some purists worry that high-profile celebrity involvement might pull players out of the immersion. They prefer traditional voice actors who are deeply established in the gaming industry."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "The Witcher 4",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1797610662",
+    "publishedAt": "2026-12-20T21:30:18.000Z"
   },
   {
     "id": "f657753b68604013",
@@ -1781,6 +1883,57 @@
     "publishedAt": "2026-12-19T20:30:31.000Z"
   },
   {
+    "id": "5dd2a5510cdc9842",
+    "title": "Ken Levine clarifies he is 'not meaningfully involved' with upcoming BioShock remake",
+    "summary": "Ken Levine has clarified that he has no meaningful involvement in the newly announced ground-up BioShock remake being developed by Certain Affinity and Lightkeeper. Although consulted briefly by 2K about potential improvements, Levine remains supportive and excited to see the final product as a consumer.",
+    "content": [
+      "Following the rebranding of original BioShock titles as 'Legacy Editions', a complete ground-up remake of BioShock was officially announced alongside the series continuation BioShock Memento Mori at The Game Awards. The remake is currently being developed by Certain Affinity and Lightkeeper, a studio headed by Rod Fergusson, who served as executive vice president of development on BioShock Infinite.",
+      "Fergusson previously noted that BioShock creator Ken Levine was approached to share his thoughts on what he wished could have been improved in the original game. However, in a recent interview with IGN, Levine clarified that his participation was limited to a brief half-hour conversation with representatives from 2K rather than a direct dialogue with Fergusson.",
+      "Levine explained that a thirty-minute chat does not constitute meaningful involvement in the development process, though he appreciated being asked. He expressed confidence in the development team, stating that the project looked visually appealing to him and noting that he looks forward to experiencing it as a player. The BioShock remake is currently scheduled for a 2028 release.",
+      "During the discussion, Levine also shared broader thoughts on the gaming industry's trend of remakes, noting that consumers always retain the choice to purchase them. He drew parallels to older titles like Thief and System Shock, emphasizing that modernization can help contemporary audiences connect with games constrained by older technology. Additionally, he raised concerns regarding proper developer crediting on platforms like Steam for classic games and their original creators."
+    ],
+    "highlights": [
+      "Ken Levine states he is not meaningfully involved in the new BioShock remake.",
+      "The project is being developed by Certain Affinity and Lightkeeper, with a 2028 release window.",
+      "Levine had a brief half-hour discussion with 2K regarding potential fixes from the original game.",
+      "The creator expressed support for remakes in general, citing how they help modern audiences experience classic titles."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans are buzzing with excitement over the surprise announcement of both the BioShock remake and BioShock Memento Mori at The Game Awards. Discussion heavily centers on Ken Levine's lack of involvement, with many debating whether a remake without its original creator is a positive direction or a cause for caution. Meanwhile, players are expressing enthusiasm for the 2028 release window and speculating on how modern technology will elevate the Rapture setting.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Modernization",
+          "detail": "Many players believe that a ground-up remake is a fantastic opportunity to revisit Rapture with updated gameplay and visuals. Fans point out that while the original is a classic, modern technology can greatly enhance the overall experience."
+        },
+        {
+          "stance": "Cautious Without Levine",
+          "detail": "Some community members feel uneasy about a major remake proceeding without the direct creative leadership of Ken Levine. They question whether external studios can fully capture the distinct atmospheric magic of the original game."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "BioShock",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2028",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 9,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out",
+    "image": "https://cdn.mos.cms.futurecdn.net/xE4qHnPRsmChr5v7Hgmd9n-1920-80.jpg",
+    "publishedAt": "2026-12-20T00:19:38.000Z"
+  },
+  {
     "id": "98f36d7b5bf2e17a",
     "title": "Hooded Horse Execs Explain Why Strategy Game Rivals Actually Help Each Other Succeed",
     "summary": "Hooded Horse executives recently discussed the publisher's unique philosophy regarding market competition in the strategy genre. CMO Abhishek Chaudhry and CCO James Gardiner argued that success for any strategy game ultimately benefits the entire ecosystem.",
@@ -1880,57 +2033,6 @@
     "url": "https://insider-gaming.com/gentle-mates-win-project-blender-2026-phase-3",
     "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/valorant-short-film-january-2027-fade.jpg",
     "publishedAt": "2026-12-20T21:24:43.000Z"
-  },
-  {
-    "id": "5dd2a5510cdc9842",
-    "title": "Ken Levine clarifies he is 'not meaningfully involved' with upcoming BioShock remake",
-    "summary": "Ken Levine has clarified that he has no meaningful involvement in the newly announced ground-up BioShock remake being developed by Certain Affinity and Lightkeeper. Although consulted briefly by 2K about potential improvements, Levine remains supportive and excited to see the final product as a consumer.",
-    "content": [
-      "Following the rebranding of original BioShock titles as 'Legacy Editions', a complete ground-up remake of BioShock was officially announced alongside the series continuation BioShock Memento Mori at The Game Awards. The remake is currently being developed by Certain Affinity and Lightkeeper, a studio headed by Rod Fergusson, who served as executive vice president of development on BioShock Infinite.",
-      "Fergusson previously noted that BioShock creator Ken Levine was approached to share his thoughts on what he wished could have been improved in the original game. However, in a recent interview with IGN, Levine clarified that his participation was limited to a brief half-hour conversation with representatives from 2K rather than a direct dialogue with Fergusson.",
-      "Levine explained that a thirty-minute chat does not constitute meaningful involvement in the development process, though he appreciated being asked. He expressed confidence in the development team, stating that the project looked visually appealing to him and noting that he looks forward to experiencing it as a player. The BioShock remake is currently scheduled for a 2028 release.",
-      "During the discussion, Levine also shared broader thoughts on the gaming industry's trend of remakes, noting that consumers always retain the choice to purchase them. He drew parallels to older titles like Thief and System Shock, emphasizing that modernization can help contemporary audiences connect with games constrained by older technology. Additionally, he raised concerns regarding proper developer crediting on platforms like Steam for classic games and their original creators."
-    ],
-    "highlights": [
-      "Ken Levine states he is not meaningfully involved in the new BioShock remake.",
-      "The project is being developed by Certain Affinity and Lightkeeper, with a 2028 release window.",
-      "Levine had a brief half-hour discussion with 2K regarding potential fixes from the original game.",
-      "The creator expressed support for remakes in general, citing how they help modern audiences experience classic titles."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans are buzzing with excitement over the surprise announcement of both the BioShock remake and BioShock Memento Mori at The Game Awards. Discussion heavily centers on Ken Levine's lack of involvement, with many debating whether a remake without its original creator is a positive direction or a cause for caution. Meanwhile, players are expressing enthusiasm for the 2028 release window and speculating on how modern technology will elevate the Rapture setting.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Modernization",
-          "detail": "Many players believe that a ground-up remake is a fantastic opportunity to revisit Rapture with updated gameplay and visuals. Fans point out that while the original is a classic, modern technology can greatly enhance the overall experience."
-        },
-        {
-          "stance": "Cautious Without Levine",
-          "detail": "Some community members feel uneasy about a major remake proceeding without the direct creative leadership of Ken Levine. They question whether external studios can fully capture the distinct atmospheric magic of the original game."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "BioShock",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2028",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out",
-    "image": "https://cdn.mos.cms.futurecdn.net/xE4qHnPRsmChr5v7Hgmd9n-1920-80.jpg",
-    "publishedAt": "2026-12-20T00:19:38.000Z"
   },
   {
     "id": "425f24114244e358",
@@ -2087,56 +2189,6 @@
     "publishedAt": "2026-12-20T11:09:28.000Z"
   },
   {
-    "id": "e86cf57490c3e46a",
-    "title": "Former Destiny Designer Advises Developers To Ignore Reddit",
-    "summary": "Former Destiny designer Max Nichols has advised fellow game developers to ignore Reddit when building multiplayer games. Nichols revealed that teams frequently checked the platform multiple times a week, highlighting the challenge of balancing real player data with noisy community perceptions.",
-    "content": [
-      "Former Destiny designer Max Nichols has offered a candid piece of advice to other video game developers: ignore Reddit entirely. Speaking about the delicate art of crafting a successful multiplayer experience, Nichols pointed out the psychological trap that online forums can present for development teams striving to understand their player base.",
-      "According to Nichols, keeping a pulse on the community is notoriously difficult because forums tend to amplify a loud, niche vocal minority rather than the silent majority of players. Despite this recognized risk, he openly admitted that developers were frequently guilty of checking platforms like Reddit at least a few times a week during active development cycles.",
-      "The core challenge for studios, as Nichols frames it, lies in delicately balancing hard telemetry and reality against subjective community perception. When developers allow online feedback loops to heavily dictate design choices, it can sometimes distort the broader vision of what the actual player population is experiencing in-game.",
-      "While online discussion boards remain a primary hub for player sentiment, Nichols' insights shed light on the complicated relationship between game creators and digital communities. As multiplayer live-service games continue to evolve, the debate over how much attention developers should pay to public forums remains an ongoing topic within the industry."
-    ],
-    "highlights": [
-      "Former Destiny designer Max Nichols advises developers to ignore Reddit.",
-      "Nichols admits that development teams frequently checked Reddit multiple times a week.",
-      "Balancing hard reality against subjective community perception is a major challenge.",
-      "Online forums often amplify loud vocal minorities over the silent majority."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players and developers are discussing the eternal tug-of-war between community feedback and creative vision. Some gamers argue that listening to forums helps developers catch critical flaws and balance issues quickly, while others agree that online echo chambers often breed toxic negativity and unrealistic demands.",
-      "viewpoints": [
-        {
-          "stance": "Pro-Feedback",
-          "detail": "Many players believe developers need to stay connected to forums because communities often identify broken mechanics and quality-of-life needs much faster than internal testing teams. Ignoring player hubs entirely risks completely alienating the most dedicated segment of the player base."
-        },
-        {
-          "stance": "Anti-Echo Chamber",
-          "detail": "Other community members support Nichols' advice, noting that subreddits frequently turn into toxic echo chambers that do not represent the vast majority of casual players. Developers trying to appease every vocal complaint online often end up ruining the core experience for everyone else."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Destiny",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419",
-    "image": "https://kotaku.com/app/uploads/2025/09/2025_Behemoth_Reveal_Press_Kit_Mission_COMPRESSED_13-1280x720.jpg",
-    "publishedAt": "2026-12-20T19:47:08.000Z"
-  },
-  {
     "id": "7493717c5eac365d",
     "title": "The Witcher 4 Will Elevate Side Quests with Meaningful Investigation Choices and Reactivity",
     "summary": "CD Projekt Red narrative director Philipp Weber revealed that The Witcher 4 will maintain a heavy focus on high-quality side quests with greater player agency and interpretive investigations. The design team aims to move away from linear clue-clicking to let players' deductions genuinely alter quest outcomes.",
@@ -2236,6 +2288,56 @@
     "url": "https://insider-gaming.com/the-witcher-4-teases-future-sequels-in-new-trilogy",
     "image": "https://assetsio.gnwcdn.com/geralt-ciri.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-19T18:07:21.000Z"
+  },
+  {
+    "id": "e86cf57490c3e46a",
+    "title": "Former Destiny Designer Advises Developers To Ignore Reddit",
+    "summary": "Former Destiny designer Max Nichols has advised fellow game developers to ignore Reddit when building multiplayer games. Nichols revealed that teams frequently checked the platform multiple times a week, highlighting the challenge of balancing real player data with noisy community perceptions.",
+    "content": [
+      "Former Destiny designer Max Nichols has offered a candid piece of advice to other video game developers: ignore Reddit entirely. Speaking about the delicate art of crafting a successful multiplayer experience, Nichols pointed out the psychological trap that online forums can present for development teams striving to understand their player base.",
+      "According to Nichols, keeping a pulse on the community is notoriously difficult because forums tend to amplify a loud, niche vocal minority rather than the silent majority of players. Despite this recognized risk, he openly admitted that developers were frequently guilty of checking platforms like Reddit at least a few times a week during active development cycles.",
+      "The core challenge for studios, as Nichols frames it, lies in delicately balancing hard telemetry and reality against subjective community perception. When developers allow online feedback loops to heavily dictate design choices, it can sometimes distort the broader vision of what the actual player population is experiencing in-game.",
+      "While online discussion boards remain a primary hub for player sentiment, Nichols' insights shed light on the complicated relationship between game creators and digital communities. As multiplayer live-service games continue to evolve, the debate over how much attention developers should pay to public forums remains an ongoing topic within the industry."
+    ],
+    "highlights": [
+      "Former Destiny designer Max Nichols advises developers to ignore Reddit.",
+      "Nichols admits that development teams frequently checked Reddit multiple times a week.",
+      "Balancing hard reality against subjective community perception is a major challenge.",
+      "Online forums often amplify loud vocal minorities over the silent majority."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players and developers are discussing the eternal tug-of-war between community feedback and creative vision. Some gamers argue that listening to forums helps developers catch critical flaws and balance issues quickly, while others agree that online echo chambers often breed toxic negativity and unrealistic demands.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Feedback",
+          "detail": "Many players believe developers need to stay connected to forums because communities often identify broken mechanics and quality-of-life needs much faster than internal testing teams. Ignoring player hubs entirely risks completely alienating the most dedicated segment of the player base."
+        },
+        {
+          "stance": "Anti-Echo Chamber",
+          "detail": "Other community members support Nichols' advice, noting that subreddits frequently turn into toxic echo chambers that do not represent the vast majority of casual players. Developers trying to appease every vocal complaint online often end up ruining the core experience for everyone else."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Destiny",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419",
+    "image": "https://kotaku.com/app/uploads/2025/09/2025_Behemoth_Reveal_Press_Kit_Mission_COMPRESSED_13-1280x720.jpg",
+    "publishedAt": "2026-12-20T19:47:08.000Z"
   },
   {
     "id": "2ad53698152104a7",
@@ -2545,57 +2647,6 @@
     "publishedAt": "2026-12-19T16:00:17.000Z"
   },
   {
-    "id": "65db02e82f45611b",
-    "title": "What was your favorite video game track of 2026? PC Gamer wants to know",
-    "summary": "PC Gamer is reflecting on the incredible video game music, audio design, and memorable soundtracks that defined 2026. Staff and readers alike are sharing their top musical picks from a year that saw releases like Crimson Desert, Resident Evil Requiem, Mewgenics, and Queen's Domain.",
-    "content": [
-      "Welcome to Critical Hit, where the PC Gamer team celebrates and laments all things videogame music, audio design, and the ways our favorite games make our ears tingle. It is hard to believe that 2026 is almost finished, having simultaneously felt like both the longest and shortest year yet. Big titles like Crimson Desert and Resident Evil Requiem feel like a distant memory, or in the case of Crimson Desert, a bit of a fever dream.",
-      "The approach of the new year provides a great opportunity to reflect on the months that came before it. Although the latter half of the year experienced a relatively quiet launch period—especially for PC players waiting on Rockstar—there have still been plenty of fantastic games featuring banger soundtracks that pleasantly tickle our ears.",
-      "The publication is currently asking readers about their personal videogame music picks for 2026. Players are invited to consider whether they were endeared to Mewgenics' cat-themed cacophony, if Highguard's soundtrack stuck with them despite its brief 45-day existence, or if they are obsessed with the music of Queen's Domain.",
-      "Looking through the 2026 PC games release calendar reveals numerous cracking games and plenty of excellent musical numbers tucked amongst titles players might have missed. Fans can either vote in the provided poll featuring options from games released this year or drop a comment to share their favorite track or song, while keeping an eye out for PC Gamer's official staff selections."
-    ],
-    "highlights": [
-      "Reflecting on the best video game music and audio design of 2026",
-      "Mentioning notable 2026 releases including Crimson Desert, Resident Evil Requiem, and Mewgenics",
-      "PC Gamer is asking readers to vote in a poll and share their favorite tracks in the comments",
-      "Upcoming staff picks from the PC Gamer team will be shared in the coming weeks"
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Gamers are actively debating their favorite soundtracks of the year, highlighting standout compositions from both major blockbusters and smaller indie titles. While some players are fondly remembering brief experiences like Highguard or quirky releases like Mewgenics, others are heavily praising deeper atmospheric scores from games like Queen's Domain.",
-      "viewpoints": [
-        {
-          "stance": "Indie Soundtracks Stand Out",
-          "detail": "Many players argue that smaller indie titles and quirky releases like Mewgenics delivered much more memorable and creative audio experiences this year than major blockbusters. Fans love discussing how unique stylistic choices in indie games translate into earworms that stick around long after finishing the game."
-        },
-        {
-          "stance": "Blockbuster Immersion",
-          "detail": "Other community members focus on the cinematic impact of orchestral scores and audio design found in major 2026 releases like Crimson Desert and Resident Evil Requiem. These players emphasize how high-budget soundscapes elevate tension and make the world feel genuinely alive."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 4,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026",
-    "image": "https://cdn.mos.cms.futurecdn.net/vREjgDxAK7JJiPEYFq5bD7-1920-80.jpg",
-    "publishedAt": "2026-12-20T18:00:00.000Z"
-  },
-  {
     "id": "98e64a0387906a44",
     "title": "Hugo Martin Confirms Future Doom Games Are Possible With Fresh Combat Loop Ideas",
     "summary": "Following speculation about id Software's next project, game director Hugo Martin has revealed that he has multiple fresh ideas for future Doom titles. Meanwhile, studio head Marty Stratton hinted that future entries might even see the return of multiplayer features.",
@@ -2646,6 +2697,57 @@
     "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six",
     "image": "https://cdn.mos.cms.futurecdn.net/AboqE2UJ2ybU9QWLZ2za6W-1920-80.jpg",
     "publishedAt": "2026-12-19T13:52:23.000Z"
+  },
+  {
+    "id": "65db02e82f45611b",
+    "title": "What was your favorite video game track of 2026? PC Gamer wants to know",
+    "summary": "PC Gamer is reflecting on the incredible video game music, audio design, and memorable soundtracks that defined 2026. Staff and readers alike are sharing their top musical picks from a year that saw releases like Crimson Desert, Resident Evil Requiem, Mewgenics, and Queen's Domain.",
+    "content": [
+      "Welcome to Critical Hit, where the PC Gamer team celebrates and laments all things videogame music, audio design, and the ways our favorite games make our ears tingle. It is hard to believe that 2026 is almost finished, having simultaneously felt like both the longest and shortest year yet. Big titles like Crimson Desert and Resident Evil Requiem feel like a distant memory, or in the case of Crimson Desert, a bit of a fever dream.",
+      "The approach of the new year provides a great opportunity to reflect on the months that came before it. Although the latter half of the year experienced a relatively quiet launch period—especially for PC players waiting on Rockstar—there have still been plenty of fantastic games featuring banger soundtracks that pleasantly tickle our ears.",
+      "The publication is currently asking readers about their personal videogame music picks for 2026. Players are invited to consider whether they were endeared to Mewgenics' cat-themed cacophony, if Highguard's soundtrack stuck with them despite its brief 45-day existence, or if they are obsessed with the music of Queen's Domain.",
+      "Looking through the 2026 PC games release calendar reveals numerous cracking games and plenty of excellent musical numbers tucked amongst titles players might have missed. Fans can either vote in the provided poll featuring options from games released this year or drop a comment to share their favorite track or song, while keeping an eye out for PC Gamer's official staff selections."
+    ],
+    "highlights": [
+      "Reflecting on the best video game music and audio design of 2026",
+      "Mentioning notable 2026 releases including Crimson Desert, Resident Evil Requiem, and Mewgenics",
+      "PC Gamer is asking readers to vote in a poll and share their favorite tracks in the comments",
+      "Upcoming staff picks from the PC Gamer team will be shared in the coming weeks"
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Gamers are actively debating their favorite soundtracks of the year, highlighting standout compositions from both major blockbusters and smaller indie titles. While some players are fondly remembering brief experiences like Highguard or quirky releases like Mewgenics, others are heavily praising deeper atmospheric scores from games like Queen's Domain.",
+      "viewpoints": [
+        {
+          "stance": "Indie Soundtracks Stand Out",
+          "detail": "Many players argue that smaller indie titles and quirky releases like Mewgenics delivered much more memorable and creative audio experiences this year than major blockbusters. Fans love discussing how unique stylistic choices in indie games translate into earworms that stick around long after finishing the game."
+        },
+        {
+          "stance": "Blockbuster Immersion",
+          "detail": "Other community members focus on the cinematic impact of orchestral scores and audio design found in major 2026 releases like Crimson Desert and Resident Evil Requiem. These players emphasize how high-budget soundscapes elevate tension and make the world feel genuinely alive."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 4,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026",
+    "image": "https://cdn.mos.cms.futurecdn.net/vREjgDxAK7JJiPEYFq5bD7-1920-80.jpg",
+    "publishedAt": "2026-12-20T18:00:00.000Z"
   },
   {
     "id": "5a45291c9b3ed3b7",
@@ -2954,107 +3056,5 @@
     "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
     "image": "https://assetsio.gnwcdn.com/vampire-party.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-19T22:55:00.000Z"
-  },
-  {
-    "id": "71e0f0a65ef5ab5d",
-    "title": "Four Years After Leaving Early Access, Survival Sim Raft Announces Its First Major Expansion The Deep",
-    "summary": "Popular survival crafting game Raft is finally receiving its first expansion, titled Raft: The Deep, more than four years after its 1.0 launch. Developed by Redbeet Interactive, the DLC will focus heavily on underwater exploration and sunken facilities, with a release window set for early 2027.",
-    "content": [
-      "Over four years since it launched out of Steam early access, popular survival sim Raft is getting an expansion. Simply titled Raft: The Deep, the DLC will see players venture further beneath the waves, exploring the ocean floor and strange underwater facilities in Raft's post-apocalyptic world.",
-      "Developer Redbeet Interactive announced the expansion with a short trailer, showing a group of survivors descending into the depths inside a diving bell and exploring new subaquatic biomes. The studio teased that the waters will be filled with untold tales, perilous puzzles, and sunken ruins.",
-      "Redbeet has been largely quiet since the 1.0 launch of Raft in 2022, making The Deep the studio's first major announcement in years. Despite the radio silence, the game maintains a solid player base, pulling in over 14,000 concurrent players on Steam according to SteamDB data.",
-      "Raft is celebrated for letting players take their base with them on the ocean, solving a common backtracking issue in the survival genre. For players looking to jump in ahead of the expansion, the base game is currently discounted during Steam's winter sale, while The Deep is slated to launch in early 2027."
-    ],
-    "highlights": [
-      "Raft's first expansion is officially titled Raft: The Deep.",
-      "The DLC centers around deep-sea exploration, diving bells, and underwater facilities.",
-      "Redbeet Interactive plans to release the expansion in early 2027.",
-      "The base game currently maintains over 14,000 concurrent players on Steam."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Fans of Raft are expressing genuine surprise and excitement over the unexpected announcement of new content after years of developer silence. Many are discussing how the diving bell mechanic and underwater biomes will compare to other dedicated subaquatic survival titles like Subnautica.",
-      "viewpoints": [
-        {
-          "stance": "Excited for New Content",
-          "detail": "Many veteran players are thrilled that Redbeet is returning to the game with a substantial expansion after years of no major updates. They are particularly eager to see how the base-building mechanics interact with deep-sea environments."
-        },
-        {
-          "stance": "Curious About Depth",
-          "detail": "Some community members are wondering if the underwater mechanics will be robust enough to rival dedicated subaquatic games. They hope the perilous puzzles and sunken ruins offer a distinct challenge compared to surface-level survival."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Raft",
-    "gameScale": "Indie",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Early 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion",
-    "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg",
-    "publishedAt": "2026-12-19T12:16:41.000Z"
-  },
-  {
-    "id": "feee50de561a57e8",
-    "title": "Nighthawks Is A 30-Hour Vampire RPG That Masters Horror, Mystery, And Tone",
-    "summary": "Nighthawks is a text-based vampire RPG that delivers surprising tonal variety, shifting from political squabbles between factions to bizarre side quests and terrifying self-contained stories. Running for over 30 hours, the game combines horror, comedy, and mystery into a memorable narrative experience.",
-    "content": [
-      "Horror games are often quite short, but Nighthawks breaks the mold as a text-based vampire RPG that players can easily spend over 30 hours exploring. Set in a world where humanity has only recently discovered the existence of blood-drinkers, fledgling vampires must navigate a fractured society where mortal fanatics and undead factions alike are all fighting for dominance.",
-      "Factions on the vampire side range from peaceful integrationists who drink ethically sourced bottled blood to ruthless elites looking to rule the night. Despite this grand political backdrop, the game's standout moments often come from its self-contained stories. A prime example is the 'Broken Toys' questline involving a haunted dollhouse, which proved so deeply disturbing that developers had to patch in an option for players to opt out.",
-      "Beyond its horror roots, Nighthawks excels at tonal variety by effortlessly weaving in comedy, mystery, and romance. Players can investigate high-society crimes in 'Madness in the Blood,' befriend naive vampire hunters to play a parody of Vampire: The Masquerade, or help a chirpy orphan girl who talks to rats settle disputes between rodent gangs.",
-      "The game draws comparisons to short-story anthologies, transitioning seamlessly from political intrigue and grand arcs to intimate moments like delivering a moving eulogy or assisting a stage magician. This eclectic mix of haunting horrors and lighthearted diversions makes it one of the most uniquely engaging narrative games of the year."
-    ],
-    "highlights": [
-      "A 30-hour text-based vampire RPG featuring deep political factionalism between undead and mortals.",
-      "Includes the infamous 'Broken Toys' haunted house quest, which required a patch to let players skip it if it became too terrifying.",
-      "Features wide tonal variety, shifting from dark horror to comedy, mysteries, and parodies of Vampire: The Masquerade.",
-      "Highlighted as a standout personal favorite by the PC Gamer team for its memorable storytelling and side quests."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Steam"
-      ],
-      "summary": "Players on social media frequently point to the haunting 'Broken Toys' questline as a standout, terrifying experience that leaves a lasting impression. Others praise the game's impressive tonal whiplash, balancing genuinely creepy horror scenarios with lighthearted comedy, detective work, and bizarre side activities.",
-      "viewpoints": [
-        {
-          "stance": "Praise for Horror and Tonal Variety",
-          "detail": "Fans love how the game seamlessly shifts between high-stakes political intrigue, comedy, and genuinely unsettling horror elements like the dollhouse quest. The variety prevents the narrative fatigue often found in strictly linear horror games."
-        },
-        {
-          "stance": "Intimidation by Content Intensity",
-          "detail": "Some players found specific self-contained horror arcs, such as the haunted house storyline, to be intensely scary and distressing. This led to widespread discussions about the necessity of the patch that allowed players to bypass the terrifying segment."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Nighthawks",
-    "gameScale": "Indie",
-    "fanbaseScore": 4,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1221950/0d37810b2cdcef6669fc9a472e23aad5da2c1536/ss_0d37810b2cdcef6669fc9a472e23aad5da2c1536.1920x1080.jpg?t=1790085705",
-    "publishedAt": "2026-12-20T18:00:00.000Z"
   }
 ]

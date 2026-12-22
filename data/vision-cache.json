@@ -1,4 +1,10 @@
 {
+  "https://assetsio.gnwcdn.com/Alundra-Kaeru-Interactive-version.jpg?width=1200&quality=85&format=jpg&auto=webp::alundra": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an in-game screenshot of Alundra, perfectly matching the primary game and article topic about its remaster controversy. It features clean pixel art, clear composition,",
+    "checkedAt": "2026-12-22T12:02:02.992Z"
+  },
   "https://kotaku.com/app/uploads/2025/09/Perfect-Dark-1280x720.jpg::perfect dark": {
     "ok": true,
     "score": 9,
@@ -3292,17 +3298,5 @@
     "score": 9,
     "reason": "The image features high-quality, official-looking key art/screenshot from Grand Theft Auto 6 showing the protagonist Lucia with a firearm and police lights in the background, makin",
     "checkedAt": "2026-12-08T14:01:51.498Z"
-  },
-  "https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=1200&quality=85&format=jpg&auto=webp::back 4 blood 2": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a detailed, high-resolution in-game character model fitting the zombie survival horror theme of Back 4 Blood 2. It is visually striking, well-composed, and serve",
-    "checkedAt": "2026-12-08T12:01:56.934Z"
-  },
-  "https://assetsio.gnwcdn.com/FE-FW-Anna.jpg?width=1200&quality=85&format=jpg&auto=webp::fire emblem: fortune's weave": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a sharp, vibrant in-game character portrait from Fire Emblem, perfectly matching the article about an update and expansion pass content for the game.",
-    "checkedAt": "2026-12-08T12:01:44.138Z"
   }
 }
