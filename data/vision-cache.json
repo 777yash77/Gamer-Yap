@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/ikdrdZEHN6ZA6tHYPW5LMF-1920-80.jpg::mass effect": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a clear, high-quality portrait of the late actor Lance Henriksen, which is directly relevant to an obituary headline announcing his death and mentioning his work",
+    "checkedAt": "2026-12-22T02:02:08.575Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/discs-1280x699.jpg::topic:plays-delet-nosta-chris": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features physical PlayStation game cases and game discs, which ties directly into the hardware and disc-free future industry topic. However, it is a cluttered, angled, ca",
+    "checkedAt": "2026-12-22T02:01:55.780Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/discs-1280x699.jpg::topic:plays-delet-chris-tweet": {
     "ok": true,
     "score": 8,
@@ -1355,12 +1367,6 @@
     "reason": "The image is an official-looking, high-quality in-game screenshot/cutscene from Grand Theft Auto 6, featuring the protagonists Jason and Lucia, making it highly relevant to the hea",
     "checkedAt": "2026-12-12T16:01:57.287Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg?t=1797015369::injustice 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Batman in what appears to be high-quality in-game character art fitting for Injustice 3. It is visually striking, sharp, dynamic, and perfectly matches the headl",
-    "checkedAt": "2026-12-12T08:02:17.899Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/fortnite-infinite-ai-backlash.jpg::fortnite": {
     "ok": true,
     "score": 9,
@@ -2380,6 +2386,12 @@
     "score": 8,
     "reason": "The image clearly shows the Game Awards stage which directly corresponds to the headline mentioning 'At The Game Awards', making it relevant and visually clear.",
     "checkedAt": "2026-12-12T10:03:32.941Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg?t=1797015369::injustice 3": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Batman in what appears to be high-quality in-game character art fitting for Injustice 3. It is visually striking, sharp, dynamic, and perfectly matches the headl",
+    "checkedAt": "2026-12-12T08:02:17.899Z"
   },
   "https://assetsio.gnwcdn.com/injustice-free.jpg?width=1200&quality=85&format=jpg&auto=webp::injustice 3": {
     "ok": false,
