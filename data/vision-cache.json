@@ -1,4 +1,10 @@
 {
+  "https://assetsio.gnwcdn.com/Untitled-2_81p0NEm.jpg?width=1200&quality=85&format=jpg&auto=webp::mass effect universe": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art from the Mass Effect universe, specifically showing an Asari character with a scenic background, making it highly relevant to the headline and v",
+    "checkedAt": "2026-12-22T08:02:08.807Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/cWLUpPUGjpr98xYxK9yyTR-1920-80.jpg::marathon": {
     "ok": true,
     "score": 9,
@@ -1432,12 +1438,6 @@
     "score": 8,
     "reason": "The image features an in-game cinematic screenshot related to Grand Theft Auto 6, showing characters in a detailed setting. It is visually clear, well-composed, and directly releva",
     "checkedAt": "2026-12-08T16:04:12.121Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-swamp-love-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, high-quality in-game screenshot from Grand Theft Auto 6 featuring the protagonists Lucia and Jason in a cinematic sunset scene. It is visually striking, v",
-    "checkedAt": "2026-12-08T08:02:17.136Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-la-cascara-safe-code.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": false,
@@ -3292,23 +3292,5 @@
     "score": 9,
     "reason": "The image features official-looking Grand Theft Auto 6 characters in a nightclub setting, cleverly overlaid with a custom chore app notification matching the headline's theme. It i",
     "checkedAt": "2026-12-08T10:02:00.530Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/ANANTA-PS5-Pre-Order_12-07-26.jpg::ananta": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art for ANANTA showing the main characters and the game's logo, making it perfectly relevant and visually attractive as a widescreen thumbnail.",
-    "checkedAt": "2026-12-08T08:02:45.425Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/CarlyRaeJepsen.jpg?w=1200::grand theft auto 6": {
-    "ok": false,
-    "score": 1,
-    "reason": "The image shows a live-action photo of a real person (Carly Rae Jepsen) rather than any gameplay, screenshot, or official art from Grand Auto VI, failing the relevance and appropri",
-    "checkedAt": "2026-12-08T08:02:12.598Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/Marvels-Iron-Man-Stark.jpg::marvel's iron man": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality, professional rendering of Iron Man with the Stark logo in the background, making it directly relevant to the article about Marvel's Iron Man game",
-    "checkedAt": "2026-12-08T06:02:20.886Z"
   }
 }
