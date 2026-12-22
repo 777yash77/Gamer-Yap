@@ -1,5 +1,106 @@
 [
   {
+    "id": "5d81ed62815e7af2",
+    "title": "The US Government Is Officially Suing Roblox Over Child Safety Failures",
+    "summary": "The United States government, alongside the states of Pennsylvania and Utah, has filed a massive lawsuit against Roblox and CEO David Baszucki. The FTC alleges the company failed to protect children from predators, deceived parents about safety features, and violated privacy laws.",
+    "content": [
+      "The United States government is officially taking Roblox to court. On Tuesday, the Federal Trade Commission, alongside the states of Pennsylvania and Utah, announced a major lawsuit against the company behind Roblox and its CEO for failing to protect children and teens from predators on the service, deceiving parents and users about safety protections, and violating the Children’s Online Privacy Protection Rule and state laws.",
+      "This federal action adds to a growing list of state-level lawsuits against Roblox over child safety concerns. The suit directly follows a congressional investigation into Roblox regarding allegations of sexual abuse on the platform earlier this year. FTC Chairman Andrew N. Ferguson stated in a news release that Roblox has known for years that its lack of parental oversight exposed children to sexual predators yet consistently failed to take basic steps to address the problem.",
+      "The FTC's complaint alleges that Roblox and co-founder and CEO David Baszucki promoted the gaming site as a safe space for children while prioritizing profits and engagement over child safety. The suit claims the company has not provided proper notice to parents about children's use of the platform, does not require parental involvement for account creation or communication features, and has made existing safety measures difficult to find and use.",
+      "Furthermore, the FTC argues that Roblox's claims of zero tolerance and robust text chat filters are false or misleading, noting that text chat is unfiltered in numerous places on the platform. The commission specifically cited a high-profile case from earlier this year involving an Ohio man indicted for allegedly sexually exploiting and murdering a teenage girl he communicated with through Roblox and League of Legends. The 122-page lawsuit is currently available on the FTC's official website as the company faces intensified legal scrutiny."
+    ],
+    "highlights": [
+      "The FTC and the states of Pennsylvania and Utah filed a lawsuit against Roblox and CEO David Baszucki.",
+      "Roblox is accused of failing to protect children from predators and deceiving parents about safety protections.",
+      "The lawsuit follows a congressional investigation and highlights allegations of inadequate chat filtering and parental controls.",
+      "Federal officials cited a tragic case from earlier this year where a teenager was allegedly exploited and murdered after communicating on the platform."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players and parents on social media are expressing strong concern and outrage over the platform's safety measures following the federal lawsuit. While some community members point out that chat moderation has been a known issue for years, others are debating how effective new parental controls or stricter verification laws will ultimately be.",
+      "viewpoints": [
+        {
+          "stance": "Strict Accountability",
+          "detail": "Many users and parents argue that the platform's heavy reliance on a younger demographic demands absolute safety, making the federal lawsuit a necessary and long-overdue step. Critics on social media feel the company prioritized user engagement metrics over basic child protection."
+        },
+        {
+          "stance": "Platform Responsibility",
+          "detail": "Other community members discuss the immense challenge of moderating a massive user-generated content ecosystem housing millions of daily active players. While acknowledging the severe dangers highlighted in the suit, some debate where platform responsibility ends and parental supervision begins."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Roblox",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Child Safety Lawsuit",
+    "isTrending": true,
+    "importance": 10,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/millions-of-immersive-experiences-on-roblox-2.png?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-22T21:20:51.000Z"
+  },
+  {
+    "id": "0952c22b28b6914c",
+    "title": "Star Wars: KOTOR Remake Will Not Launch Day-One on Xbox Game Pass, Confirms Saber CEO",
+    "summary": "Saber CEO Matt Karch has officially confirmed that the upcoming Star Wars: Knights of the Old Republic Remake will not be a day-one release on Xbox Game Pass. This clarification comes directly in response to a leaked trailer that previously suggested the subscription service availability.",
+    "content": [
+      "Gamers eagerly anticipating the return of a classic RPG have received a direct update regarding the release strategy for the highly discussed title. Saber CEO Matt Karch has explicitly confirmed that the Star Wars: KOTOR Remake will not be launching as a day-one title on Xbox Game Pass.",
+      "The clarification addresses confusion sparked by an earlier leaked trailer for the project, which had explicitly mentioned the Microsoft subscription service. That leak led many players to believe the game would follow a modern multi-platform day-one subscription model upon its eventual debut.",
+      "Despite the confirmation that the game will skip a day-one Game Pass release, development status and concrete launch details for the project remain heavily anticipated by the massive community of fans attached to the original BioWare classic.",
+      "As Saber Interactive continues working on the ambitious remake, industry watchers and players alike are keeping a close eye on any further official communications regarding platforms, trailers, and release windows."
+    ],
+    "highlights": [
+      "Saber CEO Matt Karch confirms no Xbox Game Pass day-one release.",
+      "Clarification directly contradicts details found in a previously leaked trailer.",
+      "Original leak had generated excitement among subscription service subscribers."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing a mix of disappointment and cautious relief following the CEO's statement. While some subscribers are let down by the lack of day-one access, others are simply glad to get a clear update amidst ongoing rumors and leaks surrounding the troubled development.",
+      "viewpoints": [
+        {
+          "stance": "Disappointed Subscribers",
+          "detail": "Many players on Reddit and Twitter expressed frustration that they will likely have to pay full price for the game instead of experiencing it through their subscription. This group felt misled by the initial trailer leak that heavily implied a Game Pass launch."
+        },
+        {
+          "stance": "Cautious Optimism",
+          "detail": "Other community members noted that skipping subscription services often indicates a stronger standalone financial model for single-player RPGs. They are more focused on whether the game will ultimately deliver the quality expected from such a legendary franchise."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Star Wars: Knights of the Old Republic Remake",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Coming Soon",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790",
+    "publishedAt": "2026-12-22T21:00:43.000Z"
+  },
+  {
     "id": "a54e2a0b3286cc8e",
     "title": "Streamer xQc AI-Clones Indie Game Live, Sparking Major Fears Over Public Demos",
     "summary": "Streamer xQc recently streamed himself attempting to clone the indie rocket game Basement to the Sky using AI, reigniting intense debates about the risks indie developers face when releasing public demos. This comes as the flood of AI-generated content on Steam forces developers to stay silent and prompts Valve to cancel a major Next Fest event due to review delays.",
@@ -206,6 +307,57 @@
     "publishedAt": "2026-12-22T16:00:00.000Z"
   },
   {
+    "id": "b08b5d116cecb33d",
+    "title": "Staehr to Depart Astralis After PGL Bucharest 2027",
+    "summary": "Astralis has officially announced that Victor 'Staehr' Staehr will be leaving its Counter-Strike roster, with his departure scheduled to take place after PGL Bucharest 2027. Fans are tracking the upcoming roster changes as the team prepares for the tournament.",
+    "content": [
+      "Astralis has confirmed that Victor 'Staehr' Staehr will part ways with the organization's Counter-Strike roster. However, the player will remain with the team through the upcoming PGL Bucharest 2027 event before completing his exit.",
+      "The announcement marks a significant upcoming shift for the Astralis lineup as they head toward the high-stakes tournament. Details regarding who will replace Staehr following the conclusion of PGL Bucharest 2027 have not yet been disclosed by the organization.",
+      "Staehr has been a notable presence on the roster, and his impending departure adds an extra layer of narrative to the team's performance at the upcoming event. Supporters are watching closely to see how the squad will fare in their final tournament run together.",
+      "The organization has indicated that further updates regarding the roster composition will be provided in due course following the conclusion of PGL Bucharest 2027."
+    ],
+    "highlights": [
+      "Victor 'Staehr' Staehr is leaving the Astralis Counter-Strike roster.",
+      "The departure will occur after the completion of PGL Bucharest 2027.",
+      "Astralis has not yet announced a replacement player for the lineup.",
+      "Further roster updates are expected following the tournament."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Fans on social media are discussing the timing of the roster change and what it means for the future of Astralis. While some are nostalgic about Staehr's tenure with the team, others are eager to see who the organization will bring in next.",
+      "viewpoints": [
+        {
+          "stance": "Curious About the Future",
+          "detail": "Some community members are eager to see how Astralis will restructure their lineup once the tournament concludes. They believe a fresh face could bring new momentum to the team's competitive strategy."
+        },
+        {
+          "stance": "Cautious on Timing",
+          "detail": "Other fans are questioning the announcement timing ahead of such a major tournament like PGL Bucharest 2027. They hope it will not disrupt the team's focus and synergy on the server."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Counter-Strike",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "After PGL Bucharest 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/staehr-to-depart-astralis-after-pgl-bucharest-2027",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
+    "publishedAt": "2026-12-22T15:58:09.000Z"
+  },
+  {
     "id": "e1174dde9e5d82ec",
     "title": "Drunken Goddess Reflux Sells 3 Million Copies in 2 Weeks After AI Clone Fear Demo Cancellation",
     "summary": "Demon-themed Russian roulette drinking game Drunken Goddess Reflux has achieved massive success on Steam, selling over three million copies in just two weeks. This milestone follows an unconventional launch strategy where developers cancelled their public demo to protect against potential AI cloning.",
@@ -256,57 +408,6 @@
     "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks",
     "image": "https://cdn.mos.cms.futurecdn.net/G85b2Jnz7HEX5JKQ75RkuD-1920-80.png",
     "publishedAt": "2026-12-22T17:32:35.000Z"
-  },
-  {
-    "id": "b08b5d116cecb33d",
-    "title": "Staehr to Depart Astralis After PGL Bucharest 2027",
-    "summary": "Astralis has officially announced that Victor 'Staehr' Staehr will be leaving its Counter-Strike roster, with his departure scheduled to take place after PGL Bucharest 2027. Fans are tracking the upcoming roster changes as the team prepares for the tournament.",
-    "content": [
-      "Astralis has confirmed that Victor 'Staehr' Staehr will part ways with the organization's Counter-Strike roster. However, the player will remain with the team through the upcoming PGL Bucharest 2027 event before completing his exit.",
-      "The announcement marks a significant upcoming shift for the Astralis lineup as they head toward the high-stakes tournament. Details regarding who will replace Staehr following the conclusion of PGL Bucharest 2027 have not yet been disclosed by the organization.",
-      "Staehr has been a notable presence on the roster, and his impending departure adds an extra layer of narrative to the team's performance at the upcoming event. Supporters are watching closely to see how the squad will fare in their final tournament run together.",
-      "The organization has indicated that further updates regarding the roster composition will be provided in due course following the conclusion of PGL Bucharest 2027."
-    ],
-    "highlights": [
-      "Victor 'Staehr' Staehr is leaving the Astralis Counter-Strike roster.",
-      "The departure will occur after the completion of PGL Bucharest 2027.",
-      "Astralis has not yet announced a replacement player for the lineup.",
-      "Further roster updates are expected following the tournament."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Fans on social media are discussing the timing of the roster change and what it means for the future of Astralis. While some are nostalgic about Staehr's tenure with the team, others are eager to see who the organization will bring in next.",
-      "viewpoints": [
-        {
-          "stance": "Curious About the Future",
-          "detail": "Some community members are eager to see how Astralis will restructure their lineup once the tournament concludes. They believe a fresh face could bring new momentum to the team's competitive strategy."
-        },
-        {
-          "stance": "Cautious on Timing",
-          "detail": "Other fans are questioning the announcement timing ahead of such a major tournament like PGL Bucharest 2027. They hope it will not disrupt the team's focus and synergy on the server."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Counter-Strike",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "After PGL Bucharest 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/staehr-to-depart-astralis-after-pgl-bucharest-2027",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
-    "publishedAt": "2026-12-22T15:58:09.000Z"
   },
   {
     "id": "29dfc8c1f53f8eb4",
@@ -411,56 +512,6 @@
     "publishedAt": "2026-12-22T11:00:29.000Z"
   },
   {
-    "id": "d9819e45510415e0",
-    "title": "FaZe Clan Unveils Revamped FaZe Up Next CS2 Academy Roster",
-    "summary": "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster. This update is part of the ongoing FaZe Up Next academy project aimed at nurturing fresh talent.",
-    "content": [
-      "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster, marking a significant update for the organization's developmental pipeline. The fresh talent additions are part of the ongoing FaZe Up Next academy project, which focuses on identifying and cultivating rising players in the competitive scene.",
-      "Academy rosters serve as crucial stepping stones for aspiring esports athletes looking to break into the tier-one competitive circuit. By expanding and revamping their developmental lineup, FaZe Clan continues to invest in the grassroots level of Counter-Strike 2 esports.",
-      "The announcement highlights the organization's commitment to maintaining a competitive edge through both elite main rosters and structured talent pipelines. Fans and industry observers have closely monitored academy projects as major organizations increasingly look to homegrown talent for future success.",
-      "Further details regarding the exact player roster, coaching staff, and upcoming tournament schedules for the revamped academy team are expected to be revealed by the organization as the competitive season progresses."
-    ],
-    "highlights": [
-      "FaZe Clan signs four new players to its Counter-Strike academy roster.",
-      "The signings are part of the FaZe Up Next academy project.",
-      "The initiative focuses on nurturing and scouting fresh talent for competitive CS2."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing excitement over FaZe Clan's continued investment in grassroots esports talent. Many community members are eager to see how the new academy players will perform in upcoming developmental tournaments.",
-      "viewpoints": [
-        {
-          "stance": "Talent Development Support",
-          "detail": "Fans praise the organization for investing in young, up-and-coming players rather than solely relying on established star transfers. Many believe robust academy systems are essential for the long-term health of the competitive scene."
-        },
-        {
-          "stance": "Curiosity on Performance",
-          "detail": "Some community members are eager to see how quickly this newly formed academy lineup can gel against other tier-two developmental teams. Observers are watching closely to see if any of these prospects will eventually transition to the main roster."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Counter-Strike 2",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/faze-unveil-revamped-faze-up-next-cs2-academy-roster",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
-    "publishedAt": "2026-12-22T13:50:26.000Z"
-  },
-  {
     "id": "4f37008a5e711294",
     "title": "Where Are Players in GTA 6? Trophy Data Reveals Most Are Stuck in Chapter 3",
     "summary": "Grand Theft Auto 6 has been out for a little over a month, but trophy and achievement data shows that only a fraction of players have actually finished the campaign. While millions bought the game, the majority of players are currently stalled out around Chapter 3.",
@@ -511,6 +562,56 @@
     "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
     "image": "https://assetsio.gnwcdn.com/gta6-all-unique-weapons-locations-00.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-22T09:55:40.000Z"
+  },
+  {
+    "id": "d9819e45510415e0",
+    "title": "FaZe Clan Unveils Revamped FaZe Up Next CS2 Academy Roster",
+    "summary": "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster. This update is part of the ongoing FaZe Up Next academy project aimed at nurturing fresh talent.",
+    "content": [
+      "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster, marking a significant update for the organization's developmental pipeline. The fresh talent additions are part of the ongoing FaZe Up Next academy project, which focuses on identifying and cultivating rising players in the competitive scene.",
+      "Academy rosters serve as crucial stepping stones for aspiring esports athletes looking to break into the tier-one competitive circuit. By expanding and revamping their developmental lineup, FaZe Clan continues to invest in the grassroots level of Counter-Strike 2 esports.",
+      "The announcement highlights the organization's commitment to maintaining a competitive edge through both elite main rosters and structured talent pipelines. Fans and industry observers have closely monitored academy projects as major organizations increasingly look to homegrown talent for future success.",
+      "Further details regarding the exact player roster, coaching staff, and upcoming tournament schedules for the revamped academy team are expected to be revealed by the organization as the competitive season progresses."
+    ],
+    "highlights": [
+      "FaZe Clan signs four new players to its Counter-Strike academy roster.",
+      "The signings are part of the FaZe Up Next academy project.",
+      "The initiative focuses on nurturing and scouting fresh talent for competitive CS2."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing excitement over FaZe Clan's continued investment in grassroots esports talent. Many community members are eager to see how the new academy players will perform in upcoming developmental tournaments.",
+      "viewpoints": [
+        {
+          "stance": "Talent Development Support",
+          "detail": "Fans praise the organization for investing in young, up-and-coming players rather than solely relying on established star transfers. Many believe robust academy systems are essential for the long-term health of the competitive scene."
+        },
+        {
+          "stance": "Curiosity on Performance",
+          "detail": "Some community members are eager to see how quickly this newly formed academy lineup can gel against other tier-two developmental teams. Observers are watching closely to see if any of these prospects will eventually transition to the main roster."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Counter-Strike 2",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/faze-unveil-revamped-faze-up-next-cs2-academy-roster",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
+    "publishedAt": "2026-12-22T13:50:26.000Z"
   },
   {
     "id": "7a78d8cc096184eb",
@@ -708,7 +809,7 @@
     "releaseWindow": "",
     "isControversy": true,
     "controversyAngle": "Tariff Refund Lawsuit",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases",
@@ -911,7 +1012,7 @@
     "releaseWindow": "Fall 2025",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 6,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters",
@@ -1063,7 +1164,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 6,
     "source": "Insider Gaming",
     "url": "https://insider-gaming.com/new-mass-effect-universe-development-footage-surfaces-online",
@@ -1530,6 +1631,57 @@
     "publishedAt": "2026-12-21T13:59:10.000Z"
   },
   {
+    "id": "e02d23c1e8f58b59",
+    "title": "Classic Peter Griffin Finally Comes to Fortnite Following IK Retargeting Update",
+    "summary": "Epic Games has finally introduced the classic, out-of-shape version of Peter Griffin to Fortnite thanks to newly developed IK Retargeting technology. Fans who were previously disappointed by his muscular redesign in Chapter 5 Season 1 can now purchase the authentic Family Guy character in the Item Shop alongside Quagmire, Stewie, and Brian.",
+    "content": [
+      "Back in Chapter 1, Fortnite featured only a handful of character models, limiting collaboration opportunities. As collaborations expanded, Epic Games faced complications when accommodating characters whose proportions did not fit the standard character model. Solutions previously required slimming characters down, putting them in mech suits, or making them sidekicks rather than playable skins.",
+      "To resolve this, Epic Games developed IK Retargeting to make it possible for every unique character to work with standard animations. This technology was first implemented with Po from Kung Fu Panda and has now allowed Epic to add the classic version of Peter Griffin to Fortnite. During Chapter 5 Season 1, Peter Griffin was part of the Battle Pass, but due to development constraints, Epic had to transform him into a muscular chad.",
+      "While fans appreciated the crossover, many were disappointed that Peter lacked his iconic, unathletic appearance. With the implementation of IK Retargeting, animations now work perfectly for his classic look. Peter Griffin is available in the Item Shop alongside Quagmire, Stewie, and Brian, with Peter and Quagmire functioning as skins and Stewie and Brian as sidekicks.",
+      "Each character is priced at 1,500 V-Bucks, with additional back blings, pickaxes, and emotes available. A bundle featuring the new Family Guy items is also offered at a discounted price of 3,800 V-Bucks. These items were added as part of the Winterfest update and will remain in the Item Shop until January 2, 2027, at 7 p.m. EST."
+    ],
+    "highlights": [
+      "Classic Peter Griffin is now available in the Fortnite Item Shop following the introduction of IK Retargeting.",
+      "The character previously appeared as a muscular redesign in Chapter 5 Season 1 because standard animations could not support his original proportions.",
+      "Quagmire, Stewie, and Brian have also been added to the game, with Stewie and Brian acting as sidekicks.",
+      "The Family Guy items are available as part of the Winterfest update until January 2, 2027."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players across social media are expressing excitement and relief that the true, classic version of Peter Griffin has finally replaced his overly muscular Chapter 5 design. Fans are praising Epic Games for utilizing IK Retargeting to fix proportions that previously prevented faithful adaptations of non-standard characters. Discussions are also heavily focused on the pricing of the new Family Guy bundle and the inclusion of Quagmire, Stewie, and Brian.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Accuracy",
+          "detail": "Many community members are thrilled that Peter finally looks like his television counterpart instead of the buff meme version from the Battle Pass. Fans note that the new animations look surprisingly smooth despite his unique shape."
+        },
+        {
+          "stance": "Bundle Cost Concerns",
+          "detail": "Some players have pointed out that purchasing all the accompanying cosmetics alongside the individual character skins can quickly add up in V-Bucks. However, others appreciate the discounted 3,800 V-Bucks bundle option for collecting all the Family Guy items at once."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Fortnite",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/fortnite-family-guy-classic-peter-griffin-skin",
+    "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-21T10:46:54.000Z"
+  },
+  {
     "id": "f774e1963b92198c",
     "title": "Grand Theft Auto 6 La Cascara Motel Safe Code and Loot Walkthrough",
     "summary": "This walkthrough guide covers the location of the La Cascara Motel safe code in Grand Theft Auto 6, along with tips on acquiring valuable weapons and the Firebug Dominator vehicle. Players can either crack the safe quietly using the code found nearby or use explosives to blast it open.",
@@ -1582,106 +1734,6 @@
     "publishedAt": "2026-12-21T22:06:43.000Z"
   },
   {
-    "id": "e02d23c1e8f58b59",
-    "title": "Classic Peter Griffin Finally Comes to Fortnite Following IK Retargeting Update",
-    "summary": "Epic Games has finally introduced the classic, out-of-shape version of Peter Griffin to Fortnite thanks to newly developed IK Retargeting technology. Fans who were previously disappointed by his muscular redesign in Chapter 5 Season 1 can now purchase the authentic Family Guy character in the Item Shop alongside Quagmire, Stewie, and Brian.",
-    "content": [
-      "Back in Chapter 1, Fortnite featured only a handful of character models, limiting collaboration opportunities. As collaborations expanded, Epic Games faced complications when accommodating characters whose proportions did not fit the standard character model. Solutions previously required slimming characters down, putting them in mech suits, or making them sidekicks rather than playable skins.",
-      "To resolve this, Epic Games developed IK Retargeting to make it possible for every unique character to work with standard animations. This technology was first implemented with Po from Kung Fu Panda and has now allowed Epic to add the classic version of Peter Griffin to Fortnite. During Chapter 5 Season 1, Peter Griffin was part of the Battle Pass, but due to development constraints, Epic had to transform him into a muscular chad.",
-      "While fans appreciated the crossover, many were disappointed that Peter lacked his iconic, unathletic appearance. With the implementation of IK Retargeting, animations now work perfectly for his classic look. Peter Griffin is available in the Item Shop alongside Quagmire, Stewie, and Brian, with Peter and Quagmire functioning as skins and Stewie and Brian as sidekicks.",
-      "Each character is priced at 1,500 V-Bucks, with additional back blings, pickaxes, and emotes available. A bundle featuring the new Family Guy items is also offered at a discounted price of 3,800 V-Bucks. These items were added as part of the Winterfest update and will remain in the Item Shop until January 2, 2027, at 7 p.m. EST."
-    ],
-    "highlights": [
-      "Classic Peter Griffin is now available in the Fortnite Item Shop following the introduction of IK Retargeting.",
-      "The character previously appeared as a muscular redesign in Chapter 5 Season 1 because standard animations could not support his original proportions.",
-      "Quagmire, Stewie, and Brian have also been added to the game, with Stewie and Brian acting as sidekicks.",
-      "The Family Guy items are available as part of the Winterfest update until January 2, 2027."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players across social media are expressing excitement and relief that the true, classic version of Peter Griffin has finally replaced his overly muscular Chapter 5 design. Fans are praising Epic Games for utilizing IK Retargeting to fix proportions that previously prevented faithful adaptations of non-standard characters. Discussions are also heavily focused on the pricing of the new Family Guy bundle and the inclusion of Quagmire, Stewie, and Brian.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Accuracy",
-          "detail": "Many community members are thrilled that Peter finally looks like his television counterpart instead of the buff meme version from the Battle Pass. Fans note that the new animations look surprisingly smooth despite his unique shape."
-        },
-        {
-          "stance": "Bundle Cost Concerns",
-          "detail": "Some players have pointed out that purchasing all the accompanying cosmetics alongside the individual character skins can quickly add up in V-Bucks. However, others appreciate the discounted 3,800 V-Bucks bundle option for collecting all the Family Guy items at once."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Fortnite",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/fortnite-family-guy-classic-peter-griffin-skin",
-    "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-21T10:46:54.000Z"
-  },
-  {
-    "id": "96c257179e061c98",
-    "title": "What is BOB RU in GTA 6? License Plate Bug, Explained",
-    "summary": "Players exploring Grand Theft Auto 6 have noticed a strange license plate bug causing 'BOB RU' to appear on nearly every vehicle imaginable. This Insider Gaming breakdown covers what this widespread visual glitch is and why it has caught the attention of the community.",
-    "content": [
-      "Grand Theft Auto 6 players diving into the massive open world have quickly encountered a persistent and amusing visual glitch involving vehicle license plates. Across various cars and trucks in the game, a specific plate reading 'BOB RU' seems to appear on almost every vehicle imaginable.",
-      "This oddity has sparked immediate curiosity among players trying to determine if it is an intentional Easter egg, a developer placeholder text left over from testing, or a straightforward bug within the vehicle generation systems.",
-      "As players continue to share their encounters with the omnipresent 'BOB RU' plate online, it has quickly become one of the most talked-about minor technical quirks discovered in the early days of the title.",
-      "While Rockstar Games has not yet issued a formal statement or patch note addressing the specific license plate anomaly, such minor texture and asset streaming bugs are common in massive-scale open-world titles and are typically resolved in subsequent post-launch updates."
-    ],
-    "highlights": [
-      "Widespread license plate bug causes 'BOB RU' to appear on almost every vehicle.",
-      "Players are actively debating whether it is a testing placeholder or an Easter egg.",
-      "Rockstar Games has yet to officially patch or comment on the visual glitch."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Community members are amused by the sheer ubiquity of the 'BOB RU' license plates, sharing screenshots across social platforms while debating whether it stems from a lazy asset placeholder or an accidental procedural generation quirk. While some find the repetition immersion-breaking, others embrace it as a hilarious hallmark of launch-day gaming chaos.",
-      "viewpoints": [
-        {
-          "stance": "Placeholder oversight",
-          "detail": "Many players believe the text is a leftover developer placeholder from testing that accidentally slipped into the final vehicle generation pool. It highlights how minor asset errors can slip past QA during the crunch of launching a massive open-world project."
-        },
-        {
-          "stance": "Harmless launch quirk",
-          "detail": "Other users view the meme-worthy bug with amusement rather than anger, comparing it to classic vehicle glitches from past Rockstar titles. They expect it to be patched quietly alongside other minor performance tweaks in the coming weeks."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/what-is-bob-ru-in-gta-6-license-plate-bug-explained",
-    "image": "https://kotaku.com/app/uploads/2026/12/gta-plane-4-1280x720.jpg",
-    "publishedAt": "2026-12-21T21:08:24.000Z"
-  },
-  {
     "id": "b371ff918552ceab",
     "title": "Who Dies in 'Avengers: Doomsday' and Who Survives the Multiverse Collapse?",
     "summary": "Avengers: Doomsday brings devastating consequences to the Marvel Cinematic Universe as Doctor Doom takes control of the multiverse. The epic crossover event features shocking deaths, massive battles, and sets the stage for Avengers: Secret Wars.",
@@ -1731,6 +1783,55 @@
     "url": "https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-072026-c32e54dc0c884527bec953d8a23aaf8d.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-21T04:00:17.000Z"
+  },
+  {
+    "id": "96c257179e061c98",
+    "title": "What is BOB RU in GTA 6? License Plate Bug, Explained",
+    "summary": "Players exploring Grand Theft Auto 6 have noticed a strange license plate bug causing 'BOB RU' to appear on nearly every vehicle imaginable. This Insider Gaming breakdown covers what this widespread visual glitch is and why it has caught the attention of the community.",
+    "content": [
+      "Grand Theft Auto 6 players diving into the massive open world have quickly encountered a persistent and amusing visual glitch involving vehicle license plates. Across various cars and trucks in the game, a specific plate reading 'BOB RU' seems to appear on almost every vehicle imaginable.",
+      "This oddity has sparked immediate curiosity among players trying to determine if it is an intentional Easter egg, a developer placeholder text left over from testing, or a straightforward bug within the vehicle generation systems.",
+      "As players continue to share their encounters with the omnipresent 'BOB RU' plate online, it has quickly become one of the most talked-about minor technical quirks discovered in the early days of the title.",
+      "While Rockstar Games has not yet issued a formal statement or patch note addressing the specific license plate anomaly, such minor texture and asset streaming bugs are common in massive-scale open-world titles and are typically resolved in subsequent post-launch updates."
+    ],
+    "highlights": [
+      "Widespread license plate bug causes 'BOB RU' to appear on almost every vehicle.",
+      "Players are actively debating whether it is a testing placeholder or an Easter egg.",
+      "Rockstar Games has yet to officially patch or comment on the visual glitch."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Community members are amused by the sheer ubiquity of the 'BOB RU' license plates, sharing screenshots across social platforms while debating whether it stems from a lazy asset placeholder or an accidental procedural generation quirk. While some find the repetition immersion-breaking, others embrace it as a hilarious hallmark of launch-day gaming chaos.",
+      "viewpoints": [
+        {
+          "stance": "Placeholder oversight",
+          "detail": "Many players believe the text is a leftover developer placeholder from testing that accidentally slipped into the final vehicle generation pool. It highlights how minor asset errors can slip past QA during the crunch of launching a massive open-world project."
+        },
+        {
+          "stance": "Harmless launch quirk",
+          "detail": "Other users view the meme-worthy bug with amusement rather than anger, comparing it to classic vehicle glitches from past Rockstar titles. They expect it to be patched quietly alongside other minor performance tweaks in the coming weeks."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/what-is-bob-ru-in-gta-6-license-plate-bug-explained",
+    "image": "https://kotaku.com/app/uploads/2026/12/gta-plane-4-1280x720.jpg",
+    "publishedAt": "2026-12-21T21:08:24.000Z"
   },
   {
     "id": "3bf9c698312c60b9",
@@ -2241,58 +2342,6 @@
     "publishedAt": "2026-12-20T15:00:00.000Z"
   },
   {
-    "id": "d2d3378665a03ec6",
-    "title": "Classic PS1 Ports on Steam Spark Backlash Over Missing Creators and Dubious Quality",
-    "summary": "Classic PlayStation 1 games like Team Buddies and Alundra have surfaced on Steam under mysterious development credits, omitting original creators like Psygnosis and Matrix Software. Players have flagged suspicious quality issues, including AI-upscaled textures, replaced cutscenes, and broken hit detection.",
-    "content": [
-      "Two weeks ago, a YouTuber known as AnotherFunkingGamer spotted a notable oddity on Steam: Team Buddies, a classic PS1 game originally developed by Psygnosis, had been quietly released on the platform. The Steam store page lists Kaeru Interactive and Hiroshi Shimizu as developers, with Kaeru Interactive also acting as the publisher. Neither Psygnosis nor Sony receive any mention in the credits.",
-      "Although the store page lacks any official AI disclosure, players quickly noticed glaring signs of AI upscaling on textures, entire cutscenes replaced by AI-generated versions, and various technical leftovers from the original PS1 release. The project appears to be a vibe-coded recompilation of the original game, featuring bolted-on Steamworks integration such as an achievement system.",
-      "The situation extends further with another listing by Kaeru Interactive for Alundra, a PS1-exclusive that never previously received a PC port and was originally distributed in Europe by Psygnosis, carrying a slated release date of December 2026. According to SteamDB records, original creator Matrix Software was listed as the developer until recently, but all mentions have since been scrubbed from the page.",
-      "Community members reviewing screenshots and trailers have pointed out severe graphical anomalies, such as characters rendering in front of fences they should be behind and trailers featuring broken hit detection. Steam forum users have strongly condemned the releases as low-effort vibe-coded remcomps, encouraging players to use emulators instead.",
-      "This follows a similar incident in October when Wonder Boy in Monster Land arrived on Steam without fanfare or involvement from its copyright holders, featuring a misspelled protagonist name before eventually being delisted. Observers suspect that Team Buddies and Alundra will likely face a similar fate as industry scrutiny increases."
-    ],
-    "highlights": [
-      "Classic PS1 games Team Buddies and Alundra appeared on Steam without crediting their original creators or rights holders.",
-      "Players and community members have accused the releases of being low-effort vibe-coded ports utilizing AI upscaling.",
-      "Original developers like Matrix Software and Psygnosis have had their names scrubbed from recent Steam listings.",
-      "Similar suspicious releases, such as Wonder Boy in Monster Land, have previously been delisted from the platform."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players on Steam forums, Reddit, and YouTube are heavily criticizing the questionable ports for erasing original creators and utilizing low-effort AI assets. Gamers express frustration over unauthorized entities attempting to profit off classic intellectual properties without proper knowledge or respect for the original teams. Many are warning others away from the store pages, suggesting trusted emulation methods instead.",
-      "viewpoints": [
-        {
-          "stance": "Scummy Exploitation",
-          "detail": "Community members argue that trying to profit off unofficial remasters without the knowledge or consent of the original creators is entirely scummy. Users point out that megacorps and dubious actors are increasingly trying to claim rights to intellectual property they do not own."
-        },
-        {
-          "stance": "Emulation Preference",
-          "detail": "Frustrated fans strongly advise others to bypass these commercial releases entirely in favor of traditional emulation. They argue that the questionable recompilations and lack of proper developer credit make them unworthy of support."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Team Buddies",
-    "gameScale": "Indie",
-    "fanbaseScore": 5,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "December 2026",
-    "isControversy": true,
-    "controversyAngle": "Unauthorized IP Ports",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports",
-    "image": "https://cdn.mos.cms.futurecdn.net/UoEzWoavREo9zwpFLKCqC.jpg",
-    "publishedAt": "2026-12-21T01:05:14.000Z"
-  },
-  {
     "id": "0ca8644b211d9a85",
     "title": "Free PS5 Open World Ananta's Microtransactions and Currencies Finally Revealed",
     "summary": "Apple's App Store listing has provided a first official look at the microtransactions and in-game currencies for NetEase's upcoming free-to-play open-world game, Ananta. While the developer has insisted that all characters will be entirely free, questions remain regarding how cosmetic items and gear will be unlocked.",
@@ -2344,55 +2393,56 @@
     "publishedAt": "2026-12-20T13:30:00.000Z"
   },
   {
-    "id": "83da261d37b7c78c",
-    "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
-    "summary": "A viral clip has revealed a clever glitch involving an SUV and a pile of tires that allows players to register a military war machine just like a normal vehicle. Meanwhile, industry executives are sparking heavy debate over whether AI could replicate a GTA-tier blockbuster by 2027.",
+    "id": "d2d3378665a03ec6",
+    "title": "Classic PS1 Ports on Steam Spark Backlash Over Missing Creators and Dubious Quality",
+    "summary": "Classic PlayStation 1 games like Team Buddies and Alundra have surfaced on Steam under mysterious development credits, omitting original creators like Psygnosis and Matrix Software. Players have flagged suspicious quality issues, including AI-upscaled textures, replaced cutscenes, and broken hit detection.",
     "content": [
-      "A newly discovered glitch in Grand Theft Auto has captured the attention of the gaming community, demonstrating how players can manipulate game mechanics to keep and customize restricted vehicles. Utilizing an SUV and a strategically placed pile of tires, a now-viral clip shows how a powerful war machine can be registered as if it were any standard car.",
-      "This exploit allows players to bypass normal restrictions, opening up unique customization options for vehicles that were never intended to be personalized or permanently stored by regular means. As the clip continues to spread across social media platforms, players are eager to test the method themselves before any potential patches are rolled out by developers.",
-      "Parallel to gameplay discoveries, community discussions have also been dominated by controversial industry statements regarding the future of game development. An Epic Games executive recently doubled down on predictions that an AI-generated, GTA-tier game taking only a few months to make could emerge by early 2027.",
-      "The executive argued that the industry is moving toward a small, AI-pilled core team model. However, this perspective has met fierce skepticism from fans and players who point out that human-crafted masterpieces cannot easily be replicated by automated software and slop."
+      "Two weeks ago, a YouTuber known as AnotherFunkingGamer spotted a notable oddity on Steam: Team Buddies, a classic PS1 game originally developed by Psygnosis, had been quietly released on the platform. The Steam store page lists Kaeru Interactive and Hiroshi Shimizu as developers, with Kaeru Interactive also acting as the publisher. Neither Psygnosis nor Sony receive any mention in the credits.",
+      "Although the store page lacks any official AI disclosure, players quickly noticed glaring signs of AI upscaling on textures, entire cutscenes replaced by AI-generated versions, and various technical leftovers from the original PS1 release. The project appears to be a vibe-coded recompilation of the original game, featuring bolted-on Steamworks integration such as an achievement system.",
+      "The situation extends further with another listing by Kaeru Interactive for Alundra, a PS1-exclusive that never previously received a PC port and was originally distributed in Europe by Psygnosis, carrying a slated release date of December 2026. According to SteamDB records, original creator Matrix Software was listed as the developer until recently, but all mentions have since been scrubbed from the page.",
+      "Community members reviewing screenshots and trailers have pointed out severe graphical anomalies, such as characters rendering in front of fences they should be behind and trailers featuring broken hit detection. Steam forum users have strongly condemned the releases as low-effort vibe-coded remcomps, encouraging players to use emulators instead.",
+      "This follows a similar incident in October when Wonder Boy in Monster Land arrived on Steam without fanfare or involvement from its copyright holders, featuring a misspelled protagonist name before eventually being delisted. Observers suspect that Team Buddies and Alundra will likely face a similar fate as industry scrutiny increases."
     ],
     "highlights": [
-      "A viral clip revealed a glitch using an SUV and tires to store and customize a war machine.",
-      "The exploit lets players treat a military vehicle as a standard, registerable car.",
-      "An Epic Games exec claimed AI could help create a GTA-tier game by early 2027.",
-      "Gamers widely pushed back against the AI-focused development claims on community forums."
+      "Classic PS1 games Team Buddies and Alundra appeared on Steam without crediting their original creators or rights holders.",
+      "Players and community members have accused the releases of being low-effort vibe-coded ports utilizing AI upscaling.",
+      "Original developers like Matrix Software and Psygnosis have had their names scrubbed from recent Steam listings.",
+      "Similar suspicious releases, such as Wonder Boy in Monster Land, have previously been delisted from the platform."
     ],
     "socialPulse": {
-      "sentiment": "Heated",
+      "sentiment": "Backlash",
       "viralPlatforms": [
+        "Steam",
         "Reddit",
-        "X / Twitter",
         "YouTube"
       ],
-      "summary": "Players are actively debating the intersection of viral gameplay exploits and tone-deaf industry commentary regarding artificial intelligence. While some are amused by the tank customization glitch, the community is overwhelmingly hostile toward executive claims that AI can replace human teams to build a GTA-tier game within a few months.",
+      "summary": "Players on Steam forums, Reddit, and YouTube are heavily criticizing the questionable ports for erasing original creators and utilizing low-effort AI assets. Gamers express frustration over unauthorized entities attempting to profit off classic intellectual properties without proper knowledge or respect for the original teams. Many are warning others away from the store pages, suggesting trusted emulation methods instead.",
       "viewpoints": [
         {
-          "stance": "Skeptical of AI Development",
-          "detail": "Many community members argue that comparing complex game design to automated text generation ignores the artistic value of human-crafted titles. Critics noted that even dedicated human teams struggle to match Grand Theft Auto, meaning AI-generated alternatives will likely fall flat."
+          "stance": "Scummy Exploitation",
+          "detail": "Community members argue that trying to profit off unofficial remasters without the knowledge or consent of the original creators is entirely scummy. Users point out that megacorps and dubious actors are increasingly trying to claim rights to intellectual property they do not own."
         },
         {
-          "stance": "Amused by Glitches",
-          "detail": "On the gameplay side, fans are enjoying the ingenuity of discovering quirky exploits like the tire-and-SUV method to customize restricted vehicles. Players hope developers leave these harmless fun glitches in the game a little longer."
+          "stance": "Emulation Preference",
+          "detail": "Frustrated fans strongly advise others to bypass these commercial releases entirely in favor of traditional emulation. They argue that the questionable recompilations and lack of proper developer credit make them unworthy of support."
         }
       ]
     },
     "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
+    "gameTitle": "Team Buddies",
+    "gameScale": "Indie",
+    "fanbaseScore": 5,
+    "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "",
+    "releaseWindow": "December 2026",
     "isControversy": true,
-    "controversyAngle": "AI Development Backlash",
+    "controversyAngle": "Unauthorized IP Ports",
     "isTrending": false,
     "importance": 7,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
-    "image": "https://kotaku.com/app/uploads/2026/11/gta-6-1-1280x720.jpg",
-    "publishedAt": "2026-12-19T20:30:31.000Z"
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports",
+    "image": "https://cdn.mos.cms.futurecdn.net/UoEzWoavREo9zwpFLKCqC.jpg",
+    "publishedAt": "2026-12-21T01:05:14.000Z"
   },
   {
     "id": "5dd2a5510cdc9842",
@@ -2800,57 +2850,6 @@
     "url": "https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419",
     "image": "https://kotaku.com/app/uploads/2025/09/2025_Behemoth_Reveal_Press_Kit_Mission_COMPRESSED_13-1280x720.jpg",
     "publishedAt": "2026-12-20T19:47:08.000Z"
-  },
-  {
-    "id": "48ce2caed8f99d17",
-    "title": "Why CD Projekt Red Should Cast Chappell Roan in the Cyberpunk Sequel",
-    "summary": "Following Lady Gaga's surprising appearance in The Witcher 4 trailer at The Game Awards, fans are speculating about which pop stars might join future CDPR titles. An editorial piece argues that pop star Chappell Roan would be a perfect fit for the Cyberpunk franchise, potentially leading the infamous Bozos gang.",
-    "content": [
-      "The Game Awards delivered plenty of surprises, including a major reveal at the end of The Witcher 4 trailer featuring Lady Gaga. This follows CD Projekt Red's history of enlisting major celebrities like Keanu Reeves, who portrayed Johnny Silverhand in Cyberpunk 2077. With star-studded cameos becoming a staple of CDPR games, speculation has naturally turned toward other artists who might appear in future projects, such as the upcoming Cyberpunk sequel.",
-      "Pop star Chappell Roan, who achieved massive mainstream success in 2024 with her hit song 'Good Luck, Babe!,' has been suggested as an ideal candidate for Night City. Cyberpunk is no stranger to musical talent, having previously featured artists like Grimes as Lizzy Wizzy and actor Idris Elba as Solomon Reed in the Phantom Liberty expansion. Roan's distinct theatrical style and striking aesthetic would make her feel right at home in the dystopian universe.",
-      "Roan's bold fashion choices—such as her rodeo clown-themed red carpet appearance and performances—lean heavily into theatrical silhouettes and dramatic, whimsical styling. These visual elements align surprisingly well with the lore of the Cyberpunk universe, specifically the Bozos, a notoriously eccentric gang of pranksters who modified their bodies with clown features before seemingly vanishing from Night City.",
-      "Beyond her aesthetic, Roan has explained that her use of white face paint is a deliberate reclamation of an insult from her youth, where homphobic classmates called gay people loud and attention-seeking clowns. Embracing that label became a powerful form of self-expression and pride. Introducing a character inspired by or voiced by Roan could give CDPR an opportunity to reintroduce the Bozos faction under a formidable new leadership in the Cyberpunk sequel."
-    ],
-    "highlights": [
-      "Lady Gaga appeared in a trailer reveal for The Witcher 4 at The Game Awards.",
-      "CD Projekt Red has a history of high-profile celebrity cameos, including Keanu Reeves, Idris Elba, and Grimes.",
-      "Pop star Chappell Roan's theatrical styling and use of clown imagery mirror elements of the Cyberpunk universe.",
-      "An editorial proposal suggests Roan could lead a reimagined version of the infamous Bozos gang in the Cyberpunk sequel."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Community discussions highlight ongoing admiration for CD Projekt Red's studio practices, particularly following positive community sentiment regarding their treatment of modders. Fans are actively debating potential celebrity cameos and praising the studio's connection with its player base compared to other industry developers.",
-      "viewpoints": [
-        {
-          "stance": "Appreciation for CDPR",
-          "detail": "Fans on Reddit praised CD Projekt Red for actively crediting modders who contributed to the foundations and tooling of their games. Commenters noted that CDPR stands out as a studio that understands how to maintain goodwill with a massive global community."
-        },
-        {
-          "stance": "Excitement for Future Cameos",
-          "detail": "Social media users expressed enthusiasm over recent high-profile reveals and celebrity appearances in CDPR trailers. Many are eagerly discussing potential pop culture crossovers and fan-castings for upcoming projects like the Cyberpunk sequel."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Cyberpunk 2077",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/gettyimages-2171423235.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-19T21:00:17.000Z"
   },
   {
     "id": "2ad53698152104a7",

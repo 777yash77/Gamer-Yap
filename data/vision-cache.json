@@ -1,4 +1,16 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/millions-of-immersive-experiences-on-roblox-2.png?w=1200&h=675&fit=crop&fm=webp&q=85::roblox": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features official Roblox branding surrounded by a collage of various Roblox game thumbnails, making it highly relevant to a general news story about Roblox and visually e",
+    "checkedAt": "2026-12-22T22:02:28.166Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/UoEzWoavREo9zwpFLKCqC.jpg::topic:strea-xqc-ai-clone": {
+    "ok": true,
+    "score": 7,
+    "reason": "The image features the Steam platform logo pattern, which fits the general gaming and PC gaming industry context of indie game demos and distribution. The visual quality is clean a",
+    "checkedAt": "2026-12-22T22:01:54.870Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/UoEzWoavREo9zwpFLKCqC.jpg::topic:xqc-strea-himse-cloni": {
     "ok": true,
     "score": 7,
@@ -694,12 +706,6 @@
     "score": 3,
     "reason": "The image features sci-fi characters and neon green aesthetics which look visually sharp, but it belongs to a completely different franchise and game (likely a cyberpunk or shooter",
     "checkedAt": "2026-12-18T22:04:16.287Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/KOTOR-Remake.jpg?w=1200::star wars knights of the old republic remake": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Darth Revan from the official Star Wars: KOTOR Remake teaser trailer, making it directly relevant. It is visually striking with vibrant magenta and red lightsabe",
-    "checkedAt": "2026-12-18T22:03:21.299Z"
   },
   "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
     "ok": true,
@@ -1415,23 +1421,17 @@
     "reason": "The image is a high-quality, authentic-looking screenshot from Grand Theft Auto 6 showing a character interacting with a smartphone in a rural setting, making it visually attractiv",
     "checkedAt": "2026-12-13T08:01:48.524Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790::star wars knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features the iconic Ebon Hawk spaceship from Star Wars: Knights of the Old Republic in a stunning, high-quality render set against a planet and deep space. It is extremel",
+    "checkedAt": "2026-12-13T02:02:29.917Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/D6fcS3BVEv8tL3xkLXtkeP-1920-80.jpg::the witcher 4": {
     "ok": true,
     "score": 9,
     "reason": "The image effectively pairs Johnny Silverhand from Cyberpunk 2077 with Ciri from The Witcher 4, perfectly matching the article's focus on how The Witcher 4 is taking cues from Cybe",
     "checkedAt": "2026-12-13T00:02:24.542Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-boat-chase.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly depicts a boat chase involving police boats and a helicopter, perfectly matching the headline about GTA 6 boat chases. The composition, colors, and perspective a",
-    "checkedAt": "2026-12-12T22:02:21.813Z"
-  },
-  "https://assetsio.gnwcdn.com/lost-order.jpg?width=1200&quality=85&format=jpg&auto=webp::lost order": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly depicts an in-game scene or key art from Lost Order showing dramatic character and monster design with strong visual appeal and thematic relevance.",
-    "checkedAt": "2026-12-12T22:02:12.243Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/valorant-short-film-january-2027-fade.jpg::valorant": {
     "ok": true,
@@ -1450,6 +1450,12 @@
     "score": 10,
     "reason": "The image features official key art for Grand Theft Auto 6, perfectly matching the headline about the game's award nominations. It is vibrant, high-resolution, and visually strikin",
     "checkedAt": "2026-12-12T02:02:31.460Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790::star wars: knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an iconic spaceship (resembling the Ebon Hawk from Star Wars: Knights of the Old Republic) flying in space with a planet backdrop, making it extremely relevant a",
+    "checkedAt": "2026-12-12T02:02:01.488Z"
   },
   "https://assetsio.gnwcdn.com/kotor-revan.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
     "ok": true,
@@ -1858,6 +1864,12 @@
     "score": 3,
     "reason": "The image is actually a gameplay screenshot from Injustice 2 featuring Batgirl/Red Hood rather than Injustice 3, and the composition is dark and awkwardly cropped with visible figh",
     "checkedAt": "2026-12-18T22:03:29.348Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/KOTOR-Remake.jpg?w=1200::star wars knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Darth Revan from the official Star Wars: KOTOR Remake teaser trailer, making it directly relevant. It is visually striking with vibrant magenta and red lightsabe",
+    "checkedAt": "2026-12-18T22:03:21.299Z"
   },
   "https://assetsio.gnwcdn.com/Screenshot-from-The-Duskbloods-showing-a-female-character-in-a-blue-jakcet-and-hat-standing-against-the-backdrop-of-a-dark-starry-sky.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars knights of the old republic remake": {
     "ok": false,
@@ -2393,11 +2405,17 @@
     "reason": "The image features a striking, high-detail in-game or cinematic screenshot from The Duskbloods, perfectly aligned with the article context as a feature piece or general weekend dis",
     "checkedAt": "2026-12-13T02:02:43.893Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790::star wars knights of the old republic remake": {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-boat-chase.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 9,
-    "reason": "The image features the iconic Ebon Hawk spaceship from Star Wars: Knights of the Old Republic in a stunning, high-quality render set against a planet and deep space. It is extremel",
-    "checkedAt": "2026-12-13T02:02:29.917Z"
+    "reason": "The image directly depicts a boat chase involving police boats and a helicopter, perfectly matching the headline about GTA 6 boat chases. The composition, colors, and perspective a",
+    "checkedAt": "2026-12-12T22:02:21.813Z"
+  },
+  "https://assetsio.gnwcdn.com/lost-order.jpg?width=1200&quality=85&format=jpg&auto=webp::lost order": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly depicts an in-game scene or key art from Lost Order showing dramatic character and monster design with strong visual appeal and thematic relevance.",
+    "checkedAt": "2026-12-12T22:02:12.243Z"
   },
   "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK.png::resident evil fragments": {
     "ok": true,
@@ -2608,12 +2626,6 @@
     "score": 8,
     "reason": "The image clearly depicts an in-game scene or key art for a Twin Peaks video game, specifically featuring the iconic framed portrait of Laura Palmer which is instantly recognizable",
     "checkedAt": "2026-12-12T02:02:05.988Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790::star wars: knights of the old republic remake": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an iconic spaceship (resembling the Ebon Hawk from Star Wars: Knights of the Old Republic) flying in space with a planet backdrop, making it extremely relevant a",
-    "checkedAt": "2026-12-12T02:02:01.488Z"
   },
   "https://kotaku.com/app/uploads/2026/08/gta-6-top-art-1280x720.jpg::grand theft auto 6": {
     "ok": true,
@@ -3256,23 +3268,5 @@
     "score": 3,
     "reason": "The image directly relates to Persona 4 and the Switch 2 release mentioned in the headline, but it looks like a cheap, low-effort fan-made collage with awkward cropping and an unpr",
     "checkedAt": "2026-12-09T00:01:45.872Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22179902/Back_4_Blood___Stinger.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85::back 4 blood 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly depicts a mutated zombie characteristic of the Back 4 Blood franchise, matching the leaked sequel headline. It is sharp, high-resolution, visually striking, and w",
-    "checkedAt": "2026-12-08T22:01:57.120Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-image-1.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is high-quality official key art from Grand Theft Auto 6, perfectly fitting the article headline about playing the game. It features dynamic composition, vibrant lighting",
-    "checkedAt": "2026-12-08T22:01:43.406Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_blackeaglesafecode_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an in-game screenshot directly matching the headline topic featuring the Black Eagle warehouse location in Grand Theft Auto 6. It is sharp, visually engaging, well-com",
-    "checkedAt": "2026-12-08T20:03:00.475Z"
   }
 }
