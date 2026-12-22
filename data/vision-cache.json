@@ -1,4 +1,28 @@
 {
+  "https://kotaku.com/app/uploads/2025/09/Perfect-Dark-1280x720.jpg::perfect dark": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Joanna Dark from Perfect Dark, perfectly matching the primary game and article topic. It is a sharp, high-quality, and visually striking screenshot with great co",
+    "checkedAt": "2026-12-22T10:02:53.425Z"
+  },
+  "https://assetsio.gnwcdn.com/gta6-all-unique-weapons-locations-00.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game screenshot featuring the main characters of Grand Theft Auto 6 in an action-oriented outdoor setting, making it visually engaging and directly r",
+    "checkedAt": "2026-12-22T10:02:00.375Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-swamp-love-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an official cinematic screenshot from Grand Theft Auto 6, perfectly matching the headline topic. It has great visual composition, warm lighting, and high appeal ",
+    "checkedAt": "2026-12-22T10:01:51.456Z"
+  },
+  "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=1200&quality=85&format=jpg&auto=webp::007 first light": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art for 007 First Light showing a spy character in a classic stance with a pistol against a snowy mountain and estate backdrop, perfectly matchi",
+    "checkedAt": "2026-12-22T10:01:46.552Z"
+  },
   "https://assetsio.gnwcdn.com/Untitled-2_81p0NEm.jpg?width=1200&quality=85&format=jpg&auto=webp::mass effect universe": {
     "ok": true,
     "score": 9,
@@ -1337,12 +1361,6 @@
     "reason": "The image is a high-quality, authentic-looking screenshot from Grand Theft Auto 6 showing a character interacting with a smartphone in a rural setting, making it visually attractiv",
     "checkedAt": "2026-12-13T08:01:48.524Z"
   },
-  "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=1200&quality=85&format=jpg&auto=webp::the duskbloods": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a striking, high-detail in-game or cinematic screenshot from The Duskbloods, perfectly aligned with the article context as a feature piece or general weekend dis",
-    "checkedAt": "2026-12-13T02:02:43.893Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/D6fcS3BVEv8tL3xkLXtkeP-1920-80.jpg::the witcher 4": {
     "ok": true,
     "score": 9,
@@ -2308,6 +2326,12 @@
     "score": 9,
     "reason": "The image features a striking, high-quality promotional shot or cinematic still of Claire Redfield from Resident Evil: Code Veronica, with dramatic red lighting and clear framing t",
     "checkedAt": "2026-12-13T04:02:00.068Z"
+  },
+  "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=1200&quality=85&format=jpg&auto=webp::the duskbloods": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a striking, high-detail in-game or cinematic screenshot from The Duskbloods, perfectly aligned with the article context as a feature piece or general weekend dis",
+    "checkedAt": "2026-12-13T02:02:43.893Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790::star wars knights of the old republic remake": {
     "ok": true,
@@ -3280,17 +3304,5 @@
     "score": 9,
     "reason": "The image features a sharp, vibrant in-game character portrait from Fire Emblem, perfectly matching the article about an update and expansion pass content for the game.",
     "checkedAt": "2026-12-08T12:01:44.138Z"
-  },
-  "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=1200&quality=85&format=jpg&auto=webp::portal 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official Portal 2 key art depicting Chell with the Aperture Science Handheld Portal Device, perfectly matching the game and story update context. It is sharp, we",
-    "checkedAt": "2026-12-08T10:02:53.017Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/to-do-list-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official-looking Grand Theft Auto 6 characters in a nightclub setting, cleverly overlaid with a custom chore app notification matching the headline's theme. It i",
-    "checkedAt": "2026-12-08T10:02:00.530Z"
   }
 }
