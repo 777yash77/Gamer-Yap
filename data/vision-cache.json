@@ -1,4 +1,16 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:6-award-revea-still": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features vibrant and well-composed game art that works well for a general gaming roundup article discussing recent reveals, even if it represents a specific title.",
+    "checkedAt": "2026-12-23T02:02:24.531Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/BMnB7YBg5GGG7phGyXkC5a-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official, highly detailed screenshot from Grand Theft Auto 6 showing characters that fit the online and open-world aesthetic of the game. It is vibrant, sharp, and ",
+    "checkedAt": "2026-12-23T02:02:11.061Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-ghost-cat-pet-sematery-easter-egg.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1421,12 +1433,6 @@
     "reason": "The image is a clear, high-quality in-game cutscene screenshot featuring the protagonist from Grand Theft Auto 6, perfectly matching the article's topic and maintaining high visual",
     "checkedAt": "2026-12-13T10:01:37.770Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/i4bJsyGY7yuSfNnvpyTxQj-1920-80.jpg::the witcher 4": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows the narrative director of The Witcher 4 and a colleague during an interview, featuring The Witcher IV logo in the background, making it both topically relevant and ",
-    "checkedAt": "2026-12-13T08:02:46.623Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-mods.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2351,6 +2357,12 @@
     "reason": "The image is a high-quality, sharp in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the primary game and article context. It is visually compelling with grea",
     "checkedAt": "2026-12-13T10:01:42.496Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/i4bJsyGY7yuSfNnvpyTxQj-1920-80.jpg::the witcher 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows the narrative director of The Witcher 4 and a colleague during an interview, featuring The Witcher IV logo in the background, making it both topically relevant and ",
+    "checkedAt": "2026-12-13T08:02:46.623Z"
+  },
   "https://assetsio.gnwcdn.com/gta-6-art.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -3244,17 +3256,5 @@
     "score": 9,
     "reason": "The image is a high-quality in-game screenshot featuring Grand Theft Auto 6, showing a convertible car with bullet holes in a vibrant street setting that fits the headline about sa",
     "checkedAt": "2026-12-09T04:01:53.505Z"
-  },
-  "https://kotaku.com/app/uploads/2026/11/gtajasoncal-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clear in-game cutscene screenshot from Grand Theft Auto 6 showing characters in a setting relevant to the game's tone and visuals, making it a great thumbnail for a ",
-    "checkedAt": "2026-12-09T02:02:05.319Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Easter-Egg-scaled.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a stunning, high-resolution aerial screenshot featuring the open-world tropical environment typical of Grand Theft Auto 6's Leonida/Vice City setting, complete with a ",
-    "checkedAt": "2026-12-09T02:01:53.691Z"
   }
 }
