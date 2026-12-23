@@ -1,15 +1,21 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/bfhGbCd7pmPGqWegbfudjC-1920-80.png::world of warcraft": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly depicts an in-game creature from World of Warcraft, making it highly relevant to an article about the game's balance changes. The composition is dynamic and visua",
+    "checkedAt": "2026-12-23T06:03:20.467Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/10/AION-2-codes.jpg::aion": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art directly associated with Aion, making it perfectly relevant to an article about the game shutting down. The artwork is high quality, vibrant, an",
+    "checkedAt": "2026-12-23T06:03:07.309Z"
+  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Zelda-Direct-Ann_12-18-26.jpg::the legend of zelda": {
     "ok": true,
     "score": 8,
     "reason": "The image features the official logo and branding for a Legend of Zelda Direct event, making it topically relevant to a trailer discussion, although it lacks character art like Gan",
     "checkedAt": "2026-12-23T04:02:21.026Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bestrpgs.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:7-2026-best-rpgs": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a collage of multiple RPG characters, making it highly relevant to an article discussing the best RPGs of the year. The visuals are colorful, sharp, and engaging",
-    "checkedAt": "2026-12-23T04:02:02.532Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:6-indie-award-revea": {
     "ok": true,
@@ -1517,6 +1523,12 @@
     "reason": "The image shows a collection of physical PlayStation game cases and discs, which directly matches the industry news article about Sony phasing out physical PlayStation discs.",
     "checkedAt": "2026-12-09T08:02:08.172Z"
   },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bestrpgs.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:defin-rpg-2026-devel": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features a collage of characters from various RPGs, which is relevant to a broad article discussing the definition and future of the RPG genre. However, it is visually cl",
+    "checkedAt": "2026-12-23T06:01:48.535Z"
+  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Zelda-Movie-Trailer_12-22-26.jpg::the legend of zelda": {
     "ok": false,
     "score": 4,
@@ -1528,6 +1540,12 @@
     "score": 3,
     "reason": "The image features a fan-made or AI-generated live-action concept collage rather than official game or trailer art, violating the rule against live-action or unrelated mock-ups for",
     "checkedAt": "2026-12-23T04:02:11.745Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bestrpgs.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:7-2026-best-rpgs": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a collage of multiple RPG characters, making it highly relevant to an article discussing the best RPGs of the year. The visuals are colorful, sharp, and engaging",
+    "checkedAt": "2026-12-23T04:02:02.532Z"
   },
   "https://cdn.mos.cms.futurecdn.net/EseeswoR9VzDrHJkKe8LmU-1920-80.jpg::topic:xqc-strea-himse-cloni": {
     "ok": false,
@@ -3262,11 +3280,5 @@
     "score": 9,
     "reason": "The image features high-quality, vibrant key art/render directly showing Rayman, Murfy, and Barbara from Rayman Legends, making it exceptionally relevant and visually appealing for",
     "checkedAt": "2026-12-09T08:01:59.141Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/7XdohwM9iJprqeWWWyxDL8-1920-80.jpg::magic: the gathering": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features vibrant sci-fi card art that fits well with a Magic: The Gathering and Star Wars crossover theme, maintaining good visual quality and composition for a widescree",
-    "checkedAt": "2026-12-09T06:02:14.498Z"
   }
 }

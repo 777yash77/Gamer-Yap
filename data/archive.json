@@ -102,6 +102,58 @@
     "publishedAt": "2026-12-20T18:00:00.000Z"
   },
   {
+    "id": "9ead8134eb6ed6f2",
+    "title": "Secretive Megabonk Creator Revealed as Popular YouTuber DaniDev After Wild Experiment",
+    "summary": "The mastermind behind the viral Steam sensation Megabonk has been unmasked as YouTuber DaniDev, who created the action roguelike under an alias to prove his games succeed on merit rather than his subscriber count. The developer went to great lengths to hide his identity, even using a voice modulator, before finally revealing the truth in a new documentary-style video.",
+    "content": [
+      "Megabonk emerged as a surprise Steam hit last autumn, capturing players with its 3D Vampire Survivors-style gameplay featuring skateboarding skeletons. The indie roguelike sold an impressive one million copies within just two weeks of its launch, leaving players wondering about its mysterious solo developer, who went by the pseudonym vedinad.",
+      "That mystery has now been solved as the developer revealed himself to be DaniDev, a prominent content creator boasting a YouTube channel rapidly approaching four million subscribers. Known for creating games based on self-imposed challenges and projects like Crab Game, Dani had been inactive on his main channel for several years prior to this massive release.",
+      "In a recent YouTube video titled 'I secretly made a viral game', Dani explained that the entire project stemmed from a community comment claiming his games only gained traction due to his existing fanbase. Determined to test this theory, he set out to build a hit game completely under an alternate persona without leveraging any of his social media following for promotion.",
+      "To pull off the secret launch, Dani capitalized on the popularity of the action roguelike genre by infusing the formula with 3D mechanics. He meticulously disguised his voice using a modulator throughout early interactions to prevent fans from recognizing him, ultimately proving that solid game design could drive organic success on Steam.",
+      "Alongside the identity reveal, Dani pointed fans toward Megabonk's Steam page, where the game has been featured with a 45% discount during the winter sale. The title continues to enjoy both commercial success and critical acclaim, having previously earned an 88 score in PC Gamer's review for successfully translating 2D survival concepts into an engaging 3D environment."
+    ],
+    "highlights": [
+      "Megabonk solo developer vedinad revealed as popular YouTuber DaniDev",
+      "Game created under secret identity to prove success wasn't dependent on subscriber count",
+      "Developer used voice modulators and alternate personas to maintain complete anonymity",
+      "Hit action roguelike sold one million copies within two weeks of launch"
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "YouTube",
+        "Reddit",
+        "Steam"
+      ],
+      "summary": "Community members on YouTube and Reddit are expressing widespread amazement and amusement at how successfully Dani pulled off his undercover experiment. Many fans are praising the impressive game design of Megabonk, noting that it stands firmly on its own merits as a genuinely great roguelike independent of its creator's fame. Others are discussing the dedication required to hide an identity for months while building a million-selling Steam hit.",
+      "viewpoints": [
+        {
+          "stance": "Masterclass in Game Dev",
+          "detail": "Fans argue that proving a game can sell a million copies purely on gameplay without influencer marketing is an incredible achievement. The community respects the effort Dani put into concealing his identity just to settle a point."
+        },
+        {
+          "stance": "Always Suspected Dani",
+          "detail": "Some viewers noted that certain gameplay quirks and stylistic choices strongly pointed toward DaniDev from the beginning. They feel validated that their early suspicions about the game's true origins were completely accurate."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Megabonk",
+    "gameScale": "Indie",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is",
+    "image": "https://cdn.mos.cms.futurecdn.net/48BpkAiiiMwcokqnQauHvN-1920-80.jpg",
+    "publishedAt": "2026-12-20T12:41:58.000Z"
+  },
+  {
     "id": "74f711330ccd3279",
     "title": "Two-Person Indie Hit Queen's Domain Sells 500,000 Copies in Under Two Months",
     "summary": "Queen's Domain, a retro-fantasy action RPG developed by just two people at Freshly Baked Games, has reached 500,000 copies sold in less than two months. The title launched on October 30 across PC, PS5, Xbox Series X/S, and Switch 2 to massive critical acclaim.",
