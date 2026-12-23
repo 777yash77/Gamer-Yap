@@ -1,5 +1,106 @@
 [
   {
+    "id": "e86cf57490c3e46a",
+    "title": "Former Destiny Designer Advises Developers To Ignore Reddit",
+    "summary": "Former Destiny designer Max Nichols has advised fellow game developers to ignore Reddit when building multiplayer games. Nichols revealed that teams frequently checked the platform multiple times a week, highlighting the challenge of balancing real player data with noisy community perceptions.",
+    "content": [
+      "Former Destiny designer Max Nichols has offered a candid piece of advice to other video game developers: ignore Reddit entirely. Speaking about the delicate art of crafting a successful multiplayer experience, Nichols pointed out the psychological trap that online forums can present for development teams striving to understand their player base.",
+      "According to Nichols, keeping a pulse on the community is notoriously difficult because forums tend to amplify a loud, niche vocal minority rather than the silent majority of players. Despite this recognized risk, he openly admitted that developers were frequently guilty of checking platforms like Reddit at least a few times a week during active development cycles.",
+      "The core challenge for studios, as Nichols frames it, lies in delicately balancing hard telemetry and reality against subjective community perception. When developers allow online feedback loops to heavily dictate design choices, it can sometimes distort the broader vision of what the actual player population is experiencing in-game.",
+      "While online discussion boards remain a primary hub for player sentiment, Nichols' insights shed light on the complicated relationship between game creators and digital communities. As multiplayer live-service games continue to evolve, the debate over how much attention developers should pay to public forums remains an ongoing topic within the industry."
+    ],
+    "highlights": [
+      "Former Destiny designer Max Nichols advises developers to ignore Reddit.",
+      "Nichols admits that development teams frequently checked Reddit multiple times a week.",
+      "Balancing hard reality against subjective community perception is a major challenge.",
+      "Online forums often amplify loud vocal minorities over the silent majority."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players and developers are discussing the eternal tug-of-war between community feedback and creative vision. Some gamers argue that listening to forums helps developers catch critical flaws and balance issues quickly, while others agree that online echo chambers often breed toxic negativity and unrealistic demands.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Feedback",
+          "detail": "Many players believe developers need to stay connected to forums because communities often identify broken mechanics and quality-of-life needs much faster than internal testing teams. Ignoring player hubs entirely risks completely alienating the most dedicated segment of the player base."
+        },
+        {
+          "stance": "Anti-Echo Chamber",
+          "detail": "Other community members support Nichols' advice, noting that subreddits frequently turn into toxic echo chambers that do not represent the vast majority of casual players. Developers trying to appease every vocal complaint online often end up ruining the core experience for everyone else."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Destiny",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419",
+    "image": "https://kotaku.com/app/uploads/2025/09/2025_Behemoth_Reveal_Press_Kit_Mission_COMPRESSED_13-1280x720.jpg",
+    "publishedAt": "2026-12-20T19:47:08.000Z"
+  },
+  {
+    "id": "2ad53698152104a7",
+    "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
+    "summary": "Doki Doki Literature Club Plus has officially arrived on Xbox Game Pass Ultimate, Premium, and PC. The expanded version of the psychological horror dating sim brings its unsettling twists and narrative deconstructions to a brand-new subscriber base.",
+    "content": [
+      "More often than not, video games with dating mechanics present a buffet of romantic options, allowing players to charm multiple characters without severe consequences. Games ranging from classic titles to massive RPGs like Baldur's Gate 3 let players explore romance freely. However, few titles have seriously questioned the emotional impact of playing with fictional people's feelings quite like Doki Doki Literature Club.",
+      "The expanded and enhanced version of the game, Doki Doki Literature Club Plus, came to Xbox Game Pass Ultimate, Premium, and PC on December 15. For fans of meta-narratives who possess a strong tolerance for psychological horror, the title offers a deeply memorable experience. On its face, it masquerades as a standard anime-inspired dating sim where players join a high-school literature club.",
+      "Players spend their time writing poems and romancing four distinct characters: self-deprecating childhood friend Sayori, sassy and childlike Natsuki, dreamy goth Yuri, and tightly wound club president Monika. Using a simple word-choice mechanic, players craft poems that appeal to specific characters' personalities and preferences. Reviewing the girls' own writing provides further insight into their backstories.",
+      "Soon, however, distortions and glitches begin appearing in the bright pastel art, while the user interface and menus become corrupted. The narrative takes dark and shocking turns that explore heavy psychological themes, supported by an initial content warning that players are strongly advised to heed. Those with the stomach for horror will find an experience that alters how they view video game relationships."
+    ],
+    "highlights": [
+      "Doki Doki Literature Club Plus launched on Xbox Game Pass and PC on December 15.",
+      "The game disguises itself as a cheerful anime dating simulator before descending into psychological horror.",
+      "Players compose poems through word-choice mechanics to win the affection of four club members.",
+      "The experience features severe glitches, UI corruption, and dark subject matter requiring content warnings."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are celebrating the game's arrival on a major subscription service, welcoming new players into the psychological horror experience. Veterans of the community are enjoying watching fresh streams and blind reactions, while cautioning unsuspecting newcomers about the game's deceptive nature and heavy content.",
+      "viewpoints": [
+        {
+          "stance": "Masterpiece of Psychological Horror",
+          "detail": "Longtime fans argue that the game is a brilliant subversion of visual novel tropes that leaves a lasting emotional impact. They praise its meta-narrative elements and are thrilled it is now accessible to a much wider audience on Game Pass."
+        },
+        {
+          "stance": "Warning for Unsuspecting Players",
+          "detail": "Community members emphasize the necessity of heeding the game's content warnings due to its genuinely disturbing themes. They warn that players looking for a lighthearted dating sim will be deeply caught off guard by the tonal shift."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Doki Doki Literature Club",
+    "gameScale": "Indie",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9505613/screen2.png?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp",
+    "publishedAt": "2026-12-20T19:00:17.000Z"
+  },
+  {
     "id": "65db02e82f45611b",
     "title": "What was your favorite video game track of 2026? PC Gamer wants to know",
     "summary": "PC Gamer is reflecting on the incredible video game music, audio design, and memorable soundtracks that defined 2026. Staff and readers alike are sharing their top musical picks from a year that saw releases like Crimson Desert, Resident Evil Requiem, Mewgenics, and Queen's Domain.",
