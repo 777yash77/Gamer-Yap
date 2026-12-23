@@ -1,4 +1,16 @@
 {
+  "https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=1200&quality=85&format=jpg&auto=webp::mass effect": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a high-quality, sharp close-up of a character wearing a sci-fi helmet reminiscent of the Mass Effect universe, fitting the article headline about a potential Mas",
+    "checkedAt": "2026-12-23T12:02:53.133Z"
+  },
+  "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Steelslayer-promo.jpg?width=1200&quality=85&format=jpg&auto=webp::hollow knight: silksong": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is official promotional art for Hollow Knight: Silksong's Steelslayer expansion, featuring sharp composition, vibrant lighting effects, and direct relevance to the headli",
+    "checkedAt": "2026-12-23T12:02:35.198Z"
+  },
   "https://assetsio.gnwcdn.com/star-citizen-alpha-5.jpg?width=1200&quality=85&format=jpg&auto=webp::star citizen": {
     "ok": true,
     "score": 9,
@@ -1139,12 +1151,6 @@
     "reason": "The image features official-style character artwork for Fire Emblem: Fortune's Weave, perfectly matching the headline about the expansion pass and divine entities. The composition ",
     "checkedAt": "2026-12-16T10:02:37.816Z"
   },
-  "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=1200&quality=85&format=jpg&auto=webp::phasmophobia": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an in-game screenshot from Phasmophobia, specifically showing a detailed interior that fits the updated 42 Edgefield Road location mentioned in the headline. The light",
-    "checkedAt": "2026-12-16T08:03:39.540Z"
-  },
   "https://assetsio.gnwcdn.com/vampire-survivors-final-update.jpg?width=1200&quality=85&format=jpg&auto=webp::vampire survivors": {
     "ok": true,
     "score": 9,
@@ -2176,6 +2182,12 @@
     "score": 3,
     "reason": "The article is about The Game Awards 2026, but the image features a person in front of a Witcher-themed background, which does not match the headline topic of a general voting poll",
     "checkedAt": "2026-12-16T12:01:56.734Z"
+  },
+  "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=1200&quality=85&format=jpg&auto=webp::phasmophobia": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an in-game screenshot from Phasmophobia, specifically showing a detailed interior that fits the updated 42 Edgefield Road location mentioned in the headline. The light",
+    "checkedAt": "2026-12-16T08:03:39.540Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/warhammer-vermintide-2-mod-tools-new-modding-realm-restrictions-progression-fatshark.jpg::total war: warhammer 40k": {
     "ok": false,
@@ -3304,11 +3316,5 @@
     "score": 9,
     "reason": "The image perfectly depicts the Teardown Rally mode update mentioned in the headline, showcasing voxel-style rally cars racing and kicking up dust on a destructible track with grea",
     "checkedAt": "2026-12-09T12:03:10.403Z"
-  },
-  "https://assetsio.gnwcdn.com/Arkheron.png?width=1200&quality=85&format=jpg&auto=webp::arkheron": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is high-quality promotional key art depicting characters from Arkheron, making it visually striking and directly relevant to the article's topic.",
-    "checkedAt": "2026-12-09T12:01:48.425Z"
   }
 }
