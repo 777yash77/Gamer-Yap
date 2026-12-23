@@ -1,5 +1,55 @@
 [
   {
+    "id": "a8cc711e8a30c053",
+    "title": "PlatinumGames Suspends MIA Superhero Title Project G.G After Strategic Rethink",
+    "summary": "PlatinumGames has suspended development on its long-absent superhero project, Project G.G, following a fundamental rethink of its game development strategy. Although the title is not officially cancelled, the studio has shifted its focus toward other projects.",
+    "content": [
+      "PlatinumGames has placed its long-delayed superhero title, Project G.G, into suspended development. The game was originally announced back in 2020 but had been largely missing in action ever since, leading to widespread speculation regarding its status within the studio.",
+      "According to the studio, the decision to halt work on the title stems from a fundamental rethink of how PlatinumGames approaches game development. Rather than pushing forward with the original plans for Project G.G, the development team has transitioned its efforts onto making other active projects.",
+      "Despite the suspension of development, representatives have clarified that Project G.G has not been cancelled outright. However, no immediate timeline or future roadmap has been provided regarding when or if the superhero project might eventually resume development at the studio.",
+      "The hiatus marks a notable shift for PlatinumGames as the independent developer re-evaluates its internal pipeline and long-term creative direction. Fans and industry observers will be watching closely to see what alternative initiatives the studio prioritizes moving forward."
+    ],
+    "highlights": [
+      "Project G.G development has been officially suspended by PlatinumGames.",
+      "The game was initially revealed to the public back in 2020 before going missing in action.",
+      "The studio stated the pause is the result of a fundamental rethink of its game creation process.",
+      "PlatinumGames has shifted its resources to other projects, though the game is not cancelled outright."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans on social media are expressing a mix of disappointment and resignation given the game's prolonged absence since its 2020 reveal. While many are sad to see the promising superhero concept put on hold, others are relieved that the studio is candidly re-evaluating its workload instead of letting the project languish in perpetual development hell.",
+      "viewpoints": [
+        {
+          "stance": "Disappointed by the Delay",
+          "detail": "Many community members expressed sadness that a unique superhero IP from PlatinumGames has stalled after years of anticipation. Fans were eager to see how the studio would handle the superhero genre following its past action game successes."
+        },
+        {
+          "stance": "Pragmatic Understanding",
+          "detail": "Other players noted that putting an inactive project on hold is a smart, transparent move for a studio refocusing its resources. They prefer an open admission of a suspension over years of silence and eventual quiet cancellation."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Project G.G",
+    "gameScale": "AA",
+    "fanbaseScore": 6,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBD",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-GG-Paused_12-23-26.jpg",
+    "publishedAt": "2026-12-23T09:57:10.000Z"
+  },
+  {
     "id": "3e0b778fe149d12c",
     "title": "What Gamers Want Most From GTA 6 Online: Feature Wishlist and Community Hopes",
     "summary": "As fans await official details on GTA 6 Online, editors and players have shared their top feature requests for the upcoming multiplayer experience. The wishlist ranges from grounded realism and proximity chat to deeper crime networks and player business raids.",
@@ -305,6 +355,57 @@
     "publishedAt": "2026-12-22T21:00:43.000Z"
   },
   {
+    "id": "5d7f65ae5caf9a1f",
+    "title": "Star Citizen Alpha 5.0 Drops Just in Time for the Holidays With Nyx 1 and New Faction Missions",
+    "summary": "Cloud Imperium Games has launched Star Citizen Alpha 5.0, introducing the Nyx 1 planet, a redesigned contract board system, and a new enemy faction called the First Legion. The update arrives amid ongoing scrutiny over the game's high-priced ship bundles and past studio controversies.",
+    "content": [
+      "Cloud Imperium Games has officially released Star Citizen Alpha 5.0, rolling out major additions just as the holiday season begins. The new update brings the planet Nyx 1 to the game, expanding upon the Nyx system that was introduced previously. Featuring a landscape described as pre-industrial and pre-colonization, Nyx 1 serves primarily as a resource-rich environment filled with scattered settlements, industrial sites, and defended compounds for players to explore.",
+      "Alongside the planetary addition, the update features a completely redesigned contract board system. The new interface allows players to easily filter faction and guild missions across local, regional, global, and solar system levels. Furthermore, these missions are now designed to take place within a single localized area, eliminating the need to hop across the entire galaxy just to complete basic tasks.",
+      "Players will also encounter a brand-new threat known as the First Legion, an antagonistic group aiming to overthrow the Imperator and install an heir of the Messers. Working alongside the Mercenary Guild, players can take the fight directly to the movement to disrupt its coup attempt. The patch also introduces new ships and live gameplay telemetry support, enabling external applications and hardware to display real-time data and trigger in-game actions.",
+      "Despite the content additions, Cloud Imperium Games continues to face intense scrutiny from critics and players alike regarding its monetization practices, which include exceptionally expensive ship bundles. Additionally, the studio carries a controversial history involving previous allegations of workplace discrimination against a marginalized developer and mandated weekend overtime requirements."
+    ],
+    "highlights": [
+      "Star Citizen Alpha 5.0 introduces the resource-rich planet Nyx 1 with settlements and industrial sites.",
+      "Contract boards have been redesigned with better faction filtering and localized missions.",
+      "The First Legion has been added as a new enemy faction attempting a planetary coup.",
+      "Live gameplay telemetry is now supported for external hardware and applications."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "The community is divided between excitement over the new planetary content and persistent frustration regarding high microtransaction costs. While dedicated fans dive into the Nyx 1 exploration and the First Legion contracts, critics continue to highlight the exorbitant ship prices and past studio controversies.",
+      "viewpoints": [
+        {
+          "stance": "Excited for New Content",
+          "detail": "Dedicated players are thrilled to explore the new planet Nyx 1 and dive into the localized faction missions against the First Legion. The inclusion of live gameplay telemetry is also seen as a welcome technical upgrade for hardware enthusiasts."
+        },
+        {
+          "stance": "Critical of Monetization and Studio History",
+          "detail": "Skeptics and former players point out the extreme cost of ship packages that can reach tens of thousands of pounds. Concerns are also raised regarding Cloud Imperium Games' past controversies concerning workplace culture and overtime practices."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Star Citizen",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Monetization and Studio Ethics",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
+    "image": "https://assetsio.gnwcdn.com/star-citizen-alpha-5.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-22T18:39:50.000Z"
+  },
+  {
     "id": "c7513400315c3020",
     "title": "The Witcher 4 Puts Deep Nonlinearity and Choice at the Heart of Cintra and Kovir Arcs",
     "summary": "CD Projekt Red has revealed fresh story details for The Witcher 4, highlighting how Ciri's journeys through Cintra and Kovir will offer high levels of player freedom and intertwined narrative threads. Game director Sebastian Kalemba confirmed that players won't be forced into a strict quest order, aiming for a more fluid experience than The Witcher 3.",
@@ -561,6 +662,57 @@
     "publishedAt": "2026-12-22T16:00:18.000Z"
   },
   {
+    "id": "b08b5d116cecb33d",
+    "title": "Staehr to Depart Astralis After PGL Bucharest 2027",
+    "summary": "Astralis has officially announced that Victor 'Staehr' Staehr will be leaving its Counter-Strike roster, with his departure scheduled to take place after PGL Bucharest 2027. Fans are tracking the upcoming roster changes as the team prepares for the tournament.",
+    "content": [
+      "Astralis has confirmed that Victor 'Staehr' Staehr will part ways with the organization's Counter-Strike roster. However, the player will remain with the team through the upcoming PGL Bucharest 2027 event before completing his exit.",
+      "The announcement marks a significant upcoming shift for the Astralis lineup as they head toward the high-stakes tournament. Details regarding who will replace Staehr following the conclusion of PGL Bucharest 2027 have not yet been disclosed by the organization.",
+      "Staehr has been a notable presence on the roster, and his impending departure adds an extra layer of narrative to the team's performance at the upcoming event. Supporters are watching closely to see how the squad will fare in their final tournament run together.",
+      "The organization has indicated that further updates regarding the roster composition will be provided in due course following the conclusion of PGL Bucharest 2027."
+    ],
+    "highlights": [
+      "Victor 'Staehr' Staehr is leaving the Astralis Counter-Strike roster.",
+      "The departure will occur after the completion of PGL Bucharest 2027.",
+      "Astralis has not yet announced a replacement player for the lineup.",
+      "Further roster updates are expected following the tournament."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Fans on social media are discussing the timing of the roster change and what it means for the future of Astralis. While some are nostalgic about Staehr's tenure with the team, others are eager to see who the organization will bring in next.",
+      "viewpoints": [
+        {
+          "stance": "Curious About the Future",
+          "detail": "Some community members are eager to see how Astralis will restructure their lineup once the tournament concludes. They believe a fresh face could bring new momentum to the team's competitive strategy."
+        },
+        {
+          "stance": "Cautious on Timing",
+          "detail": "Other fans are questioning the announcement timing ahead of such a major tournament like PGL Bucharest 2027. They hope it will not disrupt the team's focus and synergy on the server."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Counter-Strike",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "After PGL Bucharest 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/staehr-to-depart-astralis-after-pgl-bucharest-2027",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
+    "publishedAt": "2026-12-22T15:58:09.000Z"
+  },
+  {
     "id": "cc685739e23be952",
     "title": "Polygon Highlights the Best Video Game Hidden Gems of 2026",
     "summary": "Polygon has highlighted an eclectic list of overlooked video game hidden gems from 2026 that missed their top 50 list. The selections feature unique titles ranging from match-3 fairy tales to record store management simulators.",
@@ -661,57 +813,6 @@
     "url": "https://www.polygon.com/wishlister-dec-22",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-22T22:47:31.000Z"
-  },
-  {
-    "id": "b08b5d116cecb33d",
-    "title": "Staehr to Depart Astralis After PGL Bucharest 2027",
-    "summary": "Astralis has officially announced that Victor 'Staehr' Staehr will be leaving its Counter-Strike roster, with his departure scheduled to take place after PGL Bucharest 2027. Fans are tracking the upcoming roster changes as the team prepares for the tournament.",
-    "content": [
-      "Astralis has confirmed that Victor 'Staehr' Staehr will part ways with the organization's Counter-Strike roster. However, the player will remain with the team through the upcoming PGL Bucharest 2027 event before completing his exit.",
-      "The announcement marks a significant upcoming shift for the Astralis lineup as they head toward the high-stakes tournament. Details regarding who will replace Staehr following the conclusion of PGL Bucharest 2027 have not yet been disclosed by the organization.",
-      "Staehr has been a notable presence on the roster, and his impending departure adds an extra layer of narrative to the team's performance at the upcoming event. Supporters are watching closely to see how the squad will fare in their final tournament run together.",
-      "The organization has indicated that further updates regarding the roster composition will be provided in due course following the conclusion of PGL Bucharest 2027."
-    ],
-    "highlights": [
-      "Victor 'Staehr' Staehr is leaving the Astralis Counter-Strike roster.",
-      "The departure will occur after the completion of PGL Bucharest 2027.",
-      "Astralis has not yet announced a replacement player for the lineup.",
-      "Further roster updates are expected following the tournament."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Fans on social media are discussing the timing of the roster change and what it means for the future of Astralis. While some are nostalgic about Staehr's tenure with the team, others are eager to see who the organization will bring in next.",
-      "viewpoints": [
-        {
-          "stance": "Curious About the Future",
-          "detail": "Some community members are eager to see how Astralis will restructure their lineup once the tournament concludes. They believe a fresh face could bring new momentum to the team's competitive strategy."
-        },
-        {
-          "stance": "Cautious on Timing",
-          "detail": "Other fans are questioning the announcement timing ahead of such a major tournament like PGL Bucharest 2027. They hope it will not disrupt the team's focus and synergy on the server."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Counter-Strike",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "After PGL Bucharest 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/staehr-to-depart-astralis-after-pgl-bucharest-2027",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
-    "publishedAt": "2026-12-22T15:58:09.000Z"
   },
   {
     "id": "29dfc8c1f53f8eb4",
@@ -961,7 +1062,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
@@ -1071,56 +1172,6 @@
     "publishedAt": "2026-12-22T10:35:20.000Z"
   },
   {
-    "id": "d9819e45510415e0",
-    "title": "FaZe Clan Unveils Revamped FaZe Up Next CS2 Academy Roster",
-    "summary": "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster. This update is part of the ongoing FaZe Up Next academy project aimed at nurturing fresh talent.",
-    "content": [
-      "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster, marking a significant update for the organization's developmental pipeline. The fresh talent additions are part of the ongoing FaZe Up Next academy project, which focuses on identifying and cultivating rising players in the competitive scene.",
-      "Academy rosters serve as crucial stepping stones for aspiring esports athletes looking to break into the tier-one competitive circuit. By expanding and revamping their developmental lineup, FaZe Clan continues to invest in the grassroots level of Counter-Strike 2 esports.",
-      "The announcement highlights the organization's commitment to maintaining a competitive edge through both elite main rosters and structured talent pipelines. Fans and industry observers have closely monitored academy projects as major organizations increasingly look to homegrown talent for future success.",
-      "Further details regarding the exact player roster, coaching staff, and upcoming tournament schedules for the revamped academy team are expected to be revealed by the organization as the competitive season progresses."
-    ],
-    "highlights": [
-      "FaZe Clan signs four new players to its Counter-Strike academy roster.",
-      "The signings are part of the FaZe Up Next academy project.",
-      "The initiative focuses on nurturing and scouting fresh talent for competitive CS2."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing excitement over FaZe Clan's continued investment in grassroots esports talent. Many community members are eager to see how the new academy players will perform in upcoming developmental tournaments.",
-      "viewpoints": [
-        {
-          "stance": "Talent Development Support",
-          "detail": "Fans praise the organization for investing in young, up-and-coming players rather than solely relying on established star transfers. Many believe robust academy systems are essential for the long-term health of the competitive scene."
-        },
-        {
-          "stance": "Curiosity on Performance",
-          "detail": "Some community members are eager to see how quickly this newly formed academy lineup can gel against other tier-two developmental teams. Observers are watching closely to see if any of these prospects will eventually transition to the main roster."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Counter-Strike 2",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/faze-unveil-revamped-faze-up-next-cs2-academy-roster",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
-    "publishedAt": "2026-12-22T13:50:26.000Z"
-  },
-  {
     "id": "ce4c68968eac8fe2",
     "title": "PlayStation Deletes Christmas Tweet About Physical Games As Disc Backlash Explodes",
     "summary": "PlayStation recently deleted a nostalgic Christmas tweet referencing physical games under the tree after sparking immense community backlash. Gamers quickly seized the opportunity to criticize Sony's ongoing plans to end physical game production by 2028. The social media misstep highlights the deep discontent among players who value disc-based media and ownership.",
@@ -1171,44 +1222,43 @@
     "publishedAt": "2026-12-21T23:19:03.000Z"
   },
   {
-    "id": "4b58eb1cb3925c59",
-    "title": "Ingenious Redditor Builds $5 DIY Board to Wake PC and TV Using Just a Steam Controller",
-    "summary": "A resourceful community member has engineered a clever $5 hardware workaround that replicates the classic Steam Machine wake-up feature using a Steam Controller. By configuring an inexpensive nRF52840 board alongside a Home Assistant, users can boot up both their television and gaming rig with a single button press.",
+    "id": "d9819e45510415e0",
+    "title": "FaZe Clan Unveils Revamped FaZe Up Next CS2 Academy Roster",
+    "summary": "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster. This update is part of the ongoing FaZe Up Next academy project aimed at nurturing fresh talent.",
     "content": [
-      "Convenience is often highlighted as a major selling point for console gaming, but a dedicated PC setup can occasionally lack that seamless plug-and-play feel. Emulating one of the smartest features found in the historical Steam Machine, a Reddit user named lxk98 has successfully developed a budget-friendly workaround for just $5. Shared on the Steam Controller subreddit, a video demonstrates how simply pressing the Steam button on the controller wakes up both the host PC and the connected TV simultaneously.",
-      "To achieve this functionality, the creator programmed an nRF52840 board to act as a fake Steam Controller puck. The device bridges communication between the controller and a Bluetooth-enabled Home Assistant, which in turn transmits the wake commands to the hardware before stepping aside to let the actual controller connect natively. According to the developer, the custom board does not introduce noticeable latency or interference, ensuring the real controller links up seamlessly by the time the PC has finished booting.",
-      "For hobbyists interested in replicating the setup, the project requires purchasing a cheap nRF52840 development board, flashing it with the creator's custom wake setup available via GitHub, and integrating it with a Home Assistant setup that supports Bluetooth. Users must also configure specific prerequisites on their host machines, including enabling Wake-on-LAN within the BIOS and disabling Fast Startup inside Windows to ensure the PC can process the wake signal properly via Ethernet.",
-      "Despite its ingenuity, the community project does come with a few notable limitations. The current prototype is restricted by Bluetooth range and requires continuous USB power, though the creator has indicated that a low-power battery mode is currently in development. Furthermore, compatibility with motherboards that retain constant USB power while shut down has not yet been thoroughly tested, as it could potentially interfere with how the real puck transitions to the fake one."
+      "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster, marking a significant update for the organization's developmental pipeline. The fresh talent additions are part of the ongoing FaZe Up Next academy project, which focuses on identifying and cultivating rising players in the competitive scene.",
+      "Academy rosters serve as crucial stepping stones for aspiring esports athletes looking to break into the tier-one competitive circuit. By expanding and revamping their developmental lineup, FaZe Clan continues to invest in the grassroots level of Counter-Strike 2 esports.",
+      "The announcement highlights the organization's commitment to maintaining a competitive edge through both elite main rosters and structured talent pipelines. Fans and industry observers have closely monitored academy projects as major organizations increasingly look to homegrown talent for future success.",
+      "Further details regarding the exact player roster, coaching staff, and upcoming tournament schedules for the revamped academy team are expected to be revealed by the organization as the competitive season progresses."
     ],
     "highlights": [
-      "A Reddit user created a $5 DIY hardware board that wakes up a PC and television using a Steam Controller.",
-      "The setup uses an nRF52840 board masquerading as a fake Steam puck to communicate with a Bluetooth Home Assistant.",
-      "Enabling Wake-on-LAN in the BIOS and turning off Windows Fast Startup are required prerequisites for the project.",
-      "Current limitations include Bluetooth range restrictions and the requirement for continuous USB power during operation."
+      "FaZe Clan signs four new players to its Counter-Strike academy roster.",
+      "The signings are part of the FaZe Up Next academy project.",
+      "The initiative focuses on nurturing and scouting fresh talent for competitive CS2."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
-        "Reddit",
         "X / Twitter",
+        "Reddit",
         "YouTube"
       ],
-      "summary": "Community members on the Steam Controller subreddit have reacted with immense enthusiasm and praise for the creator's technical ingenuity. Many hardware hobbyists are calling it a brilliant callback to the original Steam Machine era that solves one of the biggest friction points of using a PC in the living room.",
+      "summary": "Fans on social media are expressing excitement over FaZe Clan's continued investment in grassroots esports talent. Many community members are eager to see how the new academy players will perform in upcoming developmental tournaments.",
       "viewpoints": [
         {
-          "stance": "Brilliant Innovation",
-          "detail": "Many users praised the clever use of affordable hardware like the nRF52840 board to emulate features that official ecosystems often overlook. Supporters noted that it successfully bridges the gap between PC flexibility and console-like convenience."
+          "stance": "Talent Development Support",
+          "detail": "Fans praise the organization for investing in young, up-and-coming players rather than solely relying on established star transfers. Many believe robust academy systems are essential for the long-term health of the competitive scene."
         },
         {
-          "stance": "Practical Limitations",
-          "detail": "Some technical enthusiasts pointed out potential hurdles regarding range constraints and motherboards that keep USB ports powered down states. However, most agreed that for a five-dollar project, the troubleshooting effort is well worth the payoff."
+          "stance": "Curiosity on Performance",
+          "detail": "Some community members are eager to see how quickly this newly formed academy lineup can gel against other tier-two developmental teams. Observers are watching closely to see if any of these prospects will eventually transition to the main roster."
         }
       ]
     },
-    "category": "PC",
-    "gameTitle": "",
+    "category": "Industry",
+    "gameTitle": "Counter-Strike 2",
     "gameScale": "AAA",
-    "fanbaseScore": 7,
+    "fanbaseScore": 9,
     "isUpcoming": false,
     "isRumor": false,
     "releaseWindow": "",
@@ -1216,10 +1266,10 @@
     "controversyAngle": "",
     "isTrending": true,
     "importance": 5,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too",
-    "image": "https://cdn.mos.cms.futurecdn.net/PPeUgPLyMSJCkf7eAxhwhZ-1920-80.jpg",
-    "publishedAt": "2026-12-22T13:44:09.000Z"
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/faze-unveil-revamped-faze-up-next-cs2-academy-roster",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
+    "publishedAt": "2026-12-22T13:50:26.000Z"
   },
   {
     "id": "6152560532980ccb",
@@ -1323,6 +1373,57 @@
     "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases",
     "image": "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg",
     "publishedAt": "2026-12-21T20:37:14.000Z"
+  },
+  {
+    "id": "4b58eb1cb3925c59",
+    "title": "Ingenious Redditor Builds $5 DIY Board to Wake PC and TV Using Just a Steam Controller",
+    "summary": "A resourceful community member has engineered a clever $5 hardware workaround that replicates the classic Steam Machine wake-up feature using a Steam Controller. By configuring an inexpensive nRF52840 board alongside a Home Assistant, users can boot up both their television and gaming rig with a single button press.",
+    "content": [
+      "Convenience is often highlighted as a major selling point for console gaming, but a dedicated PC setup can occasionally lack that seamless plug-and-play feel. Emulating one of the smartest features found in the historical Steam Machine, a Reddit user named lxk98 has successfully developed a budget-friendly workaround for just $5. Shared on the Steam Controller subreddit, a video demonstrates how simply pressing the Steam button on the controller wakes up both the host PC and the connected TV simultaneously.",
+      "To achieve this functionality, the creator programmed an nRF52840 board to act as a fake Steam Controller puck. The device bridges communication between the controller and a Bluetooth-enabled Home Assistant, which in turn transmits the wake commands to the hardware before stepping aside to let the actual controller connect natively. According to the developer, the custom board does not introduce noticeable latency or interference, ensuring the real controller links up seamlessly by the time the PC has finished booting.",
+      "For hobbyists interested in replicating the setup, the project requires purchasing a cheap nRF52840 development board, flashing it with the creator's custom wake setup available via GitHub, and integrating it with a Home Assistant setup that supports Bluetooth. Users must also configure specific prerequisites on their host machines, including enabling Wake-on-LAN within the BIOS and disabling Fast Startup inside Windows to ensure the PC can process the wake signal properly via Ethernet.",
+      "Despite its ingenuity, the community project does come with a few notable limitations. The current prototype is restricted by Bluetooth range and requires continuous USB power, though the creator has indicated that a low-power battery mode is currently in development. Furthermore, compatibility with motherboards that retain constant USB power while shut down has not yet been thoroughly tested, as it could potentially interfere with how the real puck transitions to the fake one."
+    ],
+    "highlights": [
+      "A Reddit user created a $5 DIY hardware board that wakes up a PC and television using a Steam Controller.",
+      "The setup uses an nRF52840 board masquerading as a fake Steam puck to communicate with a Bluetooth Home Assistant.",
+      "Enabling Wake-on-LAN in the BIOS and turning off Windows Fast Startup are required prerequisites for the project.",
+      "Current limitations include Bluetooth range restrictions and the requirement for continuous USB power during operation."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Community members on the Steam Controller subreddit have reacted with immense enthusiasm and praise for the creator's technical ingenuity. Many hardware hobbyists are calling it a brilliant callback to the original Steam Machine era that solves one of the biggest friction points of using a PC in the living room.",
+      "viewpoints": [
+        {
+          "stance": "Brilliant Innovation",
+          "detail": "Many users praised the clever use of affordable hardware like the nRF52840 board to emulate features that official ecosystems often overlook. Supporters noted that it successfully bridges the gap between PC flexibility and console-like convenience."
+        },
+        {
+          "stance": "Practical Limitations",
+          "detail": "Some technical enthusiasts pointed out potential hurdles regarding range constraints and motherboards that keep USB ports powered down states. However, most agreed that for a five-dollar project, the troubleshooting effort is well worth the payoff."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too",
+    "image": "https://cdn.mos.cms.futurecdn.net/PPeUgPLyMSJCkf7eAxhwhZ-1920-80.jpg",
+    "publishedAt": "2026-12-22T13:44:09.000Z"
   },
   {
     "id": "5f00c4b9227f9211",
@@ -1476,56 +1577,6 @@
     "publishedAt": "2026-12-21T21:23:28.000Z"
   },
   {
-    "id": "ca29e1107b1e9f8f",
-    "title": "Destiny: Rising Mobile Spin-Off Shutting Down Next Year as NetEase Pulls the Plug",
-    "summary": "Publisher NetEase has announced that the mobile spin-off Destiny: Rising will officially shut down on February 21, 2027. The sudden closure comes alongside Destiny 2's final update, marking a bleak period for new content in the franchise.",
-    "content": [
-      "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update, the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future.",
-      "An end-of-service memo on the game's home page stated that Destiny: Rising will officially cease operations on February 21, 2027 at 23:00 PST. From that date forward, all online servers will be shut down after taking players through locations like Haven, Jiangshi Metro, and the Red Sea Rift.",
-      "The MMO FPS free-to-play spin-off has already been removed from digital storefronts, and NetEase has disabled new user registrations. In-game top-ups and microtransactions have also been disabled ahead of its imminent demise.",
-      "Destiny: Rising first came out in August 2025, taking players to an alternate timeline version of Bungie's popular sci-fi universe with a shared world and gacha elements. Meanwhile, Bungie gave its mainline live-service shooter a final hurrah this summer, though Sony and Bungie subsequently laid off most of the Destiny team despite player resurgences."
-    ],
-    "highlights": [
-      "Destiny: Rising will shut down its online servers on February 21, 2027.",
-      "The mobile game has already been removed from digital storefronts with registrations and microtransactions disabled.",
-      "The spin-off originally launched in August 2025 as an alternate-timeline gacha looter shooter."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players and fans are expressing deep frustration over the rapid shutdown of Destiny: Rising and the broader state of the franchise following massive studio layoffs. Many are criticizing the fragile nature of live-service and mobile titles, while others feel disheartened that alternate-timeline stories are being erased so quickly.",
-      "viewpoints": [
-        {
-          "stance": "Mobile Game Frustration",
-          "detail": "Fans who enjoyed the alternate-timeline spin-off are upset that the game is disappearing entirely after such a short lifespan. Many point out how digital storefront removals and server shutdowns completely erase consumer purchases."
-        },
-        {
-          "stance": "Broader Franchise Anxiety",
-          "detail": "Community members are heavily worried about the future of the entire Destiny universe amid recent studio layoffs and Destiny 2 entering its final update phase. Players feel that management decisions continue to undermine the dedication of the fanbase."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Destiny: Rising",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "February 21, 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
-    "image": "https://assetsio.gnwcdn.com/destiny-2-cayde-6-dead.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-21T19:00:20.000Z"
-  },
-  {
     "id": "ed73a60d44edf4e3",
     "title": "Why Grand Theft Auto 6 Claims VGC's Game of the Year 2026 Crown",
     "summary": "Rockstar Games has secured VGC's Game of the Year 2026 title with its modern open-world masterpiece. Critics and players alike are celebrating the unprecedented depth and ambition of the latest entry in the iconic franchise.",
@@ -1575,6 +1626,56 @@
     "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026",
     "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-21T13:15:23.000Z"
+  },
+  {
+    "id": "ca29e1107b1e9f8f",
+    "title": "Destiny: Rising Mobile Spin-Off Shutting Down Next Year as NetEase Pulls the Plug",
+    "summary": "Publisher NetEase has announced that the mobile spin-off Destiny: Rising will officially shut down on February 21, 2027. The sudden closure comes alongside Destiny 2's final update, marking a bleak period for new content in the franchise.",
+    "content": [
+      "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update, the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future.",
+      "An end-of-service memo on the game's home page stated that Destiny: Rising will officially cease operations on February 21, 2027 at 23:00 PST. From that date forward, all online servers will be shut down after taking players through locations like Haven, Jiangshi Metro, and the Red Sea Rift.",
+      "The MMO FPS free-to-play spin-off has already been removed from digital storefronts, and NetEase has disabled new user registrations. In-game top-ups and microtransactions have also been disabled ahead of its imminent demise.",
+      "Destiny: Rising first came out in August 2025, taking players to an alternate timeline version of Bungie's popular sci-fi universe with a shared world and gacha elements. Meanwhile, Bungie gave its mainline live-service shooter a final hurrah this summer, though Sony and Bungie subsequently laid off most of the Destiny team despite player resurgences."
+    ],
+    "highlights": [
+      "Destiny: Rising will shut down its online servers on February 21, 2027.",
+      "The mobile game has already been removed from digital storefronts with registrations and microtransactions disabled.",
+      "The spin-off originally launched in August 2025 as an alternate-timeline gacha looter shooter."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players and fans are expressing deep frustration over the rapid shutdown of Destiny: Rising and the broader state of the franchise following massive studio layoffs. Many are criticizing the fragile nature of live-service and mobile titles, while others feel disheartened that alternate-timeline stories are being erased so quickly.",
+      "viewpoints": [
+        {
+          "stance": "Mobile Game Frustration",
+          "detail": "Fans who enjoyed the alternate-timeline spin-off are upset that the game is disappearing entirely after such a short lifespan. Many point out how digital storefront removals and server shutdowns completely erase consumer purchases."
+        },
+        {
+          "stance": "Broader Franchise Anxiety",
+          "detail": "Community members are heavily worried about the future of the entire Destiny universe amid recent studio layoffs and Destiny 2 entering its final update phase. Players feel that management decisions continue to undermine the dedication of the fanbase."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Destiny: Rising",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "February 21, 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
+    "image": "https://assetsio.gnwcdn.com/destiny-2-cayde-6-dead.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-21T19:00:20.000Z"
   },
   {
     "id": "4fb6dcabf6aec4e0",
@@ -1730,57 +1831,6 @@
     "publishedAt": "2026-12-21T16:09:46.000Z"
   },
   {
-    "id": "447dfe43f0d2a9e6",
-    "title": "Unseen Footage of Cancelled Mass Effect Universe Project Surfaces Online",
-    "summary": "Newly leaked development footage has appeared online, offering gamers a rare look at the gameplay for a cancelled Mass Effect Universe project. The discovery has quickly sparked curiosity across the gaming community regarding what could have been.",
-    "content": [
-      "New in-development footage for Mass Effect Universe has recently surfaced online, giving fans an unexpected glimpse into a cancelled title within the beloved franchise. The leaked video showcases early gameplay elements from the project, though details surrounding its original scope remain scarce.",
-      "The emergence of this footage highlights the often turbulent behind-the-scenes nature of game development, where ambitious spin-offs and side projects are frequently scrapped by major studios before ever seeing the light of day. Fans of the franchise have long been eager for any new content set in the Mass Effect universe, making this leak a major point of interest.",
-      "As the footage continues to circulate across various gaming forums and social media platforms, questions are being raised about what specific stage of development the project reached before its cancellation. However, neither the publisher nor the development team has officially commented on the newly surfaced material.",
-      "This discovery serves as another reminder of the vast amounts of unreleased content that occasionally escape from internal studio archives. For longtime fans of the sci-fi RPG series, it provides a bittersweet look at a path the franchise ultimately chose not to pursue."
-    ],
-    "highlights": [
-      "Development footage for a cancelled Mass Effect Universe project leaked online.",
-      "The video provides a rare look at early gameplay and project concepts.",
-      "Fans have reacted with strong curiosity and nostalgia across social media platforms.",
-      "No official statements have been released by the studio regarding the leak."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Community reaction is split between intense fascination over seeing lost game footage and disappointment that the project was never completed. Many fans are dissecting every second of the video for clues about the game's mechanics, while others question the ethics of sharing leaked internal development files.",
-      "viewpoints": [
-        {
-          "stance": "Fascinated Archeology",
-          "detail": "Many players are thrilled to get any window into cancelled BioWare projects, comparing it to historical gaming artifacts. They argue that seeing raw development builds helps the community appreciate the realities of game design."
-        },
-        {
-          "stance": "Skeptical Caution",
-          "detail": "Other community members warn against reading too much into early prototypes that were clearly abandoned for valid reasons. They believe focusing on leaked scraps only stirs up unnecessary speculation about games that were never meant to be released."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Mass Effect Universe",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/new-mass-effect-universe-development-footage-surfaces-online",
-    "image": "https://kotaku.com/app/uploads/2026/10/meuniverse-1280x720.jpg",
-    "publishedAt": "2026-12-21T20:41:12.000Z"
-  },
-  {
     "id": "1c448985ffaa8db1",
     "title": "BioShock Creator Ken Levine Says GTA 6 Is The Only Game This Gen To Feel Truly Next-Gen",
     "summary": "BioShock creator Ken Levine recently praised Rockstar's GTA 6 for injecting a much-needed spark into the gaming industry. Levine noted that while most current-generation titles struggle to feel innovative, Rockstar successfully pushed the boundaries of immersion.",
@@ -1831,6 +1881,57 @@
     "url": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_14.jpg?w=1200",
     "publishedAt": "2026-12-21T14:37:13.000Z"
+  },
+  {
+    "id": "447dfe43f0d2a9e6",
+    "title": "Unseen Footage of Cancelled Mass Effect Universe Project Surfaces Online",
+    "summary": "Newly leaked development footage has appeared online, offering gamers a rare look at the gameplay for a cancelled Mass Effect Universe project. The discovery has quickly sparked curiosity across the gaming community regarding what could have been.",
+    "content": [
+      "New in-development footage for Mass Effect Universe has recently surfaced online, giving fans an unexpected glimpse into a cancelled title within the beloved franchise. The leaked video showcases early gameplay elements from the project, though details surrounding its original scope remain scarce.",
+      "The emergence of this footage highlights the often turbulent behind-the-scenes nature of game development, where ambitious spin-offs and side projects are frequently scrapped by major studios before ever seeing the light of day. Fans of the franchise have long been eager for any new content set in the Mass Effect universe, making this leak a major point of interest.",
+      "As the footage continues to circulate across various gaming forums and social media platforms, questions are being raised about what specific stage of development the project reached before its cancellation. However, neither the publisher nor the development team has officially commented on the newly surfaced material.",
+      "This discovery serves as another reminder of the vast amounts of unreleased content that occasionally escape from internal studio archives. For longtime fans of the sci-fi RPG series, it provides a bittersweet look at a path the franchise ultimately chose not to pursue."
+    ],
+    "highlights": [
+      "Development footage for a cancelled Mass Effect Universe project leaked online.",
+      "The video provides a rare look at early gameplay and project concepts.",
+      "Fans have reacted with strong curiosity and nostalgia across social media platforms.",
+      "No official statements have been released by the studio regarding the leak."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Community reaction is split between intense fascination over seeing lost game footage and disappointment that the project was never completed. Many fans are dissecting every second of the video for clues about the game's mechanics, while others question the ethics of sharing leaked internal development files.",
+      "viewpoints": [
+        {
+          "stance": "Fascinated Archeology",
+          "detail": "Many players are thrilled to get any window into cancelled BioWare projects, comparing it to historical gaming artifacts. They argue that seeing raw development builds helps the community appreciate the realities of game design."
+        },
+        {
+          "stance": "Skeptical Caution",
+          "detail": "Other community members warn against reading too much into early prototypes that were clearly abandoned for valid reasons. They believe focusing on leaked scraps only stirs up unnecessary speculation about games that were never meant to be released."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Mass Effect Universe",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/new-mass-effect-universe-development-footage-surfaces-online",
+    "image": "https://kotaku.com/app/uploads/2026/10/meuniverse-1280x720.jpg",
+    "publishedAt": "2026-12-21T20:41:12.000Z"
   },
   {
     "id": "32c0f03f750b71a5",
@@ -1986,55 +2087,6 @@
     "publishedAt": "2026-12-21T11:45:00.000Z"
   },
   {
-    "id": "7cee8a67a79d8930",
-    "title": "Destiny: Rising Spin-Off Goes Offline Less Than Three Years After Launch",
-    "summary": "Bungie and NetEase's sci-fi looter shooter mobile experiment, Destiny: Rising, is shutting down its servers permanently in less than three years. The sudden closure marks a swift end for the portable spin-off in the broader Destiny universe.",
-    "content": [
-      "The sci-fi looter shooter mobile experiment known as Destiny: Rising is officially coming to an end. Sources indicate the title will go offline less than three years after its initial launch, cutting short its tenure in the mobile gaming space.",
-      "Developed as an ambitious portable spin-off exploring an alternate timeline within the beloved Bungie franchise, the game attempted to bring the iconic gunplay and looter shooter mechanics to smartphones and tablets.",
-      "Despite initial curiosity from fans looking to experience the universe on the go, the title struggled to maintain the necessary player retention and engagement to justify ongoing live-service support.",
-      "The impending shutdown highlights the persistent difficulties high-profile publishers face when translating complex AAA console and PC franchises into viable long-term mobile experiences."
-    ],
-    "highlights": [
-      "Destiny: Rising is officially shutting down its servers.",
-      "The mobile spin-off will go offline in under three years.",
-      "The game aimed to bring franchise mechanics to portable devices."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Community reaction on social media has been a mix of resignation and disappointment regarding the volatility of mobile spin-offs. While some mourn the loss of the alternate timeline lore, others point out that mobile live-service adaptations rarely survive long-term in a crowded market.",
-      "viewpoints": [
-        {
-          "stance": "Mobile Fatigue",
-          "detail": "Many players expressed little surprise, noting that big-budget mobile adaptations frequently struggle to retain audiences against established mobile giants. Fans argue that the core audience prefers playing the main franchise titles on PC and consoles."
-        },
-        {
-          "stance": "Lost Lore",
-          "detail": "Lore enthusiasts voiced frustration over the permanent loss of unique story content and alternate timeline world-building introduced exclusively in the spin-off. Several users criticized the live-service model for rendering games entirely inaccessible once servers close."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Destiny: Rising",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/gacha-spin-off-destiny-rising-will-officially-go-offline-less-than-three-years-after-launching-2001011651",
-    "image": "https://kotaku.com/app/uploads/2026/12/destiny-rising.jpg",
-    "publishedAt": "2026-12-21T14:12:56.000Z"
-  },
-  {
     "id": "b371ff918552ceab",
     "title": "Who Dies in 'Avengers: Doomsday' and Who Survives the Multiverse Collapse?",
     "summary": "Avengers: Doomsday brings devastating consequences to the Marvel Cinematic Universe as Doctor Doom takes control of the multiverse. The epic crossover event features shocking deaths, massive battles, and sets the stage for Avengers: Secret Wars.",
@@ -2084,6 +2136,55 @@
     "url": "https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-072026-c32e54dc0c884527bec953d8a23aaf8d.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-21T04:00:17.000Z"
+  },
+  {
+    "id": "7cee8a67a79d8930",
+    "title": "Destiny: Rising Spin-Off Goes Offline Less Than Three Years After Launch",
+    "summary": "Bungie and NetEase's sci-fi looter shooter mobile experiment, Destiny: Rising, is shutting down its servers permanently in less than three years. The sudden closure marks a swift end for the portable spin-off in the broader Destiny universe.",
+    "content": [
+      "The sci-fi looter shooter mobile experiment known as Destiny: Rising is officially coming to an end. Sources indicate the title will go offline less than three years after its initial launch, cutting short its tenure in the mobile gaming space.",
+      "Developed as an ambitious portable spin-off exploring an alternate timeline within the beloved Bungie franchise, the game attempted to bring the iconic gunplay and looter shooter mechanics to smartphones and tablets.",
+      "Despite initial curiosity from fans looking to experience the universe on the go, the title struggled to maintain the necessary player retention and engagement to justify ongoing live-service support.",
+      "The impending shutdown highlights the persistent difficulties high-profile publishers face when translating complex AAA console and PC franchises into viable long-term mobile experiences."
+    ],
+    "highlights": [
+      "Destiny: Rising is officially shutting down its servers.",
+      "The mobile spin-off will go offline in under three years.",
+      "The game aimed to bring franchise mechanics to portable devices."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Community reaction on social media has been a mix of resignation and disappointment regarding the volatility of mobile spin-offs. While some mourn the loss of the alternate timeline lore, others point out that mobile live-service adaptations rarely survive long-term in a crowded market.",
+      "viewpoints": [
+        {
+          "stance": "Mobile Fatigue",
+          "detail": "Many players expressed little surprise, noting that big-budget mobile adaptations frequently struggle to retain audiences against established mobile giants. Fans argue that the core audience prefers playing the main franchise titles on PC and consoles."
+        },
+        {
+          "stance": "Lost Lore",
+          "detail": "Lore enthusiasts voiced frustration over the permanent loss of unique story content and alternate timeline world-building introduced exclusively in the spin-off. Several users criticized the live-service model for rendering games entirely inaccessible once servers close."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Destiny: Rising",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/gacha-spin-off-destiny-rising-will-officially-go-offline-less-than-three-years-after-launching-2001011651",
+    "image": "https://kotaku.com/app/uploads/2026/12/destiny-rising.jpg",
+    "publishedAt": "2026-12-21T14:12:56.000Z"
   },
   {
     "id": "ed9be5bb8651fd9b",
@@ -2950,107 +3051,5 @@
     "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals",
     "image": "https://cdn.mos.cms.futurecdn.net/39RV38Swd4km7KFgto3EUE-1920-80.jpg",
     "publishedAt": "2026-12-20T21:27:12.000Z"
-  },
-  {
-    "id": "bcb2616e457564b9",
-    "title": "Gentle Mates Triumphs in Project Blender 2026 Phase 3 Pre-Season",
-    "summary": "Gentle Mates has claimed victory in Phase 3 of Project Blender 2026, setting a strong pre-season marker for their Valorant roster. Fans and analysts are taking note of this early success as the competitive scene prepares for the upcoming season.",
-    "content": [
-      "Gentle Mates' Valorant roster has made a definitive statement ahead of the competitive season by winning Project Blender 2026 Phase 3. The victory serves as a powerful pre-season marker for the team as they look to establish dominance in the broader esports ecosystem.",
-      "Project Blender has consistently served as a vital testing ground for competitive Valorant teams looking to fine-tune their strategies and roster compositions. By securing this phase win, Gentle Mates demonstrates effective early-season form and tactical cohesion against high-tier opposition.",
-      "While pre-season tournaments do not carry VCT points, they provide crucial momentum and psychological advantages for organizations heading into official regional circuits. The performance of Gentle Mates indicates that their off-season preparations and player integrations are yielding positive competitive results.",
-      "Esports enthusiasts and followers of the Valorant scene have been closely monitoring these developmental matches to gauge which rosters might break out when the official leagues commence. Gentle Mates will undoubtedly look to carry this winning momentum forward into their upcoming official fixtures."
-    ],
-    "highlights": [
-      "Gentle Mates won Project Blender 2026 Phase 3.",
-      "The victory serves as an important pre-season marker for the Valorant roster.",
-      "Phase wins in Project Blender help teams build crucial early-season momentum."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Fans of Gentle Mates are expressing excitement and optimism across social media following the team's decisive pre-season tournament win. Community discussions highlight the impressive teamwork displayed throughout Phase 3 and debate how this early form will translate into the official VCT circuits.",
-      "viewpoints": [
-        {
-          "stance": "Optimistic Supporter",
-          "detail": "Supporters believe this pre-season victory proves Gentle Mates has addressed past roster issues and is ready to compete at the highest level. Many are praising the individual clutch plays and the overall strategic depth shown during Phase 3."
-        },
-        {
-          "stance": "Cautious Analyst",
-          "detail": "Some community members urge caution, reminding others that pre-season events often feature teams experimenting with compositions rather than playing at peak form. However, they still acknowledge that winning is better for team morale than early losses."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Valorant",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gentle-mates-win-project-blender-2026-phase-3",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/valorant-short-film-january-2027-fade.jpg",
-    "publishedAt": "2026-12-20T21:24:43.000Z"
-  },
-  {
-    "id": "bd60adde75179832",
-    "title": "Arrowhead Finally Fixes Helldivers 2's Annoying Stratagem Bouncing and Hellpod Steering",
-    "summary": "Arrowhead Games is addressing long-running frustrations in Helldivers 2 regarding stratagem bouncing and uncontrollable hellpod descents. Originally implemented as failsafes, these systems became overly restrictive as the live-service shooter expanded with dense urban environments and new map objects.",
-    "content": [
-      "If you have played Helldivers 2 over the past year, you likely encountered situations where your called-down stratagem failed to land where directed, or your hellpod became locked into a direct, uncontrollable descent. Both issues have been long-running annoyances for the community, but developer Arrowhead was previously occupied with larger tasks like overhauling the game's entire galactic war.",
-      "In a recent Steam post, Arrowhead explained that these frustrating behaviors were actually deliberately implemented failsafes rather than bugs. They were originally designed to prevent support stratagems from landing in inaccessible locations and to stop hellpods from blocking key objectives or interactable items.",
-      "However, as Helldivers 2 grew and expanded its live-service operations, these protective mechanisms began to crumble under their own weight. The addition of dense urban areas like megafactories and megacities inadvertently created invisible overlapping barriers, dramatically increasing the frequency of stratagem bouncing and heavily restricting hellpod steering.",
-      "Rather than simply deactivating the systems—which would only reintroduce the original problems they were meant to solve—Arrowhead is rolling out a nuanced solution. Super destroyers will now reposition faster and aim better for more precise orbital strikes, and when stratagems do fail outright, players will receive a clear explanation for the failure alongside a reset cooldown so they can retry quickly.",
-      "Arrowhead is currently testing these upcoming changes and plans to introduce them to the live game in February. The studio looks forward to announcing a specific release date for the update closer to the actual launch window."
-    ],
-    "highlights": [
-      "Arrowhead is overhauling Helldivers 2's frustrating stratagem bouncing and hellpod steering mechanisms.",
-      "The mechanics were originally failsafes to stop items from blocking objectives or landing in inaccessible spots.",
-      "New updates will feature faster super destroyer repositioning and clear notifications when stratagems fail, complete with a cooldown reset.",
-      "The patch is currently in testing and scheduled for release in February."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players across Steam and Reddit are expressing widespread relief and excitement that Arrowhead is finally tackling two of the game's most frustrating legacy mechanics. Many fans are praising the developer's transparency regarding why the systems were acting up in dense urban environments, though some remain cautious to see how the fixes play out in actual gameplay.",
-      "viewpoints": [
-        {
-          "stance": "Praising Transparency",
-          "detail": "Many community members appreciate Arrowhead explaining the technical reasoning behind stratagem bouncing rather than dismissing it as a simple bug. Knowing that failed throws will now refund cooldowns has generated a lot of goodwill among regular players."
-        },
-        {
-          "stance": "Cautious Optimism",
-          "detail": "Some veteran players note that while the fixes sound promising on paper, they want to see how the new system handles chaotic high-difficulty extractions. There is eagerness to test whether the faster super destroyer positioning truly eliminates unfair deaths."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Helldivers 2",
-    "gameScale": "AA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "February",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight",
-    "image": "https://cdn.mos.cms.futurecdn.net/Ezff6eq7GdhApmB5Dax2Zi-1920-80.jpg",
-    "publishedAt": "2026-12-20T11:09:28.000Z"
   }
 ]

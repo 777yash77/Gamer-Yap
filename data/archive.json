@@ -1,5 +1,55 @@
 [
   {
+    "id": "bcb2616e457564b9",
+    "title": "Gentle Mates Triumphs in Project Blender 2026 Phase 3 Pre-Season",
+    "summary": "Gentle Mates has claimed victory in Phase 3 of Project Blender 2026, setting a strong pre-season marker for their Valorant roster. Fans and analysts are taking note of this early success as the competitive scene prepares for the upcoming season.",
+    "content": [
+      "Gentle Mates' Valorant roster has made a definitive statement ahead of the competitive season by winning Project Blender 2026 Phase 3. The victory serves as a powerful pre-season marker for the team as they look to establish dominance in the broader esports ecosystem.",
+      "Project Blender has consistently served as a vital testing ground for competitive Valorant teams looking to fine-tune their strategies and roster compositions. By securing this phase win, Gentle Mates demonstrates effective early-season form and tactical cohesion against high-tier opposition.",
+      "While pre-season tournaments do not carry VCT points, they provide crucial momentum and psychological advantages for organizations heading into official regional circuits. The performance of Gentle Mates indicates that their off-season preparations and player integrations are yielding positive competitive results.",
+      "Esports enthusiasts and followers of the Valorant scene have been closely monitoring these developmental matches to gauge which rosters might break out when the official leagues commence. Gentle Mates will undoubtedly look to carry this winning momentum forward into their upcoming official fixtures."
+    ],
+    "highlights": [
+      "Gentle Mates won Project Blender 2026 Phase 3.",
+      "The victory serves as an important pre-season marker for the Valorant roster.",
+      "Phase wins in Project Blender help teams build crucial early-season momentum."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Fans of Gentle Mates are expressing excitement and optimism across social media following the team's decisive pre-season tournament win. Community discussions highlight the impressive teamwork displayed throughout Phase 3 and debate how this early form will translate into the official VCT circuits.",
+      "viewpoints": [
+        {
+          "stance": "Optimistic Supporter",
+          "detail": "Supporters believe this pre-season victory proves Gentle Mates has addressed past roster issues and is ready to compete at the highest level. Many are praising the individual clutch plays and the overall strategic depth shown during Phase 3."
+        },
+        {
+          "stance": "Cautious Analyst",
+          "detail": "Some community members urge caution, reminding others that pre-season events often feature teams experimenting with compositions rather than playing at peak form. However, they still acknowledge that winning is better for team morale than early losses."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Valorant",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/gentle-mates-win-project-blender-2026-phase-3",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/valorant-short-film-january-2027-fade.jpg",
+    "publishedAt": "2026-12-20T21:24:43.000Z"
+  },
+  {
     "id": "e86cf57490c3e46a",
     "title": "Former Destiny Designer Advises Developers To Ignore Reddit",
     "summary": "Former Destiny designer Max Nichols has advised fellow game developers to ignore Reddit when building multiplayer games. Nichols revealed that teams frequently checked the platform multiple times a week, highlighting the challenge of balancing real player data with noisy community perceptions.",
@@ -304,6 +354,58 @@
     "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
     "image": "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-20T12:31:00.000Z"
+  },
+  {
+    "id": "bd60adde75179832",
+    "title": "Arrowhead Finally Fixes Helldivers 2's Annoying Stratagem Bouncing and Hellpod Steering",
+    "summary": "Arrowhead Games is addressing long-running frustrations in Helldivers 2 regarding stratagem bouncing and uncontrollable hellpod descents. Originally implemented as failsafes, these systems became overly restrictive as the live-service shooter expanded with dense urban environments and new map objects.",
+    "content": [
+      "If you have played Helldivers 2 over the past year, you likely encountered situations where your called-down stratagem failed to land where directed, or your hellpod became locked into a direct, uncontrollable descent. Both issues have been long-running annoyances for the community, but developer Arrowhead was previously occupied with larger tasks like overhauling the game's entire galactic war.",
+      "In a recent Steam post, Arrowhead explained that these frustrating behaviors were actually deliberately implemented failsafes rather than bugs. They were originally designed to prevent support stratagems from landing in inaccessible locations and to stop hellpods from blocking key objectives or interactable items.",
+      "However, as Helldivers 2 grew and expanded its live-service operations, these protective mechanisms began to crumble under their own weight. The addition of dense urban areas like megafactories and megacities inadvertently created invisible overlapping barriers, dramatically increasing the frequency of stratagem bouncing and heavily restricting hellpod steering.",
+      "Rather than simply deactivating the systems—which would only reintroduce the original problems they were meant to solve—Arrowhead is rolling out a nuanced solution. Super destroyers will now reposition faster and aim better for more precise orbital strikes, and when stratagems do fail outright, players will receive a clear explanation for the failure alongside a reset cooldown so they can retry quickly.",
+      "Arrowhead is currently testing these upcoming changes and plans to introduce them to the live game in February. The studio looks forward to announcing a specific release date for the update closer to the actual launch window."
+    ],
+    "highlights": [
+      "Arrowhead is overhauling Helldivers 2's frustrating stratagem bouncing and hellpod steering mechanisms.",
+      "The mechanics were originally failsafes to stop items from blocking objectives or landing in inaccessible spots.",
+      "New updates will feature faster super destroyer repositioning and clear notifications when stratagems fail, complete with a cooldown reset.",
+      "The patch is currently in testing and scheduled for release in February."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players across Steam and Reddit are expressing widespread relief and excitement that Arrowhead is finally tackling two of the game's most frustrating legacy mechanics. Many fans are praising the developer's transparency regarding why the systems were acting up in dense urban environments, though some remain cautious to see how the fixes play out in actual gameplay.",
+      "viewpoints": [
+        {
+          "stance": "Praising Transparency",
+          "detail": "Many community members appreciate Arrowhead explaining the technical reasoning behind stratagem bouncing rather than dismissing it as a simple bug. Knowing that failed throws will now refund cooldowns has generated a lot of goodwill among regular players."
+        },
+        {
+          "stance": "Cautious Optimism",
+          "detail": "Some veteran players note that while the fixes sound promising on paper, they want to see how the new system handles chaotic high-difficulty extractions. There is eagerness to test whether the faster super destroyer positioning truly eliminates unfair deaths."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Helldivers 2",
+    "gameScale": "AA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "February",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight",
+    "image": "https://cdn.mos.cms.futurecdn.net/Ezff6eq7GdhApmB5Dax2Zi-1920-80.jpg",
+    "publishedAt": "2026-12-20T11:09:28.000Z"
   },
   {
     "id": "425f24114244e358",
