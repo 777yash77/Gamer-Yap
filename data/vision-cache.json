@@ -1,4 +1,22 @@
 {
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Zelda-Direct-Ann_12-18-26.jpg::the legend of zelda": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features the official logo and branding for a Legend of Zelda Direct event, making it topically relevant to a trailer discussion, although it lacks character art like Gan",
+    "checkedAt": "2026-12-23T04:02:21.026Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bestrpgs.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:7-2026-best-rpgs": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a collage of multiple RPG characters, making it highly relevant to an article discussing the best RPGs of the year. The visuals are colorful, sharp, and engaging",
+    "checkedAt": "2026-12-23T04:02:02.532Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:6-indie-award-revea": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features vibrant and distinct key art from an indie game, making it highly relevant to an article about memorable indie game awards reveals. The composition is sharp, col",
+    "checkedAt": "2026-12-23T04:01:49.324Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:6-award-revea-still": {
     "ok": true,
     "score": 8,
@@ -1498,6 +1516,18 @@
     "score": 8,
     "reason": "The image shows a collection of physical PlayStation game cases and discs, which directly matches the industry news article about Sony phasing out physical PlayStation discs.",
     "checkedAt": "2026-12-09T08:02:08.172Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Zelda-Movie-Trailer_12-22-26.jpg::the legend of zelda": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features live-action concept art for the upcoming Legend of Zelda movie adaptation rather than a trailer screenshot focusing on Ganondorf or the game franchise mentioned ",
+    "checkedAt": "2026-12-23T04:02:16.477Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Movie-1.jpg?w=1200::the legend of zelda": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a fan-made or AI-generated live-action concept collage rather than official game or trailer art, violating the rule against live-action or unrelated mock-ups for",
+    "checkedAt": "2026-12-23T04:02:11.745Z"
   },
   "https://cdn.mos.cms.futurecdn.net/EseeswoR9VzDrHJkKe8LmU-1920-80.jpg::topic:xqc-strea-himse-cloni": {
     "ok": false,
@@ -3238,23 +3268,5 @@
     "score": 8,
     "reason": "The image features vibrant sci-fi card art that fits well with a Magic: The Gathering and Star Wars crossover theme, maintaining good visual quality and composition for a widescree",
     "checkedAt": "2026-12-09T06:02:14.498Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Arkheron.png?w=1200::arkheron": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features in-game characters and distinct art style fitting for the game Arkheron, making it relevant, and it is visually sharp, clear, and well-composed.",
-    "checkedAt": "2026-12-09T04:02:18.525Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_secretfacialhair_lead2.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from Grand Theft Auto 6, making it topically relevant to the achievement guide. It features sharp detail and good composition.",
-    "checkedAt": "2026-12-09T04:02:08.311Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-bulletproof-cars.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game screenshot featuring Grand Theft Auto 6, showing a convertible car with bullet holes in a vibrant street setting that fits the headline about sa",
-    "checkedAt": "2026-12-09T04:01:53.505Z"
   }
 }
