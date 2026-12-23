@@ -1,4 +1,28 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_horsesmystery_lead2.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an in-game screenshot from Grand Theft Auto 6, showing characters walking near horse statues which fits the four horses mystery guide theme. It is vibrant, sharp, and ",
+    "checkedAt": "2026-12-23T22:03:08.623Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/gta-6-lucia-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Manni Perez, the actress behind Lucia in GTA 6, in a music video context directly matching the article headline. Although the lighting is warm and dark, it is a ",
+    "checkedAt": "2026-12-23T22:02:28.005Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Steelslayer-Ann_12-23-26.jpg::hollow knight: silksong": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly features characters and the exact logo/title for the announced 'Steelslayer' expansion of Hollow Knight: Silksong. It is visually striking, high quality, and perf",
+    "checkedAt": "2026-12-23T22:02:15.919Z"
+  },
+  "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an official-looking in-game cutscene screenshot from Grand Theft Auto 6, featuring the protagonists Jason and Lucia embracing at night. It is topically relevant to the",
+    "checkedAt": "2026-12-23T22:01:54.448Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/MtQiefncSrQf9TbVtJ5QE7-1920-80.jpg::final fantasy xiv": {
     "ok": true,
     "score": 8,
@@ -178,12 +202,6 @@
     "score": 9,
     "reason": "The image features distinct, stylish key art depicting a pink-haired character drinking, matching the theme and title 'Drunken Goddess Reflux'. It has clean lines, vibrant characte",
     "checkedAt": "2026-12-22T20:02:28.369Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Witcher4LadyGaga.png?w=1200::the witcher 4": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image directly features Lady Gaga in front of The Witcher 4 branding, matching the headline topic of her casting, and has clear composition and good visual quality.",
-    "checkedAt": "2026-12-22T20:01:58.522Z"
   },
   "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -959,12 +977,6 @@
     "reason": "The image directly depicts the Godzilla DLC content for Dave the Diver mentioned in the headline, featuring vibrant in-game art, clear composition, and strong visual appeal.",
     "checkedAt": "2026-12-18T12:02:15.041Z"
   },
-  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the headline about the GTA 6 launch. The composition is sharp, dy",
-    "checkedAt": "2026-12-18T12:01:46.672Z"
-  },
   "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=1200&quality=85&format=jpg&auto=webp::guild wars 3": {
     "ok": true,
     "score": 8,
@@ -1487,12 +1499,6 @@
     "reason": "The image features a high-quality, cinematic character close-up from Until Dawn 2 showing realistic lighting and emotional depth, fitting the horror theme well, though it is a tigh",
     "checkedAt": "2026-12-14T02:02:46.481Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/path-of-exile-2-1-0-improvements-transforming-the-arpg-genre.jpg::path of exile 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art from Path of Exile 2 showing a sorceress casting fire magic, perfectly matching the game and article headline with high visual appeal.",
-    "checkedAt": "2026-12-13T22:02:46.182Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1654,6 +1660,12 @@
     "score": 3,
     "reason": "The article is about xQc cloning an indie game using AI and the impact on game demos, whereas the image is an unrelated gameplay screenshot of a space rocket simulation like Kerbal",
     "checkedAt": "2026-12-22T20:02:37.257Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Witcher4LadyGaga.png?w=1200::the witcher 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly features Lady Gaga in front of The Witcher 4 branding, matching the headline topic of her casting, and has clear composition and good visual quality.",
+    "checkedAt": "2026-12-22T20:01:58.522Z"
   },
   "https://kotaku.com/app/uploads/2026/12/xbox-red-ring3-1280x720.jpg::topic:xbox-live-down-right": {
     "ok": false,
@@ -2093,6 +2105,12 @@
     "reason": "The image is a high-quality, professional in-game cutscene screenshot from Grand Theft Auto 6, showing the protagonists Jason and Lucia in an emotional embrace at night. It is topi",
     "checkedAt": "2026-12-18T12:01:52.125Z"
   },
+  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the headline about the GTA 6 launch. The composition is sharp, dy",
+    "checkedAt": "2026-12-18T12:01:46.672Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/steam26-wintsale-1280x720.jpg::topic:steam-big-holid-winte": {
     "ok": false,
     "score": 3,
@@ -2464,6 +2482,12 @@
     "score": 9,
     "reason": "The image clearly depicts an atmospheric, sci-fi environment matching the Marathon aesthetic and the update's 'alien and weird' theme, featuring sharp composition, vibrant lighting",
     "checkedAt": "2026-12-14T00:02:40.494Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/path-of-exile-2-1-0-improvements-transforming-the-arpg-genre.jpg::path of exile 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art from Path of Exile 2 showing a sorceress casting fire magic, perfectly matching the game and article headline with high visual appeal.",
+    "checkedAt": "2026-12-13T22:02:46.182Z"
   },
   "https://cdn.mos.cms.futurecdn.net/tLSMqadpch44gnK34XX8MG-1920-80.jpg::grand theft auto 6": {
     "ok": true,
@@ -3376,17 +3400,5 @@
     "score": 9,
     "reason": "The image features Lucia from Grand Theft Auto 6, directly aligning with the headline discussing Lucia-related searches and GTA. The screenshot is sharp, well-composed, and visuall",
     "checkedAt": "2026-12-10T00:01:47.002Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/DokeV-Tease_12-09-26.jpg::dokev": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features the official DokeV logo and branding along with the text 'GAMEPLAY TEASER', making it directly relevant and visually appealing for an article about upcoming Doke",
-    "checkedAt": "2026-12-09T22:02:27.226Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/Twin-Peaks-The-Game-Revealed-at-Day-of-the-Devs.png::twin peaks": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is directly relevant to the Twin Peaks game announcement, featuring the iconic Welcome to Twin Peaks sign, platform logos, and title art. It is visually appealing and ser",
-    "checkedAt": "2026-12-09T22:02:04.352Z"
   }
 }
