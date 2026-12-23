@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/MtQiefncSrQf9TbVtJ5QE7-1920-80.jpg::final fantasy xiv": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly depicts the monster from Final Fantasy XIV referenced in the article, making it topically relevant. It is also clean, well-framed, and clearly captures the creat",
+    "checkedAt": "2026-12-23T20:03:54.785Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/highguard-atticus.png?w=1200&h=675&fit=crop&fm=webp&q=85::topic:13-bigge-cance-live": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features high-quality cinematic game art depicting a character aiming a futuristic weapon, which fits well with a general gaming industry article about canceled live-serv",
+    "checkedAt": "2026-12-23T20:03:19.800Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-headliners-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -383,12 +395,6 @@
     "reason": "The image is an infographic directly relevant to the article's headline about the most pre-ordered 2027 PlayStation games, featuring Fable and other titles clearly displayed.",
     "checkedAt": "2026-12-21T12:02:18.338Z"
   },
-  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, vibrant in-game screenshot depicting an atmospheric scene in Vice City with police activity, a yacht, and helicopters, fitting the Grand Theft Auto 6 t",
-    "checkedAt": "2026-12-21T12:01:41.387Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/qC25EMQMhVatGEy8CA7uHW.jpg::the witcher 4": {
     "ok": true,
     "score": 9,
@@ -586,6 +592,12 @@
     "score": 9,
     "reason": "The image features sharp, vibrant in-game art from Marathon, showing a distinctive character model that fits the game's aesthetic perfectly. It is well-composed and visually striki",
     "checkedAt": "2026-12-20T12:02:27.399Z"
+  },
+  "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::injustice 3": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clear, high-quality in-game screenshot from the Injustice franchise featuring Batwoman, perfectly matching the article's theme about reminiscing over the series.",
+    "checkedAt": "2026-12-20T08:03:08.733Z"
   },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Rabi-x-Laby-Forgotten-Story_12-18-26.jpg::rabi x laby: the forgotten story": {
     "ok": true,
@@ -1475,23 +1487,11 @@
     "reason": "The image features a high-quality, cinematic character close-up from Until Dawn 2 showing realistic lighting and emotional depth, fitting the horror theme well, though it is a tigh",
     "checkedAt": "2026-12-14T02:02:46.481Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg::doom": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image features the iconic original key art for Doom, which is perfectly relevant to an article discussing the history, creation, and technical aspects of the original game. The",
-    "checkedAt": "2026-12-14T02:02:29.713Z"
-  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/path-of-exile-2-1-0-improvements-transforming-the-arpg-genre.jpg::path of exile 2": {
     "ok": true,
     "score": 9,
     "reason": "The image features official key art from Path of Exile 2 showing a sorceress casting fire magic, perfectly matching the game and article headline with high visual appeal.",
     "checkedAt": "2026-12-13T22:02:46.182Z"
-  },
-  "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=1200&quality=85&format=jpg&auto=webp::the simpsons: hit & run": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Homer Simpson and his pink car outside the iconic Simpsons house, perfectly matching the theme of The Simpsons: Hit & Run. It is sharp, vibrant, well-composed, a",
-    "checkedAt": "2026-12-13T20:02:05.069Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg::grand theft auto 6": {
     "ok": true,
@@ -1553,11 +1553,35 @@
     "reason": "The image is a high-quality, clear in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the headline about the game's release and online mode details. The compos",
     "checkedAt": "2026-12-10T12:01:59.777Z"
   },
-  "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game cutscene screenshot from Grand Theft Auto 6, perfectly matching the article headline about the game. It is visually engaging, sharp, well-compos",
-    "checkedAt": "2026-12-09T20:02:00.389Z"
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25331011/3_Body_Problem_n_S1_E3_00_14_55_07RC.jpg_3_Body_Problem_n_S1_E3_00_14_55_07RC.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::topic:netfl-sci-block-offic": {
+    "ok": false,
+    "score": 2,
+    "reason": "The article is about a Netflix sci-fi TV show trailer, but the image shows a live-action actor in a fiery setting which violates the rule against live-action TV show photos for a g",
+    "checkedAt": "2026-12-23T20:03:44.595Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/0b5cabd2258c-three-body-problem-the-oxford-five.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:netfl-sci-block-offic": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image features live-action actors from a TV show, which violates the specific negative constraint to reject live-action TV show or actor photos for gaming news publications.",
+    "checkedAt": "2026-12-23T20:03:39.995Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/three-body-problem-s2-official-screenshot-1.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:netfl-sci-block-offic": {
+    "ok": false,
+    "score": 3,
+    "reason": "The article is about a Netflix sci-fi series trailer, but the image features live-action actors from a TV show, which violates the rule against using live-action TV show or actor p",
+    "checkedAt": "2026-12-23T20:03:34.425Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/three-body-problem-s2-official-screenshot-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:netfl-sci-block-offic": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features live-action actors from a TV show, which violates the rule against using live-action TV show or actor photos for gaming news articles, even though the image qual",
+    "checkedAt": "2026-12-23T20:03:30.562Z"
+  },
+  "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::injustice 3": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image is actually a screenshot from Injustice 2 (showing Batgirl/Oracle and UI elements), not Injustice 3, making it topically inaccurate for an article about Injustice 3. Addi",
+    "checkedAt": "2026-12-23T20:01:46.540Z"
   },
   "https://assetsio.gnwcdn.com/rayman-legends-retold_0002_cinematic-hero-shot.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: twilight princess": {
     "ok": false,
@@ -1721,6 +1745,12 @@
     "reason": "Although the image is visually striking and high quality, it is not relevant to the headline which is an obituary for actor Lance Henriksen. The image shows a Call of Duty soldier ",
     "checkedAt": "2026-12-21T12:01:50.999Z"
   },
+  "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game screenshot depicting an atmospheric scene in Vice City with police activity, a yacht, and helicopters, fitting the Grand Theft Auto 6 t",
+    "checkedAt": "2026-12-21T12:01:41.387Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/R2DAkfnnn9DAxm2iG8wjcA.jpg::the witcher 4": {
     "ok": false,
     "score": 3,
@@ -1822,12 +1852,6 @@
     "score": 2,
     "reason": "The image features historical artwork depicting officials in Qing dynasty attire operating machinery, which is completely unrelated to Grand Theft Auto 6 or The Game Awards.",
     "checkedAt": "2026-12-20T10:01:44.525Z"
-  },
-  "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::injustice 3": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clear, high-quality in-game screenshot from the Injustice franchise featuring Batwoman, perfectly matching the article's theme about reminiscing over the series.",
-    "checkedAt": "2026-12-20T08:03:08.733Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-city-and-the-city.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:8-near-perfe-fanta": {
     "ok": false,
@@ -2417,6 +2441,12 @@
     "reason": "The image directly depicts the subject of the headline regarding protests against Microsoft's involvement in political issues, making it topically relevant. Visually, the outdoor p",
     "checkedAt": "2026-12-14T04:02:22.192Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg::doom": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image features the iconic original key art for Doom, which is perfectly relevant to an article discussing the history, creation, and technical aspects of the original game. The",
+    "checkedAt": "2026-12-14T02:02:29.713Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/KH4_TGA_4K_3.jpg?w=1200::kingdom hearts 4": {
     "ok": true,
     "score": 9,
@@ -2440,6 +2470,12 @@
     "score": 8,
     "reason": "The image features characters from Grand Theft Auto 6 in a vibrant club setting, which fits the article's focus on the game's music and soundtrack. It is high quality and visually ",
     "checkedAt": "2026-12-13T20:02:16.340Z"
+  },
+  "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=1200&quality=85&format=jpg&auto=webp::the simpsons: hit & run": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Homer Simpson and his pink car outside the iconic Simpsons house, perfectly matching the theme of The Simpsons: Hit & Run. It is sharp, vibrant, well-composed, a",
+    "checkedAt": "2026-12-13T20:02:05.069Z"
   },
   "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg::grand theft auto 6": {
     "ok": true,
@@ -3352,11 +3388,5 @@
     "score": 8,
     "reason": "The image is directly relevant to the Twin Peaks game announcement, featuring the iconic Welcome to Twin Peaks sign, platform logos, and title art. It is visually appealing and ser",
     "checkedAt": "2026-12-09T22:02:04.352Z"
-  },
-  "https://assetsio.gnwcdn.com/hazel-south-of-midnight.jpg?width=1200&quality=85&format=jpg&auto=webp::south of midnight": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a sharp, detailed in-game or cinematic screenshot of the protagonist from South of Midnight, making it highly relevant and visually compelling for the article.",
-    "checkedAt": "2026-12-09T18:05:15.542Z"
   }
 }
