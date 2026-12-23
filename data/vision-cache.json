@@ -1,4 +1,16 @@
 {
+  "https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=1200&quality=85&format=jpg&auto=webp::mortal shell 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game screenshot matching the dark fantasy aesthetic and Soulslike genre of Mortal Shell 2. It shows a character facing an enemy in front of a castle,",
+    "checkedAt": "2026-12-23T14:02:56.833Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Direct.jpg?w=1200::the legend of zelda": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features official The Legend of Zelda branding, making it topically relevant to a franchise sales milestone article. While it includes a Direct logo and date, it remains ",
+    "checkedAt": "2026-12-23T14:02:33.835Z"
+  },
   "https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=1200&quality=85&format=jpg&auto=webp::mass effect": {
     "ok": true,
     "score": 8,
@@ -1001,12 +1013,6 @@
     "reason": "The image is a high-quality, vibrant in-game screenshot featuring GTA 6's protagonist overlooking a detailed city skyline, making it perfectly relevant and visually striking for th",
     "checkedAt": "2026-12-17T16:02:41.099Z"
   },
-  "https://assetsio.gnwcdn.com/GTA-6-First-Impressions---Header.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game cutscene screenshot from Grand Theft Auto 6, perfectly matching the mission guide article topic and displaying sharp, vibrant visuals.",
-    "checkedAt": "2026-12-17T16:02:03.122Z"
-  },
   "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=1200&quality=85&format=jpg&auto=webp::world of warcraft": {
     "ok": true,
     "score": 8,
@@ -1474,18 +1480,6 @@
     "score": 9,
     "reason": "The image clearly shows an in-game boss fight from Armored Core VI, matching the article's topic about a streamer fighting a boss. It is a sharp, well-composed, and dynamic screens",
     "checkedAt": "2026-12-13T18:02:00.577Z"
-  },
-  "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=1200&quality=85&format=jpg&auto=webp::topic:sega-asks-vote-class": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly shows a voting screen featuring various classic Sega franchises directly related to the article about the Sega Universe 2027 Lineup poll. The visual quality is cl",
-    "checkedAt": "2026-12-13T16:01:37.704Z"
-  },
-  "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=1200&quality=85&format=jpg&auto=webp::topic:sega-wants-you-vote": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image directly illustrates Sega's classic franchise voting poll mentioned in the article, featuring recognizable classic games like Ecco the Dolphin, Gunstar Heroes, and Comix ",
-    "checkedAt": "2026-12-13T14:02:09.203Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg::grand theft auto 6": {
     "ok": true,
@@ -2081,6 +2075,12 @@
     "reason": "Although the image is visually sharp and well-rendered, the character shown does not match Grand Theft Auto 6 protagonists like Jason or Lucia, and appears to be from a different f",
     "checkedAt": "2026-12-17T20:02:28.209Z"
   },
+  "https://assetsio.gnwcdn.com/GTA-6-First-Impressions---Header.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game cutscene screenshot from Grand Theft Auto 6, perfectly matching the mission guide article topic and displaying sharp, vibrant visuals.",
+    "checkedAt": "2026-12-17T16:02:03.122Z"
+  },
   "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
     "ok": false,
     "score": 3,
@@ -2411,11 +2411,23 @@
     "reason": "The image is an authentic, high-quality in-game screenshot from Hollow Knight: Silksong featuring Hornet. It directly fits the guide headline and maintains the game's distinctive a",
     "checkedAt": "2026-12-13T16:02:39.948Z"
   },
+  "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=1200&quality=85&format=jpg&auto=webp::topic:sega-asks-vote-class": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly shows a voting screen featuring various classic Sega franchises directly related to the article about the Sega Universe 2027 Lineup poll. The visual quality is cl",
+    "checkedAt": "2026-12-13T16:01:37.704Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/FQofS4w9o95QSrhuscMkLA-1920-80.jpg::grand theft auto 6": {
     "ok": true,
     "score": 7,
     "reason": "The image features an in-game screenshot related to Grand Theft Auto 6, showcasing a custom-wrapped muscle car that fits the context of vehicle customization and items. The composi",
     "checkedAt": "2026-12-13T14:02:23.747Z"
+  },
+  "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=1200&quality=85&format=jpg&auto=webp::topic:sega-wants-you-vote": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly illustrates Sega's classic franchise voting poll mentioned in the article, featuring recognizable classic games like Ecco the Dolphin, Gunstar Heroes, and Comix ",
+    "checkedAt": "2026-12-13T14:02:09.203Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/Tifa-SF6.jpg?w=1200::street fighter 6": {
     "ok": true,
@@ -3304,17 +3316,5 @@
     "score": 8,
     "reason": "The image is an in-game screenshot from Ardenfall, featuring a distinctive fantasy landscape, unique atmosphere, and stylized visuals that make it visually appealing and directly r",
     "checkedAt": "2026-12-09T16:09:31.646Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/ss_a3fd7362c9cb740c06a9bb29b9c486a5e051be32.1920x1080.jpg?w=1200::rayman legends retold": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features vibrant and detailed in-game footage from Rayman Legends, fitting the headline well. It is visually appealing with great composition, lighting, and color saturat",
-    "checkedAt": "2026-12-09T12:03:32.603Z"
-  },
-  "https://assetsio.gnwcdn.com/teardown-rally.jpg?width=1200&quality=85&format=jpg&auto=webp::teardown": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image perfectly depicts the Teardown Rally mode update mentioned in the headline, showcasing voxel-style rally cars racing and kicking up dust on a destructible track with grea",
-    "checkedAt": "2026-12-09T12:03:10.403Z"
   }
 }

@@ -1,5 +1,57 @@
 [
   {
+    "id": "d2d3378665a03ec6",
+    "title": "Classic PS1 Ports on Steam Spark Backlash Over Missing Creators and Dubious Quality",
+    "summary": "Classic PlayStation 1 games like Team Buddies and Alundra have surfaced on Steam under mysterious development credits, omitting original creators like Psygnosis and Matrix Software. Players have flagged suspicious quality issues, including AI-upscaled textures, replaced cutscenes, and broken hit detection.",
+    "content": [
+      "Two weeks ago, a YouTuber known as AnotherFunkingGamer spotted a notable oddity on Steam: Team Buddies, a classic PS1 game originally developed by Psygnosis, had been quietly released on the platform. The Steam store page lists Kaeru Interactive and Hiroshi Shimizu as developers, with Kaeru Interactive also acting as the publisher. Neither Psygnosis nor Sony receive any mention in the credits.",
+      "Although the store page lacks any official AI disclosure, players quickly noticed glaring signs of AI upscaling on textures, entire cutscenes replaced by AI-generated versions, and various technical leftovers from the original PS1 release. The project appears to be a vibe-coded recompilation of the original game, featuring bolted-on Steamworks integration such as an achievement system.",
+      "The situation extends further with another listing by Kaeru Interactive for Alundra, a PS1-exclusive that never previously received a PC port and was originally distributed in Europe by Psygnosis, carrying a slated release date of December 2026. According to SteamDB records, original creator Matrix Software was listed as the developer until recently, but all mentions have since been scrubbed from the page.",
+      "Community members reviewing screenshots and trailers have pointed out severe graphical anomalies, such as characters rendering in front of fences they should be behind and trailers featuring broken hit detection. Steam forum users have strongly condemned the releases as low-effort vibe-coded remcomps, encouraging players to use emulators instead.",
+      "This follows a similar incident in October when Wonder Boy in Monster Land arrived on Steam without fanfare or involvement from its copyright holders, featuring a misspelled protagonist name before eventually being delisted. Observers suspect that Team Buddies and Alundra will likely face a similar fate as industry scrutiny increases."
+    ],
+    "highlights": [
+      "Classic PS1 games Team Buddies and Alundra appeared on Steam without crediting their original creators or rights holders.",
+      "Players and community members have accused the releases of being low-effort vibe-coded ports utilizing AI upscaling.",
+      "Original developers like Matrix Software and Psygnosis have had their names scrubbed from recent Steam listings.",
+      "Similar suspicious releases, such as Wonder Boy in Monster Land, have previously been delisted from the platform."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players on Steam forums, Reddit, and YouTube are heavily criticizing the questionable ports for erasing original creators and utilizing low-effort AI assets. Gamers express frustration over unauthorized entities attempting to profit off classic intellectual properties without proper knowledge or respect for the original teams. Many are warning others away from the store pages, suggesting trusted emulation methods instead.",
+      "viewpoints": [
+        {
+          "stance": "Scummy Exploitation",
+          "detail": "Community members argue that trying to profit off unofficial remasters without the knowledge or consent of the original creators is entirely scummy. Users point out that megacorps and dubious actors are increasingly trying to claim rights to intellectual property they do not own."
+        },
+        {
+          "stance": "Emulation Preference",
+          "detail": "Frustrated fans strongly advise others to bypass these commercial releases entirely in favor of traditional emulation. They argue that the questionable recompilations and lack of proper developer credit make them unworthy of support."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Team Buddies",
+    "gameScale": "Indie",
+    "fanbaseScore": 5,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "December 2026",
+    "isControversy": true,
+    "controversyAngle": "Unauthorized IP Ports",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports",
+    "image": "https://cdn.mos.cms.futurecdn.net/UoEzWoavREo9zwpFLKCqC.jpg",
+    "publishedAt": "2026-12-21T01:05:14.000Z"
+  },
+  {
     "id": "98f36d7b5bf2e17a",
     "title": "Hooded Horse Execs Explain Why Strategy Game Rivals Actually Help Each Other Succeed",
     "summary": "Hooded Horse executives recently discussed the publisher's unique philosophy regarding market competition in the strategy genre. CMO Abhishek Chaudhry and CCO James Gardiner argued that success for any strategy game ultimately benefits the entire ecosystem.",
@@ -302,6 +354,57 @@
     "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1221950/0d37810b2cdcef6669fc9a472e23aad5da2c1536/ss_0d37810b2cdcef6669fc9a472e23aad5da2c1536.1920x1080.jpg?t=1790085705",
     "publishedAt": "2026-12-20T18:00:00.000Z"
+  },
+  {
+    "id": "0ca8644b211d9a85",
+    "title": "Free PS5 Open World Ananta's Microtransactions and Currencies Finally Revealed",
+    "summary": "Apple's App Store listing has provided a first official look at the microtransactions and in-game currencies for NetEase's upcoming free-to-play open-world game, Ananta. While the developer has insisted that all characters will be entirely free, questions remain regarding how cosmetic items and gear will be unlocked.",
+    "content": [
+      "Massive questions have surrounded how the free-to-play open world game Ananta will be monetised, but a pre-release listing on the App Store has finally provided our first look. The store page has assigned several microtransactions to the NetEase-published title, outlining the types of currencies that will be available when the game launches.",
+      "Among the spotted resources is a premium currency named Cosmix, which appears in various denominations. Developers have repeatedly insisted that Ananta will not be a traditional gacha game because all characters will be free, though questions persist regarding whether costumes will feature a gacha mechanism.",
+      "Comparing the setup to NetEase's other major free-to-play title, Where Winds Meet, players can expect a similar structure where in-game currency is purchased to acquire cosmetics and accessories. In addition to standard currency bundles, the anime sandbox will feature a Monthly Perks option priced at $4.59 alongside two Battle Pass tiers: a Premium version for $9.99 and an Extreme version for $18.99.",
+      "Furthermore, a $10/£10 PS5 pre-order bundle includes several different in-game currencies such as Spotlight Invitations, Energy Recharge Bricks, Advanced Combat Guides, Whetstones, and Golvent. These items are projected to handle everything from stamina replenishment and character leveling to purchasing cosmetic items.",
+      "As the game approaches its launch window, these early listings offer a clearer structural picture for players. While the financial model mirrors many contemporary free-to-play titles, the promise of unlocking every single character for free remains its standout differentiator."
+    ],
+    "highlights": [
+      "App Store listings reveal the first official look at Ananta's microtransactions and in-game currencies.",
+      "Developers confirm that all playable characters will be entirely free to acquire.",
+      "Monetization will feature Cosmix currency bundles, a Monthly Perks subscription for $4.59, and two Battle Pass options.",
+      "A $10/£10 PS5 pre-order pack includes various currencies dedicated to progression, stamina, and potential cosmetic pulls."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Gamers are currently discussing the economy of Ananta on social media, weighing the relief of free characters against the typical worries surrounding NetEase's monetization practices. While many are eager to dive into the ambitious open-world title, others remain cautious about how cosmetic gacha mechanics and battle passes will be implemented in the final game.",
+      "viewpoints": [
+        {
+          "stance": "Optimistic About Character Availability",
+          "detail": "Many players are thrilled that the game is bypassing traditional gacha practices for character acquisition, making every fighter free to unlock. This consumer-friendly approach has generated considerable goodwill and excitement ahead of launch."
+        },
+        {
+          "stance": "Cautious Regarding Cosmetic Monetization",
+          "detail": "Skeptical fans point out that while characters are free, the heavy focus on currencies, battle passes, and potential cosmetic gachas could still result in high spending. Comparisons to NetEase's previous titles leave some players wary of hidden costs."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Ananta",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Next month",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Push Square",
+    "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/372a7277b44fbcd1697d048b9630f57e6fa1a22b/ss_372a7277b44fbcd1697d048b9630f57e6fa1a22b.1920x1080.jpg?t=1797578563",
+    "publishedAt": "2026-12-20T13:30:00.000Z"
   },
   {
     "id": "9ead8134eb6ed6f2",
@@ -9849,108 +9952,5 @@
     "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird",
     "image": "https://cdn.mos.cms.futurecdn.net/oSkZFntjoJSp2WERSC49od-1920-80.jpg",
     "publishedAt": "2026-12-13T15:50:27.000Z"
-  },
-  {
-    "id": "74f6691dd0c9ee89",
-    "title": "Should You Help Mattia in GTA 6? VC Baby Mission, Explained",
-    "summary": "This walkthrough guide explains the consequences of helping or refusing Mattia during the VC Baby mission in Grand Theft Auto 6. Players face critical choices regarding Mattia's escape from Giorgio's penthouse, impacting criminal profiles and narrative flavor.",
-    "content": [
-      "Mattia Tauro serves as a major narrative catalyst in Grand Theft Auto 6, driving the events that lead players out of Chapter One and ultimately setting up the conflicts of Chapter Five. Though his screen time is relatively minor, his actions shape the core trajectory of the story.",
-      "At the end of Chapter Four, players discover that Giorgio Gallo was impersonating Mattia to message Lucia, eventually bringing Mattia back to beg Jason and Lucia for forgiveness. Giorgio hands Jason an unloaded gun to shoot Mattia; pulling the trigger results in a negative mark on your criminal profile, while refusing leaves you marked as restrained, which counts as a positive.",
-      "During Chapter Five's VC Baby mission, Mattia and Katerina are trapped under house arrest in the penthouse with Jason and Lucia. When Katerina goes into labor, Giorgio's goons rush her to the hospital but leave Mattia behind, prompting him to beg Jason and Lucia for help escaping the penthouse guards.",
-      "If you choose to help Mattia, you must distract the guards and drive him to the hospital against the clock before Katerina gives birth. Refusing to help leads Mattia to throw himself off a balcony and break his leg, which similarly forces Giorgio's hand to have him taken to the hospital.",
-      "Upon reaching the hospital, players can choose whether or not to shake Mattia's hand, though this final gesture has no mechanical bearing on the mission's outcome. Interestingly, the only way to see Mattia and Katerina again is by achieving a bad ending, which features a final scene of the pair living happily with their baby."
-    ],
-    "highlights": [
-      "Learn the exact outcomes of helping or refusing Mattia during the Chapter Five VC Baby mission.",
-      "Discover how shooting at Giorgio's gun-test affects your criminal profile.",
-      "Find out why Mattia ends up at the hospital regardless of whether you assist his escape.",
-      "Uncover how to catch a glimpse of Mattia and Katerina's fate during the game's bad ending."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Discord"
-      ],
-      "summary": "Players across community boards are heavily discussing various gameplay mechanics, story choices, and peripheral elements like the in-game radio station curation. While some fans are deeply engaged in mapping out narrative consequences and character fates, others are actively debating track selections and metal representation on the radio stations.",
-      "viewpoints": [
-        {
-          "stance": "Immersive Storytelling Praise",
-          "detail": "Many players appreciate the intricate moral choices and character interactions scattered throughout missions like the VC Baby sequence. They enjoy how minor dialogue decisions and profile marks add replayability and depth to the criminal underworld experience."
-        },
-        {
-          "stance": "Radio Curation Debate",
-          "detail": "Community discussions on platforms like Reddit have critiqued the metal and rock track selections for being overly dated rather than reflecting modern revivals. Fans feel disappointed that newer subgenres and contemporary bands were largely left off the station playlists."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/should-you-help-mattia-in-gta-6-vc-baby",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-First-Impressions---Header.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-13T13:43:38.000Z"
-  },
-  {
-    "id": "151f78cafe218ea7",
-    "title": "Sega Asks Fans to Vote on Classic Franchises for Sega Universe 2027 Lineup",
-    "summary": "Sega has launched a public vote allowing fans to select which classic video game franchises will be brought back into the spotlight for the Sega Universe 2027 project. The ballot features 36 iconic titles, with the top 10 most-voted games becoming the project's primary focus next year.",
-    "content": [
-      "Sega is inviting fans to vote on which of its classic series it should bring back into the spotlight next year as part of its ongoing Sega Universe project. The Sega Universe 2027 Selected Titles Vote features a sprawling list of 36 classic series and titles, and the 10 games with the most votes will become Sega Universe's Selected titles for 2027.",
-      "The diverse lineup of contenders includes beloved properties such as Alex Kidd, Shinobi, Golden Axe, Gunstar Heroes, Ristar, Ecco the Dolphin, Panzer Dragoon, Shenmue, Comix Zone, Space Channel 5, The House of the Dead, Space Harrier, Pulseman, and Rez. Sega explains that the project aims to leverage these classic properties into new forms of entertainment beyond traditional gaming.",
-      "To participate in the voting process, fans must log in or sign up for a Sega account on the official voting website. Participants are allowed to cast three votes per day, though only once per individual title per day. Voting remains open until 3:00 PM JST, or 6:00 AM GMT, on 5th January.",
-      "The Sega Universe initiative originally launched back in April with the thematic tagline 'No Old, Stay Gold'. Its inaugural 2026 Selected lineup featured nine games celebrating major anniversaries this year, including classics like Out Run and Fantasy Zone."
-    ],
-    "highlights": [
-      "Sega Universe 2027 Selected Titles Vote features 36 classic franchises.",
-      "Top 10 most-voted games will become the focus of the Sega Universe project next year.",
-      "Contenders include Golden Axe, Shinobi, Shenmue, and Panzer Dragoon.",
-      "Voting is open to Sega account holders until 5th January, allowing three votes per day."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "PC Gamer"
-      ],
-      "summary": "Fans on social media are expressing immense excitement and nostalgia over the unexpected chance to resurrect dormant Sega franchises. Many users are passionately campaigning for niche favorites like Panzer Dragoon and Jet Set Radio, while debating which classic properties deserve a modern revival the most.",
-      "viewpoints": [
-        {
-          "stance": "Nostalgic Revivalist",
-          "detail": "Fans are thrilled to see Sega giving the community a direct voice in deciding which forgotten masterpieces get a second chance. Many hope this initiative leads to fully fledged modern sequels rather than just merchandise or spin-offs."
-        },
-        {
-          "stance": "Skeptical Observer",
-          "detail": "Some community members wonder how deeply Sega plans to invest in these winning titles beyond basic multimedia adaptations. Past disappointments temper expectations regarding whether classic franchises will receive proper game revivals."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
-    "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-13T13:04:20.000Z"
   }
 ]
