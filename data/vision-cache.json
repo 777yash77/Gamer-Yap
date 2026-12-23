@@ -1,4 +1,22 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-headliners-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an in-game screenshot from Grand Theft Auto 6 depicting a crowded club scene with VIPs and security guards, which directly matches the article's guide about VIP guests",
+    "checkedAt": "2026-12-23T18:03:37.637Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/igajSXiy2ZCVAo7VLQEyMU-1920-80.jpg::project gg": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features the iconic dog from the Project GG teaser trailer, making it directly relevant to the game and article. It is clear, well-composed, and recognizable to fans foll",
+    "checkedAt": "2026-12-23T18:03:20.439Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/nArC34Ecvopyb2Nkcd6a4C-1920-80.jpg::topic:amd-gpu-price-hike": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly shows an AMD processor die/hardware, making it highly relevant to an article about AMD GPU pricing and hardware market trends. Visually, it is clean, professional",
+    "checkedAt": "2026-12-23T18:01:46.425Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/nArC34Ecvopyb2Nkcd6a4C-1920-80.jpg::topic:chris-mirac-last-amd": {
     "ok": true,
     "score": 9,
@@ -568,12 +586,6 @@
     "score": 9,
     "reason": "The image features sharp, vibrant in-game art from Marathon, showing a distinctive character model that fits the game's aesthetic perfectly. It is well-composed and visually striki",
     "checkedAt": "2026-12-20T12:02:27.399Z"
-  },
-  "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::injustice 3": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clear, high-quality in-game screenshot from the Injustice franchise featuring Batwoman, perfectly matching the article's theme about reminiscing over the series.",
-    "checkedAt": "2026-12-20T08:03:08.733Z"
   },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Rabi-x-Laby-Forgotten-Story_12-18-26.jpg::rabi x laby: the forgotten story": {
     "ok": true,
@@ -1433,12 +1445,6 @@
     "reason": "The image features promotional key art showing characters from the Nioh franchise, directly fitting the discussion about Nioh 3 and potential future installments. It is visually st",
     "checkedAt": "2026-12-14T16:04:48.452Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/subnautica-2-tar-trek-update-release-date-gameplay-preview-unknown-worlds-survival-game.jpg::subnautica 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly shows an underwater mech suit from Subnautica 2, fitting the primary game and the creative director's work background. It is visually striking, vibrant, and well-",
-    "checkedAt": "2026-12-14T14:07:32.490Z"
-  },
   "https://kotaku.com/app/uploads/2026/12/titsass-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1480,12 +1486,6 @@
     "score": 9,
     "reason": "The image features official key art from Path of Exile 2 showing a sorceress casting fire magic, perfectly matching the game and article headline with high visual appeal.",
     "checkedAt": "2026-12-13T22:02:46.182Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/tLSMqadpch44gnK34XX8MG-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features characters from Grand Theft Auto 6 in a vibrant club setting, which fits the article's focus on the game's music and soundtrack. It is high quality and visually ",
-    "checkedAt": "2026-12-13T20:02:16.340Z"
   },
   "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=1200&quality=85&format=jpg&auto=webp::the simpsons: hit & run": {
     "ok": true,
@@ -1822,6 +1822,12 @@
     "score": 2,
     "reason": "The image features historical artwork depicting officials in Qing dynasty attire operating machinery, which is completely unrelated to Grand Theft Auto 6 or The Game Awards.",
     "checkedAt": "2026-12-20T10:01:44.525Z"
+  },
+  "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::injustice 3": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clear, high-quality in-game screenshot from the Injustice franchise featuring Batwoman, perfectly matching the article's theme about reminiscing over the series.",
+    "checkedAt": "2026-12-20T08:03:08.733Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-city-and-the-city.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:8-near-perfe-fanta": {
     "ok": false,
@@ -2345,6 +2351,12 @@
     "reason": "The image appears to be a live-action or cosplay-style promotional photo rather than an in-game screenshot or official key art for the Divinity franchise, making it irrelevant for ",
     "checkedAt": "2026-12-14T18:02:03.064Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/subnautica-2-tar-trek-update-release-date-gameplay-preview-unknown-worlds-survival-game.jpg::subnautica 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly shows an underwater mech suit from Subnautica 2, fitting the primary game and the creative director's work background. It is visually striking, vibrant, and well-",
+    "checkedAt": "2026-12-14T14:07:32.490Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/y5xF7f7D3uyVohVFgjxb7U.png::subnautica 2": {
     "ok": false,
     "score": 2,
@@ -2422,6 +2434,12 @@
     "score": 9,
     "reason": "The image clearly depicts an atmospheric, sci-fi environment matching the Marathon aesthetic and the update's 'alien and weird' theme, featuring sharp composition, vibrant lighting",
     "checkedAt": "2026-12-14T00:02:40.494Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/tLSMqadpch44gnK34XX8MG-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features characters from Grand Theft Auto 6 in a vibrant club setting, which fits the article's focus on the game's music and soundtrack. It is high quality and visually ",
+    "checkedAt": "2026-12-13T20:02:16.340Z"
   },
   "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg::grand theft auto 6": {
     "ok": true,
@@ -3340,29 +3358,5 @@
     "score": 9,
     "reason": "The image features a sharp, detailed in-game or cinematic screenshot of the protagonist from South of Midnight, making it highly relevant and visually compelling for the article.",
     "checkedAt": "2026-12-09T18:05:15.542Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/11/PlayStation-Plus-Adds-New-Perks-For-Subscribers-news.jpg::mass effect legendary edition": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features the official PlayStation Plus logo on a clean blue background, which perfectly matches the headline regarding PlayStation Plus games for December. While it is a ",
-    "checkedAt": "2026-12-09T18:02:00.741Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/fbcc354766866314c13b429b3d14aabfda4ec3ef/ss_fbcc354766866314c13b429b3d14aabfda4ec3ef.1920x1080.jpg?t=1796829310::professor layton and the new world of steam": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from Professor Layton and the New World of Steam showing a puzzle interface, making it highly relevant to the article about spoiler rules. The vi",
-    "checkedAt": "2026-12-09T18:01:39.492Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/WoWScrnShot_120726_171404-1280x720.jpg::world of warcraft": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from World of Warcraft, featuring the iconic landscape of The Barrens with warm sunset lighting, making it both topically relevant and visually a",
-    "checkedAt": "2026-12-09T16:10:41.332Z"
-  },
-  "https://assetsio.gnwcdn.com/ardenfall.jpg?width=1200&quality=85&format=jpg&auto=webp::ardenfall": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from Ardenfall, featuring a distinctive fantasy landscape, unique atmosphere, and stylized visuals that make it visually appealing and directly r",
-    "checkedAt": "2026-12-09T16:09:31.646Z"
   }
 }
