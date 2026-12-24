@@ -1,5 +1,56 @@
 [
   {
+    "id": "5fa327646041077d",
+    "title": "6 Indie Game Awards Reveals We Still Obsessed With",
+    "summary": "Following recent gaming showcases, several standout indie projects have captured player attention with promising trailers. From spiritual successors to unique co-op experiences, these six titles deserve a spot on your Steam wishlist.",
+    "content": [
+      "The recent gaming awards season and surrounding livestreams delivered an overwhelming wave of announcements, shining a spotlight on heavy hitters as well as creative indie gems. Amidst the massive headlines, several titles from award-winning developers deserve a closer look for anyone looking to expand their Steam wishlist.",
+      "Visai Games, the studio behind 2023's acclaimed Venba, returns with Veera, a stylish action game starring a group of kids dealing with the cosmic repercussions of killing God. Meanwhile, Rundisc is following up their meditative language puzzle game Chants of Sennaar with The Fall of Sil Myrrha, featuring similar brainy puzzles and vibrant visuals alongside much higher stakes.",
+      "Sabotage Studio of Sea of Stars fame is shifting toward PlayStation 2 nostalgia with Ovates of the Wheel, a low-poly action-adventure game evoking lost classics. Ustwo Games, the studio behind Monument Valley, is taking a different route with Hoot, letting players fly around the French countryside as an owl helping animals while causing chaotic avian mischief.",
+      "For fans of challenging gameplay, the creators of Salt and Sanctuary are returning with the 2D Soulslike sequel Salt and Sacrilege, featuring tough bosses, co-op play, and a revamped skill tree. Additionally, Outerloop Games is prepping Chums for 2027, a chaotic eight-player co-op horror fishing game where friends navigate a rickety boat to avoid mutated fish."
+    ],
+    "highlights": [
+      "Visai Games announced Veera, a stylish action game about kids who killed God.",
+      "The Fall of Sil Myrrha brings back Rundisc's brainy puzzles and vibrant visuals.",
+      "Sabotage Studio leans into PS2 nostalgia with the low-poly action-adventure Ovates of the Wheel.",
+      "Salt and Sacrilege and Chums offer exciting new cooperative and Soulslike experiences."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers across social media are expressing immense excitement for these indie announcements, particularly praising the creative premises and pedigree of studios like Sabotage and Visai. Many users are highlighting how these smaller titles often overshadow massive AAA reveals due to their unique artistic direction and gameplay hooks.",
+      "viewpoints": [
+        {
+          "stance": "Indie Innovation",
+          "detail": "Fans are arguing that indie developers consistently deliver fresher and more compelling concepts than major blockbuster studios."
+        },
+        {
+          "stance": "Wishlist Overload",
+          "detail": "Community members are joking that the sheer volume of incredible indie games shown lately is making it impossible to keep up with their wishlists."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "",
+    "gameScale": "Indie",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/wishlister-dec-22",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-22T22:47:31.000Z"
+  },
+  {
     "id": "4b58eb1cb3925c59",
     "title": "Ingenious Redditor Builds $5 DIY Board to Wake PC and TV Using Just a Steam Controller",
     "summary": "A resourceful community member has engineered a clever $5 hardware workaround that replicates the classic Steam Machine wake-up feature using a Steam Controller. By configuring an inexpensive nRF52840 board alongside a Home Assistant, users can boot up both their television and gaming rig with a single button press.",
@@ -303,6 +354,58 @@
     "url": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027",
     "image": "https://cdn.mos.cms.futurecdn.net/nArC34Ecvopyb2Nkcd6a4C-1920-80.jpg",
     "publishedAt": "2026-12-21T15:35:22.000Z"
+  },
+  {
+    "id": "1c448985ffaa8db1",
+    "title": "BioShock Creator Ken Levine Says GTA 6 Is The Only Game This Gen To Feel Truly Next-Gen",
+    "summary": "BioShock creator Ken Levine recently praised Rockstar's GTA 6 for injecting a much-needed spark into the gaming industry. Levine noted that while most current-generation titles struggle to feel innovative, Rockstar successfully pushed the boundaries of immersion.",
+    "content": [
+      "One of the most veteran and esteemed game developers working today, BioShock creator Ken Levine, has reacted to the immense critical and commercial success of Rockstar's GTA 6. He stated in an interview that many games released during this current console generation have struggled to truly feel next-gen, but that GTA 6 completely bucked that trend.",
+      "Expressing his admiration, Levine told IGN that he loves how Rockstar is pushing the envelope on immersion. He believes the blockbuster has given a vital spark to the entire industry regarding what is possible, acknowledging that staying innovative in AAA development is extremely tricky due to soaring cost structures and financial risk.",
+      "Levine also pointed out the unique position Rockstar occupies, noting that there is 'everybody else and there is Rockstar,' highlighting that the studio benefits from time and financial luxuries that many other developers simply do not possess. Levine is currently working on his own highly anticipated title, Judas, which is set to be published by Take-Two, the exact same parent company that owns Rockstar Games.",
+      "Speaking on his own studio's development process at Ghost Story Games, Levine praised Take-Two executives Strauss Zelnick and Karl Slatoff for affording his team the necessary time to ensure their projects meet high quality standards. Judas recently received a brand new trailer at The Game Awards, locking in a 2027 release window.",
+      "Described as a psychological thriller set on a damaged spaceship, Judas heavily features player choice where relationships with three specific characters must be managed closely. Levine has characterized the title as his biggest radical departure since the original BioShock, aiming to deliver a unique simulator experience where actions dictate who becomes a friend or a nemesis."
+    ],
+    "highlights": [
+      "BioShock creator Ken Levine praises GTA 6 as the only current-gen game to genuinely feel next-gen.",
+      "Levine highlights Rockstar's commitment to pushing immersion despite the massive financial risks involved in AAA development.",
+      "Ghost Story Games is currently developing Judas under Take-Two, targeting a release window in 2027.",
+      "Judas will feature deep narrative choices and relationship management where any key character can become a nemesis."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "YouTube",
+        "Reddit"
+      ],
+      "summary": "Players and industry enthusiasts across social media are expressing high excitement over Ken Levine's candid industry insights and the new details surrounding his upcoming psychological thriller, Judas. While many fans are hyping up Rockstar's unprecedented achievements with GTA 6, others are heavily debating the realities of AAA game budgets, risk-taking, and what constitutes a true next-generation experience.",
+      "viewpoints": [
+        {
+          "stance": "Industry Benchmark",
+          "detail": "Many commentators agree with Levine that GTA 6 sets a towering technical and immersive standard that few other studios can hope to match. Fans argue that the massive budgets and lengthy development cycles are justified when a game redefines industry expectations."
+        },
+        {
+          "stance": "Skeptical Realism",
+          "detail": "Some community members point out that comparing typical studios to Rockstar is unfair given their unlimited resources and decades of iteration time. These users focus instead on how independent and mid-sized developers drive innovation on much tighter constraints."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_14.jpg?w=1200",
+    "publishedAt": "2026-12-21T14:37:13.000Z"
   },
   {
     "id": "7cee8a67a79d8930",
@@ -9739,262 +9842,5 @@
     "url": "https://www.pushsquare.com/news/2026/12/new-spyro-ps5-has-received-a-mixed-reception-since-gameplay-reveal",
     "image": "https://assetsio.gnwcdn.com/spyro-a-realm-beyond_8C8Z8vc.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-14T16:30:00.000Z"
-  },
-  {
-    "id": "b4a282c66b1cb3d7",
-    "title": "GTA 6 Players Discover Disgusting Manure-Spraying Exploit to Rob Jewelry Stores Risk-Free",
-    "summary": "Grand Theft Auto 6 players have found a hilarious and foul new life-hack that allows them to rob jewelry stores without triggering police alerts by using a tractor filled with fresh manure. By spraying the foul-smelling cargo, players can force guards and employees to evacuate the store instantly, leaving the shop wide open for a clean smash-and-grab.",
-    "content": [
-      "Robbing a jewelry store in Grand Theft Auto 6 usually carries significant risks, but enterprising players have discovered a uniquely disgusting way to burgle a joint and get away completely scot-free. The secret to this no-risk jewelry store heist method is surprisingly rustic: a stolen farm tractor hooked up to a cart full of fresh manure.",
-      "Executing the latest GTA 6 life-hack is straightforward, though a little slow. Players must first steal a tractor from a farm and hook it up to a trailer, confirming they have the right equipment by checking for the manure-sprayer icon on the weapon wheel. By driving up to a jewelry store, positioning the sprayer, and letting rip, the resulting stench forces all employees and guards to evacuate the shop immediately without calling the cops.",
-      "This leaves an empty shop ready to be plundered. Once the security systems are disabled, players can smash and grab to their heart's content, turning a routine criminal enterprise into a tactical biological hazard. While it may not be the most efficient method—especially given that navigating some urban jewelry stores with a manure cart can easily cause a player to jackknife their cargo—it stands out as one of the funniest ways to pull off a heist.",
-      "This quirky diversion is just one of many secrets players have uncovered in GTA 6, a title that is currently crawling with collectibles, hidden vehicles, and spooky mysteries. In broader news surrounding the blockbuster release, the game cleaned up handsomely at The Game Awards last week and has reportedly sold an astonishing 60 million units since its launch."
-    ],
-    "highlights": [
-      "Players found a way to rob jewelry stores risk-free using a stolen tractor and a cart of fresh manure.",
-      "Spraying the manure outside a store forces employees and guards to evacuate instantly without calling the police.",
-      "The game has reportedly reached an astonishing 60 million units sold since its launch.",
-      "GTA 6 also swept multiple categories at The Game Awards last week."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players are sharing hilarious clips and reacting with amusement to the absurd manure-spraying heist mechanic, praising the sandbox freedom and emergent gameplay opportunities. While some are debating the efficiency of driving a farm vehicle through urban storefronts, the overall community mood is highly entertained by the game's depth and hidden interactions.",
-      "viewpoints": [
-        {
-          "stance": "Pure Sandbox Genious",
-          "detail": "Fans love how open-ended GTA 6's physics and world interactions are, allowing for ridiculous emergent gameplay like weaponizing farm waste. It proves that Rockstar's dedication to environmental detail creates endless room for player creativity."
-        },
-        {
-          "stance": "Impractical But Hilarious",
-          "detail": "Some players point out that maneuvering a tractor trailer through tight city blocks is a massive hassle compared to traditional heists. However, everyone agrees that the sheer comedy value of clearing out a high-end boutique with manure makes it completely worth trying."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/gta-6-players-have-found-a-pretty-crappy-way-to-rob-jewelry-stores",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200",
-    "publishedAt": "2026-12-14T15:50:59.000Z"
-  },
-  {
-    "id": "421b65a16abd610a",
-    "title": "Genshin Impact Version 7.3 Release Time and Snezhnaya Update Schedule",
-    "summary": "Genshin Impact version 7.3 is just around the corner, bringing the final archon, the Tsaritsa, to the game alongside a new Snezhnaya storyline. Players will soon be able to experience the upcoming patch after a standard five-hour maintenance window.",
-    "content": [
-      "Genshin Impact's 7.3 patch is coming soon, finally adding the Tsaritsa, the last archon, Anastasya, as a playable character. The story continues in Snezhnaya, as things start to hit a fever pitch, delivering a massive update for the popular action RPG.",
-      "Genshin Impact will go down for maintenance on Tuesday, Dec. 15 or Wednesday, Dec. 16, depending on your local time zone. The servers will be unavailable for approximately five hours while HoYoverse deploys the new update.",
-      "Players are advised to burn their resin before maintenance starts if they wish, while keeping in mind that a new battle pass will launch as soon as the update goes live. Saving some resources to farm new materials or contribute to the new pass is also recommended.",
-      "The servers usually come back online on schedule, and sometimes even early, though minor fluctuations can occur depending on how the deployment goes. HoYoverse generally adheres closely to their scheduled maintenance windows.",
-      "This patch is a major milestone, introducing the Cryo bow-user Anastasya and the Electro claymore-user Danica in separate banners. Additionally, a slew of new events will let players earn a free four-star claymore and a plethora of enhancement items."
-    ],
-    "highlights": [
-      "Version 7.3 introduces the final archon, the Tsaritsa named Anastasya, as a playable Cryo bow-user.",
-      "Maintenance begins on Dec. 15 or Dec. 16 depending on your time zone and lasts for about five hours.",
-      "Danica, an Electro claymore-user, will also arrive in her own banner during the update.",
-      "New events will offer players a free four-star claymore and plenty of enhancement items."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "The community is overwhelmingly excited about the arrival of the Tsaritsa and the continuation of the Snezhnaya storyline. Fans are discussing team compositions for Anastasya and planning out their Primogem savings for the upcoming banner drops.",
-      "viewpoints": [
-        {
-          "stance": "Archon Collector Excitement",
-          "detail": "Players are thrilled to finally complete the collection of all seven archons after years of waiting. The reveal of Anastasya's kit has sparked heavy theorycrafting across the community."
-        },
-        {
-          "stance": "Resource Preparation",
-          "detail": "Community members are actively sharing tips on how to efficiently manage resin and pre-farm materials ahead of the five-hour maintenance window. Everyone wants to be ready the second the servers go live."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Genshin Impact",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "December 2023",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/genshin-impact-version-7-3-release-times-maintenance-end",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/key-art-en.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-14T15:04:10.000Z"
-  },
-  {
-    "id": "a1002e5951417cab",
-    "title": "When And How Do You Get The Key Cloner In GTA 6 So You Can Start Stealing Expensive Cars?",
-    "summary": "Players look ahead to finding the key cloner in GTA 6 to steal elite sports cars across Vice City. Meanwhile, community discussions have sparked over recent radio host controversies regarding rejected bands.",
-    "content": [
-      "As anticipation builds for Grand Theft Auto 6, fans are eager to learn about the progression systems that will allow them to steal and drive any sports car spotted around Vice City. A key mechanical question on many players' minds is when and how the key cloner will become available to facilitate high-end vehicle theft.",
-      "While Rockstar Games keeps official gameplay details close to the chest, community members are already speculating on how gear progression will mirror or expand upon previous franchise entries. Securing high-value automobiles has always been a staple of the Grand Theft Auto experience, making specialized tools like a key cloner central to late-game criminal enterprises.",
-      "Alongside vehicle mechanics, fan discussions have recently turned toward the in-game radio stations. A live community thread highlighted player frustration after learning a radio host allegedly rejected certain bands because he genuinely dislikes them, leading to debates over the soundtrack's modern relevance.",
-      "Some community members expressed disappointment over the perceived lack of newer metal bands getting a spotlight, arguing that the heavy reliance on older tracks alienates younger demographics. Others pointed out that such eccentricities fit right in with the satirical nature of Grand Theft Auto's radio personalities, even if the resulting playlist feels overly dated to some listeners."
-    ],
-    "highlights": [
-      "Players want to know how and when to acquire the key cloner for high-end vehicle thefts.",
-      "GTA 6 is set in Vice City with a massive focus on stealing exotic sports cars.",
-      "Community threads sparked debate over a radio host rejecting bands due to personal dislike.",
-      "Fans are divided over whether the selected metal tracks are too old-school or fitting for the game's satire."
-    ],
-    "socialPulse": {
-      "sentiment": "Divided",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players on social media are heavily debating the music curation choices in GTA 6 alongside excitement for core criminal mechanics like car theft. While some appreciate the classic, old-school rock and metal selections, others feel frustrated that newer bands are being shut out by stubborn fictional radio hosts.",
-      "viewpoints": [
-        {
-          "stance": "Old-School Appeal",
-          "detail": "Some veteran fans enjoy the classic tracks and feel they fit the gritty atmosphere of driving through Vice City. They argue that traditional metal and rock staples maintain the authentic aesthetic of the franchise."
-        },
-        {
-          "stance": "Missed Opportunities",
-          "detail": "Critics argue that the playlist feels dated and alienates younger players who want modern bands featured. They feel that letting hosts reject newer music hurts the overall variety of the in-game radio."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/when-and-how-do-you-get-the-key-cloner-in-gta-6-so-you-can-start-stealing-expensive-cars-2000759595",
-    "image": "https://kotaku.com/app/uploads/2025/05/664884946713ee52e5cc332862bd8a12-1280x720.jpg",
-    "publishedAt": "2026-12-14T15:00:25.000Z"
-  },
-  {
-    "id": "27883521352fd9ba",
-    "title": "The Witcher 4 Welcomes Back Geralt of Rivia, But He Won't Be Playable",
-    "summary": "CD Projekt Red revealed a stunning new cinematic trailer for The Witcher 4 at The Game Awards 2026, confirming the return of fan-favorite Geralt of Rivia. However, developers clarified that Geralt will only have a limited, non-playable role as the spotlight shifts entirely to Ciri for this new trilogy.",
-    "content": [
-      "CD Projekt Red gave fans another cinematic look at The Witcher 4 during The Game Awards 2026, generating massive excitement with the appearance of Geralt of Rivia. However, players should temper their expectations regarding his involvement in the upcoming title, as his role is set to be quite limited. In an interview with GamesBeat, production director Gosia Mitręga and cinematics director Kajetan Kapuściński confirmed that The Witcher 4 is entirely centered around Ciri's journey.",
-      "While the silver-haired witcher is definitely in the game, developers explicitly stated that he will not be a playable character. Kapuściński explained that the reveal scene symbolizes a symbolic passing of the torch to a new protagonist, marking the beginning of a brand-new trilogy. Mitręga added that after so many years, the team wanted Geralt's return to feel just right while respecting that his personal story concluded in the previous games, allowing Ciri the space to truly shine.",
-      "Additional details have surfaced regarding the highly anticipated sequel, including recommendations that players should experience The Witcher 3 before diving into the new installment. Furthermore, developers confirmed that the stunning cinematic trailer showcased at The Game Awards was rendered entirely in-game. As CD Projekt Red builds toward the title's release, the studio continues to share glimpses into the production of this massive RPG epic.",
-      "The confirmation has sparked widespread discussion across the community regarding the direction of the franchise and how past characters will factor into the narrative. With Ciri taking center stage, fans are eagerly debating what the passing of the torch means for the overarching lore of the continent. As development continues, more details are expected to emerge regarding how CD Projekt Red plans to weave legacy characters into this new chapter."
-    ],
-    "highlights": [
-      "Geralt of Rivia returns in The Witcher 4 but will not be a playable character.",
-      "Developers confirmed the game is entirely Ciri's story, marking a symbolic passing of the torch.",
-      "The cinematic trailer shown at The Game Awards 2026 was rendered in-game.",
-      "CD Projekt Red suggests players experience The Witcher 3 before playing the new title."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord",
-        "YouTube"
-      ],
-      "summary": "Fans are experiencing mixed emotions on social media following the reveal that Geralt will not be playable in The Witcher 4. While many community members are thrilled to see Ciri take the lead role and embrace the passing of the torch, others expressed slight disappointment that they won't be stepping back into Geralt's boots for the full adventure.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Ciri",
-          "detail": "Many players believe Ciri stepping into the protagonist role is a refreshing and natural evolution for the franchise after three games with Geralt. Fans argue that giving her the main spotlight allows for compelling new storytelling directions without cheapening Geralt's definitive ending."
-        },
-        {
-          "stance": "Disappointed About Playability",
-          "detail": "Some community members expressed a desire to control Geralt again, feeling that his iconic presence warrants at least a shared playable campaign. These fans worry that reducing him to a non-playable supporting character might leave a major void for longtime series veterans."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "The Witcher 4",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBD",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/the-witcher-4-welcomes-back-geralt-but-he-isnt-playable",
-    "image": "https://assetsio.gnwcdn.com/Ciri_qamtuHi.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-14T14:58:19.000Z"
-  },
-  {
-    "id": "89fe3e97169dee66",
-    "title": "The Witcher 4 Actor Channels Real Imposter Syndrome Into Ciri's Journey",
-    "summary": "Ciara Berkeley, the actor playing Ciri in The Witcher 4, reveals how battling her own imposter syndrome mirrors the character's path. CD Projekt Red narrative director Philipp Weber also shared details on how Ciri's strong moral compass and political choices will shape the upcoming RPG.",
-    "content": [
-      "Witcher fans got a major reveal at The Game Awards with a cinematic trailer for The Witcher 4, showcasing new characters and confirming Ciri as the lead. Ciara Berkeley, who plays Ciri, opened up about the massive pressure of taking on such an iconic role. She admitted to battling her own imposter syndrome while realizing that the anxiety ties in neatly with Ciri's path to becoming a fully realized witcher.",
-      "CD Projekt Red's narrative director, Philipp Weber, explained that the game is fundamentally about Ciri finding herself as a witcher. Unlike the lone-wolf archetype embodied by Geralt, Ciri's journey will involve different dynamics, including affiliations with other characters and larger organizations. This opens up opportunities for players to navigate broader political choices that align with Ciri's active and interventionist nature.",
-      "Ciri possesses a very strong moral compass that often leads her to make rash choices because she cannot bear to stand by as a spectator. CDPR designed the game's choice-and-consequence systems around her unique character range, which differs from Geralt's seasoned detachment. Players will also encounter new allies such as Zayin, a Griffin School witcher played by Travis Fimmel, whose thematic arc plays a crucial role in the broader narrative.",
-      "The development team constantly leaned into questions of what Ciri would do, channeling her internal questioning and evolving morals into gameplay. As Ciri travels across expanding horizons and encounters various moral injustices, both the player and the character take on a joint journey of self-discovery. The Witcher 4 continues CD Projekt Red's tradition of deeply reactive storytelling while shifting the lens to a complex new protagonist."
-    ],
-    "highlights": [
-      "Ciara Berkeley plays Ciri in The Witcher 4, noting that her real-life imposter syndrome mirrors Ciri's internal journey.",
-      "Philipp Weber confirmed that Ciri's gameplay style allows for broader political choices and different types of witcher affiliations compared to Geralt.",
-      "Travis Fimmel joins the cast as Zayin, a Griffin School witcher whose story arc is central to the game.",
-      "The game will explore Ciri's strong moral compass and youthful struggles as she finds her footing as a witcher."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing immense excitement over Ciri taking the protagonist mantle after more than a decade since The Witcher 3. Discussions are heavily focused on how her gameplay style and moral choices will differ from Geralt, alongside positive reception for the casting announcements.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Ciri's Evolution",
-          "detail": "Many players are thrilled to finally see Ciri step into the lead role and believe her character complexity will offer a refreshing narrative direction for the franchise. Fans are particularly eager to see how her distinct moral compass influences player choice."
-        },
-        {
-          "stance": "Curious About Gameplay Shifts",
-          "detail": "Community members are actively debating how CDPR will adapt the witcher formula for someone who approaches conflicts differently than Geralt. Discussion centers on whether political choices and organizational ties will successfully redefine what it means to be a witcher."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "The Witcher 4",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher",
-    "image": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
-    "publishedAt": "2026-12-14T14:21:26.000Z"
   }
 ]

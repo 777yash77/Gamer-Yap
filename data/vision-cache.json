@@ -1397,12 +1397,6 @@
     "reason": "The image clearly matches the headline about a Metroid Ravenous Direct event, featuring official-style key art, clean typography, and relevant branding for the announcement.",
     "checkedAt": "2026-12-15T18:03:57.592Z"
   },
-  "https://assetsio.gnwcdn.com/Ciri_qamtuHi.png?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality promotional or cinematic art from The Witcher 4, accurately depicting a character from the game with great lighting and visual appeal, perfectly fit",
-    "checkedAt": "2026-12-15T18:02:05.843Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-buckskin-swamp-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1505,12 +1499,6 @@
     "reason": "The image is a gorgeous, authentic in-game screenshot from Hollow Knight: Silksong featuring Hornet. It is highly relevant to the article and visually striking with clear character",
     "checkedAt": "2026-12-14T20:03:00.082Z"
   },
-  "https://kotaku.com/app/uploads/2025/05/664884946713ee52e5cc332862bd8a12-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "This is an in-game screenshot from Grand Theft Auto 6 depicting a car interior scene, which perfectly matches the guide article about stealing expensive cars and using car-related ",
-    "checkedAt": "2026-12-14T20:02:38.421Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg::star wars: knights of the old republic": {
     "ok": true,
     "score": 9,
@@ -1534,12 +1522,6 @@
     "score": 8,
     "reason": "The image features Swen Vincke's colleague or developer commentary alongside Larian cinematic art, which fits the news about Divinity's upcoming reveal.",
     "checkedAt": "2026-12-14T18:02:14.358Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/key-art-en.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::genshin impact": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image is official, high-quality Genshin Impact key art featuring prominent characters and the game logo, making it perfectly relevant and visually striking for an update releas",
-    "checkedAt": "2026-12-14T16:05:32.610Z"
   },
   "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=1200&quality=85&format=jpg&auto=webp::until dawn 2": {
     "ok": true,
@@ -1600,6 +1582,12 @@
     "score": 9,
     "reason": "The image features official-style key art of GTA 6 protagonists Lucia and Jason alongside The Game Awards trophy, perfectly matching the headline about GTA 6 winning big at TGA. Th",
     "checkedAt": "2026-12-11T16:02:34.052Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Story-Seasons-Grand-Bazaar-Sales_12-22-26.jpg::grand theft auto 6": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image is from a completely unrelated franchise (Story of Seasons / Harvest Moon) and features Japanese text celebrating sales milestones, which has nothing to do with Grand The",
+    "checkedAt": "2026-12-24T16:02:11.372Z"
   },
   "https://kotaku.com/app/uploads/2026/12/WOW-year-in-review-1280x720.jpg::world of warcraft": {
     "ok": false,
@@ -2387,6 +2375,12 @@
     "reason": "Although the image is visually striking and features The Witcher 4, the article headline is specifically about rating The Game Awards 2026, making this image topically irrelevant.",
     "checkedAt": "2026-12-15T18:02:09.509Z"
   },
+  "https://assetsio.gnwcdn.com/Ciri_qamtuHi.png?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality promotional or cinematic art from The Witcher 4, accurately depicting a character from the game with great lighting and visual appeal, perfectly fit",
+    "checkedAt": "2026-12-15T18:02:05.843Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/The-Witcher-4-Ciri.jpg?w=1200::the witcher 4": {
     "ok": false,
     "score": 4,
@@ -2441,6 +2435,12 @@
     "reason": "The image depicts a character that appears to be from a completely different game or franchise (such as Dragon Age or similar fantasy titles) rather than The Witcher series or The ",
     "checkedAt": "2026-12-14T22:01:55.049Z"
   },
+  "https://kotaku.com/app/uploads/2025/05/664884946713ee52e5cc332862bd8a12-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "This is an in-game screenshot from Grand Theft Auto 6 depicting a car interior scene, which perfectly matches the guide article about stealing expensive cars and using car-related ",
+    "checkedAt": "2026-12-14T20:02:38.421Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/FF-SSD-2.jpg?w=1200::final fantasy 7 revelation": {
     "ok": false,
     "score": 3,
@@ -2470,6 +2470,12 @@
     "score": 3,
     "reason": "The image appears to be a live-action or cosplay-style promotional photo rather than an in-game screenshot or official key art for the Divinity franchise, making it irrelevant for ",
     "checkedAt": "2026-12-14T18:02:03.064Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/key-art-en.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::genshin impact": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image is official, high-quality Genshin Impact key art featuring prominent characters and the game logo, making it perfectly relevant and visually striking for an update releas",
+    "checkedAt": "2026-12-14T16:05:32.610Z"
   },
   "https://assetsio.gnwcdn.com/nioh-series-header.jpg?width=1200&quality=85&format=jpg&auto=webp::nioh 3": {
     "ok": true,
@@ -3394,17 +3400,5 @@
     "score": 9,
     "reason": "The image clearly depicts official promotional artwork and character renders for Onimusha: Way of the Sword, perfectly matching the sales milestone headline with vibrant, high-qual",
     "checkedAt": "2026-12-10T16:06:52.581Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_12_e674c4.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality, cinematic screenshot that fits the visual style of Grand Theft Auto 6, showing characters in a tense standoff with clear composition and lighting",
-    "checkedAt": "2026-12-10T14:04:31.223Z"
-  },
-  "https://kotaku.com/app/uploads/2026/01/gta6-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official high-quality promotional key art from Grand Trade Auto 6, perfectly matching the game and maintaining a sharp, vibrant, and visually appealing look suit",
-    "checkedAt": "2026-12-10T14:04:25.252Z"
   }
 }
