@@ -101,6 +101,57 @@
     "publishedAt": "2026-12-23T23:59:30.000Z"
   },
   {
+    "id": "5bdd4a7b3a6a17ae",
+    "title": "Valve Drops 67 Christmas Items Into Deadlock And Breaks Ranked Mode",
+    "summary": "Valve has introduced 67 Christmas-themed items into Deadlock, unexpectedly disrupting the game's competitive ranked mode. Players are reacting to the holiday update as it fundamentally impacts current gameplay balance.",
+    "content": [
+      "Valve has officially surprised the Deadlock community by rolling out a massive update containing 67 Christmas-themed items. The seasonal rollout was not accompanied by the usual competitive safeguards, leading to immediate disruptions across matchmaking.",
+      "Competitive players quickly discovered that the holiday additions introduce heavy mechanical disruptions to the game's ranked mode. Rather than serving as purely cosmetic additions, the sheer volume and nature of the items have upended traditional strategies.",
+      "The unexpected patch has generated significant discussion within the community regarding how seasonal events should be handled in competitive hero shooters. Valve has yet to issue a hotfix or statement addressing the balance concerns raised by ranked participants.",
+      "As the community continues to test the boundaries of these new items, players are left wondering if a rollback or quick patch will arrive before the weekend. For now, the competitive landscape of Deadlock remains heavily impacted by the holiday cheer."
+    ],
+    "highlights": [
+      "Valve adds 67 Christmas-themed items to Deadlock.",
+      "The new additions heavily disrupt the game's ranked mode.",
+      "Players are divided over the impact on competitive balance.",
+      "No official hotfix or statement has been released by Valve yet."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Players are sharing humorous clips and frustration in equal measure as ranked matches are thrown into chaos by the sudden holiday drop. While casual fans appreciate the festive injection of content, competitive grinders are frustrated by the lack of separation between casual and ranked item pools.",
+      "viewpoints": [
+        {
+          "stance": "Casual Fun",
+          "detail": "Many players enjoy the chaotic nature of the new holiday items and welcome the festive spirit into matches. They believe it injects much-needed fun into the gameplay loop while the game is still evolving."
+        },
+        {
+          "stance": "Competitive Integrity",
+          "detail": "Ranked enthusiasts argue that dumping 67 unvetted items directly into competitive modes ruins match integrity. They feel Valve should have isolated the seasonal content to casual queues until balance could be assured."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Deadlock",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Ranked Mode Disruption",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066",
+    "image": "https://kotaku.com/app/uploads/2026/12/the-broker-1280x720.jpg",
+    "publishedAt": "2026-12-23T23:30:52.000Z"
+  },
+  {
     "id": "1f076a953ffbbbc8",
     "title": "Epic Games Uses AI to Build Games While Banning Players Using AI in Fortnite",
     "summary": "Epic Games is testing new OpenAI tools for internal game development while strictly prohibiting players from utilizing artificial intelligence to play Fortnite. This apparent double standard has sparked intense discussion within the gaming community regarding the ethical boundaries of AI usage.",
@@ -151,36 +202,37 @@
   },
   {
     "id": "5c3ebbe622f852f6",
-    "title": "Valve Takes Indie Roguelike Steam Workshop Offline After Malware Flood",
-    "summary": "Valve has been forced to temporarily disable the Steam Workshop for a beloved indie roguelike game after the community hub was heavily flooded with malicious AI-generated malware mods. This incident highlights the escalating challenge platforms face with fraudulent and dangerous content slipping past initial moderation systems.",
+    "title": "Valve Takes Indie Roguelike Steam Workshop Offline After Flood of AI-Generated Malware Mods",
+    "summary": "Valve has been forced to temporarily take a beloved indie roguelike's Steam Workshop offline following a severe wave of AI-generated malware mods flooding the platform. The incident highlights the escalating digital safety and curation challenges facing digital distribution platforms as malicious actors exploit user-generated content channels.",
     "content": [
-      "Valve has taken swift action regarding a popular indie roguelike by taking its Steam Workshop offline following a severe security breach. The workshop page, which normally serves as a hub for player-created content and custom modifications, became completely unusable after bad actors flooded the system with deceptive uploads.",
-      "Investigation into the incident revealed that the malicious files were predominantly AI-generated malware disguised as legitimate community mods. Players who downloaded these corrupted files risked compromising their personal systems, bringing the platform's ongoing struggle with low-effort or fraudulent content to a critical tipping point.",
-      "This situation has intensified discussions across the gaming community regarding digital storefront safety and the automated moderation tools currently in place. As generative tools make it easier for bad actors to mass-produce deceptive software, platforms like Steam face mounting pressure to implement more robust screening processes.",
-      "At present, Valve has not announced a definitive timeline for when the affected Steam Workshop will safely reopen to the public. Developers and players alike are awaiting further updates as the platform works to purge the remaining malicious entries and secure the infrastructure against future attacks."
+      "Valve has taken decisive action by temporarily disabling the Steam Workshop for a popular indie roguelike game after the platform was inundated with malicious user-generated modifications. The offending uploads heavily relied on AI-generated content to mask their true nature, deploying sophisticated malware schemes designed to target unsuspecting players who trusted the community-driven platform.",
+      "The sudden surge of malicious content has laid bare the mounting difficulties digital storefronts face when attempting to police automated and AI-driven asset generation at scale. While Steam Workshops have historically served as a cornerstone for community engagement and longevity, bad actors are increasingly weaponizing the openness of these systems to distribute harmful software payloads directly to consumer PCs.",
+      "Players attempting to access the affected game's workshop pages were greeted with offline notices as moderation teams worked to purge the fraudulent files and secure the repository. The incident has triggered widespread discussions regarding the efficacy of current platform safety nets and the unique security risks introduced by unchecked AI-generated files infiltrating digital marketplaces.",
+      "As developers and platform holders scramble to reinforce their security protocols, the incident serves as a stark warning to the broader gaming community about the changing landscape of online threats. Valve has yet to issue a comprehensive long-term policy update specifically addressing the AI malware flood, but the rapid shutdown underscores the severity of the ongoing threat to user safety."
     ],
     "highlights": [
-      "Steam Workshop disabled for a beloved indie roguelike game",
-      "Hub flooded with malicious AI-generated malware disguised as mods",
-      "Highlights ongoing platform security and moderation challenges",
-      "Valve working to purge malicious files and restore safe access"
+      "Valve takes indie roguelike Steam Workshop offline due to security threats.",
+      "Workshop flooded with malicious mods driven by AI-generated assets.",
+      "Malware distribution highlights growing platform safety and curation challenges.",
+      "Community calls for stricter automated screening and moderation safeguards."
     ],
     "socialPulse": {
       "sentiment": "Backlash",
       "viralPlatforms": [
-        "Steam",
+        "X / Twitter",
         "Reddit",
-        "X / Twitter"
+        "Steam",
+        "YouTube"
       ],
-      "summary": "Gamers and developers on social media are expressing intense frustration over the growing influx of AI-generated slop and security threats infiltrating digital storefronts. Many are calling on Valve to drastically improve their proactive screening measures to protect players from downloading harmful software disguised as community creations.",
+      "summary": "Gamers and modders on social media are expressing intense frustration and alarm over the safety of workshop systems following the malware breach. Many users are criticizing the lack of proactive security measures from storefronts, while others are demanding better tools to verify the legitimacy of community-created files before they go live.",
       "viewpoints": [
         {
-          "stance": "Platform Accountability",
-          "detail": "Many users argue that Valve needs to implement stricter, manual verification processes for workshop uploads to prevent malware from reaching the public. They believe current automated systems are entirely inadequate against malicious actors leveraging modern AI tools."
+          "stance": "Platform Security Critic",
+          "detail": "Many community members argue that digital storefronts need to implement much stricter automated screening tools to catch AI-generated malware before it reaches users. Players point out that relying solely on reactive takedowns leaves too many people vulnerable to malicious actors."
         },
         {
-          "stance": "Developer Sympathy",
-          "detail": "Community members have expressed strong sympathy for the indie developers whose game reputation and community spaces are being hijacked by bad actors. They emphasize that creators should not bear the burden of policing security flaws on major digital distribution platforms."
+          "stance": "Modding Supporter",
+          "detail": "Other users worry that heavy-handed restrictions or prolonged workshop outages will unfairly punish legitimate creators who rely on the platform to share their work. They emphasize that while security is paramount, platforms must find a balance that does not completely stifle the vibrant modding community."
         }
       ]
     },
@@ -192,7 +244,7 @@
     "isRumor": false,
     "releaseWindow": "",
     "isControversy": true,
-    "controversyAngle": "AI Malware Backlash",
+    "controversyAngle": "AI Malware Outbreak",
     "isTrending": true,
     "importance": 8,
     "source": "Kotaku",
@@ -354,6 +406,57 @@
     "publishedAt": "2026-12-23T20:00:09.000Z"
   },
   {
+    "id": "9d8fa388e1b60125",
+    "title": "Cliff Bleszinski Compares Industry AI Use to Hollywood Ozempic Secret",
+    "summary": "Gears of War creator Cliff Bleszinski recently criticized the video game industry's widespread, unspoken reliance on generative AI, comparing it to Hollywood celebrities secretly using Ozempic or plastic surgery. He noted that while almost every developer he knows uses AI in some manner, fear of backlash forces them to keep it hidden.",
+    "content": [
+      "Gears of War creator Cliff Bleszinski has shared a striking analogy regarding the video game industry's ongoing relationship with artificial intelligence, tweeting that it resembles Hollywood and Ozempic or plastic surgery because everyone is doing it while no one is admitting it. According to IGN, the tweet was in response to a GamesIndustry.biz article covering comments Bleszinski made on the Indie Game Joe Podcast.",
+      "When asked if he would use AI in his own game development, Bleszinski stated that he would see about using it as a tool, but personally would not touch it anytime soon. However, he emphasized that the reality for the wider industry is vastly different, pointing out that after more than 25 years in the business, he knows the vast majority of developers are utilizing AI in some form behind the scenes, particularly for code.",
+      "Bleszinski highlighted Clair Obscur: Expedition 33 as an example of why studios remain clandestine about their AI usage, referencing how discourse surrounding the game's use of generative AI for early placeholder art acted like a scarlet letter. He pointed out that the title faced severe penalties, such as being stripped of a Game of the Year award from IGA simply because it dabbled even the tiniest bit in generative AI.",
+      "Addressing the broader marketplace, Bleszinski acknowledged that the cat is out of the bag and generative AI is here to stay, comparing Steam's current wave of AI-generated titles to the low-quality content found on Roblox. He expressed hope that platform holders and user reviews will ultimately help sort the wheat from the chaff, while also advocating for the term 'AI-assisted' to become more widely adopted for projects that use the technology responsibly."
+    ],
+    "highlights": [
+      "Cliff Bleszinski compared the industry's secret AI adoption to Hollywood celebrities using Ozempic.",
+      "The veteran developer claims that almost every developer he knows is using AI in some manner behind the scenes.",
+      "Clair Obscur: Expedition 33 was cited as an example of a game penalized for tiny uses of generative AI.",
+      "Bleszinski hopes platform holders and user reviews will help separate quality AI-assisted games from low-effort clutter."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers and developers on social media are deeply split over Cliff Bleszinski's blunt assessment of industry-wide AI usage. One camp agrees that AI is already ubiquitous in development pipelines and that the industry needs to be realistic rather than punitive. Conversely, staunch critics argue that any use of generative AI undermines human artists and should be entirely rejected and penalized.",
+      "viewpoints": [
+        {
+          "stance": "Pragmatic Acceptance",
+          "detail": "Many community members agree with Bleszinski that AI tools are already deeply embedded in modern software development and coding. They argue that transparency about AI-assisted workflows is preferable to forcing studios into total secrecy."
+        },
+        {
+          "stance": "Zero Tolerance",
+          "detail": "Other players strongly oppose any form of generative AI in video games, viewing it as theft from human artists and creators. They believe that penalizing games like Expedition 33 for using placeholder AI art is a necessary stance to protect human talent."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "AI Mandate Backlash",
+    "isTrending": true,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it",
+    "image": "https://cdn.mos.cms.futurecdn.net/AcaTqBp5D96SjRaanZDZaB-1920-80.jpg",
+    "publishedAt": "2026-12-23T15:57:53.000Z"
+  },
+  {
     "id": "99bb36fdde60efe7",
     "title": "FF14’s Accidental Antelope Hero Gets Official Memorial Merch From Square Enix",
     "summary": "Square Enix has immortalized a nameless level 1 antelope that accidentally spawned in a high-level Final Fantasy 14 zone with new t-shirts and a heat-sensitive coffee mug. The beloved creature, affectionately dubbed '.' or 'nothing' by fans, was quickly patched out in December 2025, sparking a wave of community affection.",
@@ -454,57 +557,6 @@
     "url": "https://www.polygon.com/live-service-games-canceled-in-2026",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/highguard-atticus.png?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-23T17:00:19.000Z"
-  },
-  {
-    "id": "9d8fa388e1b60125",
-    "title": "Cliff Bleszinski Compares Industry AI Use to Hollywood Ozempic Secret",
-    "summary": "Gears of War creator Cliff Bleszinski recently criticized the video game industry's widespread, unspoken reliance on generative AI, comparing it to Hollywood celebrities secretly using Ozempic or plastic surgery. He noted that while almost every developer he knows uses AI in some manner, fear of backlash forces them to keep it hidden.",
-    "content": [
-      "Gears of War creator Cliff Bleszinski has shared a striking analogy regarding the video game industry's ongoing relationship with artificial intelligence, tweeting that it resembles Hollywood and Ozempic or plastic surgery because everyone is doing it while no one is admitting it. According to IGN, the tweet was in response to a GamesIndustry.biz article covering comments Bleszinski made on the Indie Game Joe Podcast.",
-      "When asked if he would use AI in his own game development, Bleszinski stated that he would see about using it as a tool, but personally would not touch it anytime soon. However, he emphasized that the reality for the wider industry is vastly different, pointing out that after more than 25 years in the business, he knows the vast majority of developers are utilizing AI in some form behind the scenes, particularly for code.",
-      "Bleszinski highlighted Clair Obscur: Expedition 33 as an example of why studios remain clandestine about their AI usage, referencing how discourse surrounding the game's use of generative AI for early placeholder art acted like a scarlet letter. He pointed out that the title faced severe penalties, such as being stripped of a Game of the Year award from IGA simply because it dabbled even the tiniest bit in generative AI.",
-      "Addressing the broader marketplace, Bleszinski acknowledged that the cat is out of the bag and generative AI is here to stay, comparing Steam's current wave of AI-generated titles to the low-quality content found on Roblox. He expressed hope that platform holders and user reviews will ultimately help sort the wheat from the chaff, while also advocating for the term 'AI-assisted' to become more widely adopted for projects that use the technology responsibly."
-    ],
-    "highlights": [
-      "Cliff Bleszinski compared the industry's secret AI adoption to Hollywood celebrities using Ozempic.",
-      "The veteran developer claims that almost every developer he knows is using AI in some manner behind the scenes.",
-      "Clair Obscur: Expedition 33 was cited as an example of a game penalized for tiny uses of generative AI.",
-      "Bleszinski hopes platform holders and user reviews will help separate quality AI-assisted games from low-effort clutter."
-    ],
-    "socialPulse": {
-      "sentiment": "Divided",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers and developers on social media are deeply split over Cliff Bleszinski's blunt assessment of industry-wide AI usage. One camp agrees that AI is already ubiquitous in development pipelines and that the industry needs to be realistic rather than punitive. Conversely, staunch critics argue that any use of generative AI undermines human artists and should be entirely rejected and penalized.",
-      "viewpoints": [
-        {
-          "stance": "Pragmatic Acceptance",
-          "detail": "Many community members agree with Bleszinski that AI tools are already deeply embedded in modern software development and coding. They argue that transparency about AI-assisted workflows is preferable to forcing studios into total secrecy."
-        },
-        {
-          "stance": "Zero Tolerance",
-          "detail": "Other players strongly oppose any form of generative AI in video games, viewing it as theft from human artists and creators. They believe that penalizing games like Expedition 33 for using placeholder AI art is a necessary stance to protect human talent."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "AI Mandate Backlash",
-    "isTrending": true,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it",
-    "image": "https://cdn.mos.cms.futurecdn.net/AcaTqBp5D96SjRaanZDZaB-1920-80.jpg",
-    "publishedAt": "2026-12-23T15:57:53.000Z"
   },
   {
     "id": "625b59e204f1b22f",
@@ -813,58 +865,6 @@
     "publishedAt": "2026-12-22T21:20:51.000Z"
   },
   {
-    "id": "c3cd5f037bf5a503",
-    "title": "Mortal Shell 2 Smashes One Million Sales Milestone In Just Four Months",
-    "summary": "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold across PC, PS5, and Xbox Series X/S within four months of its August release. Publisher Playstack and developer Cold Symmetry celebrated the achievement, noting it reached the milestone six times faster than the original game.",
-    "content": [
-      "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months.",
-      "This is a significant moment for this Soulslike series, with Playstack adding that Mortal Shell 2 reached the milestone six times faster than the original game. And it doesn't look like the studio is done, as it also teased a substantial update for sometime in early 2027.",
-      "When we founded Cold Symmetry, our ambition was simply to make the kinds of games we ourselves wanted to play, the developer said. To see a million players embrace Mortal Shell 2 in such a short period of time is incredibly rewarding. Were immensely grateful to our community for giving us the opportunity to keep pursuing our creative vision.",
-      "Mortal Shell 2 has received a number of updates since release, the first of which arrived shortly after launch, tackling many of the criticisms levied against the full game, such as its frugal economy. The patch also rebalanced the games core boss fights, tweaked its weapons to better represent their individual classes, and added new Beacons to the games open world in areas that lacked them.",
-      "Another large update, Rotten Autumn, arrived in October to bring new dungeons, new Tarstones, and new cosmetics for the various classes in the game. It also added a photo mode and tweaked the games lighting in Nightmode, while a substantial 2027 update has been teased for early next year."
-    ],
-    "highlights": [
-      "Mortal Shell 2 surpassed 1 million copies sold in just four months.",
-      "The sequel reached the milestone six times faster than the original game.",
-      "Developer Cold Symmetry teased a substantial update for early 2027.",
-      "Post-launch updates have improved the economy, rebalanced boss fights, and added new dungeons."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Steam"
-      ],
-      "summary": "Fans of the franchise are expressing widespread excitement over the rapid sales milestone and the developer's commitment to post-launch support. Many players are praising how much the sequel improved upon the original game, while eagerly discussing what the teased 2027 update might include.",
-      "viewpoints": [
-        {
-          "stance": "Impressed by Sequel Growth",
-          "detail": "Many players feel the sequel is a massive step up from the original game in terms of polish and combat design. They believe reaching one million sales so quickly is fully deserved given the studio's responsiveness to early feedback."
-        },
-        {
-          "stance": "Excited for Future Content",
-          "detail": "Community members are already speculating about the teased 2027 update and whether it will feature a brand new Shell or a full expansion. The consistent rollout of patches, like the Rotten Autumn update, has built immense trust in the development team."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Mortal Shell 2",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-    "image": "https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-23T11:36:40.000Z"
-  },
-  {
     "id": "13e63a162f24487e",
     "title": "Hollow Knight: Silksong Free Expansion ‘Steelslayer’ Announced for 2027 Release",
     "summary": "Team Cherry has officially announced a brand-new, free expansion for Hollow Knight: Silksong titled 'Steelslayer.' Fans looking forward to diving back into the world of Phhlora and Hornet's adventures will have to wait until its planned 2027 release window.",
@@ -908,7 +908,7 @@
     "releaseWindow": "2027",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "Gematsu",
     "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
@@ -967,6 +967,58 @@
     "publishedAt": "2026-12-23T00:55:00.000Z"
   },
   {
+    "id": "c3cd5f037bf5a503",
+    "title": "Mortal Shell 2 Smashes One Million Sales Milestone In Just Four Months",
+    "summary": "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold across PC, PS5, and Xbox Series X/S within four months of its August release. Publisher Playstack and developer Cold Symmetry celebrated the achievement, noting it reached the milestone six times faster than the original game.",
+    "content": [
+      "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months.",
+      "This is a significant moment for this Soulslike series, with Playstack adding that Mortal Shell 2 reached the milestone six times faster than the original game. And it doesn't look like the studio is done, as it also teased a substantial update for sometime in early 2027.",
+      "When we founded Cold Symmetry, our ambition was simply to make the kinds of games we ourselves wanted to play, the developer said. To see a million players embrace Mortal Shell 2 in such a short period of time is incredibly rewarding. Were immensely grateful to our community for giving us the opportunity to keep pursuing our creative vision.",
+      "Mortal Shell 2 has received a number of updates since release, the first of which arrived shortly after launch, tackling many of the criticisms levied against the full game, such as its frugal economy. The patch also rebalanced the games core boss fights, tweaked its weapons to better represent their individual classes, and added new Beacons to the games open world in areas that lacked them.",
+      "Another large update, Rotten Autumn, arrived in October to bring new dungeons, new Tarstones, and new cosmetics for the various classes in the game. It also added a photo mode and tweaked the games lighting in Nightmode, while a substantial 2027 update has been teased for early next year."
+    ],
+    "highlights": [
+      "Mortal Shell 2 surpassed 1 million copies sold in just four months.",
+      "The sequel reached the milestone six times faster than the original game.",
+      "Developer Cold Symmetry teased a substantial update for early 2027.",
+      "Post-launch updates have improved the economy, rebalanced boss fights, and added new dungeons."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Steam"
+      ],
+      "summary": "Fans of the franchise are expressing widespread excitement over the rapid sales milestone and the developer's commitment to post-launch support. Many players are praising how much the sequel improved upon the original game, while eagerly discussing what the teased 2027 update might include.",
+      "viewpoints": [
+        {
+          "stance": "Impressed by Sequel Growth",
+          "detail": "Many players feel the sequel is a massive step up from the original game in terms of polish and combat design. They believe reaching one million sales so quickly is fully deserved given the studio's responsiveness to early feedback."
+        },
+        {
+          "stance": "Excited for Future Content",
+          "detail": "Community members are already speculating about the teased 2027 update and whether it will feature a brand new Shell or a full expansion. The consistent rollout of patches, like the Rotten Autumn update, has built immense trust in the development team."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Mortal Shell 2",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
+    "image": "https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-23T11:36:40.000Z"
+  },
+  {
     "id": "3e0b778fe149d12c",
     "title": "What Gamers Want Most From GTA 6 Online: Feature Wishlist and Community Hopes",
     "summary": "As fans await official details on GTA 6 Online, editors and players have shared their top feature requests for the upcoming multiplayer experience. The wishlist ranges from grounded realism and proximity chat to deeper crime networks and player business raids.",
@@ -1016,56 +1068,6 @@
     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online",
     "image": "https://cdn.mos.cms.futurecdn.net/BMnB7YBg5GGG7phGyXkC5a-1920-80.jpg",
     "publishedAt": "2026-12-23T00:18:56.000Z"
-  },
-  {
-    "id": "a8cc711e8a30c053",
-    "title": "PlatinumGames Suspends MIA Superhero Title Project G.G After Strategic Rethink",
-    "summary": "PlatinumGames has suspended development on its long-absent superhero project, Project G.G, following a fundamental rethink of its game development strategy. Although the title is not officially cancelled, the studio has shifted its focus toward other projects.",
-    "content": [
-      "PlatinumGames has placed its long-delayed superhero title, Project G.G, into suspended development. The game was originally announced back in 2020 but had been largely missing in action ever since, leading to widespread speculation regarding its status within the studio.",
-      "According to the studio, the decision to halt work on the title stems from a fundamental rethink of how PlatinumGames approaches game development. Rather than pushing forward with the original plans for Project G.G, the development team has transitioned its efforts onto making other active projects.",
-      "Despite the suspension of development, representatives have clarified that Project G.G has not been cancelled outright. However, no immediate timeline or future roadmap has been provided regarding when or if the superhero project might eventually resume development at the studio.",
-      "The hiatus marks a notable shift for PlatinumGames as the independent developer re-evaluates its internal pipeline and long-term creative direction. Fans and industry observers will be watching closely to see what alternative initiatives the studio prioritizes moving forward."
-    ],
-    "highlights": [
-      "Project G.G development has been officially suspended by PlatinumGames.",
-      "The game was initially revealed to the public back in 2020 before going missing in action.",
-      "The studio stated the pause is the result of a fundamental rethink of its game creation process.",
-      "PlatinumGames has shifted its resources to other projects, though the game is not cancelled outright."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans on social media are expressing a mix of disappointment and resignation given the game's prolonged absence since its 2020 reveal. While many are sad to see the promising superhero concept put on hold, others are relieved that the studio is candidly re-evaluating its workload instead of letting the project languish in perpetual development hell.",
-      "viewpoints": [
-        {
-          "stance": "Disappointed by the Delay",
-          "detail": "Many community members expressed sadness that a unique superhero IP from PlatinumGames has stalled after years of anticipation. Fans were eager to see how the studio would handle the superhero genre following its past action game successes."
-        },
-        {
-          "stance": "Pragmatic Understanding",
-          "detail": "Other players noted that putting an inactive project on hold is a smart, transparent move for a studio refocusing its resources. They prefer an open admission of a suspension over years of silence and eventual quiet cancellation."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Project G.G",
-    "gameScale": "AA",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBD",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-GG-Paused_12-23-26.jpg",
-    "publishedAt": "2026-12-23T09:57:10.000Z"
   },
   {
     "id": "a54e2a0b3286cc8e",
@@ -1118,6 +1120,56 @@
     "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos",
     "image": "https://cdn.mos.cms.futurecdn.net/UoEzWoavREo9zwpFLKCqC.jpg",
     "publishedAt": "2026-12-22T18:40:04.000Z"
+  },
+  {
+    "id": "a8cc711e8a30c053",
+    "title": "PlatinumGames Suspends MIA Superhero Title Project G.G After Strategic Rethink",
+    "summary": "PlatinumGames has suspended development on its long-absent superhero project, Project G.G, following a fundamental rethink of its game development strategy. Although the title is not officially cancelled, the studio has shifted its focus toward other projects.",
+    "content": [
+      "PlatinumGames has placed its long-delayed superhero title, Project G.G, into suspended development. The game was originally announced back in 2020 but had been largely missing in action ever since, leading to widespread speculation regarding its status within the studio.",
+      "According to the studio, the decision to halt work on the title stems from a fundamental rethink of how PlatinumGames approaches game development. Rather than pushing forward with the original plans for Project G.G, the development team has transitioned its efforts onto making other active projects.",
+      "Despite the suspension of development, representatives have clarified that Project G.G has not been cancelled outright. However, no immediate timeline or future roadmap has been provided regarding when or if the superhero project might eventually resume development at the studio.",
+      "The hiatus marks a notable shift for PlatinumGames as the independent developer re-evaluates its internal pipeline and long-term creative direction. Fans and industry observers will be watching closely to see what alternative initiatives the studio prioritizes moving forward."
+    ],
+    "highlights": [
+      "Project G.G development has been officially suspended by PlatinumGames.",
+      "The game was initially revealed to the public back in 2020 before going missing in action.",
+      "The studio stated the pause is the result of a fundamental rethink of its game creation process.",
+      "PlatinumGames has shifted its resources to other projects, though the game is not cancelled outright."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans on social media are expressing a mix of disappointment and resignation given the game's prolonged absence since its 2020 reveal. While many are sad to see the promising superhero concept put on hold, others are relieved that the studio is candidly re-evaluating its workload instead of letting the project languish in perpetual development hell.",
+      "viewpoints": [
+        {
+          "stance": "Disappointed by the Delay",
+          "detail": "Many community members expressed sadness that a unique superhero IP from PlatinumGames has stalled after years of anticipation. Fans were eager to see how the studio would handle the superhero genre following its past action game successes."
+        },
+        {
+          "stance": "Pragmatic Understanding",
+          "detail": "Other players noted that putting an inactive project on hold is a smart, transparent move for a studio refocusing its resources. They prefer an open admission of a suspension over years of silence and eventual quiet cancellation."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Project G.G",
+    "gameScale": "AA",
+    "fanbaseScore": 6,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBD",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-GG-Paused_12-23-26.jpg",
+    "publishedAt": "2026-12-23T09:57:10.000Z"
   },
   {
     "id": "5dccd9d26bdae0f0",
@@ -1578,57 +1630,6 @@
     "publishedAt": "2026-12-22T18:38:19.000Z"
   },
   {
-    "id": "b08b5d116cecb33d",
-    "title": "Staehr to Depart Astralis After PGL Bucharest 2027",
-    "summary": "Astralis has officially announced that Victor 'Staehr' Staehr will be leaving its Counter-Strike roster, with his departure scheduled to take place after PGL Bucharest 2027. Fans are tracking the upcoming roster changes as the team prepares for the tournament.",
-    "content": [
-      "Astralis has confirmed that Victor 'Staehr' Staehr will part ways with the organization's Counter-Strike roster. However, the player will remain with the team through the upcoming PGL Bucharest 2027 event before completing his exit.",
-      "The announcement marks a significant upcoming shift for the Astralis lineup as they head toward the high-stakes tournament. Details regarding who will replace Staehr following the conclusion of PGL Bucharest 2027 have not yet been disclosed by the organization.",
-      "Staehr has been a notable presence on the roster, and his impending departure adds an extra layer of narrative to the team's performance at the upcoming event. Supporters are watching closely to see how the squad will fare in their final tournament run together.",
-      "The organization has indicated that further updates regarding the roster composition will be provided in due course following the conclusion of PGL Bucharest 2027."
-    ],
-    "highlights": [
-      "Victor 'Staehr' Staehr is leaving the Astralis Counter-Strike roster.",
-      "The departure will occur after the completion of PGL Bucharest 2027.",
-      "Astralis has not yet announced a replacement player for the lineup.",
-      "Further roster updates are expected following the tournament."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Fans on social media are discussing the timing of the roster change and what it means for the future of Astralis. While some are nostalgic about Staehr's tenure with the team, others are eager to see who the organization will bring in next.",
-      "viewpoints": [
-        {
-          "stance": "Curious About the Future",
-          "detail": "Some community members are eager to see how Astralis will restructure their lineup once the tournament concludes. They believe a fresh face could bring new momentum to the team's competitive strategy."
-        },
-        {
-          "stance": "Cautious on Timing",
-          "detail": "Other fans are questioning the announcement timing ahead of such a major tournament like PGL Bucharest 2027. They hope it will not disrupt the team's focus and synergy on the server."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Counter-Strike",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "After PGL Bucharest 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/staehr-to-depart-astralis-after-pgl-bucharest-2027",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
-    "publishedAt": "2026-12-22T15:58:09.000Z"
-  },
-  {
     "id": "29dfc8c1f53f8eb4",
     "title": "Rockstar Discusses GTA 6 Ending and GTA 4 Influences in Part Two of Spoiler Interview",
     "summary": "Rockstar concludes its in-depth discussion about Grand Theft Auto 6, breaking down the game's ending, its inspirations from GTA 4, and broader development choices. Meanwhile, community reactions on social media reflect on personal gaming preferences and the realization that massive blockbusters simply will not appeal to everyone.",
@@ -1678,6 +1679,57 @@
     "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending",
     "image": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-22T10:48:29.000Z"
+  },
+  {
+    "id": "b08b5d116cecb33d",
+    "title": "Staehr to Depart Astralis After PGL Bucharest 2027",
+    "summary": "Astralis has officially announced that Victor 'Staehr' Staehr will be leaving its Counter-Strike roster, with his departure scheduled to take place after PGL Bucharest 2027. Fans are tracking the upcoming roster changes as the team prepares for the tournament.",
+    "content": [
+      "Astralis has confirmed that Victor 'Staehr' Staehr will part ways with the organization's Counter-Strike roster. However, the player will remain with the team through the upcoming PGL Bucharest 2027 event before completing his exit.",
+      "The announcement marks a significant upcoming shift for the Astralis lineup as they head toward the high-stakes tournament. Details regarding who will replace Staehr following the conclusion of PGL Bucharest 2027 have not yet been disclosed by the organization.",
+      "Staehr has been a notable presence on the roster, and his impending departure adds an extra layer of narrative to the team's performance at the upcoming event. Supporters are watching closely to see how the squad will fare in their final tournament run together.",
+      "The organization has indicated that further updates regarding the roster composition will be provided in due course following the conclusion of PGL Bucharest 2027."
+    ],
+    "highlights": [
+      "Victor 'Staehr' Staehr is leaving the Astralis Counter-Strike roster.",
+      "The departure will occur after the completion of PGL Bucharest 2027.",
+      "Astralis has not yet announced a replacement player for the lineup.",
+      "Further roster updates are expected following the tournament."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Fans on social media are discussing the timing of the roster change and what it means for the future of Astralis. While some are nostalgic about Staehr's tenure with the team, others are eager to see who the organization will bring in next.",
+      "viewpoints": [
+        {
+          "stance": "Curious About the Future",
+          "detail": "Some community members are eager to see how Astralis will restructure their lineup once the tournament concludes. They believe a fresh face could bring new momentum to the team's competitive strategy."
+        },
+        {
+          "stance": "Cautious on Timing",
+          "detail": "Other fans are questioning the announcement timing ahead of such a major tournament like PGL Bucharest 2027. They hope it will not disrupt the team's focus and synergy on the server."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Counter-Strike",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "After PGL Bucharest 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/staehr-to-depart-astralis-after-pgl-bucharest-2027",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
+    "publishedAt": "2026-12-22T15:58:09.000Z"
   },
   {
     "id": "67b03057973227b9",
@@ -2038,6 +2090,55 @@
     "publishedAt": "2026-12-21T20:37:14.000Z"
   },
   {
+    "id": "4266c27a80cb5993",
+    "title": "What To Play After GTA 6: Community Debates Finding Games That Fit Your Style",
+    "summary": "Following a player's candid discussion on finishing GTA 6 and realizing it wasn't for them, the gaming community has sparked a wider conversation about moving on from games that don't fit your personal style rather than forcing yourself to like them. Redditors are weighing in on quick-launch titles, managing difficult games like Lies of P, and choosing to watch horror titles like Silent Hill instead of playing them.",
+    "content": [
+      "A recent live community thread on Reddit titled \"Finally got around to playing GTA 6 and I didn't like it, but I think it made me figure out some stuff about myself as a gamer\" has ignited passionate discussions among players regarding personal taste and game selection. Rather than forcing developers to cater to every individual preference, community members have pointed out that recognizing when a game is simply not for you is a healthier approach to the hobby. This sentiment resonates deeply across broader industry discussions, such as ongoing debates about game difficulty.",
+      "Commenters shared personal boundaries regarding gameplay styles, citing examples like Lies of P. One user noted that while they appreciate the aesthetic and setting of Lies of P, the game's high difficulty level makes it inaccessible for them, a realization they reached thankfully through the game's demo. Similarly, another fan mentioned enjoying the atmospheric setting of Silent Hill but choosing to experience it vicariously by watching others play because it is simply too spooky for their tastes.",
+      "Other players highlighted mechanical preferences, expressing a strong affinity for arcade-style design principles where a game can be launched and played within three seconds, whether it is their first time booting it up or their thousandth. This contrasts with massive blockbuster experiences that often require extensive tutorializing, lengthy cutscenes, and heavy narrative overhead before letting players dive into the action.",
+      "Meanwhile, the conversation also touched on massive open-world titles like Elden Ring, with users debating how different games onboard players into their sandbox environments. One player humorously reflected on getting thrown straight into tough encounters within the opening minutes while remaining completely oblivious to the overarching plot and lore, despite having beaten the game ten times over. Ultimately, the thread emphasizes that life as a gamer is much simpler and more enjoyable when you move on from mismatched titles instead of lingering in frustration."
+    ],
+    "highlights": [
+      "Community thread explores the personal realization of accepting when a blockbuster game isn't meant for you.",
+      "Players debate managing difficult or scary titles by utilizing demos or watching playthroughs instead.",
+      "Preference for instant-action games that let you start playing within seconds.",
+      "Discussions touch on contrasting open-world experiences like Elden Ring and its unique onboarding."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "Reddit"
+      ],
+      "summary": "Gamers on Reddit are actively discussing personal gaming habits and preferences after a user shared mixed feelings about finishing GTA 6. While some community members advocate for simply moving on from titles that do not match your tastes, others debate the merits of instant-action design versus sprawling, lore-heavy open worlds. The dialogue highlights a healthy reflection on how players choose to spend their time and money in the hobby.",
+      "viewpoints": [
+        {
+          "stance": "Accepting Personal Limits",
+          "detail": "Players argue that it is completely fine to skip games that are too difficult or too scary, using demos or watching playthroughs instead of demanding developers change their vision. Moving on leads to a much simpler and more enjoyable gaming life."
+        },
+        {
+          "stance": "Instant-Launch Preference",
+          "detail": "Some community members prioritize streamlined design where you can launch a title and start playing immediately within three seconds. This contrasts sharply with the slow pacing and dense setups of modern blockbusters."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto VI",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/the-best-games-to-play-after-finishing-gta-6-2001012273",
+    "image": "https://kotaku.com/app/uploads/2026/12/GTA-likes-1280x720.jpg",
+    "publishedAt": "2026-12-22T17:37:00.000Z"
+  },
+  {
     "id": "cc685739e23be952",
     "title": "Polygon Highlights the Best Video Game Hidden Gems of 2026",
     "summary": "Polygon has highlighted an eclectic list of overlooked video game hidden gems from 2026 that missed their top 50 list. The selections feature unique titles ranging from match-3 fairy tales to record store management simulators.",
@@ -2087,55 +2188,6 @@
     "url": "https://www.polygon.com/best-gaming-hidden-gems-2026",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/people-note-best-rpg.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-22T21:30:18.000Z"
-  },
-  {
-    "id": "4266c27a80cb5993",
-    "title": "What To Play After GTA 6: Community Debates Finding Games That Fit Your Style",
-    "summary": "Following a player's candid discussion on finishing GTA 6 and realizing it wasn't for them, the gaming community has sparked a wider conversation about moving on from games that don't fit your personal style rather than forcing yourself to like them. Redditors are weighing in on quick-launch titles, managing difficult games like Lies of P, and choosing to watch horror titles like Silent Hill instead of playing them.",
-    "content": [
-      "A recent live community thread on Reddit titled \"Finally got around to playing GTA 6 and I didn't like it, but I think it made me figure out some stuff about myself as a gamer\" has ignited passionate discussions among players regarding personal taste and game selection. Rather than forcing developers to cater to every individual preference, community members have pointed out that recognizing when a game is simply not for you is a healthier approach to the hobby. This sentiment resonates deeply across broader industry discussions, such as ongoing debates about game difficulty.",
-      "Commenters shared personal boundaries regarding gameplay styles, citing examples like Lies of P. One user noted that while they appreciate the aesthetic and setting of Lies of P, the game's high difficulty level makes it inaccessible for them, a realization they reached thankfully through the game's demo. Similarly, another fan mentioned enjoying the atmospheric setting of Silent Hill but choosing to experience it vicariously by watching others play because it is simply too spooky for their tastes.",
-      "Other players highlighted mechanical preferences, expressing a strong affinity for arcade-style design principles where a game can be launched and played within three seconds, whether it is their first time booting it up or their thousandth. This contrasts with massive blockbuster experiences that often require extensive tutorializing, lengthy cutscenes, and heavy narrative overhead before letting players dive into the action.",
-      "Meanwhile, the conversation also touched on massive open-world titles like Elden Ring, with users debating how different games onboard players into their sandbox environments. One player humorously reflected on getting thrown straight into tough encounters within the opening minutes while remaining completely oblivious to the overarching plot and lore, despite having beaten the game ten times over. Ultimately, the thread emphasizes that life as a gamer is much simpler and more enjoyable when you move on from mismatched titles instead of lingering in frustration."
-    ],
-    "highlights": [
-      "Community thread explores the personal realization of accepting when a blockbuster game isn't meant for you.",
-      "Players debate managing difficult or scary titles by utilizing demos or watching playthroughs instead.",
-      "Preference for instant-action games that let you start playing within seconds.",
-      "Discussions touch on contrasting open-world experiences like Elden Ring and its unique onboarding."
-    ],
-    "socialPulse": {
-      "sentiment": "Divided",
-      "viralPlatforms": [
-        "Reddit"
-      ],
-      "summary": "Gamers on Reddit are actively discussing personal gaming habits and preferences after a user shared mixed feelings about finishing GTA 6. While some community members advocate for simply moving on from titles that do not match your tastes, others debate the merits of instant-action design versus sprawling, lore-heavy open worlds. The dialogue highlights a healthy reflection on how players choose to spend their time and money in the hobby.",
-      "viewpoints": [
-        {
-          "stance": "Accepting Personal Limits",
-          "detail": "Players argue that it is completely fine to skip games that are too difficult or too scary, using demos or watching playthroughs instead of demanding developers change their vision. Moving on leads to a much simpler and more enjoyable gaming life."
-        },
-        {
-          "stance": "Instant-Launch Preference",
-          "detail": "Some community members prioritize streamlined design where you can launch a title and start playing immediately within three seconds. This contrasts sharply with the slow pacing and dense setups of modern blockbusters."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto VI",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/the-best-games-to-play-after-finishing-gta-6-2001012273",
-    "image": "https://kotaku.com/app/uploads/2026/12/GTA-likes-1280x720.jpg",
-    "publishedAt": "2026-12-22T17:37:00.000Z"
   },
   {
     "id": "e1174dde9e5d82ec",
@@ -2593,6 +2645,56 @@
     "publishedAt": "2026-12-21T21:23:28.000Z"
   },
   {
+    "id": "32c0f03f750b71a5",
+    "title": "Destiny: Rising Will Be Shut Down In Two Months After Brief Run",
+    "summary": "NetEase has announced that its mobile RPG Destiny: Rising, which originally launched in August 2025, will be completely shut down early next year. Fans and players are left shocked by the rapid closure of the title just months after its official release.",
+    "content": [
+      "NetEase has officially confirmed that Destiny: Rising, the mobile role-playing game that made its debut in August 2025, is scheduled to be shut down early next year. The abrupt announcement has caught many players off guard, given the relatively short lifespan of the game since its launch.",
+      "The mobile title brought Bungie's universe to handheld devices, attempting to capture a broad audience of mobile gamers and franchise fans alike. However, despite its initial rollout, support and servers are being brought to an abrupt halt just a few months after going live.",
+      "Publisher NetEase has not yet detailed the specific reasons behind the rapid shutdown, leaving the community to speculate on the financial or operational factors that led to the swift cancellation of the mobile project.",
+      "With the servers set to go offline in just two months, players are rushing to experience what remains of the game before it becomes entirely inaccessible. The news serves as another stark reminder of the volatile nature of the live-service mobile gaming market."
+    ],
+    "highlights": [
+      "Destiny: Rising was originally launched in August 2025 by NetEase.",
+      "The mobile RPG is scheduled to be shut down completely early next year.",
+      "The official closure comes just two months after the announcement, stunning the player base."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players across social media are expressing immense frustration and shock over the rapid closure of Destiny: Rising. Many are criticizing the live-service mobile market model for killing off games so quickly after launch, while others mourn the loss of a unique portable spin-off.",
+      "viewpoints": [
+        {
+          "stance": "Frustrated Players",
+          "detail": "Many users on Reddit and X feel cheated out of the time and potential they invested into the game since its August launch. They argue that shutting down a project after only a few months sets a terrible precedent for mobile spin-offs of major franchises."
+        },
+        {
+          "stance": "Cynical Observers",
+          "detail": "Other members of the community point out the unsustainable nature of mobile live-service games. They believe the swift cancellation was inevitable given aggressive monetization or failing player retention metrics."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Destiny: Rising",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Rapid Game Shutdown",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/destiny-rising-being-shut-down-2027",
+    "image": "https://www.gamespot.com/wp-content/uploads/original/1597/15976769/4557781-destiny-rising_2024_10-14-24_001.jpg?w=1200",
+    "publishedAt": "2026-12-21T10:28:20.000Z"
+  },
+  {
     "id": "4fb6dcabf6aec4e0",
     "title": "IO Interactive Confirms 007 First Light Sequel Features an Original Story",
     "summary": "Following the recent announcement of the 007 First Light sequel, developer IO Interactive has officially confirmed that the game will feature an entirely original narrative separate from the upcoming movie franchise. Fans have been eager to learn how the studio plans to handle James Bond's latest interactive outing.",
@@ -2642,56 +2744,6 @@
     "url": "https://insider-gaming.com/007-first-light-sequel-to-have-its-own-story",
     "image": "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-21T19:29:42.000Z"
-  },
-  {
-    "id": "32c0f03f750b71a5",
-    "title": "Destiny: Rising Will Be Shut Down In Two Months After Brief Run",
-    "summary": "NetEase has announced that its mobile RPG Destiny: Rising, which originally launched in August 2025, will be completely shut down early next year. Fans and players are left shocked by the rapid closure of the title just months after its official release.",
-    "content": [
-      "NetEase has officially confirmed that Destiny: Rising, the mobile role-playing game that made its debut in August 2025, is scheduled to be shut down early next year. The abrupt announcement has caught many players off guard, given the relatively short lifespan of the game since its launch.",
-      "The mobile title brought Bungie's universe to handheld devices, attempting to capture a broad audience of mobile gamers and franchise fans alike. However, despite its initial rollout, support and servers are being brought to an abrupt halt just a few months after going live.",
-      "Publisher NetEase has not yet detailed the specific reasons behind the rapid shutdown, leaving the community to speculate on the financial or operational factors that led to the swift cancellation of the mobile project.",
-      "With the servers set to go offline in just two months, players are rushing to experience what remains of the game before it becomes entirely inaccessible. The news serves as another stark reminder of the volatile nature of the live-service mobile gaming market."
-    ],
-    "highlights": [
-      "Destiny: Rising was originally launched in August 2025 by NetEase.",
-      "The mobile RPG is scheduled to be shut down completely early next year.",
-      "The official closure comes just two months after the announcement, stunning the player base."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players across social media are expressing immense frustration and shock over the rapid closure of Destiny: Rising. Many are criticizing the live-service mobile market model for killing off games so quickly after launch, while others mourn the loss of a unique portable spin-off.",
-      "viewpoints": [
-        {
-          "stance": "Frustrated Players",
-          "detail": "Many users on Reddit and X feel cheated out of the time and potential they invested into the game since its August launch. They argue that shutting down a project after only a few months sets a terrible precedent for mobile spin-offs of major franchises."
-        },
-        {
-          "stance": "Cynical Observers",
-          "detail": "Other members of the community point out the unsustainable nature of mobile live-service games. They believe the swift cancellation was inevitable given aggressive monetization or failing player retention metrics."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Destiny: Rising",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Rapid Game Shutdown",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/destiny-rising-being-shut-down-2027",
-    "image": "https://www.gamespot.com/wp-content/uploads/original/1597/15976769/4557781-destiny-rising_2024_10-14-24_001.jpg?w=1200",
-    "publishedAt": "2026-12-21T10:28:20.000Z"
   },
   {
     "id": "fead9a38a2252e80",
@@ -3001,55 +3053,5 @@
     "url": "https://insider-gaming.com/new-mass-effect-universe-development-footage-surfaces-online",
     "image": "https://kotaku.com/app/uploads/2026/10/meuniverse-1280x720.jpg",
     "publishedAt": "2026-12-21T20:41:12.000Z"
-  },
-  {
-    "id": "38ed97e30f5c14a6",
-    "title": "AMD GPU Price Hike Postponed for December, But Bigger Increases Loom for 2027",
-    "summary": "A proposed December price increase on AMD Radeon graphics cards has reportedly been postponed to help clear out existing stock and meet market demand. However, PC gamers are facing an even more substantial price bump in the new year driven by rising GDDR6 memory costs.",
-    "content": [
-      "The proposed December Radeon graphics card price increase has reportedly been postponed, according to a translated post from ChannelGate via harukaze5719. This follows an earlier warning from Sapphire regarding impending pricing pain for AMD graphics cards.",
-      "Interestingly, the price increase appears to have been led by the add-in board manufacturers themselves to help clear out existing stock and meet current distributor and market demand. However, this serves as only a temporary reprieve for PC gamers looking to purchase Radeon hardware.",
-      "A more significant price bump for AMD GPUs is still anticipated in the new year. ChannelGate noted that AMD is expected to keep pushing prices higher due to the continued rising cost of GDDR6 memory chips, which AMD relies on completely for its GPU memory.",
-      "Data from DDRWatcher shows that the spot price of GDDR6 has been rising steadily and is approaching previous highs from March. With neither AMD nor the downstream AIB partners willing to absorb the upstream price increases, the additional costs are ultimately being passed down to consumers."
-    ],
-    "highlights": [
-      "December AMD Radeon price hike has been postponed by add-in board manufacturers.",
-      "The delay aims to clear out existing inventory and meet current distributor and market demand.",
-      "An even larger price increase is expected in the new year due to rising GDDR6 memory chip costs.",
-      "Neither AMD nor board partners are willing to absorb upstream price increases, passing costs to consumers."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Gamers on social media are expressing a mix of brief relief over the December delay and deep frustration regarding the inevitable upcoming price hikes. Many discuss how the rising costs of components like GDDR6 memory continue to make PC building increasingly expensive.",
-      "viewpoints": [
-        {
-          "stance": "Cautious Relief",
-          "detail": "Some users are glad for a temporary holiday reprieve that allows them to buy current stock without immediate markup. However, they recognize that this is only kicking the problem down the road."
-        },
-        {
-          "stance": "Frustrated Resignation",
-          "detail": "Many community members feel exhausted by the continuous upward trend in hardware pricing. They point out that component costs are making PC gaming an increasingly prohibitive hobby."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027",
-    "image": "https://cdn.mos.cms.futurecdn.net/nArC34Ecvopyb2Nkcd6a4C-1920-80.jpg",
-    "publishedAt": "2026-12-21T15:35:22.000Z"
   }
 ]

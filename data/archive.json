@@ -101,6 +101,56 @@
     "publishedAt": "2026-12-21T21:08:24.000Z"
   },
   {
+    "id": "38ed97e30f5c14a6",
+    "title": "AMD GPU Price Hike Postponed for December, But Bigger Increases Loom for 2027",
+    "summary": "A proposed December price increase on AMD Radeon graphics cards has reportedly been postponed to help clear out existing stock and meet market demand. However, PC gamers are facing an even more substantial price bump in the new year driven by rising GDDR6 memory costs.",
+    "content": [
+      "The proposed December Radeon graphics card price increase has reportedly been postponed, according to a translated post from ChannelGate via harukaze5719. This follows an earlier warning from Sapphire regarding impending pricing pain for AMD graphics cards.",
+      "Interestingly, the price increase appears to have been led by the add-in board manufacturers themselves to help clear out existing stock and meet current distributor and market demand. However, this serves as only a temporary reprieve for PC gamers looking to purchase Radeon hardware.",
+      "A more significant price bump for AMD GPUs is still anticipated in the new year. ChannelGate noted that AMD is expected to keep pushing prices higher due to the continued rising cost of GDDR6 memory chips, which AMD relies on completely for its GPU memory.",
+      "Data from DDRWatcher shows that the spot price of GDDR6 has been rising steadily and is approaching previous highs from March. With neither AMD nor the downstream AIB partners willing to absorb the upstream price increases, the additional costs are ultimately being passed down to consumers."
+    ],
+    "highlights": [
+      "December AMD Radeon price hike has been postponed by add-in board manufacturers.",
+      "The delay aims to clear out existing inventory and meet current distributor and market demand.",
+      "An even larger price increase is expected in the new year due to rising GDDR6 memory chip costs.",
+      "Neither AMD nor board partners are willing to absorb upstream price increases, passing costs to consumers."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Gamers on social media are expressing a mix of brief relief over the December delay and deep frustration regarding the inevitable upcoming price hikes. Many discuss how the rising costs of components like GDDR6 memory continue to make PC building increasingly expensive.",
+      "viewpoints": [
+        {
+          "stance": "Cautious Relief",
+          "detail": "Some users are glad for a temporary holiday reprieve that allows them to buy current stock without immediate markup. However, they recognize that this is only kicking the problem down the road."
+        },
+        {
+          "stance": "Frustrated Resignation",
+          "detail": "Many community members feel exhausted by the continuous upward trend in hardware pricing. They point out that component costs are making PC gaming an increasingly prohibitive hobby."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027",
+    "image": "https://cdn.mos.cms.futurecdn.net/nArC34Ecvopyb2Nkcd6a4C-1920-80.jpg",
+    "publishedAt": "2026-12-21T15:35:22.000Z"
+  },
+  {
     "id": "7cee8a67a79d8930",
     "title": "Destiny: Rising Spin-Off Goes Offline Less Than Three Years After Launch",
     "summary": "Bungie and NetEase's sci-fi looter shooter mobile experiment, Destiny: Rising, is shutting down its servers permanently in less than three years. The sudden closure marks a swift end for the portable spin-off in the broader Destiny universe.",

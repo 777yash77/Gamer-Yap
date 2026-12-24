@@ -1,4 +1,16 @@
 {
+  "https://kotaku.com/app/uploads/2026/12/the-broker-1280x720.jpg::deadlock": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an in-game screenshot from Deadlock featuring a Christmas-themed update with holiday decorations, perfectly matching the article headline.",
+    "checkedAt": "2026-12-24T06:02:46.542Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/rbotato.jpg::topic:valve-takes-indie-rogue": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image depicts gameplay from the indie roguelike game 'Brotato', but the article is an industry news piece about Steam Workshop being taken offline due to a malware flood affect",
+    "checkedAt": "2026-12-24T06:02:16.179Z"
+  },
   "https://assetsio.gnwcdn.com/world-of-warcraft-skyborne-jpg.jpg?width=1200&quality=85&format=jpg&auto=webp::world of warcraft": {
     "ok": true,
     "score": 9,
@@ -3394,17 +3406,5 @@
     "score": 3,
     "reason": "The image features Cloud Strife from Final Fantasy VII, which is irrelevant to an article specifically discussing Final Fantasy 17 not appearing at The Game Awards 2026. Even thoug",
     "checkedAt": "2026-12-10T08:02:08.026Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_06.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6 depicting characters in a bar setting, which is directly relevant to the article and visually appeal",
-    "checkedAt": "2026-12-10T06:02:15.834Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/9D5UDmWP2i7iKJrrnYMtbY-1920-80.jpg::injustice 3": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features Superman in his distinct Injustice character design with glowing red eyes, which fits the Injustice franchise well. It is sharp, well-composed, and visually appe",
-    "checkedAt": "2026-12-10T06:01:48.253Z"
   }
 }
