@@ -51,55 +51,55 @@
     "publishedAt": "2026-12-24T10:00:50.000Z"
   },
   {
-    "id": "5bdd4a7b3a6a17ae",
-    "title": "Valve Drops 67 Christmas Items Into Deadlock And Breaks Ranked Mode",
-    "summary": "Valve has introduced 67 Christmas-themed items into Deadlock, unexpectedly disrupting the game's competitive ranked mode. Players are reacting to the holiday update as it fundamentally impacts current gameplay balance.",
+    "id": "9b82c0b2403c03f9",
+    "title": "The Best Puzzle Games of 2026 That Completely Broke Our Brains",
+    "summary": "Polygon rounds up 10 of the most inventive and brain-bending puzzle games released in 2026, highlighting standout titles like Big Walk, The Artisan of Glimmith, and He Who Watches. Despite being frequently overlooked at major industry award shows, the puzzle genre has proven to be more creative than ever this year.",
     "content": [
-      "Valve has officially surprised the Deadlock community by rolling out a massive update containing 67 Christmas-themed items. The seasonal rollout was not accompanied by the usual competitive safeguards, leading to immediate disruptions across matchmaking.",
-      "Competitive players quickly discovered that the holiday additions introduce heavy mechanical disruptions to the game's ranked mode. Rather than serving as purely cosmetic additions, the sheer volume and nature of the items have upended traditional strategies.",
-      "The unexpected patch has generated significant discussion within the community regarding how seasonal events should be handled in competitive hero shooters. Valve has yet to issue a hotfix or statement addressing the balance concerns raised by ranked participants.",
-      "As the community continues to test the boundaries of these new items, players are left wondering if a rollback or quick patch will arrive before the weekend. For now, the competitive landscape of Deadlock remains heavily impacted by the holiday cheer."
+      "Plenty of video game genres get recognized every year at major award shows like The Game Awards, but puzzle games are consistently missing from the spotlight despite their foundational status in gaming history. However, 2026 has proven to be an exceptionally inventive year for puzzle titles, offering a diverse array of experiences ranging from deduction adventures to cozy tile-placement games.",
+      "Among the breakout hits is Big Walk, a co-op game that tasks players and their friends with solving micro-puzzles scattered throughout an open world. Requiring strong communication and coordination, it functions as a brilliant multiplayer trust exercise wrapped in a delightfully weird package. Meanwhile, Lunarch Studios' The Artisan of Glimmith offers a zen-like experience combining the cozy vibes of Stitch with the rule-building mechanics of The Witness to create stained glass windows.",
+      "For fans of classic spatial challenges, He Who Watches delivers a second coming of Valve's Portal formula through the work of solo developer Bobby Vanden. By combining a Sokoban premise with gravity-shifting mechanics on walls and ceilings, the game creates complex spatial reasoning puzzles. On the narrative deduction front, Inkle's TR-49 puts a unique spin on archive code-breaking, interweaving a minimalist library classification task with a timely story about fascism, censorship, and government propaganda.",
+      "Other standout titles include The Incident at Galley House, a gothic deduction game developed from William Rous's text adventure Type Help, which tasks players with unraveling mysterious mansion deaths. Amanita Design continues its tradition of eccentric artistry with Phonopolis, featuring tactile puzzles and hand-drawn cardboard aesthetics, while Deductopia offers an approachable, family-friendly take on the deduction genre reminiscent of The Case of the Golden Idol."
     ],
     "highlights": [
-      "Valve adds 67 Christmas-themed items to Deadlock.",
-      "The new additions heavily disrupt the game's ranked mode.",
-      "Players are divided over the impact on competitive balance.",
-      "No official hotfix or statement has been released by Valve yet."
+      "Puzzle games continue to be heavily underrepresented at major industry award shows despite a massive year of creative growth in 2026.",
+      "Big Walk delivers an inventive co-op experience centered entirely around communication and team coordination.",
+      "He Who Watches channels the spirit of Portal with innovative gravity-shifting spatial puzzles.",
+      "Narrative-driven deduction games like TR-49 and The Incident at Galley House combine clever mechanics with deep, engaging mysteries."
     ],
     "socialPulse": {
       "sentiment": "Mixed",
       "viralPlatforms": [
-        "X / Twitter",
         "Reddit",
-        "Discord"
+        "X / Twitter",
+        "Steam"
       ],
-      "summary": "Players are sharing humorous clips and frustration in equal measure as ranked matches are thrown into chaos by the sudden holiday drop. While casual fans appreciate the festive injection of content, competitive grinders are frustrated by the lack of separation between casual and ranked item pools.",
+      "summary": "Gamers across social media are expressing strong appreciation for the creative renaissance seen in the 2026 puzzle genre, particularly praising indie developers for taking bold risks. At the same time, many community members are voicing frustration over how major awards shows routinely sideline puzzle and strategy games in favor of traditional blockbuster action titles. Discussions frequently highlight games like Big Walk and He Who Watches as underrated masterpieces that deserve far more mainstream attention.",
       "viewpoints": [
         {
-          "stance": "Casual Fun",
-          "detail": "Many players enjoy the chaotic nature of the new holiday items and welcome the festive spirit into matches. They believe it injects much-needed fun into the gameplay loop while the game is still evolving."
+          "stance": "Praise for Indie Innovation",
+          "detail": "Fans on Reddit and Steam forums are celebrating how modern puzzle games are pushing narrative boundaries and mechanics further than ever before. Players note that titles like TR-49 and Phonopolis prove the genre can deliver deeply emotional and artistic experiences."
         },
         {
-          "stance": "Competitive Integrity",
-          "detail": "Ranked enthusiasts argue that dumping 67 unvetted items directly into competitive modes ruins match integrity. They feel Valve should have isolated the seasonal content to casual queues until balance could be assured."
+          "stance": "Frustration Over Awards Snubs",
+          "detail": "Many players on X and community boards are complaining about the complete lack of representation puzzle games receive at events like The Game Awards. Fans argue that incredible design work in logic and deduction games is routinely overshadowed by cinematic AAA blockbusters."
         }
       ]
     },
-    "category": "PC",
-    "gameTitle": "Deadlock",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
+    "category": "Reviews",
+    "gameTitle": "",
+    "gameScale": "Indie",
+    "fanbaseScore": 6,
     "isUpcoming": false,
     "isRumor": false,
     "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Ranked Mode Disruption",
+    "isControversy": false,
+    "controversyAngle": "",
     "isTrending": true,
-    "importance": 7,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066",
-    "image": "https://kotaku.com/app/uploads/2026/12/the-broker-1280x720.jpg",
-    "publishedAt": "2026-12-23T23:30:52.000Z"
+    "importance": 6,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-puzzle-games-of-2026",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/07/big-walk-press-image-7.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-24T12:00:18.000Z"
   },
   {
     "id": "1f076a953ffbbbc8",
@@ -149,6 +149,57 @@
     "url": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
     "image": "https://kotaku.com/app/uploads/2026/12/terminator-a.jpg",
     "publishedAt": "2026-12-23T22:30:16.000Z"
+  },
+  {
+    "id": "5bdd4a7b3a6a17ae",
+    "title": "Valve Drops 67 Christmas Items Into Deadlock And Breaks Ranked Mode",
+    "summary": "Valve has introduced 67 Christmas-themed items into Deadlock, unexpectedly disrupting the game's competitive ranked mode. Players are reacting to the holiday update as it fundamentally impacts current gameplay balance.",
+    "content": [
+      "Valve has officially surprised the Deadlock community by rolling out a massive update containing 67 Christmas-themed items. The seasonal rollout was not accompanied by the usual competitive safeguards, leading to immediate disruptions across matchmaking.",
+      "Competitive players quickly discovered that the holiday additions introduce heavy mechanical disruptions to the game's ranked mode. Rather than serving as purely cosmetic additions, the sheer volume and nature of the items have upended traditional strategies.",
+      "The unexpected patch has generated significant discussion within the community regarding how seasonal events should be handled in competitive hero shooters. Valve has yet to issue a hotfix or statement addressing the balance concerns raised by ranked participants.",
+      "As the community continues to test the boundaries of these new items, players are left wondering if a rollback or quick patch will arrive before the weekend. For now, the competitive landscape of Deadlock remains heavily impacted by the holiday cheer."
+    ],
+    "highlights": [
+      "Valve adds 67 Christmas-themed items to Deadlock.",
+      "The new additions heavily disrupt the game's ranked mode.",
+      "Players are divided over the impact on competitive balance.",
+      "No official hotfix or statement has been released by Valve yet."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Players are sharing humorous clips and frustration in equal measure as ranked matches are thrown into chaos by the sudden holiday drop. While casual fans appreciate the festive injection of content, competitive grinders are frustrated by the lack of separation between casual and ranked item pools.",
+      "viewpoints": [
+        {
+          "stance": "Casual Fun",
+          "detail": "Many players enjoy the chaotic nature of the new holiday items and welcome the festive spirit into matches. They believe it injects much-needed fun into the gameplay loop while the game is still evolving."
+        },
+        {
+          "stance": "Competitive Integrity",
+          "detail": "Ranked enthusiasts argue that dumping 67 unvetted items directly into competitive modes ruins match integrity. They feel Valve should have isolated the seasonal content to casual queues until balance could be assured."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Deadlock",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Ranked Mode Disruption",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066",
+    "image": "https://kotaku.com/app/uploads/2026/12/the-broker-1280x720.jpg",
+    "publishedAt": "2026-12-23T23:30:52.000Z"
   },
   {
     "id": "416bc2db464274fd",
@@ -253,19 +304,19 @@
   },
   {
     "id": "5c3ebbe622f852f6",
-    "title": "Valve Takes Indie Roguelike Steam Workshop Offline Amid Flood of AI-Generated Malware Mods",
-    "summary": "Valve has been forced to take the Steam Workshop offline for a beloved indie roguelike after bad actors flooded the platform with malicious AI-generated mods containing malware. The incident highlights the growing threat of AI-generated content being weaponized on digital storefronts.",
+    "title": "Valve Takes Beloved Indie Roguelike’s Steam Workshop Offline After Flood Of AI-Generated Malware Mods",
+    "summary": "Valve has been forced to take the Steam Workshop for a beloved indie roguelike offline following a massive influx of AI-generated malware modifications. The incident highlights escalating security concerns as low-effort malicious content continues to plague digital storefronts.",
     "content": [
-      "Valve has taken drastic action by pulling the Steam Workshop offline for an undisclosed indie roguelike after a wave of malicious uploads hit the platform. The workshop pages were suddenly overwhelmed with a flood of mods that were allegedly generated using artificial intelligence tools. Instead of offering cosmetic upgrades or new gameplay features, these uploaded files contained dangerous malware designed to compromise user systems.",
-      "The sudden influx of malicious content highlights a rapidly growing moderation crisis for Valve's digital storefront. As AI-generated content becomes increasingly sophisticated and easy to mass-produce, bad actors are finding new ways to bypass traditional detection methods. This latest incident demonstrates that the 'slop problem' on Steam has evolved beyond low-quality asset flips and text into active digital security threats.",
-      "Community members and cybersecurity experts have long warned about the vulnerabilities associated with user-generated content platforms. Because the Steam Workshop relies heavily on automated filtering and community reporting, malicious actors can temporarily slip past defenses before human moderators intervene. Valve's decision to take the entire workshop offline points to the severity of the infection and the difficulty of cleaning up automated bulk uploads.",
-      "As the industry grapples with the fallout, players and developers are calling for stronger vetting processes on community-driven platforms. With AI tools readily available to anyone, storefronts like Steam face an uphill battle in keeping bad actors from weaponizing workshop tools. Valve has not yet detailed when the workshop will return, leaving fans waiting for a secure resolution."
+      "Valve has taken drastic action regarding a popular indie roguelike game on Steam, temporarily disabling its Steam Workshop features after bad actors flooded the platform with malicious content. The Workshop, typically celebrated for hosting community-created custom levels, items, and gameplay tweaks, became the vector for a wave of AI-generated mods containing hidden malware.",
+      "The ongoing issue underscores what industry observers and players have increasingly termed Steam's 'slop problem,' where automated tools and bad actors exploit permissive submission pipelines. In this instance, the bad actors leveraged artificial intelligence generation tools to rapidly produce deceptive mods that lured players in before executing malicious payloads.",
+      "While Valve works behind the scenes to scrub the harmful files and implement better safeguards, the sudden shutdown has left genuine creators and players temporarily locked out of the community hubs they rely on. The incident has sparked broader conversations across the gaming landscape about the automated curation failures of major digital storefronts.",
+      "As platforms like Steam continue to grapple with an exponentially growing catalog of user-generated content, security analysts emphasize that stronger verification measures will be required. Valve has yet to announce a definitive timeline for when the affected Workshop will be brought safely back online for the community."
     ],
     "highlights": [
-      "Valve takes Steam Workshop offline for a popular indie roguelike",
-      "Workshop flooded with malicious AI-generated mods containing malware",
-      "Incident underscores escalating digital security threats from AI slop",
-      "Players await official word on when workshop features will safely return"
+      "Valve disables Steam Workshop for a popular indie roguelike due to malware mods.",
+      "Malicious actors utilized AI tools to quickly generate and upload deceptive, harmful files.",
+      "The security breach highlights growing concerns over platform curation and the 'slop problem'.",
+      "Genuine creators and players are temporarily locked out while Valve cleans up the platform."
     ],
     "socialPulse": {
       "sentiment": "Backlash",
@@ -274,29 +325,29 @@
         "Reddit",
         "Steam"
       ],
-      "summary": "Gamers and modders on social media are expressing widespread alarm and anger over the weaponization of AI tools for distributing malware. Many are criticizing the lack of proactive security measures on user-generated content platforms, while others worry this event could trigger harsher restrictions on legitimate community modding.",
+      "summary": "Players and community creators on social media are expressing intense frustration over the safety of digital storefronts and the lack of proactive moderation by Valve. Many are criticizing how easily automated threats slip through the cracks, while others worry about the long-term impact on legitimate modders and community-driven games.",
       "viewpoints": [
         {
-          "stance": "Platform Security Failure",
-          "detail": "Many users argue that digital storefronts need to implement stricter automated and manual vetting processes before allowing mods to go live. Allowing malicious actors to compromise user systems proves that current safety nets are entirely inadequate."
+          "stance": "Platform Negligence",
+          "detail": "Many users argue that Valve needs to implement much stricter automated scanning and manual review processes for workshop content. They believe that leaving storefronts vulnerable to AI-generated malware threatens the entire PC gaming ecosystem."
         },
         {
-          "stance": "Fear of Overregulation",
-          "detail": "Other community members worry that high-profile security breaches involving AI will lead to draconian restrictions on modding. They fear independent creators and legitimate hobbyists will be punished or heavily restricted due to the actions of bad actors."
+          "stance": "Impact on Creators",
+          "detail": "Legitimate modders are voicing deep frustration that their hard work is inaccessible due to the actions of bad actors. They fear that blanket shutdowns punish the honest community rather than solving the underlying security flaw."
         }
       ]
     },
     "category": "PC",
     "gameTitle": "",
     "gameScale": "AAA",
-    "fanbaseScore": 10,
+    "fanbaseScore": 9,
     "isUpcoming": false,
     "isRumor": false,
     "releaseWindow": "",
     "isControversy": true,
-    "controversyAngle": "AI Malware Flood",
+    "controversyAngle": "AI Malware Backlash",
     "isTrending": true,
-    "importance": 8,
+    "importance": 7,
     "source": "Kotaku",
     "url": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992",
     "image": "https://kotaku.com/app/uploads/2026/12/rbotato.jpg",
@@ -855,7 +906,7 @@
     "releaseWindow": "TBD",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "VGC",
     "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival",
@@ -957,7 +1008,7 @@
     "releaseWindow": "2027",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 8,
     "source": "Rock Paper Shotgun",
     "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
@@ -1265,7 +1316,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 6,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
@@ -1375,54 +1426,55 @@
     "publishedAt": "2026-12-22T15:43:30.000Z"
   },
   {
-    "id": "a8cc711e8a30c053",
-    "title": "PlatinumGames Suspends MIA Superhero Title Project G.G After Strategic Rethink",
-    "summary": "PlatinumGames has suspended development on its long-absent superhero project, Project G.G, following a fundamental rethink of its game development strategy. Although the title is not officially cancelled, the studio has shifted its focus toward other projects.",
+    "id": "5d7f65ae5caf9a1f",
+    "title": "Star Citizen Alpha 5.0 Drops Just in Time for the Holidays With Nyx 1 and New Faction Missions",
+    "summary": "Cloud Imperium Games has launched Star Citizen Alpha 5.0, introducing the Nyx 1 planet, a redesigned contract board system, and a new enemy faction called the First Legion. The update arrives amid ongoing scrutiny over the game's high-priced ship bundles and past studio controversies.",
     "content": [
-      "PlatinumGames has placed its long-delayed superhero title, Project G.G, into suspended development. The game was originally announced back in 2020 but had been largely missing in action ever since, leading to widespread speculation regarding its status within the studio.",
-      "According to the studio, the decision to halt work on the title stems from a fundamental rethink of how PlatinumGames approaches game development. Rather than pushing forward with the original plans for Project G.G, the development team has transitioned its efforts onto making other active projects.",
-      "Despite the suspension of development, representatives have clarified that Project G.G has not been cancelled outright. However, no immediate timeline or future roadmap has been provided regarding when or if the superhero project might eventually resume development at the studio.",
-      "The hiatus marks a notable shift for PlatinumGames as the independent developer re-evaluates its internal pipeline and long-term creative direction. Fans and industry observers will be watching closely to see what alternative initiatives the studio prioritizes moving forward."
+      "Cloud Imperium Games has officially released Star Citizen Alpha 5.0, rolling out major additions just as the holiday season begins. The new update brings the planet Nyx 1 to the game, expanding upon the Nyx system that was introduced previously. Featuring a landscape described as pre-industrial and pre-colonization, Nyx 1 serves primarily as a resource-rich environment filled with scattered settlements, industrial sites, and defended compounds for players to explore.",
+      "Alongside the planetary addition, the update features a completely redesigned contract board system. The new interface allows players to easily filter faction and guild missions across local, regional, global, and solar system levels. Furthermore, these missions are now designed to take place within a single localized area, eliminating the need to hop across the entire galaxy just to complete basic tasks.",
+      "Players will also encounter a brand-new threat known as the First Legion, an antagonistic group aiming to overthrow the Imperator and install an heir of the Messers. Working alongside the Mercenary Guild, players can take the fight directly to the movement to disrupt its coup attempt. The patch also introduces new ships and live gameplay telemetry support, enabling external applications and hardware to display real-time data and trigger in-game actions.",
+      "Despite the content additions, Cloud Imperium Games continues to face intense scrutiny from critics and players alike regarding its monetization practices, which include exceptionally expensive ship bundles. Additionally, the studio carries a controversial history involving previous allegations of workplace discrimination against a marginalized developer and mandated weekend overtime requirements."
     ],
     "highlights": [
-      "Project G.G development has been officially suspended by PlatinumGames.",
-      "The game was initially revealed to the public back in 2020 before going missing in action.",
-      "The studio stated the pause is the result of a fundamental rethink of its game creation process.",
-      "PlatinumGames has shifted its resources to other projects, though the game is not cancelled outright."
+      "Star Citizen Alpha 5.0 introduces the resource-rich planet Nyx 1 with settlements and industrial sites.",
+      "Contract boards have been redesigned with better faction filtering and localized missions.",
+      "The First Legion has been added as a new enemy faction attempting a planetary coup.",
+      "Live gameplay telemetry is now supported for external hardware and applications."
     ],
     "socialPulse": {
       "sentiment": "Mixed",
       "viralPlatforms": [
         "X / Twitter",
-        "Reddit"
+        "Reddit",
+        "YouTube"
       ],
-      "summary": "Fans on social media are expressing a mix of disappointment and resignation given the game's prolonged absence since its 2020 reveal. While many are sad to see the promising superhero concept put on hold, others are relieved that the studio is candidly re-evaluating its workload instead of letting the project languish in perpetual development hell.",
+      "summary": "The community is divided between excitement over the new planetary content and persistent frustration regarding high microtransaction costs. While dedicated fans dive into the Nyx 1 exploration and the First Legion contracts, critics continue to highlight the exorbitant ship prices and past studio controversies.",
       "viewpoints": [
         {
-          "stance": "Disappointed by the Delay",
-          "detail": "Many community members expressed sadness that a unique superhero IP from PlatinumGames has stalled after years of anticipation. Fans were eager to see how the studio would handle the superhero genre following its past action game successes."
+          "stance": "Excited for New Content",
+          "detail": "Dedicated players are thrilled to explore the new planet Nyx 1 and dive into the localized faction missions against the First Legion. The inclusion of live gameplay telemetry is also seen as a welcome technical upgrade for hardware enthusiasts."
         },
         {
-          "stance": "Pragmatic Understanding",
-          "detail": "Other players noted that putting an inactive project on hold is a smart, transparent move for a studio refocusing its resources. They prefer an open admission of a suspension over years of silence and eventual quiet cancellation."
+          "stance": "Critical of Monetization and Studio History",
+          "detail": "Skeptics and former players point out the extreme cost of ship packages that can reach tens of thousands of pounds. Concerns are also raised regarding Cloud Imperium Games' past controversies concerning workplace culture and overtime practices."
         }
       ]
     },
-    "category": "Industry",
-    "gameTitle": "Project G.G",
-    "gameScale": "AA",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
+    "category": "PC",
+    "gameTitle": "Star Citizen",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
     "isRumor": false,
-    "releaseWindow": "TBD",
-    "isControversy": false,
-    "controversyAngle": "",
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Monetization and Studio Ethics",
     "isTrending": false,
     "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-GG-Paused_12-23-26.jpg",
-    "publishedAt": "2026-12-23T09:57:10.000Z"
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
+    "image": "https://assetsio.gnwcdn.com/star-citizen-alpha-5.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-22T18:39:50.000Z"
   },
   {
     "id": "35b8dc27299cbdf8",
@@ -1476,57 +1528,6 @@
     "publishedAt": "2026-12-22T22:30:28.000Z"
   },
   {
-    "id": "5d7f65ae5caf9a1f",
-    "title": "Star Citizen Alpha 5.0 Drops Just in Time for the Holidays With Nyx 1 and New Faction Missions",
-    "summary": "Cloud Imperium Games has launched Star Citizen Alpha 5.0, introducing the Nyx 1 planet, a redesigned contract board system, and a new enemy faction called the First Legion. The update arrives amid ongoing scrutiny over the game's high-priced ship bundles and past studio controversies.",
-    "content": [
-      "Cloud Imperium Games has officially released Star Citizen Alpha 5.0, rolling out major additions just as the holiday season begins. The new update brings the planet Nyx 1 to the game, expanding upon the Nyx system that was introduced previously. Featuring a landscape described as pre-industrial and pre-colonization, Nyx 1 serves primarily as a resource-rich environment filled with scattered settlements, industrial sites, and defended compounds for players to explore.",
-      "Alongside the planetary addition, the update features a completely redesigned contract board system. The new interface allows players to easily filter faction and guild missions across local, regional, global, and solar system levels. Furthermore, these missions are now designed to take place within a single localized area, eliminating the need to hop across the entire galaxy just to complete basic tasks.",
-      "Players will also encounter a brand-new threat known as the First Legion, an antagonistic group aiming to overthrow the Imperator and install an heir of the Messers. Working alongside the Mercenary Guild, players can take the fight directly to the movement to disrupt its coup attempt. The patch also introduces new ships and live gameplay telemetry support, enabling external applications and hardware to display real-time data and trigger in-game actions.",
-      "Despite the content additions, Cloud Imperium Games continues to face intense scrutiny from critics and players alike regarding its monetization practices, which include exceptionally expensive ship bundles. Additionally, the studio carries a controversial history involving previous allegations of workplace discrimination against a marginalized developer and mandated weekend overtime requirements."
-    ],
-    "highlights": [
-      "Star Citizen Alpha 5.0 introduces the resource-rich planet Nyx 1 with settlements and industrial sites.",
-      "Contract boards have been redesigned with better faction filtering and localized missions.",
-      "The First Legion has been added as a new enemy faction attempting a planetary coup.",
-      "Live gameplay telemetry is now supported for external hardware and applications."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "The community is divided between excitement over the new planetary content and persistent frustration regarding high microtransaction costs. While dedicated fans dive into the Nyx 1 exploration and the First Legion contracts, critics continue to highlight the exorbitant ship prices and past studio controversies.",
-      "viewpoints": [
-        {
-          "stance": "Excited for New Content",
-          "detail": "Dedicated players are thrilled to explore the new planet Nyx 1 and dive into the localized faction missions against the First Legion. The inclusion of live gameplay telemetry is also seen as a welcome technical upgrade for hardware enthusiasts."
-        },
-        {
-          "stance": "Critical of Monetization and Studio History",
-          "detail": "Skeptics and former players point out the extreme cost of ship packages that can reach tens of thousands of pounds. Concerns are also raised regarding Cloud Imperium Games' past controversies concerning workplace culture and overtime practices."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Star Citizen",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Monetization and Studio Ethics",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
-    "image": "https://assetsio.gnwcdn.com/star-citizen-alpha-5.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-22T18:39:50.000Z"
-  },
-  {
     "id": "c7513400315c3020",
     "title": "The Witcher 4 Puts Deep Nonlinearity and Choice at the Heart of Cintra and Kovir Arcs",
     "summary": "CD Projekt Red has revealed fresh story details for The Witcher 4, highlighting how Ciri's journeys through Cintra and Kovir will offer high levels of player freedom and intertwined narrative threads. Game director Sebastian Kalemba confirmed that players won't be forced into a strict quest order, aiming for a more fluid experience than The Witcher 3.",
@@ -1576,6 +1577,56 @@
     "url": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order",
     "image": "https://cdn.mos.cms.futurecdn.net/SLjr6ocsKG2sr7BGPYqXwA-1920-80.jpg",
     "publishedAt": "2026-12-22T17:24:08.000Z"
+  },
+  {
+    "id": "a8cc711e8a30c053",
+    "title": "PlatinumGames Suspends MIA Superhero Title Project G.G After Strategic Rethink",
+    "summary": "PlatinumGames has suspended development on its long-absent superhero project, Project G.G, following a fundamental rethink of its game development strategy. Although the title is not officially cancelled, the studio has shifted its focus toward other projects.",
+    "content": [
+      "PlatinumGames has placed its long-delayed superhero title, Project G.G, into suspended development. The game was originally announced back in 2020 but had been largely missing in action ever since, leading to widespread speculation regarding its status within the studio.",
+      "According to the studio, the decision to halt work on the title stems from a fundamental rethink of how PlatinumGames approaches game development. Rather than pushing forward with the original plans for Project G.G, the development team has transitioned its efforts onto making other active projects.",
+      "Despite the suspension of development, representatives have clarified that Project G.G has not been cancelled outright. However, no immediate timeline or future roadmap has been provided regarding when or if the superhero project might eventually resume development at the studio.",
+      "The hiatus marks a notable shift for PlatinumGames as the independent developer re-evaluates its internal pipeline and long-term creative direction. Fans and industry observers will be watching closely to see what alternative initiatives the studio prioritizes moving forward."
+    ],
+    "highlights": [
+      "Project G.G development has been officially suspended by PlatinumGames.",
+      "The game was initially revealed to the public back in 2020 before going missing in action.",
+      "The studio stated the pause is the result of a fundamental rethink of its game creation process.",
+      "PlatinumGames has shifted its resources to other projects, though the game is not cancelled outright."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans on social media are expressing a mix of disappointment and resignation given the game's prolonged absence since its 2020 reveal. While many are sad to see the promising superhero concept put on hold, others are relieved that the studio is candidly re-evaluating its workload instead of letting the project languish in perpetual development hell.",
+      "viewpoints": [
+        {
+          "stance": "Disappointed by the Delay",
+          "detail": "Many community members expressed sadness that a unique superhero IP from PlatinumGames has stalled after years of anticipation. Fans were eager to see how the studio would handle the superhero genre following its past action game successes."
+        },
+        {
+          "stance": "Pragmatic Understanding",
+          "detail": "Other players noted that putting an inactive project on hold is a smart, transparent move for a studio refocusing its resources. They prefer an open admission of a suspension over years of silence and eventual quiet cancellation."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Project G.G",
+    "gameScale": "AA",
+    "fanbaseScore": 6,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBD",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-GG-Paused_12-23-26.jpg",
+    "publishedAt": "2026-12-23T09:57:10.000Z"
   },
   {
     "id": "0952c22b28b6914c",
@@ -1730,57 +1781,6 @@
     "publishedAt": "2026-12-22T16:00:18.000Z"
   },
   {
-    "id": "5d8edb2b029af168",
-    "title": "Aion Shutting Down in North America After 17 Years of Service",
-    "summary": "Popular MMORPG Aion is officially shutting down its North American servers on January 19, 2027, arriving just months after the planned launch of Aion 2. Fans of the long-running franchise are facing the end of an era as publisher plans shift toward the upcoming sequel.",
-    "content": [
-      "The long-running massively multiplayer online role-playing game Aion is officially shutting down its servers in North America after an impressive 17-year run. Publisher and developer announcements confirm that the final plug will be pulled on January 19, 2027.",
-      "This sunsetting announcement comes just a few months following the anticipated release of Aion 2, signaling a clear generational shift for the franchise as the publisher looks to transition its active player base onto the upcoming sequel.",
-      "Having originally launched to substantial popularity with its unique aerial combat and gliding mechanics, Aion maintained a dedicated community throughout its nearly two-decade lifespan, surviving numerous expansions and industry shifts.",
-      "Players still active in the North American region now have a defined timeline to experience their final moments in the game before the servers go permanently offline at the beginning of 2027."
-    ],
-    "highlights": [
-      "Aion North American servers are shutting down on January 19, 2027.",
-      "The shutdown arrives just months after the release of Aion 2.",
-      "The MMORPG will have completed a 17-year operational run.",
-      "Publisher shifts focus entirely to the upcoming franchise sequel."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "The community is experiencing a bittersweet reaction, balancing nostalgia for a classic MMORPG with excitement or resignation regarding the upcoming sequel. While long-time veterans mourn the loss of a 17-year virtual home, others see the shutdown as an inevitable and necessary step for Aion 2 to capture the player base.",
-      "viewpoints": [
-        {
-          "stance": "Nostalgic Mourning",
-          "detail": "Long-time players are expressing deep sadness over losing characters, worlds, and memories accumulated over 17 years. Many feel that shutting down the original game so soon after a sequel divides the community rather than helping it."
-        },
-        {
-          "stance": "Pragmatic Acceptance",
-          "detail": "Other members of the community believe a shutdown was long overdue given the aging infrastructure of the original game. They argue that moving resources entirely to Aion 2 is the best move for the health of the franchise."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Aion",
-    "gameScale": "AAA",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "January 19, 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/aion-shutting-down-in-north-america-after-17-years",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/10/AION-2-codes.jpg",
-    "publishedAt": "2026-12-22T18:38:19.000Z"
-  },
-  {
     "id": "29dfc8c1f53f8eb4",
     "title": "Rockstar Discusses GTA 6 Ending and GTA 4 Influences in Part Two of Spoiler Interview",
     "summary": "Rockstar concludes its in-depth discussion about Grand Theft Auto 6, breaking down the game's ending, its inspirations from GTA 4, and broader development choices. Meanwhile, community reactions on social media reflect on personal gaming preferences and the realization that massive blockbusters simply will not appeal to everyone.",
@@ -1830,6 +1830,57 @@
     "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending",
     "image": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-22T10:48:29.000Z"
+  },
+  {
+    "id": "5d8edb2b029af168",
+    "title": "Aion Shutting Down in North America After 17 Years of Service",
+    "summary": "Popular MMORPG Aion is officially shutting down its North American servers on January 19, 2027, arriving just months after the planned launch of Aion 2. Fans of the long-running franchise are facing the end of an era as publisher plans shift toward the upcoming sequel.",
+    "content": [
+      "The long-running massively multiplayer online role-playing game Aion is officially shutting down its servers in North America after an impressive 17-year run. Publisher and developer announcements confirm that the final plug will be pulled on January 19, 2027.",
+      "This sunsetting announcement comes just a few months following the anticipated release of Aion 2, signaling a clear generational shift for the franchise as the publisher looks to transition its active player base onto the upcoming sequel.",
+      "Having originally launched to substantial popularity with its unique aerial combat and gliding mechanics, Aion maintained a dedicated community throughout its nearly two-decade lifespan, surviving numerous expansions and industry shifts.",
+      "Players still active in the North American region now have a defined timeline to experience their final moments in the game before the servers go permanently offline at the beginning of 2027."
+    ],
+    "highlights": [
+      "Aion North American servers are shutting down on January 19, 2027.",
+      "The shutdown arrives just months after the release of Aion 2.",
+      "The MMORPG will have completed a 17-year operational run.",
+      "Publisher shifts focus entirely to the upcoming franchise sequel."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "The community is experiencing a bittersweet reaction, balancing nostalgia for a classic MMORPG with excitement or resignation regarding the upcoming sequel. While long-time veterans mourn the loss of a 17-year virtual home, others see the shutdown as an inevitable and necessary step for Aion 2 to capture the player base.",
+      "viewpoints": [
+        {
+          "stance": "Nostalgic Mourning",
+          "detail": "Long-time players are expressing deep sadness over losing characters, worlds, and memories accumulated over 17 years. Many feel that shutting down the original game so soon after a sequel divides the community rather than helping it."
+        },
+        {
+          "stance": "Pragmatic Acceptance",
+          "detail": "Other members of the community believe a shutdown was long overdue given the aging infrastructure of the original game. They argue that moving resources entirely to Aion 2 is the best move for the health of the franchise."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Aion",
+    "gameScale": "AAA",
+    "fanbaseScore": 6,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "January 19, 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/aion-shutting-down-in-north-america-after-17-years",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/10/AION-2-codes.jpg",
+    "publishedAt": "2026-12-22T18:38:19.000Z"
   },
   {
     "id": "b08b5d116cecb33d",
@@ -1986,57 +2037,6 @@
     "publishedAt": "2026-12-22T09:55:40.000Z"
   },
   {
-    "id": "52c48f330a0d8925",
-    "title": "Japanese Industry Figures Choose Ocarina Of Time Over GTA 6 As Game Of The Year",
-    "summary": "In Famitsu's yearly ballot of the Japanese games industry, Rockstar's epic secured second place behind a beloved classic. Meanwhile, online gaming communities are discussing personal tastes and why it is completely fine if a massive blockbuster just isn't for you.",
-    "content": [
-      "Famitsu's yearly ballot of the Japanese games industry has revealed a surprising outcome, with industry figures choosing Ocarina of Time over Rockstar's epic Grand Theft Auto 6 for top honors. Despite the massive global anticipation and blockbuster status of GTA 6, the Japanese industry ballot ultimately placed the Rockstar title in second place.",
-      "This industry recognition highlights the enduring legacy of classic titles among Japanese game creators. While Western markets often lean heavily into modern photorealistic blockbusters and massive open-world epics, industry veterans in Japan continue to hold foundational design achievements in the highest regard.",
-      "Parallel to the industry ballot results, fan discussions online have sparked broader conversations about personal gaming preferences. A popular community thread recently explored the realization that not every critically acclaimed or massively hyped game will appeal to every individual player.",
-      "Gamers across social platforms have chimed in with advice on how to handle games that do not align with personal tastes. Many users emphasized that accepting the simple truth that a game is not meant for you leads to a much happier and more fulfilling gaming experience overall."
-    ],
-    "highlights": [
-      "Famitsu's yearly ballot ranked Rockstar's epic in second place behind Ocarina of Time.",
-      "Japanese industry figures continue to show deep appreciation for foundational classic game design.",
-      "Online gaming communities discussed the importance of accepting when a massive blockbuster simply isn't for you.",
-      "Players noted that moving on from games that don't fit personal tastes makes hobby life much simpler."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Gamers on social media are discussing the Famitsu ballot results alongside personal gaming preferences. While some fans are amused or fascinated by the industry's choice of a classic over a modern blockbuster, others are using the moment to reflect on why it is healthy to walk away from highly rated games that do not match their personal playstyles.",
-      "viewpoints": [
-        {
-          "stance": "Embrace Personal Taste",
-          "detail": "Many players argue that life is simpler when you just move on from games you don't enjoy instead of forcing yourself to play them. Accepting that certain popular franchises are simply not meant for you prevents unnecessary frustration."
-        },
-        {
-          "stance": "Classic Appreciation",
-          "detail": "Community members found it fascinating that industry veterans still revere foundational masterpieces over modern technical giants. It highlights how timeless design principles continue to resonate deeply within the developer community."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-1010-murals-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-22T11:00:29.000Z"
-  },
-  {
     "id": "ce4c68968eac8fe2",
     "title": "PlayStation Deletes Christmas Tweet About Physical Games As Disc Backlash Explodes",
     "summary": "PlayStation recently deleted a nostalgic Christmas tweet referencing physical games under the tree after sparking immense community backlash. Gamers quickly seized the opportunity to criticize Sony's ongoing plans to end physical game production by 2028. The social media misstep highlights the deep discontent among players who value disc-based media and ownership.",
@@ -2137,6 +2137,57 @@
     "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
     "image": "https://assetsio.gnwcdn.com/Untitled-2_81p0NEm.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-21T18:10:20.000Z"
+  },
+  {
+    "id": "52c48f330a0d8925",
+    "title": "Japanese Industry Figures Choose Ocarina Of Time Over GTA 6 As Game Of The Year",
+    "summary": "In Famitsu's yearly ballot of the Japanese games industry, Rockstar's epic secured second place behind a beloved classic. Meanwhile, online gaming communities are discussing personal tastes and why it is completely fine if a massive blockbuster just isn't for you.",
+    "content": [
+      "Famitsu's yearly ballot of the Japanese games industry has revealed a surprising outcome, with industry figures choosing Ocarina of Time over Rockstar's epic Grand Theft Auto 6 for top honors. Despite the massive global anticipation and blockbuster status of GTA 6, the Japanese industry ballot ultimately placed the Rockstar title in second place.",
+      "This industry recognition highlights the enduring legacy of classic titles among Japanese game creators. While Western markets often lean heavily into modern photorealistic blockbusters and massive open-world epics, industry veterans in Japan continue to hold foundational design achievements in the highest regard.",
+      "Parallel to the industry ballot results, fan discussions online have sparked broader conversations about personal gaming preferences. A popular community thread recently explored the realization that not every critically acclaimed or massively hyped game will appeal to every individual player.",
+      "Gamers across social platforms have chimed in with advice on how to handle games that do not align with personal tastes. Many users emphasized that accepting the simple truth that a game is not meant for you leads to a much happier and more fulfilling gaming experience overall."
+    ],
+    "highlights": [
+      "Famitsu's yearly ballot ranked Rockstar's epic in second place behind Ocarina of Time.",
+      "Japanese industry figures continue to show deep appreciation for foundational classic game design.",
+      "Online gaming communities discussed the importance of accepting when a massive blockbuster simply isn't for you.",
+      "Players noted that moving on from games that don't fit personal tastes makes hobby life much simpler."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Gamers on social media are discussing the Famitsu ballot results alongside personal gaming preferences. While some fans are amused or fascinated by the industry's choice of a classic over a modern blockbuster, others are using the moment to reflect on why it is healthy to walk away from highly rated games that do not match their personal playstyles.",
+      "viewpoints": [
+        {
+          "stance": "Embrace Personal Taste",
+          "detail": "Many players argue that life is simpler when you just move on from games you don't enjoy instead of forcing yourself to play them. Accepting that certain popular franchises are simply not meant for you prevents unnecessary frustration."
+        },
+        {
+          "stance": "Classic Appreciation",
+          "detail": "Community members found it fascinating that industry veterans still revere foundational masterpieces over modern technical giants. It highlights how timeless design principles continue to resonate deeply within the developer community."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-1010-murals-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-22T11:00:29.000Z"
   },
   {
     "id": "950799b5e84e940c",
@@ -2543,58 +2594,6 @@
     "publishedAt": "2026-12-21T16:08:48.000Z"
   },
   {
-    "id": "0ba2b4924296f76f",
-    "title": "Bungie upbeat on Marathon and Destiny future as studio plots next big steps",
-    "summary": "Bungie head of product Josh Deane shared optimistic updates regarding both Destiny and Marathon on X, highlighting high player satisfaction scores for Marathon following its Symbiosis update and teasing major plans for Destiny's future in 2027. The positive outlook follows a period of heavy player frustration over resource allocation between the two titles.",
-    "content": [
-      "Earlier this month, Bungie head of product Josh Deane acknowledged that Destiny fans were justified in their frustration regarding how the studio managed Destiny 2 and Marathon. Many players previously perceived that Destiny 2 was being pushed aside so that Bungie could focus its resources on Marathon.",
-      "In a recent post on X, Deane offered an upbeat perspective on both games and thanked the community for guiding their development. Discussing Marathon, he referenced the Symbiosis update, noting that the studio broke some bones to reset them and that internal satisfaction and fun scores hit the highest levels the team has ever seen, surpassing even launch metrics.",
-      "Deane mentioned that Marathon enjoyed a larger-than-expected engagement spike following the Symbiosis release, with developers planning a March update to further empower players. Meanwhile, addressing Destiny 2, he praised the resilience of both the community and developers who sustained the game through adversity, noting that next year begins the journey to bring Destiny's future into reality.",
-      "According to Deane, the majority of Bungie's resources and focus will be brought to bear on this upcoming journey, which includes un-vaulting content in Destiny 2 and building bridges toward a forever home for Guardians beyond Destiny 2. Bungie is scheduled to provide another key update on its path forward for Destiny 2 in February.",
-      "Both games have experienced notable shifts over the past year. Bungie previously ended live service updates for Destiny 2 in May before making a shock U-turn months later following persistent player pushback, while Marathon has steadily improved its footing following a rocky debut."
-    ],
-    "highlights": [
-      "Bungie head of product Josh Deane shared upbeat thoughts on the future of both Destiny and Marathon in a recent post on X.",
-      "Marathon achieved its highest-ever in-game satisfaction and fun scores following the release of the Symbiosis update.",
-      "Bungie plans to focus the majority of its resources on shaping the future of Destiny, with a key update slated for February.",
-      "Both titles have bounced back from earlier challenges, including a U-turn on Destiny 2 live service updates and a rocky debut for Marathon."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Community reaction to Bungie's latest statements is cautiously optimistic yet guarded due to past missteps with both franchises. While many players are praising the turnaround of Marathon after the Symbiosis update and feeling encouraged by the renewed focus on Destiny, skeptics remain wary, remembering previous communication gaps and abrupt changes to live-service support.",
-      "viewpoints": [
-        {
-          "stance": "Cautious Optimism",
-          "detail": "Many players feel genuinely encouraged by the high satisfaction scores and the clear acknowledgment of past management mistakes. They view the recent updates as a sign that Bungie is finally listening to community feedback."
-        },
-        {
-          "stance": "Persistent Skepticism",
-          "detail": "Some veteran fans remain hesitant to fully trust the studio's roadmap given previous reversals on live-service support for Destiny 2. They want to see concrete results from the upcoming February and March updates before celebrating a true comeback."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Marathon",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too",
-    "image": "https://cdn.mos.cms.futurecdn.net/cWLUpPUGjpr98xYxK9yyTR-1920-80.jpg",
-    "publishedAt": "2026-12-21T22:16:23.000Z"
-  },
-  {
     "id": "ca29e1107b1e9f8f",
     "title": "Destiny: Rising Mobile Spin-Off Shutting Down Next Year as NetEase Pulls the Plug",
     "summary": "Publisher NetEase has announced that the mobile spin-off Destiny: Rising will officially shut down on February 21, 2027. The sudden closure comes alongside Destiny 2's final update, marking a bleak period for new content in the franchise.",
@@ -2645,105 +2644,56 @@
     "publishedAt": "2026-12-21T19:00:20.000Z"
   },
   {
-    "id": "5fa327646041077d",
-    "title": "6 Indie Game Awards Reveals We Still Obsessed With",
-    "summary": "Following recent gaming showcases, several standout indie projects have captured player attention with promising trailers. From spiritual successors to unique co-op experiences, these six titles deserve a spot on your Steam wishlist.",
+    "id": "0ba2b4924296f76f",
+    "title": "Bungie upbeat on Marathon and Destiny future as studio plots next big steps",
+    "summary": "Bungie head of product Josh Deane shared optimistic updates regarding both Destiny and Marathon on X, highlighting high player satisfaction scores for Marathon following its Symbiosis update and teasing major plans for Destiny's future in 2027. The positive outlook follows a period of heavy player frustration over resource allocation between the two titles.",
     "content": [
-      "The recent gaming awards season and surrounding livestreams delivered an overwhelming wave of announcements, shining a spotlight on heavy hitters as well as creative indie gems. Amidst the massive headlines, several titles from award-winning developers deserve a closer look for anyone looking to expand their Steam wishlist.",
-      "Visai Games, the studio behind 2023's acclaimed Venba, returns with Veera, a stylish action game starring a group of kids dealing with the cosmic repercussions of killing God. Meanwhile, Rundisc is following up their meditative language puzzle game Chants of Sennaar with The Fall of Sil Myrrha, featuring similar brainy puzzles and vibrant visuals alongside much higher stakes.",
-      "Sabotage Studio of Sea of Stars fame is shifting toward PlayStation 2 nostalgia with Ovates of the Wheel, a low-poly action-adventure game evoking lost classics. Ustwo Games, the studio behind Monument Valley, is taking a different route with Hoot, letting players fly around the French countryside as an owl helping animals while causing chaotic avian mischief.",
-      "For fans of challenging gameplay, the creators of Salt and Sanctuary are returning with the 2D Soulslike sequel Salt and Sacrilege, featuring tough bosses, co-op play, and a revamped skill tree. Additionally, Outerloop Games is prepping Chums for 2027, a chaotic eight-player co-op horror fishing game where friends navigate a rickety boat to avoid mutated fish."
+      "Earlier this month, Bungie head of product Josh Deane acknowledged that Destiny fans were justified in their frustration regarding how the studio managed Destiny 2 and Marathon. Many players previously perceived that Destiny 2 was being pushed aside so that Bungie could focus its resources on Marathon.",
+      "In a recent post on X, Deane offered an upbeat perspective on both games and thanked the community for guiding their development. Discussing Marathon, he referenced the Symbiosis update, noting that the studio broke some bones to reset them and that internal satisfaction and fun scores hit the highest levels the team has ever seen, surpassing even launch metrics.",
+      "Deane mentioned that Marathon enjoyed a larger-than-expected engagement spike following the Symbiosis release, with developers planning a March update to further empower players. Meanwhile, addressing Destiny 2, he praised the resilience of both the community and developers who sustained the game through adversity, noting that next year begins the journey to bring Destiny's future into reality.",
+      "According to Deane, the majority of Bungie's resources and focus will be brought to bear on this upcoming journey, which includes un-vaulting content in Destiny 2 and building bridges toward a forever home for Guardians beyond Destiny 2. Bungie is scheduled to provide another key update on its path forward for Destiny 2 in February.",
+      "Both games have experienced notable shifts over the past year. Bungie previously ended live service updates for Destiny 2 in May before making a shock U-turn months later following persistent player pushback, while Marathon has steadily improved its footing following a rocky debut."
     ],
     "highlights": [
-      "Visai Games announced Veera, a stylish action game about kids who killed God.",
-      "The Fall of Sil Myrrha brings back Rundisc's brainy puzzles and vibrant visuals.",
-      "Sabotage Studio leans into PS2 nostalgia with the low-poly action-adventure Ovates of the Wheel.",
-      "Salt and Sacrilege and Chums offer exciting new cooperative and Soulslike experiences."
+      "Bungie head of product Josh Deane shared upbeat thoughts on the future of both Destiny and Marathon in a recent post on X.",
+      "Marathon achieved its highest-ever in-game satisfaction and fun scores following the release of the Symbiosis update.",
+      "Bungie plans to focus the majority of its resources on shaping the future of Destiny, with a key update slated for February.",
+      "Both titles have bounced back from earlier challenges, including a U-turn on Destiny 2 live service updates and a rocky debut for Marathon."
     ],
     "socialPulse": {
-      "sentiment": "Hyped",
+      "sentiment": "Mixed",
       "viralPlatforms": [
         "X / Twitter",
         "Reddit",
         "YouTube"
       ],
-      "summary": "Gamers across social media are expressing immense excitement for these indie announcements, particularly praising the creative premises and pedigree of studios like Sabotage and Visai. Many users are highlighting how these smaller titles often overshadow massive AAA reveals due to their unique artistic direction and gameplay hooks.",
+      "summary": "Community reaction to Bungie's latest statements is cautiously optimistic yet guarded due to past missteps with both franchises. While many players are praising the turnaround of Marathon after the Symbiosis update and feeling encouraged by the renewed focus on Destiny, skeptics remain wary, remembering previous communication gaps and abrupt changes to live-service support.",
       "viewpoints": [
         {
-          "stance": "Indie Innovation",
-          "detail": "Fans are arguing that indie developers consistently deliver fresher and more compelling concepts than major blockbuster studios."
+          "stance": "Cautious Optimism",
+          "detail": "Many players feel genuinely encouraged by the high satisfaction scores and the clear acknowledgment of past management mistakes. They view the recent updates as a sign that Bungie is finally listening to community feedback."
         },
         {
-          "stance": "Wishlist Overload",
-          "detail": "Community members are joking that the sheer volume of incredible indie games shown lately is making it impossible to keep up with their wishlists."
+          "stance": "Persistent Skepticism",
+          "detail": "Some veteran fans remain hesitant to fully trust the studio's roadmap given previous reversals on live-service support for Destiny 2. They want to see concrete results from the upcoming February and March updates before celebrating a true comeback."
         }
       ]
     },
-    "category": "PC",
-    "gameTitle": "",
-    "gameScale": "Indie",
-    "fanbaseScore": 7,
+    "category": "Industry",
+    "gameTitle": "Marathon",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
     "isUpcoming": true,
     "isRumor": false,
     "releaseWindow": "2027",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 6,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/wishlister-dec-22",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-22T22:47:31.000Z"
-  },
-  {
-    "id": "32c0f03f750b71a5",
-    "title": "Destiny: Rising Will Be Shut Down In Two Months After Brief Run",
-    "summary": "NetEase has announced that its mobile RPG Destiny: Rising, which originally launched in August 2025, will be completely shut down early next year. Fans and players are left shocked by the rapid closure of the title just months after its official release.",
-    "content": [
-      "NetEase has officially confirmed that Destiny: Rising, the mobile role-playing game that made its debut in August 2025, is scheduled to be shut down early next year. The abrupt announcement has caught many players off guard, given the relatively short lifespan of the game since its launch.",
-      "The mobile title brought Bungie's universe to handheld devices, attempting to capture a broad audience of mobile gamers and franchise fans alike. However, despite its initial rollout, support and servers are being brought to an abrupt halt just a few months after going live.",
-      "Publisher NetEase has not yet detailed the specific reasons behind the rapid shutdown, leaving the community to speculate on the financial or operational factors that led to the swift cancellation of the mobile project.",
-      "With the servers set to go offline in just two months, players are rushing to experience what remains of the game before it becomes entirely inaccessible. The news serves as another stark reminder of the volatile nature of the live-service mobile gaming market."
-    ],
-    "highlights": [
-      "Destiny: Rising was originally launched in August 2025 by NetEase.",
-      "The mobile RPG is scheduled to be shut down completely early next year.",
-      "The official closure comes just two months after the announcement, stunning the player base."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players across social media are expressing immense frustration and shock over the rapid closure of Destiny: Rising. Many are criticizing the live-service mobile market model for killing off games so quickly after launch, while others mourn the loss of a unique portable spin-off.",
-      "viewpoints": [
-        {
-          "stance": "Frustrated Players",
-          "detail": "Many users on Reddit and X feel cheated out of the time and potential they invested into the game since its August launch. They argue that shutting down a project after only a few months sets a terrible precedent for mobile spin-offs of major franchises."
-        },
-        {
-          "stance": "Cynical Observers",
-          "detail": "Other members of the community point out the unsustainable nature of mobile live-service games. They believe the swift cancellation was inevitable given aggressive monetization or failing player retention metrics."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Destiny: Rising",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Rapid Game Shutdown",
-    "isTrending": false,
     "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/destiny-rising-being-shut-down-2027",
-    "image": "https://www.gamespot.com/wp-content/uploads/original/1597/15976769/4557781-destiny-rising_2024_10-14-24_001.jpg?w=1200",
-    "publishedAt": "2026-12-21T10:28:20.000Z"
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too",
+    "image": "https://cdn.mos.cms.futurecdn.net/cWLUpPUGjpr98xYxK9yyTR-1920-80.jpg",
+    "publishedAt": "2026-12-21T22:16:23.000Z"
   },
   {
     "id": "9fcc04a87a4dd89c",
@@ -2848,57 +2798,6 @@
     "publishedAt": "2026-12-21T14:37:13.000Z"
   },
   {
-    "id": "4fb6dcabf6aec4e0",
-    "title": "IO Interactive Confirms 007 First Light Sequel Features an Original Story",
-    "summary": "Following the recent announcement of the 007 First Light sequel, developer IO Interactive has officially confirmed that the game will feature an entirely original narrative separate from the upcoming movie franchise. Fans have been eager to learn how the studio plans to handle James Bond's latest interactive outing.",
-    "content": [
-      "IO Interactive has provided fresh details regarding the newly announced 007 First Light sequel, clarifying that the game's plot will stand entirely on its own. While the studio is best known for its work on the Hitman franchise, expectations are high for their take on the iconic British secret agent.",
-      "The confirmation comes directly on the heels of the initial sequel announcement, which caught the attention of stealth-action and espionage fans worldwide. By steering clear of direct movie tie-ins, the developers have more creative freedom to craft a unique origin story for Bond.",
-      "Players have long debated whether licensed video games should follow cinematic universes or carve out their own alternate timelines. IO Interactive's decision to pursue an independent storyline signals a commitment to original gameplay pacing and narrative depth tailored specifically for an interactive medium.",
-      "Further details on the platform availability, exact gameplay mechanics, and release window remain under wraps for now. However, the studio's track record suggests that more in-depth reveals will follow as development progresses further."
-    ],
-    "highlights": [
-      "IO Interactive confirms the 007 First Light sequel will feature its own original story.",
-      "The narrative will remain separate from any upcoming movie releases.",
-      "The announcement follows closely behind the initial reveal of the project.",
-      "Specific release windows and platform details have not yet been disclosed."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing excitement over IO Interactive's creative freedom to build a standalone Bond universe. Many users are comparing the studio's pedigree with Hitman to what they expect from a high-stakes espionage thriller, while others are eager to see the first gameplay trailers.",
-      "viewpoints": [
-        {
-          "stance": "Original Story Praise",
-          "detail": "Many players believe that avoiding a direct movie tie-in allows the developers to craft a much better pacing and narrative structure. A standalone plot ensures freedom from cinematic constraints."
-        },
-        {
-          "stance": "Cautious Optimism",
-          "detail": "Some community members are withholding ultimate judgment until they see actual gameplay footage and learn more mechanics. They want to ensure the stealth elements match IO Interactive's previous high standards."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "007 First Light",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/007-first-light-sequel-to-have-its-own-story",
-    "image": "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-21T19:29:42.000Z"
-  },
-  {
     "id": "fead9a38a2252e80",
     "title": "Why Almost 90% of Grand Theft Auto 6 Players Still Haven't Finished the Campaign",
     "summary": "Data from trophy tracking sites reveals that the vast majority of Grand Theft Auto 6 players have not rolled credits on the massive open-world game yet. While millions have jumped into the blockbuster title, most players get completely sidetracked by side activities and open-world exploration once they hit Chapter 3.",
@@ -2951,6 +2850,108 @@
     "publishedAt": "2026-12-21T16:09:46.000Z"
   },
   {
+    "id": "4fb6dcabf6aec4e0",
+    "title": "IO Interactive Confirms 007 First Light Sequel Features an Original Story",
+    "summary": "Following the recent announcement of the 007 First Light sequel, developer IO Interactive has officially confirmed that the game will feature an entirely original narrative separate from the upcoming movie franchise. Fans have been eager to learn how the studio plans to handle James Bond's latest interactive outing.",
+    "content": [
+      "IO Interactive has provided fresh details regarding the newly announced 007 First Light sequel, clarifying that the game's plot will stand entirely on its own. While the studio is best known for its work on the Hitman franchise, expectations are high for their take on the iconic British secret agent.",
+      "The confirmation comes directly on the heels of the initial sequel announcement, which caught the attention of stealth-action and espionage fans worldwide. By steering clear of direct movie tie-ins, the developers have more creative freedom to craft a unique origin story for Bond.",
+      "Players have long debated whether licensed video games should follow cinematic universes or carve out their own alternate timelines. IO Interactive's decision to pursue an independent storyline signals a commitment to original gameplay pacing and narrative depth tailored specifically for an interactive medium.",
+      "Further details on the platform availability, exact gameplay mechanics, and release window remain under wraps for now. However, the studio's track record suggests that more in-depth reveals will follow as development progresses further."
+    ],
+    "highlights": [
+      "IO Interactive confirms the 007 First Light sequel will feature its own original story.",
+      "The narrative will remain separate from any upcoming movie releases.",
+      "The announcement follows closely behind the initial reveal of the project.",
+      "Specific release windows and platform details have not yet been disclosed."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing excitement over IO Interactive's creative freedom to build a standalone Bond universe. Many users are comparing the studio's pedigree with Hitman to what they expect from a high-stakes espionage thriller, while others are eager to see the first gameplay trailers.",
+      "viewpoints": [
+        {
+          "stance": "Original Story Praise",
+          "detail": "Many players believe that avoiding a direct movie tie-in allows the developers to craft a much better pacing and narrative structure. A standalone plot ensures freedom from cinematic constraints."
+        },
+        {
+          "stance": "Cautious Optimism",
+          "detail": "Some community members are withholding ultimate judgment until they see actual gameplay footage and learn more mechanics. They want to ensure the stealth elements match IO Interactive's previous high standards."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "007 First Light",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/007-first-light-sequel-to-have-its-own-story",
+    "image": "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-21T19:29:42.000Z"
+  },
+  {
+    "id": "5fa327646041077d",
+    "title": "6 Indie Game Awards Reveals We Still Obsessed With",
+    "summary": "Following recent gaming showcases, several standout indie projects have captured player attention with promising trailers. From spiritual successors to unique co-op experiences, these six titles deserve a spot on your Steam wishlist.",
+    "content": [
+      "The recent gaming awards season and surrounding livestreams delivered an overwhelming wave of announcements, shining a spotlight on heavy hitters as well as creative indie gems. Amidst the massive headlines, several titles from award-winning developers deserve a closer look for anyone looking to expand their Steam wishlist.",
+      "Visai Games, the studio behind 2023's acclaimed Venba, returns with Veera, a stylish action game starring a group of kids dealing with the cosmic repercussions of killing God. Meanwhile, Rundisc is following up their meditative language puzzle game Chants of Sennaar with The Fall of Sil Myrrha, featuring similar brainy puzzles and vibrant visuals alongside much higher stakes.",
+      "Sabotage Studio of Sea of Stars fame is shifting toward PlayStation 2 nostalgia with Ovates of the Wheel, a low-poly action-adventure game evoking lost classics. Ustwo Games, the studio behind Monument Valley, is taking a different route with Hoot, letting players fly around the French countryside as an owl helping animals while causing chaotic avian mischief.",
+      "For fans of challenging gameplay, the creators of Salt and Sanctuary are returning with the 2D Soulslike sequel Salt and Sacrilege, featuring tough bosses, co-op play, and a revamped skill tree. Additionally, Outerloop Games is prepping Chums for 2027, a chaotic eight-player co-op horror fishing game where friends navigate a rickety boat to avoid mutated fish."
+    ],
+    "highlights": [
+      "Visai Games announced Veera, a stylish action game about kids who killed God.",
+      "The Fall of Sil Myrrha brings back Rundisc's brainy puzzles and vibrant visuals.",
+      "Sabotage Studio leans into PS2 nostalgia with the low-poly action-adventure Ovates of the Wheel.",
+      "Salt and Sacrilege and Chums offer exciting new cooperative and Soulslike experiences."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers across social media are expressing immense excitement for these indie announcements, particularly praising the creative premises and pedigree of studios like Sabotage and Visai. Many users are highlighting how these smaller titles often overshadow massive AAA reveals due to their unique artistic direction and gameplay hooks.",
+      "viewpoints": [
+        {
+          "stance": "Indie Innovation",
+          "detail": "Fans are arguing that indie developers consistently deliver fresher and more compelling concepts than major blockbuster studios."
+        },
+        {
+          "stance": "Wishlist Overload",
+          "detail": "Community members are joking that the sheer volume of incredible indie games shown lately is making it impossible to keep up with their wishlists."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "",
+    "gameScale": "Indie",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/wishlister-dec-22",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-22T22:47:31.000Z"
+  },
+  {
     "id": "d9819e45510415e0",
     "title": "FaZe Clan Unveils Revamped FaZe Up Next CS2 Academy Roster",
     "summary": "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster. This update is part of the ongoing FaZe Up Next academy project aimed at nurturing fresh talent.",
@@ -3001,55 +3002,55 @@
     "publishedAt": "2026-12-22T13:50:26.000Z"
   },
   {
-    "id": "ed51e7d507476df9",
-    "title": "Legendary Actor Lance Henriksen, Voice of Mass Effect's Admiral Hackett, Passes Away at 84",
-    "summary": "Renowned character actor Lance Henriksen, celebrated for his iconic roles in Aliens and The Terminator alongside unforgettable video game performances in Mass Effect and Call of Duty, has passed away at the age of 84. His family confirmed he died on Thursday in Washington state, leaving behind a massive legacy in both Hollywood cinema and interactive gaming.",
+    "id": "f0fe75b1fc38069b",
+    "title": "How Capcom Used Real-World Impulse-Response Audio To Make Onimusha: Way Of The Sword Sound So Authentic",
+    "summary": "Capcom's Onimusha: Way of the Sword has captured critical acclaim, in large part due to its exceptional sound design and historical audio authenticity. By utilizing impulse-response recording inside active Japanese temples, the developers created hyper-realistic acoustic environments that enhance the game's atmosphere.",
     "content": [
-      "Lance Henriksen, the veteran actor notable for his unforgettable roles in sci-fi classics like Aliens and The Terminator, and who made numerous memorable appearances in landmark video games like Mass Effect and Call of Duty: Modern Warfare 2, has died. According to an announcement from Henriksen's family via The Hollywood Reporter, the actor passed away on Thursday in Washington state, where he had been living since his retirement.",
-      "Born in 1940, Henriksen started his working life as a muralist and a ship labourer before entering the film industry as a set designer, which eventually led to his first acting role as an uncredited extra in the 1961 film The Outsider. Over a prolific career spanning decades, Henriksen appeared in more than 250 films, television shows, and video games. Early in his career, he secured roles in major films such as Sidney Lumet's Dog Day Afternoon, Network, and Prince of the City, as well as Steven Spielberg's Close Encounter of the Third Kind.",
-      "Henriksen achieved widespread cinematic fame through his collaborations with director James Cameron, playing detective Hal Vukovich in The Terminator—where he was originally considered for the titular cyborg role before it went to Arnold Schwarzenegger—and later delivering a legendary performance as the understated android Bishop in Aliens, a role he reprised in Alien 3. He also earned critical acclaim and three consecutive Golden Globe nominations starring as FBI agent Frank Black in the 1990s television series Millennium, created by X-Files showrunner Chris Carter.",
-      "Beyond his extensive film and television credits, Henriksen left an indelible mark on the gaming community through his distinct voice acting and likeness in several major titles. He delivered a brilliantly villainous turn as General Shepherd in Call of Duty: Modern Warfare 2 and served as a steadfast presence across the Mass Effect trilogy as Admiral Steven Hackett. He also portrayed Jebediah Hackett in Supermassive Games' 2022 interactive horror title The Quarry, which marked his final video game appearance.",
-      "Henriksen is survived by his children Alcamy and Sage, his son-in-law Drew, his grandson Lazlo, and his best friend Jane. Remembering his enduring legacy, his family shared that friends and loved ones will fondly recall his generous spirit, impish and irreverent sense of humour, and fearless heart, noting that he remains larger than life."
+      "Onimusha: Way of the Sword is a fantastic game, capturing a spot on GameSpot's top 10 list for 2026 and garnering plenty of acclaim around the industry. Much of the praise has been directed at the game's sword-combat mechanics thus far, but the way Onimusha uses sound also plays a key role in bringing its vision to life.",
+      "As detailed by Jean-Luc Seipke in a new GameSpot video, Capcom's push for authenticity in audio came from wanting to recreate historically significant Japanese temples as accurately as possible. This meant not just recreating the way they looked, but also accounting for how their architectural eccentricities can affect sound. One example shows protagonist Miyamoto Musashi swinging a sword while in a small building, then performing the same attack in Kyoto's Kenninji Temple. There's a noticeable difference, with the sword's slash reverberating in the temple, and it just makes the place feel bigger without even having to look at it.",
+      "To make this happen, Capcom's team made use of impulse-response (IR) recording. The team played a custom sweep signal using speakers positioned in very specific places around the temple. This process was then repeated with different speaker placements to account for where you could be positioned in the temple, and the recordings are brought back to Capcom.",
+      "From here, the team gathered the data it needs--the impulse response--and this can then be applied to specific sections of the game, ensuring a cutscene or gameplay segment set in this environment sounds correct. It's actually a very similar process to that used by modern rock bands, many of whom have ditched traditional amp setups and instead rely on a modeling device along with an IR that properly recreates the sound of a particular speaker cabinet.",
+      "In the case of Onimusha, Capcom also had to account for the environments they were recording sounds in. The delicate floors of traditional Japanese temples need lighter speakers than would typically be used, for example, and the team actually had to record beginning at 5 AM to account for the people who would come to visit before returning after it closed at 5 PM. It's a difficult approach, to be sure, but it appears to have paid off. In GameSpot's 8/10 Onimusha: Way of the Sword review, Richard Wakeling praised the combat and boss fights, though he wasn't as keen on the game's semi-open structure and side content."
     ],
     "highlights": [
-      "Veteran actor Lance Henriksen passed away at age 84 in Washington state.",
-      "Best known for cinematic roles including the android Bishop in Aliens and Detective Vukovich in The Terminator.",
-      "Left a lasting legacy in gaming as Admiral Hackett in Mass Effect, General Shepherd in Modern Warfare 2, and Jebediah Hackett in The Quarry.",
-      "Earned three consecutive Golden Globe nominations for starring in the 90s series Millennium."
+      "Capcom utilized impulse-response (IR) recording inside real historical Japanese temples to capture authentic acoustics.",
+      "The audio technique allows sword slashes and environmental sounds to realistically reverberate based on architecture.",
+      "Recording sessions required strict schedules starting at 5 AM and using lightweight speakers to protect delicate temple floors.",
+      "The game received an 8/10 review from GameSpot, praised for its combat and praised for its immersive sound design."
     ],
     "socialPulse": {
-      "sentiment": "Mixed",
+      "sentiment": "Hyped",
       "viralPlatforms": [
-        "X / Twitter",
+        "YouTube",
         "Reddit",
-        "YouTube"
+        "X / Twitter"
       ],
-      "summary": "Fans across social media are mourning the loss of the legendary actor, sharing heartfelt tributes recalling his most iconic movie and gaming roles. Many community members are highlighting his exceptional voice acting performances in Mass Effect and Call of Duty, praising how his commanding presence elevated every project he touched.",
+      "summary": "Players on social media are expressing immense admiration for the meticulous attention to detail Capcom put into Onimusha: Way of the Sword. Discussions highlight how much the realistic temple acoustics elevate the overall immersion and separate top-tier AAA game development from standard industry practices.",
       "viewpoints": [
         {
-          "stance": "Appreciation for Gaming Legacy",
-          "detail": "Gamers are emphasizing how integral Henriksen's voice acting was to shaping beloved characters like Admiral Hackett in the Mass Effect trilogy. Fans note that his distinct gravitas made him a standout talent who bridged Hollywood acting and interactive entertainment seamlessly."
+          "stance": "Acoustic Immersion Praise",
+          "detail": "Fans are sharing clips comparing the acoustic differences between small buildings and grand temples, noting how much it enhances realism. Many point out that this level of audio engineering is rarely seen in modern gaming."
         },
         {
-          "stance": "Cinematic Remembrance",
-          "detail": "Film enthusiasts are celebrating his extensive body of work, particularly praising his understated yet brilliant performance as the android Bishop in Aliens. Many are reflecting on his broader contributions to science fiction and horror cinema throughout a truly prolific career."
+          "stance": "Development Dedication",
+          "detail": "Community members are expressing deep respect for the development team's field work, such as recording at 5 AM in active temples. It reinforces player appreciation for Capcom's commitment to cultural and historical authenticity."
         }
       ]
     },
-    "category": "Industry",
-    "gameTitle": "Mass Effect",
+    "category": "Reviews",
+    "gameTitle": "Onimusha: Way of the Sword",
     "gameScale": "AAA",
-    "fanbaseScore": 10,
+    "fanbaseScore": 8,
     "isUpcoming": false,
     "isRumor": false,
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 9,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died",
-    "image": "https://cdn.mos.cms.futurecdn.net/ikdrdZEHN6ZA6tHYPW5LMF-1920-80.jpg",
-    "publishedAt": "2026-12-21T11:52:37.000Z"
+    "importance": 7,
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/08/onimusha.webp?w=1200",
+    "publishedAt": "2026-12-21T19:18:01.000Z"
   }
 ]
