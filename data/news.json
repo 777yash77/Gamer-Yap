@@ -1,5 +1,106 @@
 [
   {
+    "id": "5e7b90a5c0fc2615",
+    "title": "How Devolver's Joke Game 'Volvy's Adventure: Reslimed' Accidentally Raced GTA 6",
+    "summary": "What started as a cheeky social media gag against Rockstar Games turned into a real, fully realized retro platformer by developer Doinksoft and publisher Devolver Digital. Released on November 19 for Windows PC, Volvy's Adventure: Reslimed evolved from a joke tweet into an actual Game Boy-inspired project that matched Rockstar's release date rollout.",
+    "content": [
+      "Devolver Digital has long cultivated a reputation for doing things differently, from publishing quirky indie titles to turning showcases into comedy bits. However, it still caught people by surprise when the company announced it would release a game on the exact same day as Grand Theft Auto 6, especially since they initially did not even have a game to release.",
+      "According to Devolver brand strategist Robbie Paterson, the entire stunt started with a tweet aimed at Rockstar claiming Devolver would launch a title alongside the industry's massive blockbuster. When the post went viral, Devolver doubled down every time Rockstar made an announcement, even jokingly delaying their mystery project whenever GTA 6 shifted its release date.",
+      "As fate would have it, developer Brit Brady of Doinksoft had quietly been working on a retro project, eventually sending Devolver founder Nigel Lowrie an Analogue Pocket and a Game Boy cartridge containing a playable level featuring Devolver's fictional mascot, Volvy. Recognizing both a brilliant marketing opportunity and a genuinely fun concept, Devolver greenlit the project into a full release.",
+      "Developed by a team passionate about the 8-bit and 16-bit eras, Doinksoft expanded Volvy's adventure to include superpowers, intricate boss fights, and plenty of replay value. Volvy's Adventure: Reslimed officially launched on November 19 for Windows PC, proving that a clever marketing joke could successfully transform into a legitimate, enjoyable retro platformer."
+    ],
+    "highlights": [
+      "Volvy's Adventure: Reslimed launched on November 19 for Windows PC.",
+      "The game started purely as a joke tweet challenging Rockstar's GTA 6 release date.",
+      "Developer Doinksoft built the retro platformer out of an original Game Boy cartridge prototype.",
+      "Devolver Digital leaned heavily into the marketing gag by syncing their fake and real delays with Rockstar."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Community members on Reddit and X have been discussing the bizarre rivalry between Devolver's joke game and massive AAA blockbusters, with many users debating personal gaming preferences and the nature of difficult titles. While some players shared lighthearted appreciation for Devolver's marketing stunts, others used the community threads to reflect on why certain high-profile games aren't for everyone.",
+      "viewpoints": [
+        {
+          "stance": "Appreciation for Devolver's Humor",
+          "detail": "Many fans praised Devolver Digital for leaning into the absurdity of challenging a giant AAA blockbuster with a retro platformer. They found the entire marketing campaign refreshing and genuinely entertaining."
+        },
+        {
+          "stance": "Broader Gaming Realizations",
+          "detail": "Some community members used the discussion thread to talk about personal gaming habits, noting that it is completely fine to walk away from games that do not fit personal tastes or difficulty preferences rather than forcing developers to change."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/volvy.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-24T01:00:17.000Z"
+  },
+  {
+    "id": "416bc2db464274fd",
+    "title": "Lego The Incredibles Delisted From Steam Mid-Sale Without Warning",
+    "summary": "Lego: The Incredibles has been abruptly removed from Steam and other digital storefronts while it was featured in a 95% off sale. The sudden delisting highlights the ongoing issue of expiring digital licenses affecting video game preservation.",
+    "content": [
+      "Licensed video games frequently face delisting when their distribution rights expire, but the lack of advance warning often catches the gaming community off guard. Lego: The Incredibles, a 2018 title adapting both Pixar films, has been pulled from Steam and other storefronts without any prior notice given to players or prospective buyers.",
+      "The abrupt removal occurred right in the middle of a massive Steam Winter Sale where the game was heavily discounted by 95%. Gamers who waited to purchase the title to complete their digital Lego collections now have to rely on third-party key resellers if they hope to acquire a copy.",
+      "This situation mirrors previous abrupt removals in the Lego catalog, such as when Lego The Lord of the Rings and The Hobbit were delisted without warning before eventually returning to Steam years later in 2020. Other Lego titles, including online-focused games like Lego Universe, Lego Minifigures Online, and the kart racer Lego 2K Drive, have also faced removal or shut down entirely.",
+      "While users who already own Lego: The Incredibles can still download and play the game through their Steam libraries, the sudden disappearance frustrates fans of physical and digital preservation alike. Whether the game will eventually return to storefronts remains entirely uncertain as licensing agreements dictate its availability."
+    ],
+    "highlights": [
+      "Lego: The Incredibles removed from Steam and other digital storefronts without warning.",
+      "The sudden delisting happened while the game was on sale for 95% off during the Steam Winter Sale.",
+      "Existing owners can still download and play the game despite its removal from the storefront.",
+      "Similar unexpected delistings previously affected Lego Lord of the Rings and The Hobbit."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players and digital preservation advocates are expressing frustration over the abrupt removal of licensed games without prior warning. Many community members are criticizing the lack of transparency from publishers regarding expiring licenses, while others debate the reliability of digital storefront ownership.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Preservation",
+          "detail": "Many players argue that sudden delistings highlight the major flaws of purely digital distribution models for video games. Consumers feel penalized when games disappear overnight without giving fans a fair chance to purchase them before their licenses expire."
+        },
+        {
+          "stance": "Resigned Realism",
+          "detail": "Other community members point out that this is an inevitable consequence of corporate licensing agreements for movie-tie-in games. Veterans of the platform note that past Lego games have returned eventually, suggesting there is still a small chance of a future comeback."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Lego The Incredibles",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Digital Delisting Backlash",
+    "isTrending": true,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale",
+    "image": "https://cdn.mos.cms.futurecdn.net/ow87x43UfLhj9G4EbyBbGZ-1920-80.jpg",
+    "publishedAt": "2026-12-23T23:59:30.000Z"
+  },
+  {
     "id": "1f076a953ffbbbc8",
     "title": "Epic Games Uses AI to Build Games While Banning Players Using AI in Fortnite",
     "summary": "Epic Games is testing new OpenAI tools for internal game development while strictly prohibiting players from utilizing artificial intelligence to play Fortnite. This apparent double standard has sparked intense discussion within the gaming community regarding the ethical boundaries of AI usage.",
@@ -253,57 +354,6 @@
     "publishedAt": "2026-12-23T17:00:19.000Z"
   },
   {
-    "id": "625b59e204f1b22f",
-    "title": "GTA 6 Headliners Mission Guide: Which VIP Guests Should You Pick?",
-    "summary": "Learn how to choose the best VIP guests during the 'Headliners' mission in Grand Theft Auto 6 to maximize your club profits and unlock hidden easter eggs. This guide breaks down the earnings, follower counts, and specific character interactions for every potential guest group.",
-    "content": [
-      "During the later stages of Chapter 4 in Grand Theft Auto 6, a few in-game days after completing the 'Fresh Evidence' mission, players are tasked with helping set up a launch party at Club VYB in Vice Beach. Meeting Dre'Quan in the lobby kicks off the 'Headliners' mission, which requires you to help test lighting effects before choosing who gets the final three VIP booths out of five waiting groups.",
-      "Dre'Quan instructs you to look for big spenders and big names by evaluating each group's wealth and social media follower count displayed on screen. The money paid up front contributes directly to your night's profit, while a VIP's social media following continuously boosts sales throughout the event, ultimately determining your final mission reward payout.",
-      "For the highest profit and best interactions, the recommended guest combination is Donatello, Jimmy De Santa, and the Righteous Slaughter developers. Jimmy and the Righteous Slaughter devs provide the highest upfront money, while Donatello boasts by far the largest follower count, pushing the final reward between $45,000 and $50,000.",
-      "Inviting Jimmy and the Righteous Slaughter developers together triggers a fun easter egg where Michael's son gets to meet the creators of his favorite game from GTA 5, culminating in a selfie posted on Snapmatic. Later in the mission, you will be forced to demote one of your chosen VIPs to make room for Sexyy Red, and it is best to kick out a group with a lower follower count to keep revenue flowing."
-    ],
-    "highlights": [
-      "Pick Donatello, Jimmy, and the Righteous Slaughter devs for maximum profits between $45,000 and $50,000.",
-      "Inviting Jimmy and the Righteous Slaughter developers together unlocks a special Easter egg and a unique Snapmatic selfie.",
-      "Avoid the Unnamed VIPs as they generate neither money nor fun interactive events.",
-      "When Sexyy Red arrives, demote a group with a low social media following to protect your ongoing revenue stream."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players across social media are actively discussing the various mission choices, hidden easter eggs, and overall pacing of Grand Theft Auto 6. While many fans are praising the deep integration of callbacks to previous titles like GTA 5, others are debating the pacing of early game missions and differing preferences in open-world game design.",
-      "viewpoints": [
-        {
-          "stance": "Appreciative of Easter Eggs",
-          "detail": "Fans love how minor character crossovers like Jimmy De Santa meeting the Righteous Slaughter developers add rewarding depth to the game world. These small narrative touches make exploring side activities and managing club events feel genuinely worthwhile."
-        },
-        {
-          "stance": "Pacing and Accessibility Debate",
-          "detail": "Some community members have expressed mixed feelings about the introductory mission pacing, contrasting it with other demanding open-world games. Players continue to discuss how individual game design styles either match their personal gaming habits or require adjustment."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-headliners-vip-club-guests-who-to-pick",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-headliners-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-23T17:05:16.000Z"
-  },
-  {
     "id": "9d8fa388e1b60125",
     "title": "Cliff Bleszinski Compares Industry AI Use to Hollywood Ozempic Secret",
     "summary": "Gears of War creator Cliff Bleszinski recently criticized the video game industry's widespread, unspoken reliance on generative AI, comparing it to Hollywood celebrities secretly using Ozempic or plastic surgery. He noted that while almost every developer he knows uses AI in some manner, fear of backlash forces them to keep it hidden.",
@@ -353,6 +403,57 @@
     "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it",
     "image": "https://cdn.mos.cms.futurecdn.net/AcaTqBp5D96SjRaanZDZaB-1920-80.jpg",
     "publishedAt": "2026-12-23T15:57:53.000Z"
+  },
+  {
+    "id": "625b59e204f1b22f",
+    "title": "GTA 6 Headliners Mission Guide: Which VIP Guests Should You Pick?",
+    "summary": "Learn how to choose the best VIP guests during the 'Headliners' mission in Grand Theft Auto 6 to maximize your club profits and unlock hidden easter eggs. This guide breaks down the earnings, follower counts, and specific character interactions for every potential guest group.",
+    "content": [
+      "During the later stages of Chapter 4 in Grand Theft Auto 6, a few in-game days after completing the 'Fresh Evidence' mission, players are tasked with helping set up a launch party at Club VYB in Vice Beach. Meeting Dre'Quan in the lobby kicks off the 'Headliners' mission, which requires you to help test lighting effects before choosing who gets the final three VIP booths out of five waiting groups.",
+      "Dre'Quan instructs you to look for big spenders and big names by evaluating each group's wealth and social media follower count displayed on screen. The money paid up front contributes directly to your night's profit, while a VIP's social media following continuously boosts sales throughout the event, ultimately determining your final mission reward payout.",
+      "For the highest profit and best interactions, the recommended guest combination is Donatello, Jimmy De Santa, and the Righteous Slaughter developers. Jimmy and the Righteous Slaughter devs provide the highest upfront money, while Donatello boasts by far the largest follower count, pushing the final reward between $45,000 and $50,000.",
+      "Inviting Jimmy and the Righteous Slaughter developers together triggers a fun easter egg where Michael's son gets to meet the creators of his favorite game from GTA 5, culminating in a selfie posted on Snapmatic. Later in the mission, you will be forced to demote one of your chosen VIPs to make room for Sexyy Red, and it is best to kick out a group with a lower follower count to keep revenue flowing."
+    ],
+    "highlights": [
+      "Pick Donatello, Jimmy, and the Righteous Slaughter devs for maximum profits between $45,000 and $50,000.",
+      "Inviting Jimmy and the Righteous Slaughter developers together unlocks a special Easter egg and a unique Snapmatic selfie.",
+      "Avoid the Unnamed VIPs as they generate neither money nor fun interactive events.",
+      "When Sexyy Red arrives, demote a group with a low social media following to protect your ongoing revenue stream."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players across social media are actively discussing the various mission choices, hidden easter eggs, and overall pacing of Grand Theft Auto 6. While many fans are praising the deep integration of callbacks to previous titles like GTA 5, others are debating the pacing of early game missions and differing preferences in open-world game design.",
+      "viewpoints": [
+        {
+          "stance": "Appreciative of Easter Eggs",
+          "detail": "Fans love how minor character crossovers like Jimmy De Santa meeting the Righteous Slaughter developers add rewarding depth to the game world. These small narrative touches make exploring side activities and managing club events feel genuinely worthwhile."
+        },
+        {
+          "stance": "Pacing and Accessibility Debate",
+          "detail": "Some community members have expressed mixed feelings about the introductory mission pacing, contrasting it with other demanding open-world games. Players continue to discuss how individual game design styles either match their personal gaming habits or require adjustment."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/gta-6-headliners-vip-club-guests-who-to-pick",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-headliners-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-23T17:05:16.000Z"
   },
   {
     "id": "1bdb74bc2b014937",
@@ -713,6 +814,57 @@
     "publishedAt": "2026-12-23T05:19:19.000Z"
   },
   {
+    "id": "e545d8c6bf4586d7",
+    "title": "The Legend Of Zelda Series Crosses 163 Million Copies Sold Globally",
+    "summary": "Nintendo has revealed that The Legend of Zelda franchise has officially surpassed 163 million copies sold worldwide since its 1986 debut. This major milestone arrives alongside fresh sales data for recent releases like the Switch 2 Ocarina of Time remake and open-world blockbusters.",
+    "content": [
+      "Nintendo has updated its official details regarding the upcoming live-action movie, providing a fresh look at the overarching franchise's milestone achievements. Since the series first started in 1986, The Legend of Zelda has now sold more than 163 million copies globally. The upcoming cinematic adaptation is scheduled to bring Link, Zelda, and the iconic fantasy world to the big screen in an epic adventure hitting theatres on April 30, 2027.",
+      "The massive lifetime figure is heavily bolstered by the extraordinary success of modern entries released throughout the Nintendo Switch generation. According to official Nintendo data, open-world staples like Breath of the Wild and Tears of the Kingdom are quickly approaching a combined total of 60 million sales. Breath of the Wild accounts for 34.28 million units, while Tears of the Kingdom has shifted 22.90 million copies as of September 30, 2026.",
+      "In addition to the historical milestones, Nintendo's recent 40th-anniversary celebrations have added significantly to the franchise's momentum. The studio launched a remake of The Legend of Zelda: Ocarina of Time exclusively for the Switch 2, which shattered expectations by selling over five million copies worldwide in just four days. This achievement makes it the fastest-selling Nintendo-published game since the launch of the Switch 2 hardware.",
+      "Industry analysts expect the overall lifetime sales for Zelda video games to climb even higher following the theatrical premiere of the live-action movie next year. Meanwhile, fans have been diving into the Switch 2 reimagining of Ocarina of Time, which earned high praise and a 9/10 star review on Nintendo Life for its stellar handling of the classic N64 hit."
+    ],
+    "highlights": [
+      "The Legend of Zelda series has sold over 163 million copies globally since 1986.",
+      "The Switch 2 remake of Ocarina of Time sold over 5 million copies in just four days.",
+      "Breath of the Wild and Tears of the Kingdom combined are nearing 60 million sales.",
+      "The live-action Zelda movie is officially scheduled to release in theatres on April 30, 2027."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Community reaction to the recent Zelda announcements and trailer has been heavily divided between nostalgic celebration and cynical commentary. While long-time fans marvel at the multi-generational sales milestones and the success of Ocarina of Time on Switch 2, others express fatigue over corporate monetization of childhood memories and worry about the creative direction of upcoming adaptations.",
+      "viewpoints": [
+        {
+          "stance": "Nostalgic Appreciation",
+          "detail": "Many veteran players celebrate the incredible history of the franchise and the sheer staying power of legendary titles like Ocarina of Time. Supporters view the 163 million sales milestone as a well-deserved testament to Nintendo's consistent ability to craft unforgettable adventures."
+        },
+        {
+          "stance": "Corporate Cynicism",
+          "detail": "Skeptical community members argue that companies are merely exploiting childhood nostalgia for massive financial gains through repeated remakes and cinematic adaptations. Some fans also voice concerns that modern releases risk leaning too heavily on familiar tropes rather than true innovation."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "The Legend of Zelda",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "April 30, 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 9,
+    "source": "Nintendo Life",
+    "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Direct.jpg?w=1200",
+    "publishedAt": "2026-12-23T00:55:00.000Z"
+  },
+  {
     "id": "a8cc711e8a30c053",
     "title": "PlatinumGames Suspends MIA Superhero Title Project G.G After Strategic Rethink",
     "summary": "PlatinumGames has suspended development on its long-absent superhero project, Project G.G, following a fundamental rethink of its game development strategy. Although the title is not officially cancelled, the studio has shifted its focus toward other projects.",
@@ -763,57 +915,6 @@
     "publishedAt": "2026-12-23T09:57:10.000Z"
   },
   {
-    "id": "e545d8c6bf4586d7",
-    "title": "The Legend Of Zelda Series Crosses 163 Million Copies Sold Globally",
-    "summary": "Nintendo has revealed that The Legend of Zelda franchise has officially surpassed 163 million copies sold worldwide since its 1986 debut. This major milestone arrives alongside fresh sales data for recent releases like the Switch 2 Ocarina of Time remake and open-world blockbusters.",
-    "content": [
-      "Nintendo has updated its official details regarding the upcoming live-action movie, providing a fresh look at the overarching franchise's milestone achievements. Since the series first started in 1986, The Legend of Zelda has now sold more than 163 million copies globally. The upcoming cinematic adaptation is scheduled to bring Link, Zelda, and the iconic fantasy world to the big screen in an epic adventure hitting theatres on April 30, 2027.",
-      "The massive lifetime figure is heavily bolstered by the extraordinary success of modern entries released throughout the Nintendo Switch generation. According to official Nintendo data, open-world staples like Breath of the Wild and Tears of the Kingdom are quickly approaching a combined total of 60 million sales. Breath of the Wild accounts for 34.28 million units, while Tears of the Kingdom has shifted 22.90 million copies as of September 30, 2026.",
-      "In addition to the historical milestones, Nintendo's recent 40th-anniversary celebrations have added significantly to the franchise's momentum. The studio launched a remake of The Legend of Zelda: Ocarina of Time exclusively for the Switch 2, which shattered expectations by selling over five million copies worldwide in just four days. This achievement makes it the fastest-selling Nintendo-published game since the launch of the Switch 2 hardware.",
-      "Industry analysts expect the overall lifetime sales for Zelda video games to climb even higher following the theatrical premiere of the live-action movie next year. Meanwhile, fans have been diving into the Switch 2 reimagining of Ocarina of Time, which earned high praise and a 9/10 star review on Nintendo Life for its stellar handling of the classic N64 hit."
-    ],
-    "highlights": [
-      "The Legend of Zelda series has sold over 163 million copies globally since 1986.",
-      "The Switch 2 remake of Ocarina of Time sold over 5 million copies in just four days.",
-      "Breath of the Wild and Tears of the Kingdom combined are nearing 60 million sales.",
-      "The live-action Zelda movie is officially scheduled to release in theatres on April 30, 2027."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Community reaction to the recent Zelda announcements and trailer has been heavily divided between nostalgic celebration and cynical commentary. While long-time fans marvel at the multi-generational sales milestones and the success of Ocarina of Time on Switch 2, others express fatigue over corporate monetization of childhood memories and worry about the creative direction of upcoming adaptations.",
-      "viewpoints": [
-        {
-          "stance": "Nostalgic Appreciation",
-          "detail": "Many veteran players celebrate the incredible history of the franchise and the sheer staying power of legendary titles like Ocarina of Time. Supporters view the 163 million sales milestone as a well-deserved testament to Nintendo's consistent ability to craft unforgettable adventures."
-        },
-        {
-          "stance": "Corporate Cynicism",
-          "detail": "Skeptical community members argue that companies are merely exploiting childhood nostalgia for massive financial gains through repeated remakes and cinematic adaptations. Some fans also voice concerns that modern releases risk leaning too heavily on familiar tropes rather than true innovation."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "The Legend of Zelda",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "April 30, 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 9,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Direct.jpg?w=1200",
-    "publishedAt": "2026-12-23T00:55:00.000Z"
-  },
-  {
     "id": "3e0b778fe149d12c",
     "title": "What Gamers Want Most From GTA 6 Online: Feature Wishlist and Community Hopes",
     "summary": "As fans await official details on GTA 6 Online, editors and players have shared their top feature requests for the upcoming multiplayer experience. The wishlist ranges from grounded realism and proximity chat to deeper crime networks and player business raids.",
@@ -857,62 +958,12 @@
     "releaseWindow": "TBA",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 8,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online",
     "image": "https://cdn.mos.cms.futurecdn.net/BMnB7YBg5GGG7phGyXkC5a-1920-80.jpg",
     "publishedAt": "2026-12-23T00:18:56.000Z"
-  },
-  {
-    "id": "5dccd9d26bdae0f0",
-    "title": "Sonic Racing: CrossWorlds DLC ‘EVANGELION Pack’ Launches January 2027",
-    "summary": "SEGA has officially announced the upcoming release date for the Sonic Racing: CrossWorlds EVANGELION Pack DLC. Fans of both franchises can expect the crossover content to arrive on January 13, 2027.",
-    "content": [
-      "SEGA has officially confirmed the release date for the highly anticipated Sonic Racing: CrossWorlds downloadable content titled the “EVANGELION Pack.”",
-      "Players looking forward to the crossover can mark their calendars for January 13, 2027, when the expansion officially launches.",
-      "The announcement brings concrete details for fans of the racing franchise who have been eagerly awaiting fresh content updates from the publisher.",
-      "Further specifics regarding the exact roster additions, tracks, and pricing details are expected to be unveiled by SEGA closer to the official launch window."
-    ],
-    "highlights": [
-      "Sonic Racing: CrossWorlds EVANGELION Pack DLC announced by SEGA",
-      "Official release date scheduled for January 13, 2027",
-      "Brings exciting crossover content to the racing franchise"
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers and anime fans alike are expressing excitement over the unexpected crossover between Sonic Racing and Evangelion. Social media discussions revolve around character rosters, potential vehicle designs, and how the two iconic universes will merge on the racetrack.",
-      "viewpoints": [
-        {
-          "stance": "Excited Crossover Fan",
-          "detail": "Many players are thrilled to see two major franchises collaborate in an arcade racing setting. Fans are already speculating which mechs and characters will make the final roster."
-        },
-        {
-          "stance": "Distant Observer",
-          "detail": "Some community members are surprised by the unexpected pairing of properties but remain curious to see how the DLC plays out. Others note that the distant release window gives plenty of time to anticipate the drop."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Sonic Racing: CrossWorlds",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "January 13, 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Gematsu",
-    "url": "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027",
-    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sonic-Racing-Evangelion_12-22-26.jpg",
-    "publishedAt": "2026-12-23T00:29:55.000Z"
   },
   {
     "id": "a54e2a0b3286cc8e",
@@ -965,6 +1016,56 @@
     "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos",
     "image": "https://cdn.mos.cms.futurecdn.net/UoEzWoavREo9zwpFLKCqC.jpg",
     "publishedAt": "2026-12-22T18:40:04.000Z"
+  },
+  {
+    "id": "5dccd9d26bdae0f0",
+    "title": "Sonic Racing: CrossWorlds DLC ‘EVANGELION Pack’ Launches January 2027",
+    "summary": "SEGA has officially announced the upcoming release date for the Sonic Racing: CrossWorlds EVANGELION Pack DLC. Fans of both franchises can expect the crossover content to arrive on January 13, 2027.",
+    "content": [
+      "SEGA has officially confirmed the release date for the highly anticipated Sonic Racing: CrossWorlds downloadable content titled the “EVANGELION Pack.”",
+      "Players looking forward to the crossover can mark their calendars for January 13, 2027, when the expansion officially launches.",
+      "The announcement brings concrete details for fans of the racing franchise who have been eagerly awaiting fresh content updates from the publisher.",
+      "Further specifics regarding the exact roster additions, tracks, and pricing details are expected to be unveiled by SEGA closer to the official launch window."
+    ],
+    "highlights": [
+      "Sonic Racing: CrossWorlds EVANGELION Pack DLC announced by SEGA",
+      "Official release date scheduled for January 13, 2027",
+      "Brings exciting crossover content to the racing franchise"
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers and anime fans alike are expressing excitement over the unexpected crossover between Sonic Racing and Evangelion. Social media discussions revolve around character rosters, potential vehicle designs, and how the two iconic universes will merge on the racetrack.",
+      "viewpoints": [
+        {
+          "stance": "Excited Crossover Fan",
+          "detail": "Many players are thrilled to see two major franchises collaborate in an arcade racing setting. Fans are already speculating which mechs and characters will make the final roster."
+        },
+        {
+          "stance": "Distant Observer",
+          "detail": "Some community members are surprised by the unexpected pairing of properties but remain curious to see how the DLC plays out. Others note that the distant release window gives plenty of time to anticipate the drop."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Sonic Racing: CrossWorlds",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "January 13, 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Gematsu",
+    "url": "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sonic-Racing-Evangelion_12-22-26.jpg",
+    "publishedAt": "2026-12-23T00:29:55.000Z"
   },
   {
     "id": "35b8dc27299cbdf8",
@@ -1732,57 +1833,6 @@
     "publishedAt": "2026-12-22T10:35:20.000Z"
   },
   {
-    "id": "cc685739e23be952",
-    "title": "Polygon Highlights the Best Video Game Hidden Gems of 2026",
-    "summary": "Polygon has highlighted an eclectic list of overlooked video game hidden gems from 2026 that missed their top 50 list. The selections feature unique titles ranging from match-3 fairy tales to record store management simulators.",
-    "content": [
-      "Polygon's review of 2026 notes that it was an exceptionally stacked year for gaming, making it a challenge to encapsulate the diverse landscape in just 50 games. Even some major heavy hitters missed the cut due to an overwhelming wave of smaller hidden gems that editors loved. To give these titles their flowers, critics curated a list of standout games that deserve a spot on player backlogs coming out of 2026.",
-      "Among the highlighted games is Titanium Court, an absurdist match-3 strategy game by AP Thomson that won the Seumas McNally Grand Prize at the Independent Game Festival. The title fuses multiple genres into a Shakespearean comedy about warring faeries, rules of war, and baseball. Another notable selection is Penguin Colony by Origame Digital, which reimagines H.P. Lovecraft's cosmic horror through the eyes of penguins in a narrative tackling fascism and geopolitics.",
-      "Other titles filling out the eclectic selection include Luna Abyss, a moody platforming-heavy action game drawing inspiration from Metroid Prime, and Creature Kitchen, a creepy-cozy game about cooking meals for woodland creatures during spooky nights. Meanwhile, solo Spanish developer ViJuDa delivered Rally Edge, a purist time-trial racing game featuring a gritty '90s aesthetic and serious upgrade trees.",
-      "The viral browser-based trivia game Krillion also made waves among Gen Z streamers on TikTok, challenging players to provide the most obscure answers possible. However, the game sparked some debate regarding developer 'kp' and the use of LLMs for instantaneous fact- and spell-checks, though the developer clarified that AI was only used to compile answer lists. These diverse selections showcase just how deep the creative well of gaming went throughout 2026 across PC, consoles, and mobile platforms."
-    ],
-    "highlights": [
-      "Polygon curated a special list of standout hidden gems from 2026 that missed their top 50 games list.",
-      "Featured titles span diverse genres, including Titanium Court, Penguin Colony, Luna Abyss, and Rally Edge.",
-      "The viral browser trivia game Krillion drew attention alongside minor discussions regarding LLM usage for spell-checks.",
-      "The hidden gems span across multiple platforms including Android, iOS, PS5, Switch, Windows PC, and Xbox Series X."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "TikTok",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players on social media are heavily praising the creativity and unique mechanics of smaller 2026 hidden gems like Krillion and Titanium Court. However, some community members have engaged in debates regarding development practices, specifically concerning the use of AI tools in browser trivia games.",
-      "viewpoints": [
-        {
-          "stance": "Praise for Indie Creativity",
-          "detail": "Fans on social platforms love how inventive and distinct smaller studio titles have been this year. Many argue these hidden gems deserve just as much attention as major AAA blockbusters."
-        },
-        {
-          "stance": "Curiosity Over AI Tools",
-          "detail": "Some community discussions have scrutinized how developers utilize LLMs for verification features in titles like Krillion. While some express caution, others defend the developer's limited implementation for compiling answers."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "",
-    "gameScale": "Indie",
-    "fanbaseScore": 6,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "AI Tool Usage",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/best-gaming-hidden-gems-2026",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/people-note-best-rpg.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-22T21:30:18.000Z"
-  },
-  {
     "id": "6152560532980ccb",
     "title": "Unseen Mass Effect Universe Prototype Footage Emerges Two Months After BioWare Closure",
     "summary": "Two months after BioWare's sudden shutdown and the cancellation of Mass Effect Universe, former developers have shared early prototype footage showcasing new teleportation and combat mechanics. The leaks offer a bittersweet glimpse into what could have been before Electronic Arts scrapped the project during massive workforce reductions.",
@@ -1835,6 +1885,57 @@
     "publishedAt": "2026-12-21T18:10:20.000Z"
   },
   {
+    "id": "cc685739e23be952",
+    "title": "Polygon Highlights the Best Video Game Hidden Gems of 2026",
+    "summary": "Polygon has highlighted an eclectic list of overlooked video game hidden gems from 2026 that missed their top 50 list. The selections feature unique titles ranging from match-3 fairy tales to record store management simulators.",
+    "content": [
+      "Polygon's review of 2026 notes that it was an exceptionally stacked year for gaming, making it a challenge to encapsulate the diverse landscape in just 50 games. Even some major heavy hitters missed the cut due to an overwhelming wave of smaller hidden gems that editors loved. To give these titles their flowers, critics curated a list of standout games that deserve a spot on player backlogs coming out of 2026.",
+      "Among the highlighted games is Titanium Court, an absurdist match-3 strategy game by AP Thomson that won the Seumas McNally Grand Prize at the Independent Game Festival. The title fuses multiple genres into a Shakespearean comedy about warring faeries, rules of war, and baseball. Another notable selection is Penguin Colony by Origame Digital, which reimagines H.P. Lovecraft's cosmic horror through the eyes of penguins in a narrative tackling fascism and geopolitics.",
+      "Other titles filling out the eclectic selection include Luna Abyss, a moody platforming-heavy action game drawing inspiration from Metroid Prime, and Creature Kitchen, a creepy-cozy game about cooking meals for woodland creatures during spooky nights. Meanwhile, solo Spanish developer ViJuDa delivered Rally Edge, a purist time-trial racing game featuring a gritty '90s aesthetic and serious upgrade trees.",
+      "The viral browser-based trivia game Krillion also made waves among Gen Z streamers on TikTok, challenging players to provide the most obscure answers possible. However, the game sparked some debate regarding developer 'kp' and the use of LLMs for instantaneous fact- and spell-checks, though the developer clarified that AI was only used to compile answer lists. These diverse selections showcase just how deep the creative well of gaming went throughout 2026 across PC, consoles, and mobile platforms."
+    ],
+    "highlights": [
+      "Polygon curated a special list of standout hidden gems from 2026 that missed their top 50 games list.",
+      "Featured titles span diverse genres, including Titanium Court, Penguin Colony, Luna Abyss, and Rally Edge.",
+      "The viral browser trivia game Krillion drew attention alongside minor discussions regarding LLM usage for spell-checks.",
+      "The hidden gems span across multiple platforms including Android, iOS, PS5, Switch, Windows PC, and Xbox Series X."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "TikTok",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players on social media are heavily praising the creativity and unique mechanics of smaller 2026 hidden gems like Krillion and Titanium Court. However, some community members have engaged in debates regarding development practices, specifically concerning the use of AI tools in browser trivia games.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Indie Creativity",
+          "detail": "Fans on social platforms love how inventive and distinct smaller studio titles have been this year. Many argue these hidden gems deserve just as much attention as major AAA blockbusters."
+        },
+        {
+          "stance": "Curiosity Over AI Tools",
+          "detail": "Some community discussions have scrutinized how developers utilize LLMs for verification features in titles like Krillion. While some express caution, others defend the developer's limited implementation for compiling answers."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "",
+    "gameScale": "Indie",
+    "fanbaseScore": 6,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "AI Tool Usage",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-gaming-hidden-gems-2026",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/people-note-best-rpg.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-22T21:30:18.000Z"
+  },
+  {
     "id": "4266c27a80cb5993",
     "title": "What To Play After GTA 6: Community Debates Finding Games That Fit Your Style",
     "summary": "Following a player's candid discussion on finishing GTA 6 and realizing it wasn't for them, the gaming community has sparked a wider conversation about moving on from games that don't fit your personal style rather than forcing yourself to like them. Redditors are weighing in on quick-launch titles, managing difficult games like Lies of P, and choosing to watch horror titles like Silent Hill instead of playing them.",
@@ -1882,6 +1983,57 @@
     "url": "https://kotaku.com/the-best-games-to-play-after-finishing-gta-6-2001012273",
     "image": "https://kotaku.com/app/uploads/2026/12/GTA-likes-1280x720.jpg",
     "publishedAt": "2026-12-22T17:37:00.000Z"
+  },
+  {
+    "id": "950799b5e84e940c",
+    "title": "Judge dismisses lawsuit against Sony over keeping over $500 million in tariff refunds",
+    "summary": "A federal judge has dismissed a lawsuit that sought to force Sony to return over $500 million in tariff refunds to consumers who purchased PlayStation 5 consoles. The court ruled that buyers received the exact product they paid for at an agreed-upon price, though plaintiffs were given 45 days to amend and refile their claims.",
+    "content": [
+      "A lawsuit filed against Sony over its decision to keep more than $500 million in tariff refunds rather than returning the money to customers has been dismissed by judge Charles R. Breyer. The judge ruled that plaintiffs paid Sony for PlayStations and received those PlayStations, rejecting the complaint on multiple points. While Sony had requested the complaint be dismissed with prejudice, the judge chose not to go that far, instead giving the plaintiffs 45 days to amend and refile their claim.",
+      "The legal action against Sony began in May, following a US Supreme Court ruling that found tariffs imposed by the Trump administration were unconstitutional. While many companies sought refunds on the higher costs they were forced to pay and chose to pass those savings back to customers, Sony decided not to issue consumer-level refunds. This prompted the lawsuit seeking monetary relief for anyone who purchased PlayStation 5 consoles while those tariffs were active.",
+      "Judge Breyer's December 19 ruling rejected the complaint by noting there was no misrepresentation by Sony, that the consoles were not defective or worth objectively less than what was paid, and that price increases could not be explicitly attributed to tariffs. Sony successfully argued that a later price increase in April 2026 occurred after tariffs were already halted, which undermined any direct causal link in the complaint. The judge further noted that customers knew the price they were paying and what they were getting at the time of purchase.",
+      "Despite dismissing the complaint entirely, the judge granted plaintiffs 45 days to refile, though he expressed skepticism by pointing out that they did not identify any additional facts they could plead. Meanwhile, a similar lawsuit filed against Microsoft over Xbox price hikes was voluntarily dismissed by the plaintiff, while a separate legal challenge against Nintendo remains ongoing."
+    ],
+    "highlights": [
+      "A federal judge dismissed a lawsuit seeking to force Sony to distribute over $500 million in tariff refunds to consumers.",
+      "The court ruled that buyers knowingly paid an agreed price for their PlayStation 5 consoles and suffered no misrepresentation.",
+      "Plaintiffs were given 45 days to amend and refile their claims, though the judge expressed doubt over new factual evidence.",
+      "A similar lawsuit against Microsoft over Xbox price hikes was recently dropped, while a suit against Nintendo continues."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players across social media have expressed widespread frustration and heavy criticism toward hardware manufacturers over pricing strategies and shifting industry practices. Recent community discussions have highlighted anger regarding physical media cutoffs, rising console costs, and the feeling that consumers shoulder the burden of corporate decisions. Many users have drawn parallels between pricing controversies and broader industry trends away from physical game ownership.",
+      "viewpoints": [
+        {
+          "stance": "Anti-Sony Consumer Advocacy",
+          "detail": "Many players feel cheated that companies kept massive tariff refunds instead of passing savings down to the consumer who ultimately absorbed the hiked costs. Critics argue that these legal dismissals ignore the financial pressure placed on everyday buyers."
+        },
+        {
+          "stance": "Console Fatigue",
+          "detail": "Frustrated gamers point out that rising hardware prices combined with a lack of exclusive generational titles make continuing with modern consoles unappealing. Some community members have stated they are done buying home consoles entirely due to these mounting costs and practices."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Tariff Refund Lawsuit",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases",
+    "image": "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg",
+    "publishedAt": "2026-12-21T20:37:14.000Z"
   },
   {
     "id": "e1174dde9e5d82ec",
@@ -1936,57 +2088,6 @@
     "publishedAt": "2026-12-22T17:32:35.000Z"
   },
   {
-    "id": "950799b5e84e940c",
-    "title": "Judge dismisses lawsuit against Sony over keeping over $500 million in tariff refunds",
-    "summary": "A federal judge has dismissed a lawsuit that sought to force Sony to return over $500 million in tariff refunds to consumers who purchased PlayStation 5 consoles. The court ruled that buyers received the exact product they paid for at an agreed-upon price, though plaintiffs were given 45 days to amend and refile their claims.",
-    "content": [
-      "A lawsuit filed against Sony over its decision to keep more than $500 million in tariff refunds rather than returning the money to customers has been dismissed by judge Charles R. Breyer. The judge ruled that plaintiffs paid Sony for PlayStations and received those PlayStations, rejecting the complaint on multiple points. While Sony had requested the complaint be dismissed with prejudice, the judge chose not to go that far, instead giving the plaintiffs 45 days to amend and refile their claim.",
-      "The legal action against Sony began in May, following a US Supreme Court ruling that found tariffs imposed by the Trump administration were unconstitutional. While many companies sought refunds on the higher costs they were forced to pay and chose to pass those savings back to customers, Sony decided not to issue consumer-level refunds. This prompted the lawsuit seeking monetary relief for anyone who purchased PlayStation 5 consoles while those tariffs were active.",
-      "Judge Breyer's December 19 ruling rejected the complaint by noting there was no misrepresentation by Sony, that the consoles were not defective or worth objectively less than what was paid, and that price increases could not be explicitly attributed to tariffs. Sony successfully argued that a later price increase in April 2026 occurred after tariffs were already halted, which undermined any direct causal link in the complaint. The judge further noted that customers knew the price they were paying and what they were getting at the time of purchase.",
-      "Despite dismissing the complaint entirely, the judge granted plaintiffs 45 days to refile, though he expressed skepticism by pointing out that they did not identify any additional facts they could plead. Meanwhile, a similar lawsuit filed against Microsoft over Xbox price hikes was voluntarily dismissed by the plaintiff, while a separate legal challenge against Nintendo remains ongoing."
-    ],
-    "highlights": [
-      "A federal judge dismissed a lawsuit seeking to force Sony to distribute over $500 million in tariff refunds to consumers.",
-      "The court ruled that buyers knowingly paid an agreed price for their PlayStation 5 consoles and suffered no misrepresentation.",
-      "Plaintiffs were given 45 days to amend and refile their claims, though the judge expressed doubt over new factual evidence.",
-      "A similar lawsuit against Microsoft over Xbox price hikes was recently dropped, while a suit against Nintendo continues."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players across social media have expressed widespread frustration and heavy criticism toward hardware manufacturers over pricing strategies and shifting industry practices. Recent community discussions have highlighted anger regarding physical media cutoffs, rising console costs, and the feeling that consumers shoulder the burden of corporate decisions. Many users have drawn parallels between pricing controversies and broader industry trends away from physical game ownership.",
-      "viewpoints": [
-        {
-          "stance": "Anti-Sony Consumer Advocacy",
-          "detail": "Many players feel cheated that companies kept massive tariff refunds instead of passing savings down to the consumer who ultimately absorbed the hiked costs. Critics argue that these legal dismissals ignore the financial pressure placed on everyday buyers."
-        },
-        {
-          "stance": "Console Fatigue",
-          "detail": "Frustrated gamers point out that rising hardware prices combined with a lack of exclusive generational titles make continuing with modern consoles unappealing. Some community members have stated they are done buying home consoles entirely due to these mounting costs and practices."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Tariff Refund Lawsuit",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases",
-    "image": "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg",
-    "publishedAt": "2026-12-21T20:37:14.000Z"
-  },
-  {
     "id": "5fa327646041077d",
     "title": "6 Indie Game Awards Reveals We Still Obsessed With",
     "summary": "Following recent gaming showcases, several standout indie projects have captured player attention with promising trailers. From spiritual successors to unique co-op experiences, these six titles deserve a spot on your Steam wishlist.",
@@ -2036,6 +2137,57 @@
     "url": "https://www.polygon.com/wishlister-dec-22",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-22T22:47:31.000Z"
+  },
+  {
+    "id": "ed73a60d44edf4e3",
+    "title": "Why Grand Theft Auto 6 Claims VGC's Game of the Year 2026 Crown",
+    "summary": "Rockstar Games has secured VGC's Game of the Year 2026 title with its modern open-world masterpiece. Critics and players alike are celebrating the unprecedented depth and ambition of the latest entry in the iconic franchise.",
+    "content": [
+      "Rockstar's modern masterpiece has officially claimed the title of VGC's Game of the Year 2026. The monumental blockbuster has set new standards for the gaming industry with its staggering level of detail and immersive open-world design.",
+      "The studio's latest project pushed technical boundaries to unfathomable heights, captivating millions of players across current-generation consoles. Gamers and critics have praised the title's narrative ambition, visual fidelity, and sprawling sandbox environment.",
+      "Industry analysts and fans alike noted that the game's long development cycle ultimately paid off, delivering an experience that redefines contemporary expectations for AAA blockbuster releases.",
+      "As the gaming landscape moves forward, Grand Theft Auto 6 stands as a monumental achievement for Rockstar Games, leaving a lasting impact on both the fanbase and the broader entertainment industry."
+    ],
+    "highlights": [
+      "Named VGC's Game of the Year for 2026",
+      "Developed by Rockstar Games as a modern open-world masterpiece",
+      "Pushed technical boundaries and industry standards to new heights",
+      "Universal acclaim from both players and industry critics"
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans across social media are overwhelmingly ecstatic about the game securing the top spot for 2026. Communities are discussing the intricate details of the open world, sharing favorite gameplay moments, and praising Rockstar's dedication to quality. The excitement reflects the massive scale of the fanbase and the long-awaited nature of the release.",
+      "viewpoints": [
+        {
+          "stance": "Masterpiece Status",
+          "detail": "Many players argue that the game completely justifies the massive hype and long wait time. Fans emphasize that the sheer depth of the world design sets a new gold standard for open-world gaming."
+        },
+        {
+          "stance": "Industry Benchmark",
+          "detail": "Community members highlight how the title raises the bar so high that it will take years for competing studios to catch up. Observers point to the technical achievements as a defining moment for the current console generation."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 10,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026",
+    "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-21T13:15:23.000Z"
   },
   {
     "id": "d9819e45510415e0",
@@ -2135,57 +2287,6 @@
     "url": "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804",
     "image": "https://kotaku.com/app/uploads/2025/09/Perfect-Dark-1280x720.jpg",
     "publishedAt": "2026-12-21T23:45:02.000Z"
-  },
-  {
-    "id": "ed73a60d44edf4e3",
-    "title": "Why Grand Theft Auto 6 Claims VGC's Game of the Year 2026 Crown",
-    "summary": "Rockstar Games has secured VGC's Game of the Year 2026 title with its modern open-world masterpiece. Critics and players alike are celebrating the unprecedented depth and ambition of the latest entry in the iconic franchise.",
-    "content": [
-      "Rockstar's modern masterpiece has officially claimed the title of VGC's Game of the Year 2026. The monumental blockbuster has set new standards for the gaming industry with its staggering level of detail and immersive open-world design.",
-      "The studio's latest project pushed technical boundaries to unfathomable heights, captivating millions of players across current-generation consoles. Gamers and critics have praised the title's narrative ambition, visual fidelity, and sprawling sandbox environment.",
-      "Industry analysts and fans alike noted that the game's long development cycle ultimately paid off, delivering an experience that redefines contemporary expectations for AAA blockbuster releases.",
-      "As the gaming landscape moves forward, Grand Theft Auto 6 stands as a monumental achievement for Rockstar Games, leaving a lasting impact on both the fanbase and the broader entertainment industry."
-    ],
-    "highlights": [
-      "Named VGC's Game of the Year for 2026",
-      "Developed by Rockstar Games as a modern open-world masterpiece",
-      "Pushed technical boundaries and industry standards to new heights",
-      "Universal acclaim from both players and industry critics"
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans across social media are overwhelmingly ecstatic about the game securing the top spot for 2026. Communities are discussing the intricate details of the open world, sharing favorite gameplay moments, and praising Rockstar's dedication to quality. The excitement reflects the massive scale of the fanbase and the long-awaited nature of the release.",
-      "viewpoints": [
-        {
-          "stance": "Masterpiece Status",
-          "detail": "Many players argue that the game completely justifies the massive hype and long wait time. Fans emphasize that the sheer depth of the world design sets a new gold standard for open-world gaming."
-        },
-        {
-          "stance": "Industry Benchmark",
-          "detail": "Community members highlight how the title raises the bar so high that it will take years for competing studios to catch up. Observers point to the technical achievements as a defining moment for the current console generation."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 10,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026",
-    "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-21T13:15:23.000Z"
   },
   {
     "id": "0ba2b4924296f76f",
@@ -2290,56 +2391,6 @@
     "publishedAt": "2026-12-21T19:00:20.000Z"
   },
   {
-    "id": "9fcc04a87a4dd89c",
-    "title": "Ranking the Hottest GTA 6 Characters: Who Are the Sexiest Faces in Vice City?",
-    "summary": "Insider Gaming recently published a ranking exploring the most attractive characters featured in Grand Theft Auto 6. The lighthearted piece dives straight into community conversations surrounding the character designs and appeal of the upcoming blockbuster's cast.",
-    "content": [
-      "As anticipation builds for Rockstar Games' upcoming blockbuster, discussions surrounding Grand Theft Auto 6 have expanded beyond core gameplay mechanics and open-world features into character aesthetics. A recent feature published by Insider Gaming tackles the community's curiosity by ranking the sexiest characters set to appear in the game.",
-      "While official promotional material has primarily focused on protagonists Jason and Lucia alongside glimpses of Vice City's vibrant criminal underworld, players are already examining every visual detail released by Rockstar. Character design has always been a major hallmark of the franchise, blending cinematic realism with the series' signature satirical edge.",
-      "The publication of character rankings highlights the massive cultural footprint and hyper-fixation the fanbase maintains ahead of the game's release. Every screenshot, trailer frame, and character model is heavily scrutinized and celebrated across various online forums and social media channels.",
-      "As fans continue to dissect promotional assets and speculate about the storyline involving Jason and Lucia, character appreciation remains a prominent fixture of pre-release community culture. Rockstar's dedication to high-fidelity character animation ensures that the cast will remain a central talking point right up until launch."
-    ],
-    "highlights": [
-      "Insider Gaming released a ranking exploring the most attractive characters in GTA 6.",
-      "Fan discussions continue to focus heavily on character models and aesthetic design.",
-      "Anticipation remains at an all-time high for Rockstar's upcoming open-world title."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans across social media are actively discussing every piece of media released for Grand Theft Auto 6, ranging from technical fidelity to character designs. While some discussions lean into humorous debates about character appeal, others center on general excitement and expectations for the franchise's return.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Character Depth",
-          "detail": "Many players believe Rockstar's focus on realistic character models will elevate the storytelling and immersion in Vice City. Fans are eager to see how the dynamic between Jason and Lucia plays out in the final game."
-        },
-        {
-          "stance": "Over-Analysis Fatigue",
-          "detail": "Some community members feel that obsessing over minor visual details or character rankings is premature given how little gameplay has actually been shown. They prefer to wait for substantial trailers or hands-on previews before judging the cast."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_lombank_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-21T21:23:28.000Z"
-  },
-  {
     "id": "d84acf7b7b06269c",
     "title": "GTA 6 Actor Addresses Potential 'Ernesto and Raymond' DLC in New Interview",
     "summary": "The actor behind a character in Grand Theft Auto 6 has spoken out about a potential DLC exploring Ernesto and Raymond. Fans are closely monitoring any hints regarding future content for the blockbuster title.",
@@ -2390,55 +2441,54 @@
     "publishedAt": "2026-12-21T16:08:48.000Z"
   },
   {
-    "id": "4b58eb1cb3925c59",
-    "title": "Ingenious Redditor Builds $5 DIY Board to Wake PC and TV Using Just a Steam Controller",
-    "summary": "A resourceful community member has engineered a clever $5 hardware workaround that replicates the classic Steam Machine wake-up feature using a Steam Controller. By configuring an inexpensive nRF52840 board alongside a Home Assistant, users can boot up both their television and gaming rig with a single button press.",
+    "id": "9fcc04a87a4dd89c",
+    "title": "Ranking the Hottest GTA 6 Characters: Who Are the Sexiest Faces in Vice City?",
+    "summary": "Insider Gaming recently published a ranking exploring the most attractive characters featured in Grand Theft Auto 6. The lighthearted piece dives straight into community conversations surrounding the character designs and appeal of the upcoming blockbuster's cast.",
     "content": [
-      "Convenience is often highlighted as a major selling point for console gaming, but a dedicated PC setup can occasionally lack that seamless plug-and-play feel. Emulating one of the smartest features found in the historical Steam Machine, a Reddit user named lxk98 has successfully developed a budget-friendly workaround for just $5. Shared on the Steam Controller subreddit, a video demonstrates how simply pressing the Steam button on the controller wakes up both the host PC and the connected TV simultaneously.",
-      "To achieve this functionality, the creator programmed an nRF52840 board to act as a fake Steam Controller puck. The device bridges communication between the controller and a Bluetooth-enabled Home Assistant, which in turn transmits the wake commands to the hardware before stepping aside to let the actual controller connect natively. According to the developer, the custom board does not introduce noticeable latency or interference, ensuring the real controller links up seamlessly by the time the PC has finished booting.",
-      "For hobbyists interested in replicating the setup, the project requires purchasing a cheap nRF52840 development board, flashing it with the creator's custom wake setup available via GitHub, and integrating it with a Home Assistant setup that supports Bluetooth. Users must also configure specific prerequisites on their host machines, including enabling Wake-on-LAN within the BIOS and disabling Fast Startup inside Windows to ensure the PC can process the wake signal properly via Ethernet.",
-      "Despite its ingenuity, the community project does come with a few notable limitations. The current prototype is restricted by Bluetooth range and requires continuous USB power, though the creator has indicated that a low-power battery mode is currently in development. Furthermore, compatibility with motherboards that retain constant USB power while shut down has not yet been thoroughly tested, as it could potentially interfere with how the real puck transitions to the fake one."
+      "As anticipation builds for Rockstar Games' upcoming blockbuster, discussions surrounding Grand Theft Auto 6 have expanded beyond core gameplay mechanics and open-world features into character aesthetics. A recent feature published by Insider Gaming tackles the community's curiosity by ranking the sexiest characters set to appear in the game.",
+      "While official promotional material has primarily focused on protagonists Jason and Lucia alongside glimpses of Vice City's vibrant criminal underworld, players are already examining every visual detail released by Rockstar. Character design has always been a major hallmark of the franchise, blending cinematic realism with the series' signature satirical edge.",
+      "The publication of character rankings highlights the massive cultural footprint and hyper-fixation the fanbase maintains ahead of the game's release. Every screenshot, trailer frame, and character model is heavily scrutinized and celebrated across various online forums and social media channels.",
+      "As fans continue to dissect promotional assets and speculate about the storyline involving Jason and Lucia, character appreciation remains a prominent fixture of pre-release community culture. Rockstar's dedication to high-fidelity character animation ensures that the cast will remain a central talking point right up until launch."
     ],
     "highlights": [
-      "A Reddit user created a $5 DIY hardware board that wakes up a PC and television using a Steam Controller.",
-      "The setup uses an nRF52840 board masquerading as a fake Steam puck to communicate with a Bluetooth Home Assistant.",
-      "Enabling Wake-on-LAN in the BIOS and turning off Windows Fast Startup are required prerequisites for the project.",
-      "Current limitations include Bluetooth range restrictions and the requirement for continuous USB power during operation."
+      "Insider Gaming released a ranking exploring the most attractive characters in GTA 6.",
+      "Fan discussions continue to focus heavily on character models and aesthetic design.",
+      "Anticipation remains at an all-time high for Rockstar's upcoming open-world title."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
-        "Reddit",
         "X / Twitter",
+        "Reddit",
         "YouTube"
       ],
-      "summary": "Community members on the Steam Controller subreddit have reacted with immense enthusiasm and praise for the creator's technical ingenuity. Many hardware hobbyists are calling it a brilliant callback to the original Steam Machine era that solves one of the biggest friction points of using a PC in the living room.",
+      "summary": "Fans across social media are actively discussing every piece of media released for Grand Theft Auto 6, ranging from technical fidelity to character designs. While some discussions lean into humorous debates about character appeal, others center on general excitement and expectations for the franchise's return.",
       "viewpoints": [
         {
-          "stance": "Brilliant Innovation",
-          "detail": "Many users praised the clever use of affordable hardware like the nRF52840 board to emulate features that official ecosystems often overlook. Supporters noted that it successfully bridges the gap between PC flexibility and console-like convenience."
+          "stance": "Excited for Character Depth",
+          "detail": "Many players believe Rockstar's focus on realistic character models will elevate the storytelling and immersion in Vice City. Fans are eager to see how the dynamic between Jason and Lucia plays out in the final game."
         },
         {
-          "stance": "Practical Limitations",
-          "detail": "Some technical enthusiasts pointed out potential hurdles regarding range constraints and motherboards that keep USB ports powered down states. However, most agreed that for a five-dollar project, the troubleshooting effort is well worth the payoff."
+          "stance": "Over-Analysis Fatigue",
+          "detail": "Some community members feel that obsessing over minor visual details or character rankings is premature given how little gameplay has actually been shown. They prefer to wait for substantial trailers or hands-on previews before judging the cast."
         }
       ]
     },
-    "category": "PC",
-    "gameTitle": "",
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
+    "fanbaseScore": 10,
+    "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "",
+    "releaseWindow": "Fall 2025",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 5,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too",
-    "image": "https://cdn.mos.cms.futurecdn.net/PPeUgPLyMSJCkf7eAxhwhZ-1920-80.jpg",
-    "publishedAt": "2026-12-22T13:44:09.000Z"
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_lombank_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-21T21:23:28.000Z"
   },
   {
     "id": "4fb6dcabf6aec4e0",
@@ -2490,6 +2540,56 @@
     "url": "https://insider-gaming.com/007-first-light-sequel-to-have-its-own-story",
     "image": "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-21T19:29:42.000Z"
+  },
+  {
+    "id": "32c0f03f750b71a5",
+    "title": "Destiny: Rising Will Be Shut Down In Two Months After Brief Run",
+    "summary": "NetEase has announced that its mobile RPG Destiny: Rising, which originally launched in August 2025, will be completely shut down early next year. Fans and players are left shocked by the rapid closure of the title just months after its official release.",
+    "content": [
+      "NetEase has officially confirmed that Destiny: Rising, the mobile role-playing game that made its debut in August 2025, is scheduled to be shut down early next year. The abrupt announcement has caught many players off guard, given the relatively short lifespan of the game since its launch.",
+      "The mobile title brought Bungie's universe to handheld devices, attempting to capture a broad audience of mobile gamers and franchise fans alike. However, despite its initial rollout, support and servers are being brought to an abrupt halt just a few months after going live.",
+      "Publisher NetEase has not yet detailed the specific reasons behind the rapid shutdown, leaving the community to speculate on the financial or operational factors that led to the swift cancellation of the mobile project.",
+      "With the servers set to go offline in just two months, players are rushing to experience what remains of the game before it becomes entirely inaccessible. The news serves as another stark reminder of the volatile nature of the live-service mobile gaming market."
+    ],
+    "highlights": [
+      "Destiny: Rising was originally launched in August 2025 by NetEase.",
+      "The mobile RPG is scheduled to be shut down completely early next year.",
+      "The official closure comes just two months after the announcement, stunning the player base."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players across social media are expressing immense frustration and shock over the rapid closure of Destiny: Rising. Many are criticizing the live-service mobile market model for killing off games so quickly after launch, while others mourn the loss of a unique portable spin-off.",
+      "viewpoints": [
+        {
+          "stance": "Frustrated Players",
+          "detail": "Many users on Reddit and X feel cheated out of the time and potential they invested into the game since its August launch. They argue that shutting down a project after only a few months sets a terrible precedent for mobile spin-offs of major franchises."
+        },
+        {
+          "stance": "Cynical Observers",
+          "detail": "Other members of the community point out the unsustainable nature of mobile live-service games. They believe the swift cancellation was inevitable given aggressive monetization or failing player retention metrics."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Destiny: Rising",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Rapid Game Shutdown",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/destiny-rising-being-shut-down-2027",
+    "image": "https://www.gamespot.com/wp-content/uploads/original/1597/15976769/4557781-destiny-rising_2024_10-14-24_001.jpg?w=1200",
+    "publishedAt": "2026-12-21T10:28:20.000Z"
   },
   {
     "id": "fead9a38a2252e80",
@@ -2544,56 +2644,6 @@
     "publishedAt": "2026-12-21T16:09:46.000Z"
   },
   {
-    "id": "32c0f03f750b71a5",
-    "title": "Destiny: Rising Will Be Shut Down In Two Months After Brief Run",
-    "summary": "NetEase has announced that its mobile RPG Destiny: Rising, which originally launched in August 2025, will be completely shut down early next year. Fans and players are left shocked by the rapid closure of the title just months after its official release.",
-    "content": [
-      "NetEase has officially confirmed that Destiny: Rising, the mobile role-playing game that made its debut in August 2025, is scheduled to be shut down early next year. The abrupt announcement has caught many players off guard, given the relatively short lifespan of the game since its launch.",
-      "The mobile title brought Bungie's universe to handheld devices, attempting to capture a broad audience of mobile gamers and franchise fans alike. However, despite its initial rollout, support and servers are being brought to an abrupt halt just a few months after going live.",
-      "Publisher NetEase has not yet detailed the specific reasons behind the rapid shutdown, leaving the community to speculate on the financial or operational factors that led to the swift cancellation of the mobile project.",
-      "With the servers set to go offline in just two months, players are rushing to experience what remains of the game before it becomes entirely inaccessible. The news serves as another stark reminder of the volatile nature of the live-service mobile gaming market."
-    ],
-    "highlights": [
-      "Destiny: Rising was originally launched in August 2025 by NetEase.",
-      "The mobile RPG is scheduled to be shut down completely early next year.",
-      "The official closure comes just two months after the announcement, stunning the player base."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players across social media are expressing immense frustration and shock over the rapid closure of Destiny: Rising. Many are criticizing the live-service mobile market model for killing off games so quickly after launch, while others mourn the loss of a unique portable spin-off.",
-      "viewpoints": [
-        {
-          "stance": "Frustrated Players",
-          "detail": "Many users on Reddit and X feel cheated out of the time and potential they invested into the game since its August launch. They argue that shutting down a project after only a few months sets a terrible precedent for mobile spin-offs of major franchises."
-        },
-        {
-          "stance": "Cynical Observers",
-          "detail": "Other members of the community point out the unsustainable nature of mobile live-service games. They believe the swift cancellation was inevitable given aggressive monetization or failing player retention metrics."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Destiny: Rising",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Rapid Game Shutdown",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/destiny-rising-being-shut-down-2027",
-    "image": "https://www.gamespot.com/wp-content/uploads/original/1597/15976769/4557781-destiny-rising_2024_10-14-24_001.jpg?w=1200",
-    "publishedAt": "2026-12-21T10:28:20.000Z"
-  },
-  {
     "id": "1c448985ffaa8db1",
     "title": "BioShock Creator Ken Levine Says GTA 6 Is The Only Game This Gen To Feel Truly Next-Gen",
     "summary": "BioShock creator Ken Levine recently praised Rockstar's GTA 6 for injecting a much-needed spark into the gaming industry. Levine noted that while most current-generation titles struggle to feel innovative, Rockstar successfully pushed the boundaries of immersion.",
@@ -2644,6 +2694,57 @@
     "url": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_14.jpg?w=1200",
     "publishedAt": "2026-12-21T14:37:13.000Z"
+  },
+  {
+    "id": "4b58eb1cb3925c59",
+    "title": "Ingenious Redditor Builds $5 DIY Board to Wake PC and TV Using Just a Steam Controller",
+    "summary": "A resourceful community member has engineered a clever $5 hardware workaround that replicates the classic Steam Machine wake-up feature using a Steam Controller. By configuring an inexpensive nRF52840 board alongside a Home Assistant, users can boot up both their television and gaming rig with a single button press.",
+    "content": [
+      "Convenience is often highlighted as a major selling point for console gaming, but a dedicated PC setup can occasionally lack that seamless plug-and-play feel. Emulating one of the smartest features found in the historical Steam Machine, a Reddit user named lxk98 has successfully developed a budget-friendly workaround for just $5. Shared on the Steam Controller subreddit, a video demonstrates how simply pressing the Steam button on the controller wakes up both the host PC and the connected TV simultaneously.",
+      "To achieve this functionality, the creator programmed an nRF52840 board to act as a fake Steam Controller puck. The device bridges communication between the controller and a Bluetooth-enabled Home Assistant, which in turn transmits the wake commands to the hardware before stepping aside to let the actual controller connect natively. According to the developer, the custom board does not introduce noticeable latency or interference, ensuring the real controller links up seamlessly by the time the PC has finished booting.",
+      "For hobbyists interested in replicating the setup, the project requires purchasing a cheap nRF52840 development board, flashing it with the creator's custom wake setup available via GitHub, and integrating it with a Home Assistant setup that supports Bluetooth. Users must also configure specific prerequisites on their host machines, including enabling Wake-on-LAN within the BIOS and disabling Fast Startup inside Windows to ensure the PC can process the wake signal properly via Ethernet.",
+      "Despite its ingenuity, the community project does come with a few notable limitations. The current prototype is restricted by Bluetooth range and requires continuous USB power, though the creator has indicated that a low-power battery mode is currently in development. Furthermore, compatibility with motherboards that retain constant USB power while shut down has not yet been thoroughly tested, as it could potentially interfere with how the real puck transitions to the fake one."
+    ],
+    "highlights": [
+      "A Reddit user created a $5 DIY hardware board that wakes up a PC and television using a Steam Controller.",
+      "The setup uses an nRF52840 board masquerading as a fake Steam puck to communicate with a Bluetooth Home Assistant.",
+      "Enabling Wake-on-LAN in the BIOS and turning off Windows Fast Startup are required prerequisites for the project.",
+      "Current limitations include Bluetooth range restrictions and the requirement for continuous USB power during operation."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Community members on the Steam Controller subreddit have reacted with immense enthusiasm and praise for the creator's technical ingenuity. Many hardware hobbyists are calling it a brilliant callback to the original Steam Machine era that solves one of the biggest friction points of using a PC in the living room.",
+      "viewpoints": [
+        {
+          "stance": "Brilliant Innovation",
+          "detail": "Many users praised the clever use of affordable hardware like the nRF52840 board to emulate features that official ecosystems often overlook. Supporters noted that it successfully bridges the gap between PC flexibility and console-like convenience."
+        },
+        {
+          "stance": "Practical Limitations",
+          "detail": "Some technical enthusiasts pointed out potential hurdles regarding range constraints and motherboards that keep USB ports powered down states. However, most agreed that for a five-dollar project, the troubleshooting effort is well worth the payoff."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too",
+    "image": "https://cdn.mos.cms.futurecdn.net/PPeUgPLyMSJCkf7eAxhwhZ-1920-80.jpg",
+    "publishedAt": "2026-12-22T13:44:09.000Z"
   },
   {
     "id": "ed51e7d507476df9",
@@ -2948,108 +3049,5 @@
     "url": "https://kotaku.com/gacha-spin-off-destiny-rising-will-officially-go-offline-less-than-three-years-after-launching-2001011651",
     "image": "https://kotaku.com/app/uploads/2026/12/destiny-rising.jpg",
     "publishedAt": "2026-12-21T14:12:56.000Z"
-  },
-  {
-    "id": "e02d23c1e8f58b59",
-    "title": "Classic Peter Griffin Finally Comes to Fortnite Following IK Retargeting Update",
-    "summary": "Epic Games has finally introduced the classic, out-of-shape version of Peter Griffin to Fortnite thanks to newly developed IK Retargeting technology. Fans who were previously disappointed by his muscular redesign in Chapter 5 Season 1 can now purchase the authentic Family Guy character in the Item Shop alongside Quagmire, Stewie, and Brian.",
-    "content": [
-      "Back in Chapter 1, Fortnite featured only a handful of character models, limiting collaboration opportunities. As collaborations expanded, Epic Games faced complications when accommodating characters whose proportions did not fit the standard character model. Solutions previously required slimming characters down, putting them in mech suits, or making them sidekicks rather than playable skins.",
-      "To resolve this, Epic Games developed IK Retargeting to make it possible for every unique character to work with standard animations. This technology was first implemented with Po from Kung Fu Panda and has now allowed Epic to add the classic version of Peter Griffin to Fortnite. During Chapter 5 Season 1, Peter Griffin was part of the Battle Pass, but due to development constraints, Epic had to transform him into a muscular chad.",
-      "While fans appreciated the crossover, many were disappointed that Peter lacked his iconic, unathletic appearance. With the implementation of IK Retargeting, animations now work perfectly for his classic look. Peter Griffin is available in the Item Shop alongside Quagmire, Stewie, and Brian, with Peter and Quagmire functioning as skins and Stewie and Brian as sidekicks.",
-      "Each character is priced at 1,500 V-Bucks, with additional back blings, pickaxes, and emotes available. A bundle featuring the new Family Guy items is also offered at a discounted price of 3,800 V-Bucks. These items were added as part of the Winterfest update and will remain in the Item Shop until January 2, 2027, at 7 p.m. EST."
-    ],
-    "highlights": [
-      "Classic Peter Griffin is now available in the Fortnite Item Shop following the introduction of IK Retargeting.",
-      "The character previously appeared as a muscular redesign in Chapter 5 Season 1 because standard animations could not support his original proportions.",
-      "Quagmire, Stewie, and Brian have also been added to the game, with Stewie and Brian acting as sidekicks.",
-      "The Family Guy items are available as part of the Winterfest update until January 2, 2027."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players across social media are expressing excitement and relief that the true, classic version of Peter Griffin has finally replaced his overly muscular Chapter 5 design. Fans are praising Epic Games for utilizing IK Retargeting to fix proportions that previously prevented faithful adaptations of non-standard characters. Discussions are also heavily focused on the pricing of the new Family Guy bundle and the inclusion of Quagmire, Stewie, and Brian.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Accuracy",
-          "detail": "Many community members are thrilled that Peter finally looks like his television counterpart instead of the buff meme version from the Battle Pass. Fans note that the new animations look surprisingly smooth despite his unique shape."
-        },
-        {
-          "stance": "Bundle Cost Concerns",
-          "detail": "Some players have pointed out that purchasing all the accompanying cosmetics alongside the individual character skins can quickly add up in V-Bucks. However, others appreciate the discounted 3,800 V-Bucks bundle option for collecting all the Family Guy items at once."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Fortnite",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/fortnite-family-guy-classic-peter-griffin-skin",
-    "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-21T10:46:54.000Z"
-  },
-  {
-    "id": "ed9be5bb8651fd9b",
-    "title": "Capcom Wants More Onimusha and Hopes Future Sequels Will Avoid Six-Year Waits",
-    "summary": "Following the massive success of Onimusha: Way of the Sword, Capcom has expressed a strong desire to keep the dormant franchise active with more regular releases. Producer Akihito Kadowaki revealed that while nothing is currently in development, future entries would hopefully not require a six-year production cycle.",
-    "content": [
-      "There were 20 years between the release of Onimusha: Way of the Sword and its most recent mainline predecessor, Onimusha: Dawn of Dreams. It is a gap so large the series was considered dormant, until Capcom surprised everyone with Way of the Sword's reveal in 2024.",
-      "Going forward, Capcom wants the wait between sequels to be significantly shorter. For the Onimusha series or the brand, just having more regular releases would be fantastic, Way of the Sword producer Akihito Kadowaki told GamesRadar via an interpreter, noting that whether it is a game, film, or animation, keeping Onimusha on the forefront would be great.",
-      "Despite this intention, however, Kadowaki was quick to add that there is not necessarily anything in the works at the moment, pointing out that games take a long time to make. But next time, if we do have regular releases, we would hope not to take another six years, he added, revealing Way of the Sword's actual development period.",
-      "Assuming there is a sequel to Way of the Sword, Kadowaki at least has a general idea of what it could look like. If we do make another game, it would be important, personally, for us to keep the core elements of the IP intact, Kadowaki explained, highlighting mechanics like the gauntlet while emphasizing the need to create new experiences for players.",
-      "Onimusha: Way of the Sword has been quite successful for Capcom, initially selling 1 million copies at launch in September and doubling that to 2 million by December. That success was aided by availability across all current platforms at launch, including the Switch 2, and the critically acclaimed game was praised for exceptional combat mechanics that do not lean on Soulslike elements."
-    ],
-    "highlights": [
-      "Capcom hopes to establish a more regular release schedule for the Onimusha franchise going forward.",
-      "Onimusha: Way of the Sword had a six-year development period and sold 2 million copies by December.",
-      "Producer Akihito Kadowaki confirmed that nothing is currently in active production for a sequel.",
-      "Future games would retain core elements like the gauntlet while introducing new player experiences."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans are thrilled by the commercial and critical success of Onimusha: Way of the Sword and are heavily discussing Capcom's renewed interest in the franchise. The community is actively debating what future entries should look like, with many praising the decision to avoid Soulslike tropes in favor of classic combat mechanics.",
-      "viewpoints": [
-        {
-          "stance": "Excited for the Future",
-          "detail": "Many players are ecstatic that a long-dormant franchise has made such a massive comeback. They are fully on board with Capcom's goal of maintaining a steady stream of media and games for the brand."
-        },
-        {
-          "stance": "Appreciation for Classic Design",
-          "detail": "Fans have heavily praised the game's refusal to copy the modern Soulslike trend. They applaud the team for sticking to traditional mechanics like the gauntlet and exceptional action combat."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Onimusha: Way of the Sword",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
-    "image": "https://assetsio.gnwcdn.com/onimusha-preview-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-21T13:59:10.000Z"
   }
 ]

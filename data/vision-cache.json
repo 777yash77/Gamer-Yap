@@ -1,4 +1,22 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/ow87x43UfLhj9G4EbyBbGZ-1920-80.jpg::lego the incredibles": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official, high-quality promotional art and in-game character models from Lego The Incredibles, making it completely relevant to the headline. It is visually shar",
+    "checkedAt": "2026-12-24T02:02:52.050Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/volvy.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art combining Grand Theft Auto 6 characters with animated rival characters, perfectly fitting the headline about an unlikely rival challenging R",
+    "checkedAt": "2026-12-24T02:02:22.739Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/AcaTqBp5D96SjRaanZDZaB-1920-80.jpg::topic:cliff-blesz-compa-indus": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a clear and recognizable portrait of Cliff Bleszinski, which directly relates to the headline discussing his commentary on industry trends. The photo is sharp, w",
+    "checkedAt": "2026-12-24T02:02:13.207Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/AcaTqBp5D96SjRaanZDZaB-1920-80.jpg::topic:ai-video-ozemp-holly": {
     "ok": true,
     "score": 8,
@@ -3370,35 +3388,5 @@
     "score": 8,
     "reason": "The image features Superman in his distinct Injustice character design with glowing red eyes, which fits the Injustice franchise well. It is sharp, well-composed, and visually appe",
     "checkedAt": "2026-12-10T06:01:48.253Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Brian_Heder_01_0f276a.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly shows an in-game cinematic screenshot from Grand Theft Auto 6 featuring the character voiced by Stephen Root, fitting the article headline perfectly. It is sharp,",
-    "checkedAt": "2026-12-10T02:02:36.713Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/GTA-6-landlords-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality official key art characters from Grand Theft Auto 6, making it visually striking, vibrant, and fully relevant to an in-game guide article.",
-    "checkedAt": "2026-12-10T02:02:05.642Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd.jpg::grand theft auto 6": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image features a character from Call of Duty (specifically Alex from Modern Warfare), which is unrelated to Grand Theft Auto 6, making it completely irrelevant to the article.",
-    "checkedAt": "2026-12-10T02:02:03.601Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd-2000-80.jpg::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features a character from Call of Duty (likely Alex Graves or similar), which is completely unrelated to Grand Theft Auto 6, making it irrelevant despite being a crisp an",
-    "checkedAt": "2026-12-10T02:01:55.466Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd-1920-80.jpg::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features a character that appears to be from a completely different franchise (likely Call of Duty or similar tactical shooter) rather than Grand Theft Auto 6, making it ",
-    "checkedAt": "2026-12-10T02:01:50.957Z"
   }
 }
