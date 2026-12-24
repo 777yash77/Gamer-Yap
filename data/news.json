@@ -1,5 +1,57 @@
 [
   {
+    "id": "8c8e42113e182c07",
+    "title": "How Final Fantasy Resonance Producer Sneaked a Beloved Recurring Character In Late",
+    "summary": "Square Enix's HD-2D title Final Fantasy Resonance nearly missed out on featuring the iconic recurring warrior Gilgamesh. Producer Keisuke Nakashima revealed that he managed to squeeze the fan-favorite dimension-hopper into the game late in development.",
+    "content": [
+      "When Square Enix announced Final Fantasy Resonance, players were initially unsure what to expect from a project based on the mobile game Final Fantasy Brave Exvius. Adopting the popular HD-2D visual style seen in Octopath Traveler, the game quickly won over fans with its charming pixel art and strategic turn-based combat system featuring stagger-and-weakness mechanics.",
+      "One of the standout features of Resonance is its Vision customization, allowing party members to equip favorite characters from across the broader franchise. While the game includes plenty of deep cuts and cameos, producer Keisuke Nakashima revealed that one of the series' most iconic recurring characters almost didn't make the cut.",
+      "Gilgamesh, first introduced as Exdeath's right-hand man in Final Fantasy 5, nearly missed being included in the final roster. Known for dropping powerful gear like the Genji set and making various cameo appearances throughout franchise history, his unique blend of comic relief and hidden honor made him a priority for Nakashima.",
+      "Nakashima noted that Gilgamesh's ability to hop between dimensions and his debut in Final Fantasy 5—which heavily inspired Resonance's job system—made him a natural fit. Thanks to a late-development push by the producer, the dimensional wanderer secured his spot in the nostalgic homage.",
+      "Ultimately, Final Fantasy Resonance aims to balance classic legacy elements with fresh interpretations. Nakashima emphasized that preserving vital franchise touchstones while introducing new ideas is how Square Enix continues to carry the Final Fantasy series forward."
+    ],
+    "highlights": [
+      "Final Fantasy Resonance utilizes the popular HD-2D visual style and strategic turn-based combat.",
+      "Producer Keisuke Nakashima revealed he personally sneaked Gilgamesh into the game late in development.",
+      "Gilgamesh first debuted in Final Fantasy 5 as Exdeath's right-hand man and is known for dropping Genji gear.",
+      "The game's Vision customization allows players to equip characters from across the entire franchise history."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Fans are expressing immense excitement over the inclusion of Gilgamesh and the game's loving tribute to classic franchise elements. Community members on Reddit and X are praising the HD-2D art style and discussing how the Vision customization system will impact team builds.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Classic Throwbacks",
+          "detail": "Many long-time fans are thrilled to see deep-cut characters like Gilgamesh getting attention alongside the modern gameplay mechanics. They appreciate how the developers are honoring the roots of the franchise while delivering a fresh experience."
+        },
+        {
+          "stance": "Curious About Combat Integration",
+          "detail": "Players are actively debating how the Vision customization and job systems will function in practice during difficult encounters. The inclusion of dimension-hopping characters has sparked massive theory-crafting threads across social platforms."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Final Fantasy Resonance",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Coming Soon",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/final-fantasy-resonance-recurring-character-gilgamesh",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/final-fantasy-resonance-future-of-final-fantasy.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-24T20:00:17.000Z"
+  },
+  {
     "id": "f0a6cee8e6371379",
     "title": "Path of Exile 2 Review: The Pinnacle of Modern Action RPGs Has Arrived",
     "summary": "Grinding Gear Games has delivered a masterpiece with Path of Exile 2, combining soulslike combat, gorgeous visuals, and deep customization into a free-to-play package. Critics and players alike are hailing it as the greatest action RPG ever made.",
@@ -206,6 +258,57 @@
     "url": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
     "image": "https://assetsio.gnwcdn.com/marathon-shells-header.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-24T16:00:00.000Z"
+  },
+  {
+    "id": "42f7def8475a016f",
+    "title": "How the AI memory crisis completely derailed Valve's grand 2026 hardware ecosystem",
+    "summary": "Valve's ambitious 2025 hardware rollout of the Steam Machine, Steam Controller, and Steam Frame ultimately sputtered out amid a brutal global memory crisis driven by AI datacentres. Sky-high component costs, crippling shortages, and steep price tags turned what was supposed to be a triumphant ecosystem expansion into an expensive headache.",
+    "content": [
+      "Back in November 2025, Valve announced a triumvirate of new hardware designed to expand PC gaming into the living room and virtual reality: the Steam Controller, Steam Machine, and Steam Frame. Promising a rich software ecosystem spanning standard x86 Windows and Linux-based Arm devices, it felt like Valve was effectively completing PC gaming. However, this optimism quickly collided with reality as the global memory market was upended by AI datacentres greedily claiming every DRAM chip available.",
+      "By February, Valve was forced to admit it could not provide pricing or release times for its 2026 hardware due to the memory crisis. When the Steam Machine finally launched in June, it debuted at $1,049 for the 512 GB version and $1,349 for the 2 TB model, severely missing the more affordable price point fans had hoped for. Meanwhile, the Steam Controller launched earlier in May to strong praise but immediately sold out in 30 minutes, leaving buyers stranded on waitlists stretching into 2027.",
+      "The Steam Frame headset followed in September, reigniting enjoyment for virtual reality but immediately facing extreme stock shortages and a daunting price tag nearly double that of competing headsets like the Meta Quest 3. As of late December, only the 512 GB Steam Machine remains readily available to ship, while the 2 TB model is effectively out of stock indefinitely due to the NAND market collapse.",
+      "Critical reception for the hardware also suffered, with the Steam Machine receiving a modest 62% review score from testers who pointed to an off-the-boil GPU and software quirks that made it feel like an expensive curio rather than a mass-market gaming device. Coupled with price hikes pushing the 512 GB Steam Deck to $789, Valve's grand hardware year ultimately became a bust, though reviewers noted that much of the sting would have been forgiven if the memory crisis had not forced such exorbitant retail prices."
+    ],
+    "highlights": [
+      "Valve launched the Steam Machine, Steam Controller, and Steam Frame in 2026 amid high expectations.",
+      "A severe global memory crisis driven by AI datacentres heavily inflated component costs and delayed pricing announcements.",
+      "The Steam Machine debuted at a pricey $1,049 for the 512 GB model, dampening consumer enthusiasm and earning mixed reviews.",
+      "Both the Steam Controller and Steam Frame suffered from extreme stock shortages, leaving prospective buyers stuck on lengthy waitlists."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "Steam"
+      ],
+      "summary": "Gamers on social media are heavily divided over Valve's recent hardware rollout, balancing genuine praise for the design of devices like the new Steam Controller against deep frustration regarding steep pricing and severe stock shortages. While enthusiasts love the underlying ecosystem and software vision, many feel that the high costs driven by the memory crisis make devices like the Steam Machine and Steam Frame difficult to justify purchasing.",
+      "viewpoints": [
+        {
+          "stance": "Praising the Hardware Design",
+          "detail": "Many users on social media express genuine love for devices like the new Steam Controller, highlighting its comfortable ergonomics and seamless integration with home setups. Fans argue that when you can actually get your hands on the hardware, the build quality and software experience shine."
+        },
+        {
+          "stance": "Frustrated by Pricing and Availability",
+          "detail": "A large portion of the community points out that the exorbitant price tags and constant 'out of stock' statuses make the ecosystem feel out of reach. Critics argue that at over $1,000 for the Steam Machine, buyers are better off building custom rigs with superior performance."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Hardware Pricing Backlash",
+    "isTrending": true,
+    "importance": 8,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year",
+    "image": "https://cdn.mos.cms.futurecdn.net/zobmKNssCkztUXoX4gbGyC-1920-80.jpg",
+    "publishedAt": "2026-12-24T14:00:00.000Z"
   },
   {
     "id": "28e4718986cde5d2",
@@ -457,57 +560,6 @@
     "publishedAt": "2026-12-24T10:00:50.000Z"
   },
   {
-    "id": "9b82c0b2403c03f9",
-    "title": "The Best Puzzle Games of 2026 That Completely Broke Our Brains",
-    "summary": "Polygon rounds up 10 of the most inventive and brain-bending puzzle games released in 2026, highlighting standout titles like Big Walk, The Artisan of Glimmith, and He Who Watches. Despite being frequently overlooked at major industry award shows, the puzzle genre has proven to be more creative than ever this year.",
-    "content": [
-      "Plenty of video game genres get recognized every year at major award shows like The Game Awards, but puzzle games are consistently missing from the spotlight despite their foundational status in gaming history. However, 2026 has proven to be an exceptionally inventive year for puzzle titles, offering a diverse array of experiences ranging from deduction adventures to cozy tile-placement games.",
-      "Among the breakout hits is Big Walk, a co-op game that tasks players and their friends with solving micro-puzzles scattered throughout an open world. Requiring strong communication and coordination, it functions as a brilliant multiplayer trust exercise wrapped in a delightfully weird package. Meanwhile, Lunarch Studios' The Artisan of Glimmith offers a zen-like experience combining the cozy vibes of Stitch with the rule-building mechanics of The Witness to create stained glass windows.",
-      "For fans of classic spatial challenges, He Who Watches delivers a second coming of Valve's Portal formula through the work of solo developer Bobby Vanden. By combining a Sokoban premise with gravity-shifting mechanics on walls and ceilings, the game creates complex spatial reasoning puzzles. On the narrative deduction front, Inkle's TR-49 puts a unique spin on archive code-breaking, interweaving a minimalist library classification task with a timely story about fascism, censorship, and government propaganda.",
-      "Other standout titles include The Incident at Galley House, a gothic deduction game developed from William Rous's text adventure Type Help, which tasks players with unraveling mysterious mansion deaths. Amanita Design continues its tradition of eccentric artistry with Phonopolis, featuring tactile puzzles and hand-drawn cardboard aesthetics, while Deductopia offers an approachable, family-friendly take on the deduction genre reminiscent of The Case of the Golden Idol."
-    ],
-    "highlights": [
-      "Puzzle games continue to be heavily underrepresented at major industry award shows despite a massive year of creative growth in 2026.",
-      "Big Walk delivers an inventive co-op experience centered entirely around communication and team coordination.",
-      "He Who Watches channels the spirit of Portal with innovative gravity-shifting spatial puzzles.",
-      "Narrative-driven deduction games like TR-49 and The Incident at Galley House combine clever mechanics with deep, engaging mysteries."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Steam"
-      ],
-      "summary": "Gamers across social media are expressing strong appreciation for the creative renaissance seen in the 2026 puzzle genre, particularly praising indie developers for taking bold risks. At the same time, many community members are voicing frustration over how major awards shows routinely sideline puzzle and strategy games in favor of traditional blockbuster action titles. Discussions frequently highlight games like Big Walk and He Who Watches as underrated masterpieces that deserve far more mainstream attention.",
-      "viewpoints": [
-        {
-          "stance": "Praise for Indie Innovation",
-          "detail": "Fans on Reddit and Steam forums are celebrating how modern puzzle games are pushing narrative boundaries and mechanics further than ever before. Players note that titles like TR-49 and Phonopolis prove the genre can deliver deeply emotional and artistic experiences."
-        },
-        {
-          "stance": "Frustration Over Awards Snubs",
-          "detail": "Many players on X and community boards are complaining about the complete lack of representation puzzle games receive at events like The Game Awards. Fans argue that incredible design work in logic and deduction games is routinely overshadowed by cinematic AAA blockbusters."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "",
-    "gameScale": "Indie",
-    "fanbaseScore": 6,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/best-puzzle-games-of-2026",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/07/big-walk-press-image-7.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-24T12:00:18.000Z"
-  },
-  {
     "id": "1f076a953ffbbbc8",
     "title": "Epic Games Uses AI to Build Games While Banning Players Using AI in Fortnite",
     "summary": "Epic Games is testing new OpenAI tools for internal game development while strictly prohibiting players from utilizing artificial intelligence to play Fortnite. This apparent double standard has sparked intense discussion within the gaming community regarding the ethical boundaries of AI usage.",
@@ -659,6 +711,57 @@
     "publishedAt": "2026-12-23T23:59:30.000Z"
   },
   {
+    "id": "9b82c0b2403c03f9",
+    "title": "The Best Puzzle Games of 2026 That Completely Broke Our Brains",
+    "summary": "Polygon rounds up 10 of the most inventive and brain-bending puzzle games released in 2026, highlighting standout titles like Big Walk, The Artisan of Glimmith, and He Who Watches. Despite being frequently overlooked at major industry award shows, the puzzle genre has proven to be more creative than ever this year.",
+    "content": [
+      "Plenty of video game genres get recognized every year at major award shows like The Game Awards, but puzzle games are consistently missing from the spotlight despite their foundational status in gaming history. However, 2026 has proven to be an exceptionally inventive year for puzzle titles, offering a diverse array of experiences ranging from deduction adventures to cozy tile-placement games.",
+      "Among the breakout hits is Big Walk, a co-op game that tasks players and their friends with solving micro-puzzles scattered throughout an open world. Requiring strong communication and coordination, it functions as a brilliant multiplayer trust exercise wrapped in a delightfully weird package. Meanwhile, Lunarch Studios' The Artisan of Glimmith offers a zen-like experience combining the cozy vibes of Stitch with the rule-building mechanics of The Witness to create stained glass windows.",
+      "For fans of classic spatial challenges, He Who Watches delivers a second coming of Valve's Portal formula through the work of solo developer Bobby Vanden. By combining a Sokoban premise with gravity-shifting mechanics on walls and ceilings, the game creates complex spatial reasoning puzzles. On the narrative deduction front, Inkle's TR-49 puts a unique spin on archive code-breaking, interweaving a minimalist library classification task with a timely story about fascism, censorship, and government propaganda.",
+      "Other standout titles include The Incident at Galley House, a gothic deduction game developed from William Rous's text adventure Type Help, which tasks players with unraveling mysterious mansion deaths. Amanita Design continues its tradition of eccentric artistry with Phonopolis, featuring tactile puzzles and hand-drawn cardboard aesthetics, while Deductopia offers an approachable, family-friendly take on the deduction genre reminiscent of The Case of the Golden Idol."
+    ],
+    "highlights": [
+      "Puzzle games continue to be heavily underrepresented at major industry award shows despite a massive year of creative growth in 2026.",
+      "Big Walk delivers an inventive co-op experience centered entirely around communication and team coordination.",
+      "He Who Watches channels the spirit of Portal with innovative gravity-shifting spatial puzzles.",
+      "Narrative-driven deduction games like TR-49 and The Incident at Galley House combine clever mechanics with deep, engaging mysteries."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "Steam"
+      ],
+      "summary": "Gamers across social media are expressing strong appreciation for the creative renaissance seen in the 2026 puzzle genre, particularly praising indie developers for taking bold risks. At the same time, many community members are voicing frustration over how major awards shows routinely sideline puzzle and strategy games in favor of traditional blockbuster action titles. Discussions frequently highlight games like Big Walk and He Who Watches as underrated masterpieces that deserve far more mainstream attention.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Indie Innovation",
+          "detail": "Fans on Reddit and Steam forums are celebrating how modern puzzle games are pushing narrative boundaries and mechanics further than ever before. Players note that titles like TR-49 and Phonopolis prove the genre can deliver deeply emotional and artistic experiences."
+        },
+        {
+          "stance": "Frustration Over Awards Snubs",
+          "detail": "Many players on X and community boards are complaining about the complete lack of representation puzzle games receive at events like The Game Awards. Fans argue that incredible design work in logic and deduction games is routinely overshadowed by cinematic AAA blockbusters."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "",
+    "gameScale": "Indie",
+    "fanbaseScore": 6,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-puzzle-games-of-2026",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/07/big-walk-press-image-7.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-24T12:00:18.000Z"
+  },
+  {
     "id": "5c3ebbe622f852f6",
     "title": "Valve Takes Beloved Indie Roguelike’s Steam Workshop Offline After Flood Of AI-Generated Malware Mods",
     "summary": "Valve has been forced to take the Steam Workshop for a beloved indie roguelike offline following a massive influx of AI-generated malware modifications. The incident highlights escalating security concerns as low-effort malicious content continues to plague digital storefronts.",
@@ -702,12 +805,63 @@
     "releaseWindow": "",
     "isControversy": true,
     "controversyAngle": "AI Malware Backlash",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "Kotaku",
     "url": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992",
     "image": "https://kotaku.com/app/uploads/2026/12/rbotato.jpg",
     "publishedAt": "2026-12-23T20:52:07.000Z"
+  },
+  {
+    "id": "4c68f18be869a0d3",
+    "title": "Final Fantasy 7 Revelation Fixes Its Most Annoying Character Problem",
+    "summary": "Final Fantasy 7 Revelation is introducing settings to let players customize how frequently they are interrupted by the notoriously grating AI characters Chadley and MAI. Director Naoki Hamaguchi confirmed that the upcoming trilogy finale will offer expanded options for navigation and guidance to accommodate different playstyles.",
+    "content": [
+      "Players who journeyed through Final Fantasy 7 Remake and Rebirth are intimately familiar with Chadley, the well-meaning android intern who provides Cloud with summons and corporate intel. Alongside his self-programmed AI girlfriend MAI, Chadley's constant pop-ups and map reminders quickly became a point of frustration for many fans during open-world exploration.",
+      "Fortunately, Square Enix is addressing this feedback for Final Fantasy 7 Revelation, the third and final installment of the remake project. Director Naoki Hamaguchi recently revealed in an interview that the team has implemented numerous refinements to give players greater flexibility over how they receive assistance.",
+      "Recognizing that some players prefer minimal guidance while others enjoy efficient information access, Revelation will feature customizable settings for MAI's interruption frequency and information display. Furthermore, a new icon filtering function on the navigation map will allow users to focus on specific elements without feeling overwhelmed by unnecessary markers.",
+      "These long-awaited quality-of-life adjustments arrive just ahead of the game's anticipated April 2027 release date. Players will also need to prepare massive storage space for the title, with requirements expected to hit 250GB or more, while Hard Mode will thankfully be unlocked right from the start."
+    ],
+    "highlights": [
+      "Final Fantasy 7 Revelation introduces custom frequency controls for Chadley and MAI's in-game interruptions.",
+      "New map icon filtering allows players to tailor their open-world exploration experience.",
+      "Hard Mode will be available from the very beginning of the game.",
+      "The massive title requires an estimated 250GB or more of storage space."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are overwhelmingly relieved and excited by the news that they can finally mute or minimize Chadley and MAI. Many players are praising Square Enix for listening to years of community feedback regarding intrusive UI pop-ups. Discussion has also turned toward the massive file size and the welcome inclusion of day-one Hard Mode.",
+      "viewpoints": [
+        {
+          "stance": "Pure Relief",
+          "detail": "Many community members expressed extreme happiness that they will no longer be constantly badgered by Chadley during exploration. Players feel this single quality-of-life fix drastically improves the overall immersion of the final chapter."
+        },
+        {
+          "stance": "Storage Concerns",
+          "detail": "Some users voiced mild shock at the massive 250GB installation requirement reported for the game. However, most agree that the massive file size is a worthwhile trade-off for the conclusion of the trilogy."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Final Fantasy 7 Revelation",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "April 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 9,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+    "image": "https://assetsio.gnwcdn.com/chadley-ff7.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-23T20:58:00.000Z"
   },
   {
     "id": "5e7b90a5c0fc2615",
@@ -760,57 +914,6 @@
     "publishedAt": "2026-12-24T01:00:17.000Z"
   },
   {
-    "id": "4c68f18be869a0d3",
-    "title": "Final Fantasy 7 Revelation Fixes Its Most Annoying Character Problem",
-    "summary": "Final Fantasy 7 Revelation is introducing settings to let players customize how frequently they are interrupted by the notoriously grating AI characters Chadley and MAI. Director Naoki Hamaguchi confirmed that the upcoming trilogy finale will offer expanded options for navigation and guidance to accommodate different playstyles.",
-    "content": [
-      "Players who journeyed through Final Fantasy 7 Remake and Rebirth are intimately familiar with Chadley, the well-meaning android intern who provides Cloud with summons and corporate intel. Alongside his self-programmed AI girlfriend MAI, Chadley's constant pop-ups and map reminders quickly became a point of frustration for many fans during open-world exploration.",
-      "Fortunately, Square Enix is addressing this feedback for Final Fantasy 7 Revelation, the third and final installment of the remake project. Director Naoki Hamaguchi recently revealed in an interview that the team has implemented numerous refinements to give players greater flexibility over how they receive assistance.",
-      "Recognizing that some players prefer minimal guidance while others enjoy efficient information access, Revelation will feature customizable settings for MAI's interruption frequency and information display. Furthermore, a new icon filtering function on the navigation map will allow users to focus on specific elements without feeling overwhelmed by unnecessary markers.",
-      "These long-awaited quality-of-life adjustments arrive just ahead of the game's anticipated April 2027 release date. Players will also need to prepare massive storage space for the title, with requirements expected to hit 250GB or more, while Hard Mode will thankfully be unlocked right from the start."
-    ],
-    "highlights": [
-      "Final Fantasy 7 Revelation introduces custom frequency controls for Chadley and MAI's in-game interruptions.",
-      "New map icon filtering allows players to tailor their open-world exploration experience.",
-      "Hard Mode will be available from the very beginning of the game.",
-      "The massive title requires an estimated 250GB or more of storage space."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are overwhelmingly relieved and excited by the news that they can finally mute or minimize Chadley and MAI. Many players are praising Square Enix for listening to years of community feedback regarding intrusive UI pop-ups. Discussion has also turned toward the massive file size and the welcome inclusion of day-one Hard Mode.",
-      "viewpoints": [
-        {
-          "stance": "Pure Relief",
-          "detail": "Many community members expressed extreme happiness that they will no longer be constantly badgered by Chadley during exploration. Players feel this single quality-of-life fix drastically improves the overall immersion of the final chapter."
-        },
-        {
-          "stance": "Storage Concerns",
-          "detail": "Some users voiced mild shock at the massive 250GB installation requirement reported for the game. However, most agree that the massive file size is a worthwhile trade-off for the conclusion of the trilogy."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Final Fantasy 7 Revelation",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "April 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 9,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
-    "image": "https://assetsio.gnwcdn.com/chadley-ff7.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-23T20:58:00.000Z"
-  },
-  {
     "id": "ae88d1a1a0286b5b",
     "title": "Grand Theft Auto 6 Lucia Actor Manni Perez Shines in New Travis Scott Music Video",
     "summary": "Manni Perez, the actor portraying Lucia in Grand Theft Auto 6, stars in a new Travis Scott music video where she kicks ass and brings her iconic character energy to life. Fans are celebrating her appearance as the much-anticipated game continues to dominate gaming culture.",
@@ -854,7 +957,7 @@
     "releaseWindow": "Fall 2025",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 8,
     "source": "Kotaku",
     "url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
@@ -904,7 +1007,7 @@
     "releaseWindow": "New Year's Eve 2026 / January 2027",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 8,
     "source": "Polygon",
     "url": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak",
@@ -2597,57 +2700,6 @@
     "publishedAt": "2026-12-22T11:00:29.000Z"
   },
   {
-    "id": "950799b5e84e940c",
-    "title": "Judge dismisses lawsuit against Sony over keeping over $500 million in tariff refunds",
-    "summary": "A federal judge has dismissed a lawsuit that sought to force Sony to return over $500 million in tariff refunds to consumers who purchased PlayStation 5 consoles. The court ruled that buyers received the exact product they paid for at an agreed-upon price, though plaintiffs were given 45 days to amend and refile their claims.",
-    "content": [
-      "A lawsuit filed against Sony over its decision to keep more than $500 million in tariff refunds rather than returning the money to customers has been dismissed by judge Charles R. Breyer. The judge ruled that plaintiffs paid Sony for PlayStations and received those PlayStations, rejecting the complaint on multiple points. While Sony had requested the complaint be dismissed with prejudice, the judge chose not to go that far, instead giving the plaintiffs 45 days to amend and refile their claim.",
-      "The legal action against Sony began in May, following a US Supreme Court ruling that found tariffs imposed by the Trump administration were unconstitutional. While many companies sought refunds on the higher costs they were forced to pay and chose to pass those savings back to customers, Sony decided not to issue consumer-level refunds. This prompted the lawsuit seeking monetary relief for anyone who purchased PlayStation 5 consoles while those tariffs were active.",
-      "Judge Breyer's December 19 ruling rejected the complaint by noting there was no misrepresentation by Sony, that the consoles were not defective or worth objectively less than what was paid, and that price increases could not be explicitly attributed to tariffs. Sony successfully argued that a later price increase in April 2026 occurred after tariffs were already halted, which undermined any direct causal link in the complaint. The judge further noted that customers knew the price they were paying and what they were getting at the time of purchase.",
-      "Despite dismissing the complaint entirely, the judge granted plaintiffs 45 days to refile, though he expressed skepticism by pointing out that they did not identify any additional facts they could plead. Meanwhile, a similar lawsuit filed against Microsoft over Xbox price hikes was voluntarily dismissed by the plaintiff, while a separate legal challenge against Nintendo remains ongoing."
-    ],
-    "highlights": [
-      "A federal judge dismissed a lawsuit seeking to force Sony to distribute over $500 million in tariff refunds to consumers.",
-      "The court ruled that buyers knowingly paid an agreed price for their PlayStation 5 consoles and suffered no misrepresentation.",
-      "Plaintiffs were given 45 days to amend and refile their claims, though the judge expressed doubt over new factual evidence.",
-      "A similar lawsuit against Microsoft over Xbox price hikes was recently dropped, while a suit against Nintendo continues."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players across social media have expressed widespread frustration and heavy criticism toward hardware manufacturers over pricing strategies and shifting industry practices. Recent community discussions have highlighted anger regarding physical media cutoffs, rising console costs, and the feeling that consumers shoulder the burden of corporate decisions. Many users have drawn parallels between pricing controversies and broader industry trends away from physical game ownership.",
-      "viewpoints": [
-        {
-          "stance": "Anti-Sony Consumer Advocacy",
-          "detail": "Many players feel cheated that companies kept massive tariff refunds instead of passing savings down to the consumer who ultimately absorbed the hiked costs. Critics argue that these legal dismissals ignore the financial pressure placed on everyday buyers."
-        },
-        {
-          "stance": "Console Fatigue",
-          "detail": "Frustrated gamers point out that rising hardware prices combined with a lack of exclusive generational titles make continuing with modern consoles unappealing. Some community members have stated they are done buying home consoles entirely due to these mounting costs and practices."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Tariff Refund Lawsuit",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases",
-    "image": "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg",
-    "publishedAt": "2026-12-21T20:37:14.000Z"
-  },
-  {
     "id": "7a78d8cc096184eb",
     "title": "Alundra Devs Threaten Legal Action Over Shady Unauthorised Steam Remaster",
     "summary": "Matrix Corporation, the original developers of the classic PS1 RPG Alundra, have confirmed they had no involvement with a dubious Steam remaster that recently surfaced on the platform. The listing drew immediate community backlash and suspicion over alleged AI asset generation, shifting studio names, and questionable copyright ownership.",
@@ -2849,57 +2901,6 @@
     "publishedAt": "2026-12-21T23:45:02.000Z"
   },
   {
-    "id": "cc685739e23be952",
-    "title": "Polygon Highlights the Best Video Game Hidden Gems of 2026",
-    "summary": "Polygon has highlighted an eclectic list of overlooked video game hidden gems from 2026 that missed their top 50 list. The selections feature unique titles ranging from match-3 fairy tales to record store management simulators.",
-    "content": [
-      "Polygon's review of 2026 notes that it was an exceptionally stacked year for gaming, making it a challenge to encapsulate the diverse landscape in just 50 games. Even some major heavy hitters missed the cut due to an overwhelming wave of smaller hidden gems that editors loved. To give these titles their flowers, critics curated a list of standout games that deserve a spot on player backlogs coming out of 2026.",
-      "Among the highlighted games is Titanium Court, an absurdist match-3 strategy game by AP Thomson that won the Seumas McNally Grand Prize at the Independent Game Festival. The title fuses multiple genres into a Shakespearean comedy about warring faeries, rules of war, and baseball. Another notable selection is Penguin Colony by Origame Digital, which reimagines H.P. Lovecraft's cosmic horror through the eyes of penguins in a narrative tackling fascism and geopolitics.",
-      "Other titles filling out the eclectic selection include Luna Abyss, a moody platforming-heavy action game drawing inspiration from Metroid Prime, and Creature Kitchen, a creepy-cozy game about cooking meals for woodland creatures during spooky nights. Meanwhile, solo Spanish developer ViJuDa delivered Rally Edge, a purist time-trial racing game featuring a gritty '90s aesthetic and serious upgrade trees.",
-      "The viral browser-based trivia game Krillion also made waves among Gen Z streamers on TikTok, challenging players to provide the most obscure answers possible. However, the game sparked some debate regarding developer 'kp' and the use of LLMs for instantaneous fact- and spell-checks, though the developer clarified that AI was only used to compile answer lists. These diverse selections showcase just how deep the creative well of gaming went throughout 2026 across PC, consoles, and mobile platforms."
-    ],
-    "highlights": [
-      "Polygon curated a special list of standout hidden gems from 2026 that missed their top 50 games list.",
-      "Featured titles span diverse genres, including Titanium Court, Penguin Colony, Luna Abyss, and Rally Edge.",
-      "The viral browser trivia game Krillion drew attention alongside minor discussions regarding LLM usage for spell-checks.",
-      "The hidden gems span across multiple platforms including Android, iOS, PS5, Switch, Windows PC, and Xbox Series X."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "TikTok",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players on social media are heavily praising the creativity and unique mechanics of smaller 2026 hidden gems like Krillion and Titanium Court. However, some community members have engaged in debates regarding development practices, specifically concerning the use of AI tools in browser trivia games.",
-      "viewpoints": [
-        {
-          "stance": "Praise for Indie Creativity",
-          "detail": "Fans on social platforms love how inventive and distinct smaller studio titles have been this year. Many argue these hidden gems deserve just as much attention as major AAA blockbusters."
-        },
-        {
-          "stance": "Curiosity Over AI Tools",
-          "detail": "Some community discussions have scrutinized how developers utilize LLMs for verification features in titles like Krillion. While some express caution, others defend the developer's limited implementation for compiling answers."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "",
-    "gameScale": "Indie",
-    "fanbaseScore": 6,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "AI Tool Usage",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/best-gaming-hidden-gems-2026",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/people-note-best-rpg.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-22T21:30:18.000Z"
-  },
-  {
     "id": "0ba2b4924296f76f",
     "title": "Bungie upbeat on Marathon and Destiny future as studio plots next big steps",
     "summary": "Bungie head of product Josh Deane shared optimistic updates regarding both Destiny and Marathon on X, highlighting high player satisfaction scores for Marathon following its Symbiosis update and teasing major plans for Destiny's future in 2027. The positive outlook follows a period of heavy player frustration over resource allocation between the two titles.",
@@ -2952,54 +2953,55 @@
     "publishedAt": "2026-12-21T22:16:23.000Z"
   },
   {
-    "id": "9fcc04a87a4dd89c",
-    "title": "Ranking the Hottest GTA 6 Characters: Who Are the Sexiest Faces in Vice City?",
-    "summary": "Insider Gaming recently published a ranking exploring the most attractive characters featured in Grand Theft Auto 6. The lighthearted piece dives straight into community conversations surrounding the character designs and appeal of the upcoming blockbuster's cast.",
+    "id": "cc685739e23be952",
+    "title": "Polygon Highlights the Best Video Game Hidden Gems of 2026",
+    "summary": "Polygon has highlighted an eclectic list of overlooked video game hidden gems from 2026 that missed their top 50 list. The selections feature unique titles ranging from match-3 fairy tales to record store management simulators.",
     "content": [
-      "As anticipation builds for Rockstar Games' upcoming blockbuster, discussions surrounding Grand Theft Auto 6 have expanded beyond core gameplay mechanics and open-world features into character aesthetics. A recent feature published by Insider Gaming tackles the community's curiosity by ranking the sexiest characters set to appear in the game.",
-      "While official promotional material has primarily focused on protagonists Jason and Lucia alongside glimpses of Vice City's vibrant criminal underworld, players are already examining every visual detail released by Rockstar. Character design has always been a major hallmark of the franchise, blending cinematic realism with the series' signature satirical edge.",
-      "The publication of character rankings highlights the massive cultural footprint and hyper-fixation the fanbase maintains ahead of the game's release. Every screenshot, trailer frame, and character model is heavily scrutinized and celebrated across various online forums and social media channels.",
-      "As fans continue to dissect promotional assets and speculate about the storyline involving Jason and Lucia, character appreciation remains a prominent fixture of pre-release community culture. Rockstar's dedication to high-fidelity character animation ensures that the cast will remain a central talking point right up until launch."
+      "Polygon's review of 2026 notes that it was an exceptionally stacked year for gaming, making it a challenge to encapsulate the diverse landscape in just 50 games. Even some major heavy hitters missed the cut due to an overwhelming wave of smaller hidden gems that editors loved. To give these titles their flowers, critics curated a list of standout games that deserve a spot on player backlogs coming out of 2026.",
+      "Among the highlighted games is Titanium Court, an absurdist match-3 strategy game by AP Thomson that won the Seumas McNally Grand Prize at the Independent Game Festival. The title fuses multiple genres into a Shakespearean comedy about warring faeries, rules of war, and baseball. Another notable selection is Penguin Colony by Origame Digital, which reimagines H.P. Lovecraft's cosmic horror through the eyes of penguins in a narrative tackling fascism and geopolitics.",
+      "Other titles filling out the eclectic selection include Luna Abyss, a moody platforming-heavy action game drawing inspiration from Metroid Prime, and Creature Kitchen, a creepy-cozy game about cooking meals for woodland creatures during spooky nights. Meanwhile, solo Spanish developer ViJuDa delivered Rally Edge, a purist time-trial racing game featuring a gritty '90s aesthetic and serious upgrade trees.",
+      "The viral browser-based trivia game Krillion also made waves among Gen Z streamers on TikTok, challenging players to provide the most obscure answers possible. However, the game sparked some debate regarding developer 'kp' and the use of LLMs for instantaneous fact- and spell-checks, though the developer clarified that AI was only used to compile answer lists. These diverse selections showcase just how deep the creative well of gaming went throughout 2026 across PC, consoles, and mobile platforms."
     ],
     "highlights": [
-      "Insider Gaming released a ranking exploring the most attractive characters in GTA 6.",
-      "Fan discussions continue to focus heavily on character models and aesthetic design.",
-      "Anticipation remains at an all-time high for Rockstar's upcoming open-world title."
+      "Polygon curated a special list of standout hidden gems from 2026 that missed their top 50 games list.",
+      "Featured titles span diverse genres, including Titanium Court, Penguin Colony, Luna Abyss, and Rally Edge.",
+      "The viral browser trivia game Krillion drew attention alongside minor discussions regarding LLM usage for spell-checks.",
+      "The hidden gems span across multiple platforms including Android, iOS, PS5, Switch, Windows PC, and Xbox Series X."
     ],
     "socialPulse": {
-      "sentiment": "Hyped",
+      "sentiment": "Mixed",
       "viralPlatforms": [
-        "X / Twitter",
+        "TikTok",
         "Reddit",
-        "YouTube"
+        "X / Twitter"
       ],
-      "summary": "Fans across social media are actively discussing every piece of media released for Grand Theft Auto 6, ranging from technical fidelity to character designs. While some discussions lean into humorous debates about character appeal, others center on general excitement and expectations for the franchise's return.",
+      "summary": "Players on social media are heavily praising the creativity and unique mechanics of smaller 2026 hidden gems like Krillion and Titanium Court. However, some community members have engaged in debates regarding development practices, specifically concerning the use of AI tools in browser trivia games.",
       "viewpoints": [
         {
-          "stance": "Excited for Character Depth",
-          "detail": "Many players believe Rockstar's focus on realistic character models will elevate the storytelling and immersion in Vice City. Fans are eager to see how the dynamic between Jason and Lucia plays out in the final game."
+          "stance": "Praise for Indie Creativity",
+          "detail": "Fans on social platforms love how inventive and distinct smaller studio titles have been this year. Many argue these hidden gems deserve just as much attention as major AAA blockbusters."
         },
         {
-          "stance": "Over-Analysis Fatigue",
-          "detail": "Some community members feel that obsessing over minor visual details or character rankings is premature given how little gameplay has actually been shown. They prefer to wait for substantial trailers or hands-on previews before judging the cast."
+          "stance": "Curiosity Over AI Tools",
+          "detail": "Some community discussions have scrutinized how developers utilize LLMs for verification features in titles like Krillion. While some express caution, others defend the developer's limited implementation for compiling answers."
         }
       ]
     },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
+    "category": "Reviews",
+    "gameTitle": "",
+    "gameScale": "Indie",
+    "fanbaseScore": 6,
+    "isUpcoming": false,
     "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": false,
-    "controversyAngle": "",
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "AI Tool Usage",
     "isTrending": false,
     "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_lombank_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-21T21:23:28.000Z"
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-gaming-hidden-gems-2026",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/people-note-best-rpg.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-22T21:30:18.000Z"
   },
   {
     "id": "d9819e45510415e0",

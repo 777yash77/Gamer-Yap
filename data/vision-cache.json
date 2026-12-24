@@ -1,4 +1,16 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/final-fantasy-resonance-future-of-final-fantasy.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::final fantasy resonance": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a striking in-game cutscene character from Final Fantasy Resonance, complete with the iconic white lily and veil, perfectly fitting the story about a recurring c",
+    "checkedAt": "2026-12-24T22:02:25.378Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/zobmKNssCkztUXoX4gbGyC-1920-80.jpg::topic:fooli-thoug-valve-full": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features various hardware and accessories from Valve's ecosystem, which directly matches the article's headline and topic about Valve's hardware ecosystem. It is clean, p",
+    "checkedAt": "2026-12-24T22:02:16.019Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/HqAr77E6M2ejBJHk72NEeg-1920-80.jpg::path of exile 2": {
     "ok": true,
     "score": 9,
@@ -1367,12 +1379,6 @@
     "reason": "The image features official Yoshitaka Amano key art associated with Final Fantasy Brave Exvius, making it topically relevant. The artwork is vibrant, highly detailed, visually stri",
     "checkedAt": "2026-12-16T04:02:27.607Z"
   },
-  "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::the witcher 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly depicts the in-game character model featuring Lady Gaga in The Witcher 4 as described in the headline, with excellent lighting, high fidelity, and strong visual a",
-    "checkedAt": "2026-12-16T04:02:16.741Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/mGAbwHEYqU99h2xFrdszPL-1920-80.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1457,35 +1463,11 @@
     "reason": "The image features characters from The Witcher series, which is directly relevant to the article about The Witcher 4, despite the lack of direct Lady Gaga depiction. The compositio",
     "checkedAt": "2026-12-15T10:01:42.226Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/43CqhJmRfEZevLuLQu7JKA-1920-80.jpg::wuthering waves": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a stunning, high-quality in-game cutscene screenshot from Wuthering Waves, perfectly matching the update article's theme with vibrant colors, excellent composition, an",
-    "checkedAt": "2026-12-15T04:02:04.209Z"
-  },
   "https://kotaku.com/app/uploads/2026/12/geralt-1280x720.jpg::the witcher 3": {
     "ok": true,
     "score": 8,
     "reason": "The image features Geralt of Rivia in a high-quality cinematic shot that directly relates to The Witcher franchise and the article topic discussing narrative continuity from The Wi",
     "checkedAt": "2026-12-15T02:02:16.387Z"
-  },
-  "https://kotaku.com/app/uploads/2026/11/gta-6-fps-1280x715.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6 depicting characters playing pool in a bar, making it both topically relevant to the articl",
-    "checkedAt": "2026-12-15T00:02:10.440Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/discovery-days.jpg::bioshock": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image directly features the logo and event details for the 'Discovery Days' event mentioned in the headline, making it highly relevant and visually clean despite the mismatch w",
-    "checkedAt": "2026-12-14T22:02:50.640Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/geraltw4.png?w=1200::the witcher 4": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a high-quality in-game screenshot/cutscene from The Witcher 4, making it topically relevant. It is visually clear, well-composed, and engaging, although slightly",
-    "checkedAt": "2026-12-14T22:01:51.113Z"
   },
   "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg::the witcher 4": {
     "ok": true,
@@ -2321,6 +2303,12 @@
     "reason": "Although the image is a high-quality screenshot from the Warhammer 40k universe featuring Space Marines, the article specifically discusses Total War: Warhammer 40k highlighting th",
     "checkedAt": "2026-12-16T08:02:42.372Z"
   },
+  "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly depicts the in-game character model featuring Lady Gaga in The Witcher 4 as described in the headline, with excellent lighting, high fidelity, and strong visual a",
+    "checkedAt": "2026-12-16T04:02:16.741Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415230/ss_c3fa6e7d08106603981d0b8e19f1e2d8ac6774e0.1920x1080.jpg?t=1796958692::for the stars": {
     "ok": true,
     "score": 9,
@@ -2423,6 +2411,24 @@
     "reason": "The image features high-quality promotional key art for the Star Wars: Knights of the Old Republic Remake, showing a character holding a lightsaber which directly relates to the ar",
     "checkedAt": "2026-12-15T06:02:36.399Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/43CqhJmRfEZevLuLQu7JKA-1920-80.jpg::wuthering waves": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a stunning, high-quality in-game cutscene screenshot from Wuthering Waves, perfectly matching the update article's theme with vibrant colors, excellent composition, an",
+    "checkedAt": "2026-12-15T04:02:04.209Z"
+  },
+  "https://kotaku.com/app/uploads/2026/11/gta-6-fps-1280x715.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game screenshot/cutscene from Grand Theft Auto 6 depicting characters playing pool in a bar, making it both topically relevant to the articl",
+    "checkedAt": "2026-12-15T00:02:10.440Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/discovery-days.jpg::bioshock": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly features the logo and event details for the 'Discovery Days' event mentioned in the headline, making it highly relevant and visually clean despite the mismatch w",
+    "checkedAt": "2026-12-14T22:02:50.640Z"
+  },
   "https://assetsio.gnwcdn.com/hollow-knight-silksong-expansion-sea-of-sorrow-01.jpg?width=1200&quality=85&format=jpg&auto=webp::hollow knight: silksong": {
     "ok": true,
     "score": 10,
@@ -2434,6 +2440,12 @@
     "score": 3,
     "reason": "The image depicts a character that appears to be from a completely different game or franchise (such as Dragon Age or similar fantasy titles) rather than The Witcher series or The ",
     "checkedAt": "2026-12-14T22:01:55.049Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/geraltw4.png?w=1200::the witcher 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a high-quality in-game screenshot/cutscene from The Witcher 4, making it topically relevant. It is visually clear, well-composed, and engaging, although slightly",
+    "checkedAt": "2026-12-14T22:01:51.113Z"
   },
   "https://kotaku.com/app/uploads/2026/12/sea-of-sorrow-1280x720.jpg::hollow knight: silksong": {
     "ok": true,
@@ -3346,29 +3358,5 @@
     "score": 3,
     "reason": "The image features SHODAN from System Shock, which is completely unrelated to Skull and Bones or an Epic Games Store sale.",
     "checkedAt": "2026-12-10T22:02:31.387Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-spare-or-kill-felipe-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game screenshot showing a character in a sniper scope crosshair, perfectly aligning with the article's headline asking whether to kill or spare Felip",
-    "checkedAt": "2026-12-10T22:01:56.714Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-Industrial-Weed-Grow-scaled.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official high-quality in-game or promotional cutscene art from Grand Theft Auto 6, showing the main protagonists Lucia and Jason armed inside a dimly lit locatio",
-    "checkedAt": "2026-12-10T22:01:46.454Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/IMG_9559.jpeg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a well-composed side-by-side comparison featuring a GTA 6 character wearing Arthur Morgan's cowboy hat next to Arthur Morgan himself from Red Dead Redemption 2, which ",
-    "checkedAt": "2026-12-10T22:01:37.206Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/GettyImages-2251504541-e1796929221304-1280x721.jpg::topic:award-2026-live-updat": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image perfectly captures The Game Awards stage with the Game of the Year display and live orchestra, making it extremely relevant and visually striking for a live update articl",
-    "checkedAt": "2026-12-10T20:02:25.283Z"
   }
 }
