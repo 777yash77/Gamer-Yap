@@ -1,5 +1,56 @@
 [
   {
+    "id": "4b58eb1cb3925c59",
+    "title": "Ingenious Redditor Builds $5 DIY Board to Wake PC and TV Using Just a Steam Controller",
+    "summary": "A resourceful community member has engineered a clever $5 hardware workaround that replicates the classic Steam Machine wake-up feature using a Steam Controller. By configuring an inexpensive nRF52840 board alongside a Home Assistant, users can boot up both their television and gaming rig with a single button press.",
+    "content": [
+      "Convenience is often highlighted as a major selling point for console gaming, but a dedicated PC setup can occasionally lack that seamless plug-and-play feel. Emulating one of the smartest features found in the historical Steam Machine, a Reddit user named lxk98 has successfully developed a budget-friendly workaround for just $5. Shared on the Steam Controller subreddit, a video demonstrates how simply pressing the Steam button on the controller wakes up both the host PC and the connected TV simultaneously.",
+      "To achieve this functionality, the creator programmed an nRF52840 board to act as a fake Steam Controller puck. The device bridges communication between the controller and a Bluetooth-enabled Home Assistant, which in turn transmits the wake commands to the hardware before stepping aside to let the actual controller connect natively. According to the developer, the custom board does not introduce noticeable latency or interference, ensuring the real controller links up seamlessly by the time the PC has finished booting.",
+      "For hobbyists interested in replicating the setup, the project requires purchasing a cheap nRF52840 development board, flashing it with the creator's custom wake setup available via GitHub, and integrating it with a Home Assistant setup that supports Bluetooth. Users must also configure specific prerequisites on their host machines, including enabling Wake-on-LAN within the BIOS and disabling Fast Startup inside Windows to ensure the PC can process the wake signal properly via Ethernet.",
+      "Despite its ingenuity, the community project does come with a few notable limitations. The current prototype is restricted by Bluetooth range and requires continuous USB power, though the creator has indicated that a low-power battery mode is currently in development. Furthermore, compatibility with motherboards that retain constant USB power while shut down has not yet been thoroughly tested, as it could potentially interfere with how the real puck transitions to the fake one."
+    ],
+    "highlights": [
+      "A Reddit user created a $5 DIY hardware board that wakes up a PC and television using a Steam Controller.",
+      "The setup uses an nRF52840 board masquerading as a fake Steam puck to communicate with a Bluetooth Home Assistant.",
+      "Enabling Wake-on-LAN in the BIOS and turning off Windows Fast Startup are required prerequisites for the project.",
+      "Current limitations include Bluetooth range restrictions and the requirement for continuous USB power during operation."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Community members on the Steam Controller subreddit have reacted with immense enthusiasm and praise for the creator's technical ingenuity. Many hardware hobbyists are calling it a brilliant callback to the original Steam Machine era that solves one of the biggest friction points of using a PC in the living room.",
+      "viewpoints": [
+        {
+          "stance": "Brilliant Innovation",
+          "detail": "Many users praised the clever use of affordable hardware like the nRF52840 board to emulate features that official ecosystems often overlook. Supporters noted that it successfully bridges the gap between PC flexibility and console-like convenience."
+        },
+        {
+          "stance": "Practical Limitations",
+          "detail": "Some technical enthusiasts pointed out potential hurdles regarding range constraints and motherboards that keep USB ports powered down states. However, most agreed that for a five-dollar project, the troubleshooting effort is well worth the payoff."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too",
+    "image": "https://cdn.mos.cms.futurecdn.net/PPeUgPLyMSJCkf7eAxhwhZ-1920-80.jpg",
+    "publishedAt": "2026-12-22T13:44:09.000Z"
+  },
+  {
     "id": "f774e1963b92198c",
     "title": "Grand Theft Auto 6 La Cascara Motel Safe Code and Loot Walkthrough",
     "summary": "This walkthrough guide covers the location of the La Cascara Motel safe code in Grand Theft Auto 6, along with tips on acquiring valuable weapons and the Firebug Dominator vehicle. Players can either crack the safe quietly using the code found nearby or use explosives to blast it open.",
