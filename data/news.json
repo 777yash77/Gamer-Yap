@@ -1,53 +1,54 @@
 [
   {
-    "id": "5e7b90a5c0fc2615",
-    "title": "How Devolver's Joke Game 'Volvy's Adventure: Reslimed' Accidentally Raced GTA 6",
-    "summary": "What started as a cheeky social media gag against Rockstar Games turned into a real, fully realized retro platformer by developer Doinksoft and publisher Devolver Digital. Released on November 19 for Windows PC, Volvy's Adventure: Reslimed evolved from a joke tweet into an actual Game Boy-inspired project that matched Rockstar's release date rollout.",
+    "id": "509f7d8a93345b8f",
+    "title": "Crimson Desert Heading to Switch 2 as Pearl Abyss Announces New Desert MMO",
+    "summary": "Following the massive commercial success of Crimson Desert, developer Pearl Abyss has announced plans to bring the open-world RPG to the upcoming Nintendo Switch 2 in the first half of next year. Alongside upcoming DLC and a brand-new unnamed Desert MMO, the studio is capitalizing on its recent revenue surge.",
     "content": [
-      "Devolver Digital has long cultivated a reputation for doing things differently, from publishing quirky indie titles to turning showcases into comedy bits. However, it still caught people by surprise when the company announced it would release a game on the exact same day as Grand Theft Auto 6, especially since they initially did not even have a game to release.",
-      "According to Devolver brand strategist Robbie Paterson, the entire stunt started with a tweet aimed at Rockstar claiming Devolver would launch a title alongside the industry's massive blockbuster. When the post went viral, Devolver doubled down every time Rockstar made an announcement, even jokingly delaying their mystery project whenever GTA 6 shifted its release date.",
-      "As fate would have it, developer Brit Brady of Doinksoft had quietly been working on a retro project, eventually sending Devolver founder Nigel Lowrie an Analogue Pocket and a Game Boy cartridge containing a playable level featuring Devolver's fictional mascot, Volvy. Recognizing both a brilliant marketing opportunity and a genuinely fun concept, Devolver greenlit the project into a full release.",
-      "Developed by a team passionate about the 8-bit and 16-bit eras, Doinksoft expanded Volvy's adventure to include superpowers, intricate boss fights, and plenty of replay value. Volvy's Adventure: Reslimed officially launched on November 19 for Windows PC, proving that a clever marketing joke could successfully transform into a legitimate, enjoyable retro platformer."
+      "Pearl Abyss's CEO Heo Jin-young has announced that the studio's next major project will be another MMO set within the Desert franchise. This news follows the smash success of the single-player open-world RPG Crimson Desert, as well as the long-running popularity of Black Desert Online, which previously drew in over 30 million players.",
+      "As reported by ThisIsGame, the upcoming untitled MMO will be built using Pearl Abyss's proprietary Blackspace Engine, the exact same technology utilized for Crimson Desert. At the time of writing, the studio has not provided a release date, a trailer, or even a proper title for the project, though CEO Heo Jin-young confirmed that the company currently has three to four unannounced games in development across a variety of genres.",
+      "The announcement coincides with a stellar financial period for Pearl Abyss. Crimson Desert sold over six million copies within roughly three months of its release, successfully boosting the company's annual revenue by an impressive 419 percent. To satisfy fans of the solo experience, Jin-young also confirmed that more DLC for Crimson Desert is officially on the way.",
+      "In addition to future expansions, Jin-young revealed that a Nintendo Switch 2 version of Crimson Desert is currently scheduled to launch in the first half of next year. Pearl Abyss also maintains another previously announced shooter project called Plan 8, demonstrating the studio's diverse portfolio alongside its proven track record in action-packed MMO design."
     ],
     "highlights": [
-      "Volvy's Adventure: Reslimed launched on November 19 for Windows PC.",
-      "The game started purely as a joke tweet challenging Rockstar's GTA 6 release date.",
-      "Developer Doinksoft built the retro platformer out of an original Game Boy cartridge prototype.",
-      "Devolver Digital leaned heavily into the marketing gag by syncing their fake and real delays with Rockstar."
+      "Crimson Desert selling over 6 million copies has boosted Pearl Abyss's revenue by 419 percent.",
+      "A Nintendo Switch 2 version of Crimson Desert is planned for release in the first half of next year.",
+      "Pearl Abyss is developing a brand-new, currently untitled MMO using the Blackspace Engine.",
+      "More single-player DLC is officially in the works for Crimson Desert alongside 3 to 4 unannounced games."
     ],
     "socialPulse": {
-      "sentiment": "Mixed",
+      "sentiment": "Hyped",
       "viralPlatforms": [
+        "X / Twitter",
         "Reddit",
-        "X / Twitter"
+        "YouTube"
       ],
-      "summary": "Community members on Reddit and X have been discussing the bizarre rivalry between Devolver's joke game and massive AAA blockbusters, with many users debating personal gaming preferences and the nature of difficult titles. While some players shared lighthearted appreciation for Devolver's marketing stunts, others used the community threads to reflect on why certain high-profile games aren't for everyone.",
+      "summary": "Players across social media are expressing strong excitement regarding the massive financial success of Crimson Desert and its impending arrival on Nintendo's next-generation hardware. Fans are discussing the studio's ambitious multi-game pipeline, debating what the new Desert MMO will entail, and welcoming the promise of upcoming single-player DLC.",
       "viewpoints": [
         {
-          "stance": "Appreciation for Devolver's Humor",
-          "detail": "Many fans praised Devolver Digital for leaning into the absurdity of challenging a giant AAA blockbuster with a retro platformer. They found the entire marketing campaign refreshing and genuinely entertaining."
+          "stance": "Excited for Switch 2 Port",
+          "detail": "Many players are thrilled at the prospect of playing a massive open-world RPG like Crimson Desert on Nintendo's upcoming console hardware. Fans note that a portable or hybrid version could open up the experience to an even wider audience."
         },
         {
-          "stance": "Broader Gaming Realizations",
-          "detail": "Some community members used the discussion thread to talk about personal gaming habits, noting that it is completely fine to walk away from games that do not fit personal tastes or difficulty preferences rather than forcing developers to change."
+          "stance": "Curious About the New MMO",
+          "detail": "Community members are eagerly speculating on what Pearl Abyss will bring to the table with a brand-new Desert MMO. Given the studio's strong history with Black Desert Online, expectations are high for high-fidelity visuals and action combat."
         }
       ]
     },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
+    "category": "Industry",
+    "gameTitle": "Crimson Desert",
     "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
+    "fanbaseScore": 8,
+    "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "",
+    "releaseWindow": "First half of next year",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": true,
-    "importance": 6,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/volvy.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-24T01:00:17.000Z"
+    "importance": 8,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+    "image": "https://assetsio.gnwcdn.com/crimson-desert-screen-crop-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-24T10:00:50.000Z"
   },
   {
     "id": "5bdd4a7b3a6a17ae",
@@ -101,6 +102,55 @@
     "publishedAt": "2026-12-23T23:30:52.000Z"
   },
   {
+    "id": "1f076a953ffbbbc8",
+    "title": "Epic Games Uses AI to Build Games While Banning Players Using AI in Fortnite",
+    "summary": "Epic Games is testing new OpenAI tools for internal game development while strictly prohibiting players from utilizing artificial intelligence to play Fortnite. This apparent double standard has sparked intense discussion within the gaming community regarding the ethical boundaries of AI usage.",
+    "content": [
+      "Epic Games has found itself at the center of an industry debate after reports emerged regarding its internal development practices. The company has begun utilizing a new OpenAI tool to assist with various aspects of game creation, testing the limits of what major studios are willing to adopt when it comes to generative technology.",
+      "At the same time, Epic Games maintains a zero-tolerance policy for players attempting to use artificial intelligence or automated machine-learning tools to play Fortnite. The contrast between corporate adoption of AI for profit and development versus strict punitive measures against consumer-side usage has raised eyebrows across the gaming sphere.",
+      "The duality of this approach highlights a broader industry trend where studios embrace generative artificial intelligence to streamline production pipelines and cut costs. Meanwhile, competitive integrity and anti-cheat enforcement remain paramount for multiplayer experiences, leaving little room for players experimenting with similar technologies.",
+      "As artificial intelligence continues to infiltrate both development studios and consumer hardware, questions surrounding hypocrisy and fair usage remain unresolved. The gaming community continues to monitor how major publishers like Epic will balance internal efficiency tools with strict community guidelines."
+    ],
+    "highlights": [
+      "Epic Games is utilizing a new OpenAI tool for internal game development processes.",
+      "The studio maintains a strict ban on players using artificial intelligence tools to play Fortnite.",
+      "The situation highlights a growing gap between corporate AI adoption and consumer restrictions."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Players and developers are fiercely debating the double standard of a major studio utilizing generative AI tools to make games while simultaneously punishing consumers for using similar technologies. Many users on social media argue that if AI is acceptable for corporate cost-cutting and development, it should not be strictly outlawed for player-side assistance or experimentation.",
+      "viewpoints": [
+        {
+          "stance": "Corporate Hypocrisy",
+          "detail": "Many community members argue that it is hypocritical for multi-billion-dollar publishers to use AI to maximize profits while banning players from experimenting with automated tools. Critics feel that rules regarding artificial intelligence should apply equally to creators and consumers alike."
+        },
+        {
+          "stance": "Competitive Integrity",
+          "detail": "On the other side, supporters of the ban point out that game development and competitive multiplayer gameplay are entirely different contexts. Using AI tools to build game assets does not give an unfair competitive advantage in a live match, whereas using AI to play Fortnite directly violates anti-cheat policies."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Fortnite",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "AI Policy Hypocrisy",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
+    "image": "https://kotaku.com/app/uploads/2026/12/terminator-a.jpg",
+    "publishedAt": "2026-12-23T22:30:16.000Z"
+  },
+  {
     "id": "416bc2db464274fd",
     "title": "Lego The Incredibles Delisted From Steam Mid-Sale Without Warning",
     "summary": "Lego: The Incredibles has been abruptly removed from Steam and other digital storefronts while it was featured in a 95% off sale. The sudden delisting highlights the ongoing issue of expiring digital licenses affecting video game preservation.",
@@ -152,53 +202,105 @@
     "publishedAt": "2026-12-23T23:59:30.000Z"
   },
   {
-    "id": "1f076a953ffbbbc8",
-    "title": "Epic Games Uses AI to Build Games While Banning Players Using AI in Fortnite",
-    "summary": "Epic Games is testing new OpenAI tools for internal game development while strictly prohibiting players from utilizing artificial intelligence to play Fortnite. This apparent double standard has sparked intense discussion within the gaming community regarding the ethical boundaries of AI usage.",
+    "id": "5e7b90a5c0fc2615",
+    "title": "How Devolver's Joke Game 'Volvy's Adventure: Reslimed' Accidentally Raced GTA 6",
+    "summary": "What started as a cheeky social media gag against Rockstar Games turned into a real, fully realized retro platformer by developer Doinksoft and publisher Devolver Digital. Released on November 19 for Windows PC, Volvy's Adventure: Reslimed evolved from a joke tweet into an actual Game Boy-inspired project that matched Rockstar's release date rollout.",
     "content": [
-      "Epic Games has found itself at the center of an industry debate after reports emerged regarding its internal development practices. The company has begun utilizing a new OpenAI tool to assist with various aspects of game creation, testing the limits of what major studios are willing to adopt when it comes to generative technology.",
-      "At the same time, Epic Games maintains a zero-tolerance policy for players attempting to use artificial intelligence or automated machine-learning tools to play Fortnite. The contrast between corporate adoption of AI for profit and development versus strict punitive measures against consumer-side usage has raised eyebrows across the gaming sphere.",
-      "The duality of this approach highlights a broader industry trend where studios embrace generative artificial intelligence to streamline production pipelines and cut costs. Meanwhile, competitive integrity and anti-cheat enforcement remain paramount for multiplayer experiences, leaving little room for players experimenting with similar technologies.",
-      "As artificial intelligence continues to infiltrate both development studios and consumer hardware, questions surrounding hypocrisy and fair usage remain unresolved. The gaming community continues to monitor how major publishers like Epic will balance internal efficiency tools with strict community guidelines."
+      "Devolver Digital has long cultivated a reputation for doing things differently, from publishing quirky indie titles to turning showcases into comedy bits. However, it still caught people by surprise when the company announced it would release a game on the exact same day as Grand Theft Auto 6, especially since they initially did not even have a game to release.",
+      "According to Devolver brand strategist Robbie Paterson, the entire stunt started with a tweet aimed at Rockstar claiming Devolver would launch a title alongside the industry's massive blockbuster. When the post went viral, Devolver doubled down every time Rockstar made an announcement, even jokingly delaying their mystery project whenever GTA 6 shifted its release date.",
+      "As fate would have it, developer Brit Brady of Doinksoft had quietly been working on a retro project, eventually sending Devolver founder Nigel Lowrie an Analogue Pocket and a Game Boy cartridge containing a playable level featuring Devolver's fictional mascot, Volvy. Recognizing both a brilliant marketing opportunity and a genuinely fun concept, Devolver greenlit the project into a full release.",
+      "Developed by a team passionate about the 8-bit and 16-bit eras, Doinksoft expanded Volvy's adventure to include superpowers, intricate boss fights, and plenty of replay value. Volvy's Adventure: Reslimed officially launched on November 19 for Windows PC, proving that a clever marketing joke could successfully transform into a legitimate, enjoyable retro platformer."
     ],
     "highlights": [
-      "Epic Games is utilizing a new OpenAI tool for internal game development processes.",
-      "The studio maintains a strict ban on players using artificial intelligence tools to play Fortnite.",
-      "The situation highlights a growing gap between corporate AI adoption and consumer restrictions."
+      "Volvy's Adventure: Reslimed launched on November 19 for Windows PC.",
+      "The game started purely as a joke tweet challenging Rockstar's GTA 6 release date.",
+      "Developer Doinksoft built the retro platformer out of an original Game Boy cartridge prototype.",
+      "Devolver Digital leaned heavily into the marketing gag by syncing their fake and real delays with Rockstar."
     ],
     "socialPulse": {
-      "sentiment": "Heated",
+      "sentiment": "Mixed",
       "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
+        "Reddit",
+        "X / Twitter"
       ],
-      "summary": "Players and developers are fiercely debating the double standard of a major studio utilizing generative AI tools to make games while simultaneously punishing consumers for using similar technologies. Many users on social media argue that if AI is acceptable for corporate cost-cutting and development, it should not be strictly outlawed for player-side assistance or experimentation.",
+      "summary": "Community members on Reddit and X have been discussing the bizarre rivalry between Devolver's joke game and massive AAA blockbusters, with many users debating personal gaming preferences and the nature of difficult titles. While some players shared lighthearted appreciation for Devolver's marketing stunts, others used the community threads to reflect on why certain high-profile games aren't for everyone.",
       "viewpoints": [
         {
-          "stance": "Corporate Hypocrisy",
-          "detail": "Many community members argue that it is hypocritical for multi-billion-dollar publishers to use AI to maximize profits while banning players from experimenting with automated tools. Critics feel that rules regarding artificial intelligence should apply equally to creators and consumers alike."
+          "stance": "Appreciation for Devolver's Humor",
+          "detail": "Many fans praised Devolver Digital for leaning into the absurdity of challenging a giant AAA blockbuster with a retro platformer. They found the entire marketing campaign refreshing and genuinely entertaining."
         },
         {
-          "stance": "Competitive Integrity",
-          "detail": "On the other side, supporters of the ban point out that game development and competitive multiplayer gameplay are entirely different contexts. Using AI tools to build game assets does not give an unfair competitive advantage in a live match, whereas using AI to play Fortnite directly violates anti-cheat policies."
+          "stance": "Broader Gaming Realizations",
+          "detail": "Some community members used the discussion thread to talk about personal gaming habits, noting that it is completely fine to walk away from games that do not fit personal tastes or difficulty preferences rather than forcing developers to change."
         }
       ]
     },
-    "category": "Industry",
-    "gameTitle": "Fortnite",
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/volvy.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-24T01:00:17.000Z"
+  },
+  {
+    "id": "5c3ebbe622f852f6",
+    "title": "Valve Takes Indie Roguelike Steam Workshop Offline Amid Flood of AI-Generated Malware Mods",
+    "summary": "Valve has been forced to take the Steam Workshop offline for a beloved indie roguelike after bad actors flooded the platform with malicious AI-generated mods containing malware. The incident highlights the growing threat of AI-generated content being weaponized on digital storefronts.",
+    "content": [
+      "Valve has taken drastic action by pulling the Steam Workshop offline for an undisclosed indie roguelike after a wave of malicious uploads hit the platform. The workshop pages were suddenly overwhelmed with a flood of mods that were allegedly generated using artificial intelligence tools. Instead of offering cosmetic upgrades or new gameplay features, these uploaded files contained dangerous malware designed to compromise user systems.",
+      "The sudden influx of malicious content highlights a rapidly growing moderation crisis for Valve's digital storefront. As AI-generated content becomes increasingly sophisticated and easy to mass-produce, bad actors are finding new ways to bypass traditional detection methods. This latest incident demonstrates that the 'slop problem' on Steam has evolved beyond low-quality asset flips and text into active digital security threats.",
+      "Community members and cybersecurity experts have long warned about the vulnerabilities associated with user-generated content platforms. Because the Steam Workshop relies heavily on automated filtering and community reporting, malicious actors can temporarily slip past defenses before human moderators intervene. Valve's decision to take the entire workshop offline points to the severity of the infection and the difficulty of cleaning up automated bulk uploads.",
+      "As the industry grapples with the fallout, players and developers are calling for stronger vetting processes on community-driven platforms. With AI tools readily available to anyone, storefronts like Steam face an uphill battle in keeping bad actors from weaponizing workshop tools. Valve has not yet detailed when the workshop will return, leaving fans waiting for a secure resolution."
+    ],
+    "highlights": [
+      "Valve takes Steam Workshop offline for a popular indie roguelike",
+      "Workshop flooded with malicious AI-generated mods containing malware",
+      "Incident underscores escalating digital security threats from AI slop",
+      "Players await official word on when workshop features will safely return"
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Steam"
+      ],
+      "summary": "Gamers and modders on social media are expressing widespread alarm and anger over the weaponization of AI tools for distributing malware. Many are criticizing the lack of proactive security measures on user-generated content platforms, while others worry this event could trigger harsher restrictions on legitimate community modding.",
+      "viewpoints": [
+        {
+          "stance": "Platform Security Failure",
+          "detail": "Many users argue that digital storefronts need to implement stricter automated and manual vetting processes before allowing mods to go live. Allowing malicious actors to compromise user systems proves that current safety nets are entirely inadequate."
+        },
+        {
+          "stance": "Fear of Overregulation",
+          "detail": "Other community members worry that high-profile security breaches involving AI will lead to draconian restrictions on modding. They fear independent creators and legitimate hobbyists will be punished or heavily restricted due to the actions of bad actors."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "",
     "gameScale": "AAA",
     "fanbaseScore": 10,
     "isUpcoming": false,
     "isRumor": false,
     "releaseWindow": "",
     "isControversy": true,
-    "controversyAngle": "AI Policy Hypocrisy",
+    "controversyAngle": "AI Malware Flood",
     "isTrending": true,
-    "importance": 7,
+    "importance": 8,
     "source": "Kotaku",
-    "url": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
-    "image": "https://kotaku.com/app/uploads/2026/12/terminator-a.jpg",
-    "publishedAt": "2026-12-23T22:30:16.000Z"
+    "url": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992",
+    "image": "https://kotaku.com/app/uploads/2026/12/rbotato.jpg",
+    "publishedAt": "2026-12-23T20:52:07.000Z"
   },
   {
     "id": "ae88d1a1a0286b5b",
@@ -506,56 +608,6 @@
     "publishedAt": "2026-12-23T15:57:53.000Z"
   },
   {
-    "id": "99bb36fdde60efe7",
-    "title": "FF14’s Accidental Antelope Hero Gets Official Memorial Merch From Square Enix",
-    "summary": "Square Enix has immortalized a nameless level 1 antelope that accidentally spawned in a high-level Final Fantasy 14 zone with new t-shirts and a heat-sensitive coffee mug. The beloved creature, affectionately dubbed '.' or 'nothing' by fans, was quickly patched out in December 2025, sparking a wave of community affection.",
-    "content": [
-      "Square Enix has announced new merchandise featuring a fan-favorite monster: a level 1 antelope with no name that was mistakenly introduced into a level 50 zone and subsequently patched out. The antelope, whose nameplate in the game was blank, was accidentally added with the 7.4 patch that went live last December. It was almost immediately adopted by the community, which started calling it '.' or 'the level 1 nothing' in the Japanese community.",
-      "It started appearing in the Coerthas Western Highlands, a snowy level 50-55 zone. Despite the antelope's immediate and overwhelming popularity, the beast was doomed. Square Enix announced she would be removed in a hotfix, and on December 24, 2025, the creature was culled from the zone with a throwaway line in the patch notes.",
-      "The unnamed antelope has clearly stayed on the minds of the Final Fantasy 14 community, and Square Enix's new merch shows the developers remember her too. A newly announced T-shirt features the antelope on the front with its famous blank nameplate among snowy pine trees, while the back shows the scene empty with the message 'In the Coerthas western highlands…'",
-      "The product description notes that the shirt serves as a reminder of the impact one can have on the world, even if nameless and under-leveled. Additionally, Square Enix released a coffee mug featuring the critter in the snowy highlands that makes the antelope disappear when hot liquid is poured into it, cleverly referencing its fate."
-    ],
-    "highlights": [
-      "Square Enix released official t-shirts and a coffee mug memorializing the accidental Final Fantasy 14 antelope.",
-      "The nameless level 1 antelope was mistakenly added to the level 50-55 Coerthas Western Highlands zone in patch 7.4.",
-      "Players fondly called the creature '.' or 'the level 1 nothing' before it was patched out on December 24, 2025.",
-      "The coffee mug features a heat-sensitive design where the antelope disappears when hot liquid is added."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans are reacting with widespread affection and amusement over Square Enix embracing the community's meme and memorializing the glitch. Players are sharing photos of their pilgrimages to the Coerthas Western Highlands prior to the patch and expressing enthusiasm for the clever design of the heat-sensitive coffee mug.",
-      "viewpoints": [
-        {
-          "stance": "Praising the Devs",
-          "detail": "Fans love that Square Enix leaned into a funny community moment instead of ignoring the glitch. The clever disappearing trick on the coffee mug has been widely praised as top-tier merchandise design."
-        },
-        {
-          "stance": "Remembering the Fallen",
-          "detail": "Players fondly recount their last-minute pilgrimages to snap screenshots with the nameless antelope before the holiday patch removed it. The community is glad the accidental hero's legacy lives on through the new t-shirt and mug."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Final Fantasy XIV",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch",
-    "image": "https://cdn.mos.cms.futurecdn.net/MtQiefncSrQf9TbVtJ5QE7-1920-80.jpg",
-    "publishedAt": "2026-12-23T17:14:57.000Z"
-  },
-  {
     "id": "98a977ce1937d6e7",
     "title": "13 Biggest Canceled Live-Service Games in 2026: Anthem, Highguard, and Mario Kart Tour",
     "summary": "The live-service landscape continues to see major titles shut down as publishers pull the plug on struggling projects and mobile spin-offs. Notable casualties heading into 2027 include Anthem, Highguard, Mario Kart Tour, and several others.",
@@ -606,6 +658,56 @@
     "url": "https://www.polygon.com/live-service-games-canceled-in-2026",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/highguard-atticus.png?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-23T17:00:19.000Z"
+  },
+  {
+    "id": "99bb36fdde60efe7",
+    "title": "FF14’s Accidental Antelope Hero Gets Official Memorial Merch From Square Enix",
+    "summary": "Square Enix has immortalized a nameless level 1 antelope that accidentally spawned in a high-level Final Fantasy 14 zone with new t-shirts and a heat-sensitive coffee mug. The beloved creature, affectionately dubbed '.' or 'nothing' by fans, was quickly patched out in December 2025, sparking a wave of community affection.",
+    "content": [
+      "Square Enix has announced new merchandise featuring a fan-favorite monster: a level 1 antelope with no name that was mistakenly introduced into a level 50 zone and subsequently patched out. The antelope, whose nameplate in the game was blank, was accidentally added with the 7.4 patch that went live last December. It was almost immediately adopted by the community, which started calling it '.' or 'the level 1 nothing' in the Japanese community.",
+      "It started appearing in the Coerthas Western Highlands, a snowy level 50-55 zone. Despite the antelope's immediate and overwhelming popularity, the beast was doomed. Square Enix announced she would be removed in a hotfix, and on December 24, 2025, the creature was culled from the zone with a throwaway line in the patch notes.",
+      "The unnamed antelope has clearly stayed on the minds of the Final Fantasy 14 community, and Square Enix's new merch shows the developers remember her too. A newly announced T-shirt features the antelope on the front with its famous blank nameplate among snowy pine trees, while the back shows the scene empty with the message 'In the Coerthas western highlands…'",
+      "The product description notes that the shirt serves as a reminder of the impact one can have on the world, even if nameless and under-leveled. Additionally, Square Enix released a coffee mug featuring the critter in the snowy highlands that makes the antelope disappear when hot liquid is poured into it, cleverly referencing its fate."
+    ],
+    "highlights": [
+      "Square Enix released official t-shirts and a coffee mug memorializing the accidental Final Fantasy 14 antelope.",
+      "The nameless level 1 antelope was mistakenly added to the level 50-55 Coerthas Western Highlands zone in patch 7.4.",
+      "Players fondly called the creature '.' or 'the level 1 nothing' before it was patched out on December 24, 2025.",
+      "The coffee mug features a heat-sensitive design where the antelope disappears when hot liquid is added."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans are reacting with widespread affection and amusement over Square Enix embracing the community's meme and memorializing the glitch. Players are sharing photos of their pilgrimages to the Coerthas Western Highlands prior to the patch and expressing enthusiasm for the clever design of the heat-sensitive coffee mug.",
+      "viewpoints": [
+        {
+          "stance": "Praising the Devs",
+          "detail": "Fans love that Square Enix leaned into a funny community moment instead of ignoring the glitch. The clever disappearing trick on the coffee mug has been widely praised as top-tier merchandise design."
+        },
+        {
+          "stance": "Remembering the Fallen",
+          "detail": "Players fondly recount their last-minute pilgrimages to snap screenshots with the nameless antelope before the holiday patch removed it. The community is glad the accidental hero's legacy lives on through the new t-shirt and mug."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Final Fantasy XIV",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch",
+    "image": "https://cdn.mos.cms.futurecdn.net/MtQiefncSrQf9TbVtJ5QE7-1920-80.jpg",
+    "publishedAt": "2026-12-23T17:14:57.000Z"
   },
   {
     "id": "625b59e204f1b22f",
@@ -710,57 +812,6 @@
     "publishedAt": "2026-12-23T14:00:17.000Z"
   },
   {
-    "id": "1bdb74bc2b014937",
-    "title": "PlatinumGames Officially Confirms Hideki Kamiya's Project GG Is On Hold",
-    "summary": "Nearly seven years after its initial reveal, PlatinumGames has confirmed that the kaiju-fighting action game Project GG is officially on hold. Studio leadership cited a need to rethink internal development processes and prioritize a new mystery project.",
-    "content": [
-      "PlatinumGames has finally provided an official update on Project GG, revealing that the kaiju-fighting action game is currently on hold. The status of the game, which was first announced in February 2020, came to light during a recent studio roundtable featuring president and CEO Atsushi Inaba.",
-      "Inaba explained that development fell victim to shifting priorities and changes in how the studio approaches game design. Since assuming the top role in 2022, Inaba recognized that PlatinumGames had struggled to carry large-scale games to the finish line using their traditional trial-and-error development style.",
-      "The warning signs for Project GG had accumulated over the years, notably with director Hideki Kamiya leaving the studio in 2023 and all traces of the game being removed from PlatinumGames' website in 2025. Inaba confirmed that the project was being built using the old methods, and the fragility of its foundation ultimately forced the studio to suspend it.",
-      "Vice president and chief business officer Takao Yamane added that the studio opted to prioritize another unannounced project that they wanted to build even more strongly. While Yamane left the door open for a potential return to Project GG in the future, the departure of Kamiya and the studio's broader strategic shift make its eventual revival uncertain."
-    ],
-    "highlights": [
-      "Project GG is officially on hold nearly seven years after its 2020 reveal.",
-      "Studio CEO Atsushi Inaba cited unsustainable development methods and a need to restructure how PlatinumGames makes games.",
-      "Director Hideki Kamiya left the studio in 2023, and references to the game were scrubbed from the official website in 2025.",
-      "Leadership confirmed they shifted focus to prioritize another unannounced project."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing disappointment over the indefinite suspension of Project GG, though many are unsurprised given the lack of news since 2020. Some community members view the pause as a necessary reality check for PlatinumGames after years of development struggles, while others mourn the potential loss of Hideki Kamiya's planned superhero trilogy climax.",
-      "viewpoints": [
-        {
-          "stance": "Expected Outcome",
-          "detail": "Many players noted that with Hideki Kamiya leaving the studio and years of absolute silence, an official pause was writing on the wall. They feel relieved to finally get closure rather than false hope."
-        },
-        {
-          "stance": "Studio Restructuring Support",
-          "detail": "Some fans believe that PlatinumGames desperately needed to overhaul its chaotic development pipeline to avoid employee burnout and studio closure. They hope pausing the project leads to healthier and more stable game releases."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Project GG",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBD",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good",
-    "image": "https://cdn.mos.cms.futurecdn.net/igajSXiy2ZCVAo7VLQEyMU-1920-80.jpg",
-    "publishedAt": "2026-12-23T17:23:59.000Z"
-  },
-  {
     "id": "1166a946ca83610e",
     "title": "Saber Interactive Open to Mass Effect Revival Amid Ongoing Work",
     "summary": "Saber Interactive has revealed that the team has internally discussed the possibility of working on a Mass Effect revival. While nothing official has been announced, the studio behind the Star Wars: Knights of the Old Republic remake is clearly keeping its options open.",
@@ -810,6 +861,57 @@
     "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival",
     "image": "https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-23T11:05:24.000Z"
+  },
+  {
+    "id": "1bdb74bc2b014937",
+    "title": "PlatinumGames Officially Confirms Hideki Kamiya's Project GG Is On Hold",
+    "summary": "Nearly seven years after its initial reveal, PlatinumGames has confirmed that the kaiju-fighting action game Project GG is officially on hold. Studio leadership cited a need to rethink internal development processes and prioritize a new mystery project.",
+    "content": [
+      "PlatinumGames has finally provided an official update on Project GG, revealing that the kaiju-fighting action game is currently on hold. The status of the game, which was first announced in February 2020, came to light during a recent studio roundtable featuring president and CEO Atsushi Inaba.",
+      "Inaba explained that development fell victim to shifting priorities and changes in how the studio approaches game design. Since assuming the top role in 2022, Inaba recognized that PlatinumGames had struggled to carry large-scale games to the finish line using their traditional trial-and-error development style.",
+      "The warning signs for Project GG had accumulated over the years, notably with director Hideki Kamiya leaving the studio in 2023 and all traces of the game being removed from PlatinumGames' website in 2025. Inaba confirmed that the project was being built using the old methods, and the fragility of its foundation ultimately forced the studio to suspend it.",
+      "Vice president and chief business officer Takao Yamane added that the studio opted to prioritize another unannounced project that they wanted to build even more strongly. While Yamane left the door open for a potential return to Project GG in the future, the departure of Kamiya and the studio's broader strategic shift make its eventual revival uncertain."
+    ],
+    "highlights": [
+      "Project GG is officially on hold nearly seven years after its 2020 reveal.",
+      "Studio CEO Atsushi Inaba cited unsustainable development methods and a need to restructure how PlatinumGames makes games.",
+      "Director Hideki Kamiya left the studio in 2023, and references to the game were scrubbed from the official website in 2025.",
+      "Leadership confirmed they shifted focus to prioritize another unannounced project."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing disappointment over the indefinite suspension of Project GG, though many are unsurprised given the lack of news since 2020. Some community members view the pause as a necessary reality check for PlatinumGames after years of development struggles, while others mourn the potential loss of Hideki Kamiya's planned superhero trilogy climax.",
+      "viewpoints": [
+        {
+          "stance": "Expected Outcome",
+          "detail": "Many players noted that with Hideki Kamiya leaving the studio and years of absolute silence, an official pause was writing on the wall. They feel relieved to finally get closure rather than false hope."
+        },
+        {
+          "stance": "Studio Restructuring Support",
+          "detail": "Some fans believe that PlatinumGames desperately needed to overhaul its chaotic development pipeline to avoid employee burnout and studio closure. They hope pausing the project leads to healthier and more stable game releases."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Project GG",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBD",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good",
+    "image": "https://cdn.mos.cms.futurecdn.net/igajSXiy2ZCVAo7VLQEyMU-1920-80.jpg",
+    "publishedAt": "2026-12-23T17:23:59.000Z"
   },
   {
     "id": "5343372b676d73d9",
@@ -1067,58 +1169,6 @@
     "publishedAt": "2026-12-23T00:18:56.000Z"
   },
   {
-    "id": "c3cd5f037bf5a503",
-    "title": "Mortal Shell 2 Smashes One Million Sales Milestone In Just Four Months",
-    "summary": "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold across PC, PS5, and Xbox Series X/S within four months of its August release. Publisher Playstack and developer Cold Symmetry celebrated the achievement, noting it reached the milestone six times faster than the original game.",
-    "content": [
-      "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months.",
-      "This is a significant moment for this Soulslike series, with Playstack adding that Mortal Shell 2 reached the milestone six times faster than the original game. And it doesn't look like the studio is done, as it also teased a substantial update for sometime in early 2027.",
-      "When we founded Cold Symmetry, our ambition was simply to make the kinds of games we ourselves wanted to play, the developer said. To see a million players embrace Mortal Shell 2 in such a short period of time is incredibly rewarding. Were immensely grateful to our community for giving us the opportunity to keep pursuing our creative vision.",
-      "Mortal Shell 2 has received a number of updates since release, the first of which arrived shortly after launch, tackling many of the criticisms levied against the full game, such as its frugal economy. The patch also rebalanced the games core boss fights, tweaked its weapons to better represent their individual classes, and added new Beacons to the games open world in areas that lacked them.",
-      "Another large update, Rotten Autumn, arrived in October to bring new dungeons, new Tarstones, and new cosmetics for the various classes in the game. It also added a photo mode and tweaked the games lighting in Nightmode, while a substantial 2027 update has been teased for early next year."
-    ],
-    "highlights": [
-      "Mortal Shell 2 surpassed 1 million copies sold in just four months.",
-      "The sequel reached the milestone six times faster than the original game.",
-      "Developer Cold Symmetry teased a substantial update for early 2027.",
-      "Post-launch updates have improved the economy, rebalanced boss fights, and added new dungeons."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Steam"
-      ],
-      "summary": "Fans of the franchise are expressing widespread excitement over the rapid sales milestone and the developer's commitment to post-launch support. Many players are praising how much the sequel improved upon the original game, while eagerly discussing what the teased 2027 update might include.",
-      "viewpoints": [
-        {
-          "stance": "Impressed by Sequel Growth",
-          "detail": "Many players feel the sequel is a massive step up from the original game in terms of polish and combat design. They believe reaching one million sales so quickly is fully deserved given the studio's responsiveness to early feedback."
-        },
-        {
-          "stance": "Excited for Future Content",
-          "detail": "Community members are already speculating about the teased 2027 update and whether it will feature a brand new Shell or a full expansion. The consistent rollout of patches, like the Rotten Autumn update, has built immense trust in the development team."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Mortal Shell 2",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-    "image": "https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-23T11:36:40.000Z"
-  },
-  {
     "id": "a54e2a0b3286cc8e",
     "title": "Streamer xQc AI-Clones Indie Game Live, Sparking Major Fears Over Public Demos",
     "summary": "Streamer xQc recently streamed himself attempting to clone the indie rocket game Basement to the Sky using AI, reigniting intense debates about the risks indie developers face when releasing public demos. This comes as the flood of AI-generated content on Steam forces developers to stay silent and prompts Valve to cancel a major Next Fest event due to review delays.",
@@ -1171,6 +1221,58 @@
     "publishedAt": "2026-12-22T18:40:04.000Z"
   },
   {
+    "id": "c3cd5f037bf5a503",
+    "title": "Mortal Shell 2 Smashes One Million Sales Milestone In Just Four Months",
+    "summary": "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold across PC, PS5, and Xbox Series X/S within four months of its August release. Publisher Playstack and developer Cold Symmetry celebrated the achievement, noting it reached the milestone six times faster than the original game.",
+    "content": [
+      "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months.",
+      "This is a significant moment for this Soulslike series, with Playstack adding that Mortal Shell 2 reached the milestone six times faster than the original game. And it doesn't look like the studio is done, as it also teased a substantial update for sometime in early 2027.",
+      "When we founded Cold Symmetry, our ambition was simply to make the kinds of games we ourselves wanted to play, the developer said. To see a million players embrace Mortal Shell 2 in such a short period of time is incredibly rewarding. Were immensely grateful to our community for giving us the opportunity to keep pursuing our creative vision.",
+      "Mortal Shell 2 has received a number of updates since release, the first of which arrived shortly after launch, tackling many of the criticisms levied against the full game, such as its frugal economy. The patch also rebalanced the games core boss fights, tweaked its weapons to better represent their individual classes, and added new Beacons to the games open world in areas that lacked them.",
+      "Another large update, Rotten Autumn, arrived in October to bring new dungeons, new Tarstones, and new cosmetics for the various classes in the game. It also added a photo mode and tweaked the games lighting in Nightmode, while a substantial 2027 update has been teased for early next year."
+    ],
+    "highlights": [
+      "Mortal Shell 2 surpassed 1 million copies sold in just four months.",
+      "The sequel reached the milestone six times faster than the original game.",
+      "Developer Cold Symmetry teased a substantial update for early 2027.",
+      "Post-launch updates have improved the economy, rebalanced boss fights, and added new dungeons."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Steam"
+      ],
+      "summary": "Fans of the franchise are expressing widespread excitement over the rapid sales milestone and the developer's commitment to post-launch support. Many players are praising how much the sequel improved upon the original game, while eagerly discussing what the teased 2027 update might include.",
+      "viewpoints": [
+        {
+          "stance": "Impressed by Sequel Growth",
+          "detail": "Many players feel the sequel is a massive step up from the original game in terms of polish and combat design. They believe reaching one million sales so quickly is fully deserved given the studio's responsiveness to early feedback."
+        },
+        {
+          "stance": "Excited for Future Content",
+          "detail": "Community members are already speculating about the teased 2027 update and whether it will feature a brand new Shell or a full expansion. The consistent rollout of patches, like the Rotten Autumn update, has built immense trust in the development team."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Mortal Shell 2",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
+    "image": "https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-23T11:36:40.000Z"
+  },
+  {
     "id": "5dccd9d26bdae0f0",
     "title": "Sonic Racing: CrossWorlds DLC ‘EVANGELION Pack’ Launches January 2027",
     "summary": "SEGA has officially announced the upcoming release date for the Sonic Racing: CrossWorlds EVANGELION Pack DLC. Fans of both franchises can expect the crossover content to arrive on January 13, 2027.",
@@ -1219,56 +1321,6 @@
     "url": "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027",
     "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sonic-Racing-Evangelion_12-22-26.jpg",
     "publishedAt": "2026-12-23T00:29:55.000Z"
-  },
-  {
-    "id": "a8cc711e8a30c053",
-    "title": "PlatinumGames Suspends MIA Superhero Title Project G.G After Strategic Rethink",
-    "summary": "PlatinumGames has suspended development on its long-absent superhero project, Project G.G, following a fundamental rethink of its game development strategy. Although the title is not officially cancelled, the studio has shifted its focus toward other projects.",
-    "content": [
-      "PlatinumGames has placed its long-delayed superhero title, Project G.G, into suspended development. The game was originally announced back in 2020 but had been largely missing in action ever since, leading to widespread speculation regarding its status within the studio.",
-      "According to the studio, the decision to halt work on the title stems from a fundamental rethink of how PlatinumGames approaches game development. Rather than pushing forward with the original plans for Project G.G, the development team has transitioned its efforts onto making other active projects.",
-      "Despite the suspension of development, representatives have clarified that Project G.G has not been cancelled outright. However, no immediate timeline or future roadmap has been provided regarding when or if the superhero project might eventually resume development at the studio.",
-      "The hiatus marks a notable shift for PlatinumGames as the independent developer re-evaluates its internal pipeline and long-term creative direction. Fans and industry observers will be watching closely to see what alternative initiatives the studio prioritizes moving forward."
-    ],
-    "highlights": [
-      "Project G.G development has been officially suspended by PlatinumGames.",
-      "The game was initially revealed to the public back in 2020 before going missing in action.",
-      "The studio stated the pause is the result of a fundamental rethink of its game creation process.",
-      "PlatinumGames has shifted its resources to other projects, though the game is not cancelled outright."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans on social media are expressing a mix of disappointment and resignation given the game's prolonged absence since its 2020 reveal. While many are sad to see the promising superhero concept put on hold, others are relieved that the studio is candidly re-evaluating its workload instead of letting the project languish in perpetual development hell.",
-      "viewpoints": [
-        {
-          "stance": "Disappointed by the Delay",
-          "detail": "Many community members expressed sadness that a unique superhero IP from PlatinumGames has stalled after years of anticipation. Fans were eager to see how the studio would handle the superhero genre following its past action game successes."
-        },
-        {
-          "stance": "Pragmatic Understanding",
-          "detail": "Other players noted that putting an inactive project on hold is a smart, transparent move for a studio refocusing its resources. They prefer an open admission of a suspension over years of silence and eventual quiet cancellation."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Project G.G",
-    "gameScale": "AA",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBD",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-GG-Paused_12-23-26.jpg",
-    "publishedAt": "2026-12-23T09:57:10.000Z"
   },
   {
     "id": "88d0e1802ee1bc54",
@@ -1321,6 +1373,56 @@
     "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
     "image": "https://assetsio.gnwcdn.com/crusader-kings-3-by-god-alone-key-art.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-22T15:43:30.000Z"
+  },
+  {
+    "id": "a8cc711e8a30c053",
+    "title": "PlatinumGames Suspends MIA Superhero Title Project G.G After Strategic Rethink",
+    "summary": "PlatinumGames has suspended development on its long-absent superhero project, Project G.G, following a fundamental rethink of its game development strategy. Although the title is not officially cancelled, the studio has shifted its focus toward other projects.",
+    "content": [
+      "PlatinumGames has placed its long-delayed superhero title, Project G.G, into suspended development. The game was originally announced back in 2020 but had been largely missing in action ever since, leading to widespread speculation regarding its status within the studio.",
+      "According to the studio, the decision to halt work on the title stems from a fundamental rethink of how PlatinumGames approaches game development. Rather than pushing forward with the original plans for Project G.G, the development team has transitioned its efforts onto making other active projects.",
+      "Despite the suspension of development, representatives have clarified that Project G.G has not been cancelled outright. However, no immediate timeline or future roadmap has been provided regarding when or if the superhero project might eventually resume development at the studio.",
+      "The hiatus marks a notable shift for PlatinumGames as the independent developer re-evaluates its internal pipeline and long-term creative direction. Fans and industry observers will be watching closely to see what alternative initiatives the studio prioritizes moving forward."
+    ],
+    "highlights": [
+      "Project G.G development has been officially suspended by PlatinumGames.",
+      "The game was initially revealed to the public back in 2020 before going missing in action.",
+      "The studio stated the pause is the result of a fundamental rethink of its game creation process.",
+      "PlatinumGames has shifted its resources to other projects, though the game is not cancelled outright."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans on social media are expressing a mix of disappointment and resignation given the game's prolonged absence since its 2020 reveal. While many are sad to see the promising superhero concept put on hold, others are relieved that the studio is candidly re-evaluating its workload instead of letting the project languish in perpetual development hell.",
+      "viewpoints": [
+        {
+          "stance": "Disappointed by the Delay",
+          "detail": "Many community members expressed sadness that a unique superhero IP from PlatinumGames has stalled after years of anticipation. Fans were eager to see how the studio would handle the superhero genre following its past action game successes."
+        },
+        {
+          "stance": "Pragmatic Understanding",
+          "detail": "Other players noted that putting an inactive project on hold is a smart, transparent move for a studio refocusing its resources. They prefer an open admission of a suspension over years of silence and eventual quiet cancellation."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Project G.G",
+    "gameScale": "AA",
+    "fanbaseScore": 6,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBD",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-GG-Paused_12-23-26.jpg",
+    "publishedAt": "2026-12-23T09:57:10.000Z"
   },
   {
     "id": "35b8dc27299cbdf8",
@@ -2037,57 +2139,6 @@
     "publishedAt": "2026-12-21T18:10:20.000Z"
   },
   {
-    "id": "7a78d8cc096184eb",
-    "title": "Alundra Devs Threaten Legal Action Over Shady Unauthorised Steam Remaster",
-    "summary": "Matrix Corporation, the original developers of the classic PS1 RPG Alundra, have confirmed they had no involvement with a dubious Steam remaster that recently surfaced on the platform. The listing drew immediate community backlash and suspicion over alleged AI asset generation, shifting studio names, and questionable copyright ownership.",
-    "content": [
-      "Matrix Corporation, the original developers of the classic PS1 action-RPG Alundra, have officially confirmed that they had nothing to do with a supposedly updated version that recently appeared on Steam. According to a machine translation of the studio's statement, the Japanese company is currently investigating the unauthorised port alongside original publishers Sony Interactive Entertainment.",
-      "The Steam listing immediately sparked skepticism due to several glaring red flags. The developer name shifted from 'Matrix Software' to 'Kaeru Interactive,' while promotional trailers credited yet another entity named Kawasaki Studios. This confusing web of studio names, combined with visual wonkiness in promotional materials, led to widespread community accusations of generative AI use and intellectual property theft on the Steam forums.",
-      "Responses from accounts identified as Kaeru or Kawasaki staff ranged from furious denials to boastful defiance when confronted by suspicious players. One defensive response argued that consumers shouldn't have to worry about rights ownership and that such checks should be handled entirely by Valve. However, the real developers are unlikely to find safety in that argument as they mount their formal response.",
-      "In their official statement, Matrix Corporation clarified that they are operating under their exact name on Steam and have no affiliation with the entities currently exploiting the franchise. They confirmed they are coordinating with Sony to thoroughly investigate the situation and intend to take firm action, including all necessary legal measures.",
-      "While Matrix's US trademark for Alundra lapsed nearly a decade ago, they maintain an active trademark registration in Japan, which will likely be pivotal in getting the questionable port removed from Valve's storefront. Nevertheless, industry observers note that combating the rising tide of AI-outsourced and unofficial ports remains a persistent challenge for rights holders."
-    ],
-    "highlights": [
-      "Matrix Corporation confirms zero involvement in the newly surfaced Steam version of Alundra.",
-      "The listing changed developer names multiple times, triggering widespread accusations of AI asset use and IP theft.",
-      "Original developers are investigating the issue alongside Sony Interactive Entertainment and plan to take firm legal action.",
-      "The game's US trademark lapsed years ago, though active Japanese trademark registrations remain in place."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit"
-      ],
-      "summary": "Gamers on Steam and Reddit have reacted with heavy criticism and mockery toward the suspicious Alundra remaster. Players are expressing outrage over shady asset-flipping practices and alleged generative AI usage, while condemning attempts to profit off classic IPs without proper authorization.",
-      "viewpoints": [
-        {
-          "stance": "Scummy Profit-Seeking",
-          "detail": "Many community members argue that while unofficial fan projects can be acceptable, trying to sell a dubious port for profit without the original creators' knowledge is outright fraudulent. Players feel strongly that storefronts need better safeguards to protect classic franchises from opportunistic actors."
-        },
-        {
-          "stance": "Skepticism of Storefront Oversight",
-          "detail": "Some users point out that ambiguous corporate ownership and lapsed trademarks make it far too easy for bad actors to exploit forgotten IP. Critics question how easily such titles can bypass initial checks and flood digital storefronts."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Alundra",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Unauthorized Port Backlash",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
-    "image": "https://assetsio.gnwcdn.com/Alundra-Kaeru-Interactive-version.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-22T10:35:20.000Z"
-  },
-  {
     "id": "950799b5e84e940c",
     "title": "Judge dismisses lawsuit against Sony over keeping over $500 million in tariff refunds",
     "summary": "A federal judge has dismissed a lawsuit that sought to force Sony to return over $500 million in tariff refunds to consumers who purchased PlayStation 5 consoles. The court ruled that buyers received the exact product they paid for at an agreed-upon price, though plaintiffs were given 45 days to amend and refile their claims.",
@@ -2137,6 +2188,57 @@
     "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases",
     "image": "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg",
     "publishedAt": "2026-12-21T20:37:14.000Z"
+  },
+  {
+    "id": "7a78d8cc096184eb",
+    "title": "Alundra Devs Threaten Legal Action Over Shady Unauthorised Steam Remaster",
+    "summary": "Matrix Corporation, the original developers of the classic PS1 RPG Alundra, have confirmed they had no involvement with a dubious Steam remaster that recently surfaced on the platform. The listing drew immediate community backlash and suspicion over alleged AI asset generation, shifting studio names, and questionable copyright ownership.",
+    "content": [
+      "Matrix Corporation, the original developers of the classic PS1 action-RPG Alundra, have officially confirmed that they had nothing to do with a supposedly updated version that recently appeared on Steam. According to a machine translation of the studio's statement, the Japanese company is currently investigating the unauthorised port alongside original publishers Sony Interactive Entertainment.",
+      "The Steam listing immediately sparked skepticism due to several glaring red flags. The developer name shifted from 'Matrix Software' to 'Kaeru Interactive,' while promotional trailers credited yet another entity named Kawasaki Studios. This confusing web of studio names, combined with visual wonkiness in promotional materials, led to widespread community accusations of generative AI use and intellectual property theft on the Steam forums.",
+      "Responses from accounts identified as Kaeru or Kawasaki staff ranged from furious denials to boastful defiance when confronted by suspicious players. One defensive response argued that consumers shouldn't have to worry about rights ownership and that such checks should be handled entirely by Valve. However, the real developers are unlikely to find safety in that argument as they mount their formal response.",
+      "In their official statement, Matrix Corporation clarified that they are operating under their exact name on Steam and have no affiliation with the entities currently exploiting the franchise. They confirmed they are coordinating with Sony to thoroughly investigate the situation and intend to take firm action, including all necessary legal measures.",
+      "While Matrix's US trademark for Alundra lapsed nearly a decade ago, they maintain an active trademark registration in Japan, which will likely be pivotal in getting the questionable port removed from Valve's storefront. Nevertheless, industry observers note that combating the rising tide of AI-outsourced and unofficial ports remains a persistent challenge for rights holders."
+    ],
+    "highlights": [
+      "Matrix Corporation confirms zero involvement in the newly surfaced Steam version of Alundra.",
+      "The listing changed developer names multiple times, triggering widespread accusations of AI asset use and IP theft.",
+      "Original developers are investigating the issue alongside Sony Interactive Entertainment and plan to take firm legal action.",
+      "The game's US trademark lapsed years ago, though active Japanese trademark registrations remain in place."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit"
+      ],
+      "summary": "Gamers on Steam and Reddit have reacted with heavy criticism and mockery toward the suspicious Alundra remaster. Players are expressing outrage over shady asset-flipping practices and alleged generative AI usage, while condemning attempts to profit off classic IPs without proper authorization.",
+      "viewpoints": [
+        {
+          "stance": "Scummy Profit-Seeking",
+          "detail": "Many community members argue that while unofficial fan projects can be acceptable, trying to sell a dubious port for profit without the original creators' knowledge is outright fraudulent. Players feel strongly that storefronts need better safeguards to protect classic franchises from opportunistic actors."
+        },
+        {
+          "stance": "Skepticism of Storefront Oversight",
+          "detail": "Some users point out that ambiguous corporate ownership and lapsed trademarks make it far too easy for bad actors to exploit forgotten IP. Critics question how easily such titles can bypass initial checks and flood digital storefronts."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Alundra",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Unauthorized Port Backlash",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
+    "image": "https://assetsio.gnwcdn.com/Alundra-Kaeru-Interactive-version.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-22T10:35:20.000Z"
   },
   {
     "id": "4266c27a80cb5993",
@@ -2391,57 +2493,6 @@
     "publishedAt": "2026-12-21T23:45:02.000Z"
   },
   {
-    "id": "5fa327646041077d",
-    "title": "6 Indie Game Awards Reveals We Still Obsessed With",
-    "summary": "Following recent gaming showcases, several standout indie projects have captured player attention with promising trailers. From spiritual successors to unique co-op experiences, these six titles deserve a spot on your Steam wishlist.",
-    "content": [
-      "The recent gaming awards season and surrounding livestreams delivered an overwhelming wave of announcements, shining a spotlight on heavy hitters as well as creative indie gems. Amidst the massive headlines, several titles from award-winning developers deserve a closer look for anyone looking to expand their Steam wishlist.",
-      "Visai Games, the studio behind 2023's acclaimed Venba, returns with Veera, a stylish action game starring a group of kids dealing with the cosmic repercussions of killing God. Meanwhile, Rundisc is following up their meditative language puzzle game Chants of Sennaar with The Fall of Sil Myrrha, featuring similar brainy puzzles and vibrant visuals alongside much higher stakes.",
-      "Sabotage Studio of Sea of Stars fame is shifting toward PlayStation 2 nostalgia with Ovates of the Wheel, a low-poly action-adventure game evoking lost classics. Ustwo Games, the studio behind Monument Valley, is taking a different route with Hoot, letting players fly around the French countryside as an owl helping animals while causing chaotic avian mischief.",
-      "For fans of challenging gameplay, the creators of Salt and Sanctuary are returning with the 2D Soulslike sequel Salt and Sacrilege, featuring tough bosses, co-op play, and a revamped skill tree. Additionally, Outerloop Games is prepping Chums for 2027, a chaotic eight-player co-op horror fishing game where friends navigate a rickety boat to avoid mutated fish."
-    ],
-    "highlights": [
-      "Visai Games announced Veera, a stylish action game about kids who killed God.",
-      "The Fall of Sil Myrrha brings back Rundisc's brainy puzzles and vibrant visuals.",
-      "Sabotage Studio leans into PS2 nostalgia with the low-poly action-adventure Ovates of the Wheel.",
-      "Salt and Sacrilege and Chums offer exciting new cooperative and Soulslike experiences."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers across social media are expressing immense excitement for these indie announcements, particularly praising the creative premises and pedigree of studios like Sabotage and Visai. Many users are highlighting how these smaller titles often overshadow massive AAA reveals due to their unique artistic direction and gameplay hooks.",
-      "viewpoints": [
-        {
-          "stance": "Indie Innovation",
-          "detail": "Fans are arguing that indie developers consistently deliver fresher and more compelling concepts than major blockbuster studios."
-        },
-        {
-          "stance": "Wishlist Overload",
-          "detail": "Community members are joking that the sheer volume of incredible indie games shown lately is making it impossible to keep up with their wishlists."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "",
-    "gameScale": "Indie",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/wishlister-dec-22",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-22T22:47:31.000Z"
-  },
-  {
     "id": "d84acf7b7b06269c",
     "title": "GTA 6 Actor Addresses Potential 'Ernesto and Raymond' DLC in New Interview",
     "summary": "The actor behind a character in Grand Theft Auto 6 has spoken out about a potential DLC exploring Ernesto and Raymond. Fans are closely monitoring any hints regarding future content for the blockbuster title.",
@@ -2594,19 +2645,20 @@
     "publishedAt": "2026-12-21T19:00:20.000Z"
   },
   {
-    "id": "9fcc04a87a4dd89c",
-    "title": "Ranking the Hottest GTA 6 Characters: Who Are the Sexiest Faces in Vice City?",
-    "summary": "Insider Gaming recently published a ranking exploring the most attractive characters featured in Grand Theft Auto 6. The lighthearted piece dives straight into community conversations surrounding the character designs and appeal of the upcoming blockbuster's cast.",
+    "id": "5fa327646041077d",
+    "title": "6 Indie Game Awards Reveals We Still Obsessed With",
+    "summary": "Following recent gaming showcases, several standout indie projects have captured player attention with promising trailers. From spiritual successors to unique co-op experiences, these six titles deserve a spot on your Steam wishlist.",
     "content": [
-      "As anticipation builds for Rockstar Games' upcoming blockbuster, discussions surrounding Grand Theft Auto 6 have expanded beyond core gameplay mechanics and open-world features into character aesthetics. A recent feature published by Insider Gaming tackles the community's curiosity by ranking the sexiest characters set to appear in the game.",
-      "While official promotional material has primarily focused on protagonists Jason and Lucia alongside glimpses of Vice City's vibrant criminal underworld, players are already examining every visual detail released by Rockstar. Character design has always been a major hallmark of the franchise, blending cinematic realism with the series' signature satirical edge.",
-      "The publication of character rankings highlights the massive cultural footprint and hyper-fixation the fanbase maintains ahead of the game's release. Every screenshot, trailer frame, and character model is heavily scrutinized and celebrated across various online forums and social media channels.",
-      "As fans continue to dissect promotional assets and speculate about the storyline involving Jason and Lucia, character appreciation remains a prominent fixture of pre-release community culture. Rockstar's dedication to high-fidelity character animation ensures that the cast will remain a central talking point right up until launch."
+      "The recent gaming awards season and surrounding livestreams delivered an overwhelming wave of announcements, shining a spotlight on heavy hitters as well as creative indie gems. Amidst the massive headlines, several titles from award-winning developers deserve a closer look for anyone looking to expand their Steam wishlist.",
+      "Visai Games, the studio behind 2023's acclaimed Venba, returns with Veera, a stylish action game starring a group of kids dealing with the cosmic repercussions of killing God. Meanwhile, Rundisc is following up their meditative language puzzle game Chants of Sennaar with The Fall of Sil Myrrha, featuring similar brainy puzzles and vibrant visuals alongside much higher stakes.",
+      "Sabotage Studio of Sea of Stars fame is shifting toward PlayStation 2 nostalgia with Ovates of the Wheel, a low-poly action-adventure game evoking lost classics. Ustwo Games, the studio behind Monument Valley, is taking a different route with Hoot, letting players fly around the French countryside as an owl helping animals while causing chaotic avian mischief.",
+      "For fans of challenging gameplay, the creators of Salt and Sanctuary are returning with the 2D Soulslike sequel Salt and Sacrilege, featuring tough bosses, co-op play, and a revamped skill tree. Additionally, Outerloop Games is prepping Chums for 2027, a chaotic eight-player co-op horror fishing game where friends navigate a rickety boat to avoid mutated fish."
     ],
     "highlights": [
-      "Insider Gaming released a ranking exploring the most attractive characters in GTA 6.",
-      "Fan discussions continue to focus heavily on character models and aesthetic design.",
-      "Anticipation remains at an all-time high for Rockstar's upcoming open-world title."
+      "Visai Games announced Veera, a stylish action game about kids who killed God.",
+      "The Fall of Sil Myrrha brings back Rundisc's brainy puzzles and vibrant visuals.",
+      "Sabotage Studio leans into PS2 nostalgia with the low-poly action-adventure Ovates of the Wheel.",
+      "Salt and Sacrilege and Chums offer exciting new cooperative and Soulslike experiences."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
@@ -2615,83 +2667,33 @@
         "Reddit",
         "YouTube"
       ],
-      "summary": "Fans across social media are actively discussing every piece of media released for Grand Theft Auto 6, ranging from technical fidelity to character designs. While some discussions lean into humorous debates about character appeal, others center on general excitement and expectations for the franchise's return.",
+      "summary": "Gamers across social media are expressing immense excitement for these indie announcements, particularly praising the creative premises and pedigree of studios like Sabotage and Visai. Many users are highlighting how these smaller titles often overshadow massive AAA reveals due to their unique artistic direction and gameplay hooks.",
       "viewpoints": [
         {
-          "stance": "Excited for Character Depth",
-          "detail": "Many players believe Rockstar's focus on realistic character models will elevate the storytelling and immersion in Vice City. Fans are eager to see how the dynamic between Jason and Lucia plays out in the final game."
+          "stance": "Indie Innovation",
+          "detail": "Fans are arguing that indie developers consistently deliver fresher and more compelling concepts than major blockbuster studios."
         },
         {
-          "stance": "Over-Analysis Fatigue",
-          "detail": "Some community members feel that obsessing over minor visual details or character rankings is premature given how little gameplay has actually been shown. They prefer to wait for substantial trailers or hands-on previews before judging the cast."
+          "stance": "Wishlist Overload",
+          "detail": "Community members are joking that the sheer volume of incredible indie games shown lately is making it impossible to keep up with their wishlists."
         }
       ]
     },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
+    "category": "PC",
+    "gameTitle": "",
+    "gameScale": "Indie",
+    "fanbaseScore": 7,
     "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "Fall 2025",
+    "releaseWindow": "2027",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
     "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_lombank_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-21T21:23:28.000Z"
-  },
-  {
-    "id": "d9819e45510415e0",
-    "title": "FaZe Clan Unveils Revamped FaZe Up Next CS2 Academy Roster",
-    "summary": "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster. This update is part of the ongoing FaZe Up Next academy project aimed at nurturing fresh talent.",
-    "content": [
-      "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster, marking a significant update for the organization's developmental pipeline. The fresh talent additions are part of the ongoing FaZe Up Next academy project, which focuses on identifying and cultivating rising players in the competitive scene.",
-      "Academy rosters serve as crucial stepping stones for aspiring esports athletes looking to break into the tier-one competitive circuit. By expanding and revamping their developmental lineup, FaZe Clan continues to invest in the grassroots level of Counter-Strike 2 esports.",
-      "The announcement highlights the organization's commitment to maintaining a competitive edge through both elite main rosters and structured talent pipelines. Fans and industry observers have closely monitored academy projects as major organizations increasingly look to homegrown talent for future success.",
-      "Further details regarding the exact player roster, coaching staff, and upcoming tournament schedules for the revamped academy team are expected to be revealed by the organization as the competitive season progresses."
-    ],
-    "highlights": [
-      "FaZe Clan signs four new players to its Counter-Strike academy roster.",
-      "The signings are part of the FaZe Up Next academy project.",
-      "The initiative focuses on nurturing and scouting fresh talent for competitive CS2."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing excitement over FaZe Clan's continued investment in grassroots esports talent. Many community members are eager to see how the new academy players will perform in upcoming developmental tournaments.",
-      "viewpoints": [
-        {
-          "stance": "Talent Development Support",
-          "detail": "Fans praise the organization for investing in young, up-and-coming players rather than solely relying on established star transfers. Many believe robust academy systems are essential for the long-term health of the competitive scene."
-        },
-        {
-          "stance": "Curiosity on Performance",
-          "detail": "Some community members are eager to see how quickly this newly formed academy lineup can gel against other tier-two developmental teams. Observers are watching closely to see if any of these prospects will eventually transition to the main roster."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Counter-Strike 2",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/faze-unveil-revamped-faze-up-next-cs2-academy-roster",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
-    "publishedAt": "2026-12-22T13:50:26.000Z"
+    "source": "Polygon",
+    "url": "https://www.polygon.com/wishlister-dec-22",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-22T22:47:31.000Z"
   },
   {
     "id": "32c0f03f750b71a5",
@@ -2744,20 +2746,19 @@
     "publishedAt": "2026-12-21T10:28:20.000Z"
   },
   {
-    "id": "4fb6dcabf6aec4e0",
-    "title": "IO Interactive Confirms 007 First Light Sequel Features an Original Story",
-    "summary": "Following the recent announcement of the 007 First Light sequel, developer IO Interactive has officially confirmed that the game will feature an entirely original narrative separate from the upcoming movie franchise. Fans have been eager to learn how the studio plans to handle James Bond's latest interactive outing.",
+    "id": "9fcc04a87a4dd89c",
+    "title": "Ranking the Hottest GTA 6 Characters: Who Are the Sexiest Faces in Vice City?",
+    "summary": "Insider Gaming recently published a ranking exploring the most attractive characters featured in Grand Theft Auto 6. The lighthearted piece dives straight into community conversations surrounding the character designs and appeal of the upcoming blockbuster's cast.",
     "content": [
-      "IO Interactive has provided fresh details regarding the newly announced 007 First Light sequel, clarifying that the game's plot will stand entirely on its own. While the studio is best known for its work on the Hitman franchise, expectations are high for their take on the iconic British secret agent.",
-      "The confirmation comes directly on the heels of the initial sequel announcement, which caught the attention of stealth-action and espionage fans worldwide. By steering clear of direct movie tie-ins, the developers have more creative freedom to craft a unique origin story for Bond.",
-      "Players have long debated whether licensed video games should follow cinematic universes or carve out their own alternate timelines. IO Interactive's decision to pursue an independent storyline signals a commitment to original gameplay pacing and narrative depth tailored specifically for an interactive medium.",
-      "Further details on the platform availability, exact gameplay mechanics, and release window remain under wraps for now. However, the studio's track record suggests that more in-depth reveals will follow as development progresses further."
+      "As anticipation builds for Rockstar Games' upcoming blockbuster, discussions surrounding Grand Theft Auto 6 have expanded beyond core gameplay mechanics and open-world features into character aesthetics. A recent feature published by Insider Gaming tackles the community's curiosity by ranking the sexiest characters set to appear in the game.",
+      "While official promotional material has primarily focused on protagonists Jason and Lucia alongside glimpses of Vice City's vibrant criminal underworld, players are already examining every visual detail released by Rockstar. Character design has always been a major hallmark of the franchise, blending cinematic realism with the series' signature satirical edge.",
+      "The publication of character rankings highlights the massive cultural footprint and hyper-fixation the fanbase maintains ahead of the game's release. Every screenshot, trailer frame, and character model is heavily scrutinized and celebrated across various online forums and social media channels.",
+      "As fans continue to dissect promotional assets and speculate about the storyline involving Jason and Lucia, character appreciation remains a prominent fixture of pre-release community culture. Rockstar's dedication to high-fidelity character animation ensures that the cast will remain a central talking point right up until launch."
     ],
     "highlights": [
-      "IO Interactive confirms the 007 First Light sequel will feature its own original story.",
-      "The narrative will remain separate from any upcoming movie releases.",
-      "The announcement follows closely behind the initial reveal of the project.",
-      "Specific release windows and platform details have not yet been disclosed."
+      "Insider Gaming released a ranking exploring the most attractive characters in GTA 6.",
+      "Fan discussions continue to focus heavily on character models and aesthetic design.",
+      "Anticipation remains at an all-time high for Rockstar's upcoming open-world title."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
@@ -2766,33 +2767,33 @@
         "Reddit",
         "YouTube"
       ],
-      "summary": "Fans on social media are expressing excitement over IO Interactive's creative freedom to build a standalone Bond universe. Many users are comparing the studio's pedigree with Hitman to what they expect from a high-stakes espionage thriller, while others are eager to see the first gameplay trailers.",
+      "summary": "Fans across social media are actively discussing every piece of media released for Grand Theft Auto 6, ranging from technical fidelity to character designs. While some discussions lean into humorous debates about character appeal, others center on general excitement and expectations for the franchise's return.",
       "viewpoints": [
         {
-          "stance": "Original Story Praise",
-          "detail": "Many players believe that avoiding a direct movie tie-in allows the developers to craft a much better pacing and narrative structure. A standalone plot ensures freedom from cinematic constraints."
+          "stance": "Excited for Character Depth",
+          "detail": "Many players believe Rockstar's focus on realistic character models will elevate the storytelling and immersion in Vice City. Fans are eager to see how the dynamic between Jason and Lucia plays out in the final game."
         },
         {
-          "stance": "Cautious Optimism",
-          "detail": "Some community members are withholding ultimate judgment until they see actual gameplay footage and learn more mechanics. They want to ensure the stealth elements match IO Interactive's previous high standards."
+          "stance": "Over-Analysis Fatigue",
+          "detail": "Some community members feel that obsessing over minor visual details or character rankings is premature given how little gameplay has actually been shown. They prefer to wait for substantial trailers or hands-on previews before judging the cast."
         }
       ]
     },
-    "category": "Industry",
-    "gameTitle": "007 First Light",
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
     "gameScale": "AAA",
-    "fanbaseScore": 9,
+    "fanbaseScore": 10,
     "isUpcoming": true,
     "isRumor": false,
-    "releaseWindow": "TBA",
+    "releaseWindow": "Fall 2025",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 7,
+    "importance": 6,
     "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/007-first-light-sequel-to-have-its-own-story",
-    "image": "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-21T19:29:42.000Z"
+    "url": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_lombank_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-21T21:23:28.000Z"
   },
   {
     "id": "1c448985ffaa8db1",
@@ -2847,6 +2848,57 @@
     "publishedAt": "2026-12-21T14:37:13.000Z"
   },
   {
+    "id": "4fb6dcabf6aec4e0",
+    "title": "IO Interactive Confirms 007 First Light Sequel Features an Original Story",
+    "summary": "Following the recent announcement of the 007 First Light sequel, developer IO Interactive has officially confirmed that the game will feature an entirely original narrative separate from the upcoming movie franchise. Fans have been eager to learn how the studio plans to handle James Bond's latest interactive outing.",
+    "content": [
+      "IO Interactive has provided fresh details regarding the newly announced 007 First Light sequel, clarifying that the game's plot will stand entirely on its own. While the studio is best known for its work on the Hitman franchise, expectations are high for their take on the iconic British secret agent.",
+      "The confirmation comes directly on the heels of the initial sequel announcement, which caught the attention of stealth-action and espionage fans worldwide. By steering clear of direct movie tie-ins, the developers have more creative freedom to craft a unique origin story for Bond.",
+      "Players have long debated whether licensed video games should follow cinematic universes or carve out their own alternate timelines. IO Interactive's decision to pursue an independent storyline signals a commitment to original gameplay pacing and narrative depth tailored specifically for an interactive medium.",
+      "Further details on the platform availability, exact gameplay mechanics, and release window remain under wraps for now. However, the studio's track record suggests that more in-depth reveals will follow as development progresses further."
+    ],
+    "highlights": [
+      "IO Interactive confirms the 007 First Light sequel will feature its own original story.",
+      "The narrative will remain separate from any upcoming movie releases.",
+      "The announcement follows closely behind the initial reveal of the project.",
+      "Specific release windows and platform details have not yet been disclosed."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing excitement over IO Interactive's creative freedom to build a standalone Bond universe. Many users are comparing the studio's pedigree with Hitman to what they expect from a high-stakes espionage thriller, while others are eager to see the first gameplay trailers.",
+      "viewpoints": [
+        {
+          "stance": "Original Story Praise",
+          "detail": "Many players believe that avoiding a direct movie tie-in allows the developers to craft a much better pacing and narrative structure. A standalone plot ensures freedom from cinematic constraints."
+        },
+        {
+          "stance": "Cautious Optimism",
+          "detail": "Some community members are withholding ultimate judgment until they see actual gameplay footage and learn more mechanics. They want to ensure the stealth elements match IO Interactive's previous high standards."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "007 First Light",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/007-first-light-sequel-to-have-its-own-story",
+    "image": "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-21T19:29:42.000Z"
+  },
+  {
     "id": "fead9a38a2252e80",
     "title": "Why Almost 90% of Grand Theft Auto 6 Players Still Haven't Finished the Campaign",
     "summary": "Data from trophy tracking sites reveals that the vast majority of Grand Theft Auto 6 players have not rolled credits on the massive open-world game yet. While millions have jumped into the blockbuster title, most players get completely sidetracked by side activities and open-world exploration once they hit Chapter 3.",
@@ -2899,6 +2951,56 @@
     "publishedAt": "2026-12-21T16:09:46.000Z"
   },
   {
+    "id": "d9819e45510415e0",
+    "title": "FaZe Clan Unveils Revamped FaZe Up Next CS2 Academy Roster",
+    "summary": "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster. This update is part of the ongoing FaZe Up Next academy project aimed at nurturing fresh talent.",
+    "content": [
+      "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster, marking a significant update for the organization's developmental pipeline. The fresh talent additions are part of the ongoing FaZe Up Next academy project, which focuses on identifying and cultivating rising players in the competitive scene.",
+      "Academy rosters serve as crucial stepping stones for aspiring esports athletes looking to break into the tier-one competitive circuit. By expanding and revamping their developmental lineup, FaZe Clan continues to invest in the grassroots level of Counter-Strike 2 esports.",
+      "The announcement highlights the organization's commitment to maintaining a competitive edge through both elite main rosters and structured talent pipelines. Fans and industry observers have closely monitored academy projects as major organizations increasingly look to homegrown talent for future success.",
+      "Further details regarding the exact player roster, coaching staff, and upcoming tournament schedules for the revamped academy team are expected to be revealed by the organization as the competitive season progresses."
+    ],
+    "highlights": [
+      "FaZe Clan signs four new players to its Counter-Strike academy roster.",
+      "The signings are part of the FaZe Up Next academy project.",
+      "The initiative focuses on nurturing and scouting fresh talent for competitive CS2."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing excitement over FaZe Clan's continued investment in grassroots esports talent. Many community members are eager to see how the new academy players will perform in upcoming developmental tournaments.",
+      "viewpoints": [
+        {
+          "stance": "Talent Development Support",
+          "detail": "Fans praise the organization for investing in young, up-and-coming players rather than solely relying on established star transfers. Many believe robust academy systems are essential for the long-term health of the competitive scene."
+        },
+        {
+          "stance": "Curiosity on Performance",
+          "detail": "Some community members are eager to see how quickly this newly formed academy lineup can gel against other tier-two developmental teams. Observers are watching closely to see if any of these prospects will eventually transition to the main roster."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Counter-Strike 2",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/faze-unveil-revamped-faze-up-next-cs2-academy-roster",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
+    "publishedAt": "2026-12-22T13:50:26.000Z"
+  },
+  {
     "id": "ed51e7d507476df9",
     "title": "Legendary Actor Lance Henriksen, Voice of Mass Effect's Admiral Hackett, Passes Away at 84",
     "summary": "Renowned character actor Lance Henriksen, celebrated for his iconic roles in Aliens and The Terminator alongside unforgettable video game performances in Mass Effect and Call of Duty, has passed away at the age of 84. His family confirmed he died on Thursday in Washington state, leaving behind a massive legacy in both Hollywood cinema and interactive gaming.",
@@ -2949,107 +3051,5 @@
     "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died",
     "image": "https://cdn.mos.cms.futurecdn.net/ikdrdZEHN6ZA6tHYPW5LMF-1920-80.jpg",
     "publishedAt": "2026-12-21T11:52:37.000Z"
-  },
-  {
-    "id": "02b8b0f4930b0733",
-    "title": "Xbox's Fable and Forza Horizon 6 Dominate PS5 2027 Pre-Order Charts",
-    "summary": "Market analysis data reveals that Xbox titles Fable and Forza Horizon 6 are ranking near the top of pre-order lists for PlayStation 5 in 2027. This high demand on a rival platform could significantly influence Microsoft's future console exclusivity strategy.",
-    "content": [
-      "Xbox is bringing two of its biggest upcoming releases to PlayStation 5 in 2027, and Sony console owners are already placing heavy pre-orders. According to estimates by market analysis firm Alinea Analytics, Forza Horizon 6 ranked at number two and Fable placed at number five on a list of the most pre-ordered games for 2027 on PS5.",
-      "The rankings are determined by estimated pre-order revenue rather than raw copies sold. This revenue-based metric explains why titles like the free-to-play anime-inspired game Ananta occupy spots like number ten due to early spending on in-game items and cosmetics ahead of its January launch.",
-      "Analyst Rhys Elliott noted that how these multi-platform releases perform could dictate Microsoft's long-term hardware approach. Generating massive revenue on a platform with a larger installed base could eliminate traditional console exclusivity in future boardroom decisions, especially following recent cost-cutting restructuring campaigns under Xbox leadership.",
-      "Meanwhile, the number one spot on the pre-order chart belongs to a PlayStation first-party single-player title, God of War Laufey, which has already pulled in an estimated $20 million in pre-orders five months before release. The top 10 list also features other high-profile 2027 projects such as Final Fantasy 7 Revelation, Tomb Raider: Legacy of Atlantis, Metro 2039, Stranger than Heaven, and Persona 4 Revival, with eight of the ten games scheduled to release by the end of February.",
-      "Eurogamer previously previewed Fable behind closed doors during the summer, leaving critics enthusiastic about its potential to recapture the charm of the original franchise."
-    ],
-    "highlights": [
-      "Forza Horizon 6 and Fable rank at numbers two and five respectively on PS5 2027 pre-order revenue lists.",
-      "Market analysts suggest high sales on PlayStation could permanently alter Microsoft's multi-platform and exclusivity strategies.",
-      "God of War Laufey holds the top pre-order spot for PS5, generating $20 million months ahead of its launch."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers across social media are discussing the shifting landscape of console exclusivity as traditional Xbox heavy-hitters appear prominently on PlayStation pre-order charts. While many players are excited about the prospect of playing games like Fable and Forza Horizon 6 regardless of hardware, others debate what this means for the future of Xbox as a dedicated console ecosystem.",
-      "viewpoints": [
-        {
-          "stance": "Pro-Multiplatform",
-          "detail": "Many players believe bringing major first-party games to rival platforms is a win for accessibility and player choice. They argue that healthy software sales benefit developers and ensure franchises continue to thrive."
-        },
-        {
-          "stance": "Exclusivity Concern",
-          "detail": "Some long-time fans worry that abandoning console exclusivity devalues the Xbox hardware ecosystem. They fear that a lack of unique hardware selling points could harm the brand's long-term hardware viability."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Fable",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
-    "image": "https://assetsio.gnwcdn.com/2027-ps5-most-pre-ordered-games-alinea-1.jpeg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-21T11:45:00.000Z"
-  },
-  {
-    "id": "447dfe43f0d2a9e6",
-    "title": "Unseen Footage of Cancelled Mass Effect Universe Project Surfaces Online",
-    "summary": "Newly leaked development footage has appeared online, offering gamers a rare look at the gameplay for a cancelled Mass Effect Universe project. The discovery has quickly sparked curiosity across the gaming community regarding what could have been.",
-    "content": [
-      "New in-development footage for Mass Effect Universe has recently surfaced online, giving fans an unexpected glimpse into a cancelled title within the beloved franchise. The leaked video showcases early gameplay elements from the project, though details surrounding its original scope remain scarce.",
-      "The emergence of this footage highlights the often turbulent behind-the-scenes nature of game development, where ambitious spin-offs and side projects are frequently scrapped by major studios before ever seeing the light of day. Fans of the franchise have long been eager for any new content set in the Mass Effect universe, making this leak a major point of interest.",
-      "As the footage continues to circulate across various gaming forums and social media platforms, questions are being raised about what specific stage of development the project reached before its cancellation. However, neither the publisher nor the development team has officially commented on the newly surfaced material.",
-      "This discovery serves as another reminder of the vast amounts of unreleased content that occasionally escape from internal studio archives. For longtime fans of the sci-fi RPG series, it provides a bittersweet look at a path the franchise ultimately chose not to pursue."
-    ],
-    "highlights": [
-      "Development footage for a cancelled Mass Effect Universe project leaked online.",
-      "The video provides a rare look at early gameplay and project concepts.",
-      "Fans have reacted with strong curiosity and nostalgia across social media platforms.",
-      "No official statements have been released by the studio regarding the leak."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Community reaction is split between intense fascination over seeing lost game footage and disappointment that the project was never completed. Many fans are dissecting every second of the video for clues about the game's mechanics, while others question the ethics of sharing leaked internal development files.",
-      "viewpoints": [
-        {
-          "stance": "Fascinated Archeology",
-          "detail": "Many players are thrilled to get any window into cancelled BioWare projects, comparing it to historical gaming artifacts. They argue that seeing raw development builds helps the community appreciate the realities of game design."
-        },
-        {
-          "stance": "Skeptical Caution",
-          "detail": "Other community members warn against reading too much into early prototypes that were clearly abandoned for valid reasons. They believe focusing on leaked scraps only stirs up unnecessary speculation about games that were never meant to be released."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Mass Effect Universe",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/new-mass-effect-universe-development-footage-surfaces-online",
-    "image": "https://kotaku.com/app/uploads/2026/10/meuniverse-1280x720.jpg",
-    "publishedAt": "2026-12-21T20:41:12.000Z"
   }
 ]

@@ -1,4 +1,10 @@
 {
+  "https://assetsio.gnwcdn.com/crimson-desert-screen-crop-1.jpg?width=1200&quality=85&format=jpg&auto=webp::crimson desert": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game screenshot or promotional art directly from Crimson Desert, featuring the protagonist and his companions in a dramatic battle-ready formation. I",
+    "checkedAt": "2026-12-24T10:02:01.563Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22149022/two_towers_4k_eye_of_sauron.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::fortnite": {
     "ok": true,
     "score": 8,
@@ -17,11 +23,23 @@
     "reason": "The image is an in-game screenshot from Deadlock featuring a Christmas-themed update with holiday decorations, perfectly matching the article headline.",
     "checkedAt": "2026-12-24T06:02:46.542Z"
   },
+  "https://kotaku.com/app/uploads/2026/12/rbotato.jpg::topic:valve-takes-indie-rogue": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image depicts gameplay from the indie roguelike game 'Brotato', but the article is an industry news piece about Steam Workshop being taken offline due to a malware flood affect",
+    "checkedAt": "2026-12-24T06:02:16.179Z"
+  },
   "https://assetsio.gnwcdn.com/world-of-warcraft-skyborne-jpg.jpg?width=1200&quality=85&format=jpg&auto=webp::world of warcraft": {
     "ok": true,
     "score": 9,
     "reason": "The image features a high-quality cinematic still from World of Warcraft, displaying a sharp, vibrant close-up portrait with glowing eyes that is exceptionally well-suited as a gam",
     "checkedAt": "2026-12-24T04:02:44.302Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/rbotato.jpg::topic:valve-force-take-belov": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly depicts gameplay from the indie roguelike game 'Brotato', which is directly relevant to the article about an indie roguelike's Steam Workshop being targeted by ma",
+    "checkedAt": "2026-12-24T04:02:30.248Z"
   },
   "https://cdn.mos.cms.futurecdn.net/ow87x43UfLhj9G4EbyBbGZ-1920-80.jpg::lego the incredibles": {
     "ok": true,
@@ -1523,12 +1541,6 @@
     "reason": "The image features promotional key art showing characters from the Nioh franchise, directly fitting the discussion about Nioh 3 and potential future installments. It is visually st",
     "checkedAt": "2026-12-14T16:04:48.452Z"
   },
-  "https://kotaku.com/app/uploads/2026/12/titsass-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character with subtitles matching the headline exactly, making it extremely relevant and visually",
-    "checkedAt": "2026-12-14T10:01:57.207Z"
-  },
   "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=1200&quality=85&format=jpg&auto=webp::until dawn 2": {
     "ok": true,
     "score": 8,
@@ -1595,23 +1607,11 @@
     "reason": "The image is a high-quality, clear in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the headline about the game's release and online mode details. The compos",
     "checkedAt": "2026-12-10T12:01:59.777Z"
   },
-  "https://kotaku.com/app/uploads/2026/12/rbotato.jpg::topic:valve-takes-indie-rogue": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image depicts gameplay from the indie roguelike game 'Brotato', but the article is an industry news piece about Steam Workshop being taken offline due to a malware flood affect",
-    "checkedAt": "2026-12-24T06:02:16.179Z"
-  },
   "https://kotaku.com/app/uploads/2026/12/WOW-year-in-review-1280x720.jpg::world of warcraft": {
     "ok": false,
     "score": 4,
     "reason": "The image is relevant to World of Warcraft as it features classic key art depicting iconic characters and the landscape, but it is marred by a large third-party watermark/logo ('Ko",
     "checkedAt": "2026-12-24T04:02:39.944Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/rbotato.jpg::topic:valve-force-take-belov": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly depicts gameplay from the indie roguelike game 'Brotato', which is directly relevant to the article about an indie roguelike's Steam Workshop being targeted by ma",
-    "checkedAt": "2026-12-24T04:02:30.248Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25331011/3_Body_Problem_n_S1_E3_00_14_55_07RC.jpg_3_Body_Problem_n_S1_E3_00_14_55_07RC.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::topic:netfl-sci-block-offic": {
     "ok": false,
@@ -2470,6 +2470,12 @@
     "score": 9,
     "reason": "The image features high-quality promotional artwork or in-game key art depicting dark fantasy armor, gothic architecture, and dynamic combat fitting for Lords of the Fallen 2. It i",
     "checkedAt": "2026-12-14T12:02:07.180Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/titsass-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character with subtitles matching the headline exactly, making it extremely relevant and visually",
+    "checkedAt": "2026-12-14T10:01:57.207Z"
   },
   "https://assetsio.gnwcdn.com/armed-fantasia_7RU1wFs.jpg?width=1200&quality=85&format=jpg&auto=webp::armed fantasia": {
     "ok": true,
@@ -3388,11 +3394,5 @@
     "score": 9,
     "reason": "The image features a high-quality, striking shot of Darth Revan from Star Wars: Knights of the Old Republic, perfectly matching the headline about the KOTOR Remake trailer leak. Th",
     "checkedAt": "2026-12-10T10:02:39.227Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-02-at-2-30-19-pm.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:final-fanta-17-proba": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features classic Yoshitaka Amano artwork associated with the Final Fantasy franchise, making it relevant to an article about Final Fantasy 17. The illustration is vibrant",
-    "checkedAt": "2026-12-10T10:01:50.751Z"
   }
 }
