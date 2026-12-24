@@ -150,6 +150,57 @@
     "publishedAt": "2026-12-23T22:30:16.000Z"
   },
   {
+    "id": "5c3ebbe622f852f6",
+    "title": "Valve Takes Indie Roguelike Steam Workshop Offline After Malware Flood",
+    "summary": "Valve has been forced to temporarily disable the Steam Workshop for a beloved indie roguelike game after the community hub was heavily flooded with malicious AI-generated malware mods. This incident highlights the escalating challenge platforms face with fraudulent and dangerous content slipping past initial moderation systems.",
+    "content": [
+      "Valve has taken swift action regarding a popular indie roguelike by taking its Steam Workshop offline following a severe security breach. The workshop page, which normally serves as a hub for player-created content and custom modifications, became completely unusable after bad actors flooded the system with deceptive uploads.",
+      "Investigation into the incident revealed that the malicious files were predominantly AI-generated malware disguised as legitimate community mods. Players who downloaded these corrupted files risked compromising their personal systems, bringing the platform's ongoing struggle with low-effort or fraudulent content to a critical tipping point.",
+      "This situation has intensified discussions across the gaming community regarding digital storefront safety and the automated moderation tools currently in place. As generative tools make it easier for bad actors to mass-produce deceptive software, platforms like Steam face mounting pressure to implement more robust screening processes.",
+      "At present, Valve has not announced a definitive timeline for when the affected Steam Workshop will safely reopen to the public. Developers and players alike are awaiting further updates as the platform works to purge the remaining malicious entries and secure the infrastructure against future attacks."
+    ],
+    "highlights": [
+      "Steam Workshop disabled for a beloved indie roguelike game",
+      "Hub flooded with malicious AI-generated malware disguised as mods",
+      "Highlights ongoing platform security and moderation challenges",
+      "Valve working to purge malicious files and restore safe access"
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Gamers and developers on social media are expressing intense frustration over the growing influx of AI-generated slop and security threats infiltrating digital storefronts. Many are calling on Valve to drastically improve their proactive screening measures to protect players from downloading harmful software disguised as community creations.",
+      "viewpoints": [
+        {
+          "stance": "Platform Accountability",
+          "detail": "Many users argue that Valve needs to implement stricter, manual verification processes for workshop uploads to prevent malware from reaching the public. They believe current automated systems are entirely inadequate against malicious actors leveraging modern AI tools."
+        },
+        {
+          "stance": "Developer Sympathy",
+          "detail": "Community members have expressed strong sympathy for the indie developers whose game reputation and community spaces are being hijacked by bad actors. They emphasize that creators should not bear the burden of policing security flaws on major digital distribution platforms."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "AI Malware Backlash",
+    "isTrending": true,
+    "importance": 8,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992",
+    "image": "https://kotaku.com/app/uploads/2026/12/rbotato.jpg",
+    "publishedAt": "2026-12-23T20:52:07.000Z"
+  },
+  {
     "id": "ae88d1a1a0286b5b",
     "title": "Grand Theft Auto 6 Lucia Actor Manni Perez Shines in New Travis Scott Music Video",
     "summary": "Manni Perez, the actor portraying Lucia in Grand Theft Auto 6, stars in a new Travis Scott music video where she kicks ass and brings her iconic character energy to life. Fans are celebrating her appearance as the much-anticipated game continues to dominate gaming culture.",
@@ -250,6 +301,57 @@
     "url": "https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_horsesmystery_lead2.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-23T19:23:08.000Z"
+  },
+  {
+    "id": "c31671bd6c3fd415",
+    "title": "World of Warcraft's Tumultuous Year: A Tale of Highs and Lows",
+    "summary": "World of Warcraft experienced a remarkably eventful year, marked by both incredible achievements and severe challenges. Players and critics alike noted the contrasting realities of the game's ongoing evolution.",
+    "content": [
+      "World of Warcraft recently concluded a period that can only be described as a mixture of extraordinary success and significant difficulty. As one of the enduring pillars of the MMORPG genre, the game continues to captivate millions of loyal players worldwide.",
+      "Throughout this timeframe, developers introduced substantial content updates and expansions that invigorated the player base and brought back many lapsed adventurers. These positive additions showcased the team's ability to craft compelling narratives and engaging gameplay loops.",
+      "However, the year was not without its notable drawbacks and community frustrations. Technical hurdles, balancing issues, and certain creative decisions sparked widespread debates and criticism across various digital forums.",
+      "Ultimately, this duality has defined the recent era of World of Warcraft. The community remains deeply invested in the game's trajectory, keenly watching how the developers will address ongoing concerns moving forward."
+    ],
+    "highlights": [
+      "World of Warcraft experienced both massive successes and notable hurdles.",
+      "New content updates successfully re-engaged a large portion of the player base.",
+      "Technical issues and design choices sparked intense community debates.",
+      "Players remain highly invested in the game's future direction."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Social media users are heavily divided when discussing the state of World of Warcraft. While many praise the ambitious content updates and nostalgic highs, others voice intense frustration over balancing decisions and technical hiccups.",
+      "viewpoints": [
+        {
+          "stance": "Praising the Content",
+          "detail": "Many veteran players feel that recent updates have revitalized the game's core identity and delivered some of the best experiences in years. They commend the developers for listening to long-standing community feedback."
+        },
+        {
+          "stance": "Voicing Frustration",
+          "detail": "Conversely, critics point out persistent technical flaws and questionable design choices that hinder the overall experience. They argue that certain updates fell short of addressing fundamental issues within the game."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "World of Warcraft",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/the-state-of-world-of-warcraft-in-2026-2001012353",
+    "image": "https://assetsio.gnwcdn.com/world-of-warcraft-skyborne-jpg.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-23T20:00:09.000Z"
   },
   {
     "id": "99bb36fdde60efe7",
@@ -456,57 +558,6 @@
     "publishedAt": "2026-12-23T17:05:16.000Z"
   },
   {
-    "id": "1bdb74bc2b014937",
-    "title": "PlatinumGames Officially Confirms Hideki Kamiya's Project GG Is On Hold",
-    "summary": "Nearly seven years after its initial reveal, PlatinumGames has confirmed that the kaiju-fighting action game Project GG is officially on hold. Studio leadership cited a need to rethink internal development processes and prioritize a new mystery project.",
-    "content": [
-      "PlatinumGames has finally provided an official update on Project GG, revealing that the kaiju-fighting action game is currently on hold. The status of the game, which was first announced in February 2020, came to light during a recent studio roundtable featuring president and CEO Atsushi Inaba.",
-      "Inaba explained that development fell victim to shifting priorities and changes in how the studio approaches game design. Since assuming the top role in 2022, Inaba recognized that PlatinumGames had struggled to carry large-scale games to the finish line using their traditional trial-and-error development style.",
-      "The warning signs for Project GG had accumulated over the years, notably with director Hideki Kamiya leaving the studio in 2023 and all traces of the game being removed from PlatinumGames' website in 2025. Inaba confirmed that the project was being built using the old methods, and the fragility of its foundation ultimately forced the studio to suspend it.",
-      "Vice president and chief business officer Takao Yamane added that the studio opted to prioritize another unannounced project that they wanted to build even more strongly. While Yamane left the door open for a potential return to Project GG in the future, the departure of Kamiya and the studio's broader strategic shift make its eventual revival uncertain."
-    ],
-    "highlights": [
-      "Project GG is officially on hold nearly seven years after its 2020 reveal.",
-      "Studio CEO Atsushi Inaba cited unsustainable development methods and a need to restructure how PlatinumGames makes games.",
-      "Director Hideki Kamiya left the studio in 2023, and references to the game were scrubbed from the official website in 2025.",
-      "Leadership confirmed they shifted focus to prioritize another unannounced project."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing disappointment over the indefinite suspension of Project GG, though many are unsurprised given the lack of news since 2020. Some community members view the pause as a necessary reality check for PlatinumGames after years of development struggles, while others mourn the potential loss of Hideki Kamiya's planned superhero trilogy climax.",
-      "viewpoints": [
-        {
-          "stance": "Expected Outcome",
-          "detail": "Many players noted that with Hideki Kamiya leaving the studio and years of absolute silence, an official pause was writing on the wall. They feel relieved to finally get closure rather than false hope."
-        },
-        {
-          "stance": "Studio Restructuring Support",
-          "detail": "Some fans believe that PlatinumGames desperately needed to overhaul its chaotic development pipeline to avoid employee burnout and studio closure. They hope pausing the project leads to healthier and more stable game releases."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Project GG",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBD",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good",
-    "image": "https://cdn.mos.cms.futurecdn.net/igajSXiy2ZCVAo7VLQEyMU-1920-80.jpg",
-    "publishedAt": "2026-12-23T17:23:59.000Z"
-  },
-  {
     "id": "6778e27b18236a32",
     "title": "The 10 Worst Games of 2026, Ranked According to Metacritic",
     "summary": "While 2026 brought phenomenal hits like Fire Emblem: Fortune's Weave and Grand Theft Auto 6, it also delivered its fair share of major disappointments. Review aggregation site Metacritic highlights the lowest-rated titles of the year, ranging from poorly executed spin-offs to ambition-heavy indie disasters.",
@@ -556,6 +607,57 @@
     "url": "https://www.polygon.com/worst-games-2026-metacritic-scores",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/agefield-high-rock-the-school.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-23T14:00:17.000Z"
+  },
+  {
+    "id": "1bdb74bc2b014937",
+    "title": "PlatinumGames Officially Confirms Hideki Kamiya's Project GG Is On Hold",
+    "summary": "Nearly seven years after its initial reveal, PlatinumGames has confirmed that the kaiju-fighting action game Project GG is officially on hold. Studio leadership cited a need to rethink internal development processes and prioritize a new mystery project.",
+    "content": [
+      "PlatinumGames has finally provided an official update on Project GG, revealing that the kaiju-fighting action game is currently on hold. The status of the game, which was first announced in February 2020, came to light during a recent studio roundtable featuring president and CEO Atsushi Inaba.",
+      "Inaba explained that development fell victim to shifting priorities and changes in how the studio approaches game design. Since assuming the top role in 2022, Inaba recognized that PlatinumGames had struggled to carry large-scale games to the finish line using their traditional trial-and-error development style.",
+      "The warning signs for Project GG had accumulated over the years, notably with director Hideki Kamiya leaving the studio in 2023 and all traces of the game being removed from PlatinumGames' website in 2025. Inaba confirmed that the project was being built using the old methods, and the fragility of its foundation ultimately forced the studio to suspend it.",
+      "Vice president and chief business officer Takao Yamane added that the studio opted to prioritize another unannounced project that they wanted to build even more strongly. While Yamane left the door open for a potential return to Project GG in the future, the departure of Kamiya and the studio's broader strategic shift make its eventual revival uncertain."
+    ],
+    "highlights": [
+      "Project GG is officially on hold nearly seven years after its 2020 reveal.",
+      "Studio CEO Atsushi Inaba cited unsustainable development methods and a need to restructure how PlatinumGames makes games.",
+      "Director Hideki Kamiya left the studio in 2023, and references to the game were scrubbed from the official website in 2025.",
+      "Leadership confirmed they shifted focus to prioritize another unannounced project."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing disappointment over the indefinite suspension of Project GG, though many are unsurprised given the lack of news since 2020. Some community members view the pause as a necessary reality check for PlatinumGames after years of development struggles, while others mourn the potential loss of Hideki Kamiya's planned superhero trilogy climax.",
+      "viewpoints": [
+        {
+          "stance": "Expected Outcome",
+          "detail": "Many players noted that with Hideki Kamiya leaving the studio and years of absolute silence, an official pause was writing on the wall. They feel relieved to finally get closure rather than false hope."
+        },
+        {
+          "stance": "Studio Restructuring Support",
+          "detail": "Some fans believe that PlatinumGames desperately needed to overhaul its chaotic development pipeline to avoid employee burnout and studio closure. They hope pausing the project leads to healthier and more stable game releases."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Project GG",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBD",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good",
+    "image": "https://cdn.mos.cms.futurecdn.net/igajSXiy2ZCVAo7VLQEyMU-1920-80.jpg",
+    "publishedAt": "2026-12-23T17:23:59.000Z"
   },
   {
     "id": "1166a946ca83610e",
@@ -660,6 +762,57 @@
     "publishedAt": "2026-12-23T11:17:20.000Z"
   },
   {
+    "id": "5d81ed62815e7af2",
+    "title": "The US Government Is Officially Suing Roblox Over Child Safety Failures",
+    "summary": "The United States government, alongside the states of Pennsylvania and Utah, has filed a massive lawsuit against Roblox and CEO David Baszucki. The FTC alleges the company failed to protect children from predators, deceived parents about safety features, and violated privacy laws.",
+    "content": [
+      "The United States government is officially taking Roblox to court. On Tuesday, the Federal Trade Commission, alongside the states of Pennsylvania and Utah, announced a major lawsuit against the company behind Roblox and its CEO for failing to protect children and teens from predators on the service, deceiving parents and users about safety protections, and violating the Children’s Online Privacy Protection Rule and state laws.",
+      "This federal action adds to a growing list of state-level lawsuits against Roblox over child safety concerns. The suit directly follows a congressional investigation into Roblox regarding allegations of sexual abuse on the platform earlier this year. FTC Chairman Andrew N. Ferguson stated in a news release that Roblox has known for years that its lack of parental oversight exposed children to sexual predators yet consistently failed to take basic steps to address the problem.",
+      "The FTC's complaint alleges that Roblox and co-founder and CEO David Baszucki promoted the gaming site as a safe space for children while prioritizing profits and engagement over child safety. The suit claims the company has not provided proper notice to parents about children's use of the platform, does not require parental involvement for account creation or communication features, and has made existing safety measures difficult to find and use.",
+      "Furthermore, the FTC argues that Roblox's claims of zero tolerance and robust text chat filters are false or misleading, noting that text chat is unfiltered in numerous places on the platform. The commission specifically cited a high-profile case from earlier this year involving an Ohio man indicted for allegedly sexually exploiting and murdering a teenage girl he communicated with through Roblox and League of Legends. The 122-page lawsuit is currently available on the FTC's official website as the company faces intensified legal scrutiny."
+    ],
+    "highlights": [
+      "The FTC and the states of Pennsylvania and Utah filed a lawsuit against Roblox and CEO David Baszucki.",
+      "Roblox is accused of failing to protect children from predators and deceiving parents about safety protections.",
+      "The lawsuit follows a congressional investigation and highlights allegations of inadequate chat filtering and parental controls.",
+      "Federal officials cited a tragic case from earlier this year where a teenager was allegedly exploited and murdered after communicating on the platform."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players and parents on social media are expressing strong concern and outrage over the platform's safety measures following the federal lawsuit. While some community members point out that chat moderation has been a known issue for years, others are debating how effective new parental controls or stricter verification laws will ultimately be.",
+      "viewpoints": [
+        {
+          "stance": "Strict Accountability",
+          "detail": "Many users and parents argue that the platform's heavy reliance on a younger demographic demands absolute safety, making the federal lawsuit a necessary and long-overdue step. Critics on social media feel the company prioritized user engagement metrics over basic child protection."
+        },
+        {
+          "stance": "Platform Responsibility",
+          "detail": "Other community members discuss the immense challenge of moderating a massive user-generated content ecosystem housing millions of daily active players. While acknowledging the severe dangers highlighted in the suit, some debate where platform responsibility ends and parental supervision begins."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Roblox",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Child Safety Lawsuit",
+    "isTrending": false,
+    "importance": 10,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/millions-of-immersive-experiences-on-roblox-2.png?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-22T21:20:51.000Z"
+  },
+  {
     "id": "c3cd5f037bf5a503",
     "title": "Mortal Shell 2 Smashes One Million Sales Milestone In Just Four Months",
     "summary": "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold across PC, PS5, and Xbox Series X/S within four months of its August release. Publisher Playstack and developer Cold Symmetry celebrated the achievement, noting it reached the milestone six times faster than the original game.",
@@ -710,57 +863,6 @@
     "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
     "image": "https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-23T11:36:40.000Z"
-  },
-  {
-    "id": "5d81ed62815e7af2",
-    "title": "The US Government Is Officially Suing Roblox Over Child Safety Failures",
-    "summary": "The United States government, alongside the states of Pennsylvania and Utah, has filed a massive lawsuit against Roblox and CEO David Baszucki. The FTC alleges the company failed to protect children from predators, deceived parents about safety features, and violated privacy laws.",
-    "content": [
-      "The United States government is officially taking Roblox to court. On Tuesday, the Federal Trade Commission, alongside the states of Pennsylvania and Utah, announced a major lawsuit against the company behind Roblox and its CEO for failing to protect children and teens from predators on the service, deceiving parents and users about safety protections, and violating the Children’s Online Privacy Protection Rule and state laws.",
-      "This federal action adds to a growing list of state-level lawsuits against Roblox over child safety concerns. The suit directly follows a congressional investigation into Roblox regarding allegations of sexual abuse on the platform earlier this year. FTC Chairman Andrew N. Ferguson stated in a news release that Roblox has known for years that its lack of parental oversight exposed children to sexual predators yet consistently failed to take basic steps to address the problem.",
-      "The FTC's complaint alleges that Roblox and co-founder and CEO David Baszucki promoted the gaming site as a safe space for children while prioritizing profits and engagement over child safety. The suit claims the company has not provided proper notice to parents about children's use of the platform, does not require parental involvement for account creation or communication features, and has made existing safety measures difficult to find and use.",
-      "Furthermore, the FTC argues that Roblox's claims of zero tolerance and robust text chat filters are false or misleading, noting that text chat is unfiltered in numerous places on the platform. The commission specifically cited a high-profile case from earlier this year involving an Ohio man indicted for allegedly sexually exploiting and murdering a teenage girl he communicated with through Roblox and League of Legends. The 122-page lawsuit is currently available on the FTC's official website as the company faces intensified legal scrutiny."
-    ],
-    "highlights": [
-      "The FTC and the states of Pennsylvania and Utah filed a lawsuit against Roblox and CEO David Baszucki.",
-      "Roblox is accused of failing to protect children from predators and deceiving parents about safety protections.",
-      "The lawsuit follows a congressional investigation and highlights allegations of inadequate chat filtering and parental controls.",
-      "Federal officials cited a tragic case from earlier this year where a teenager was allegedly exploited and murdered after communicating on the platform."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players and parents on social media are expressing strong concern and outrage over the platform's safety measures following the federal lawsuit. While some community members point out that chat moderation has been a known issue for years, others are debating how effective new parental controls or stricter verification laws will ultimately be.",
-      "viewpoints": [
-        {
-          "stance": "Strict Accountability",
-          "detail": "Many users and parents argue that the platform's heavy reliance on a younger demographic demands absolute safety, making the federal lawsuit a necessary and long-overdue step. Critics on social media feel the company prioritized user engagement metrics over basic child protection."
-        },
-        {
-          "stance": "Platform Responsibility",
-          "detail": "Other community members discuss the immense challenge of moderating a massive user-generated content ecosystem housing millions of daily active players. While acknowledging the severe dangers highlighted in the suit, some debate where platform responsibility ends and parental supervision begins."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Roblox",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Child Safety Lawsuit",
-    "isTrending": false,
-    "importance": 10,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/millions-of-immersive-experiences-on-roblox-2.png?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-22T21:20:51.000Z"
   },
   {
     "id": "13e63a162f24487e",
@@ -865,56 +967,6 @@
     "publishedAt": "2026-12-23T00:55:00.000Z"
   },
   {
-    "id": "a8cc711e8a30c053",
-    "title": "PlatinumGames Suspends MIA Superhero Title Project G.G After Strategic Rethink",
-    "summary": "PlatinumGames has suspended development on its long-absent superhero project, Project G.G, following a fundamental rethink of its game development strategy. Although the title is not officially cancelled, the studio has shifted its focus toward other projects.",
-    "content": [
-      "PlatinumGames has placed its long-delayed superhero title, Project G.G, into suspended development. The game was originally announced back in 2020 but had been largely missing in action ever since, leading to widespread speculation regarding its status within the studio.",
-      "According to the studio, the decision to halt work on the title stems from a fundamental rethink of how PlatinumGames approaches game development. Rather than pushing forward with the original plans for Project G.G, the development team has transitioned its efforts onto making other active projects.",
-      "Despite the suspension of development, representatives have clarified that Project G.G has not been cancelled outright. However, no immediate timeline or future roadmap has been provided regarding when or if the superhero project might eventually resume development at the studio.",
-      "The hiatus marks a notable shift for PlatinumGames as the independent developer re-evaluates its internal pipeline and long-term creative direction. Fans and industry observers will be watching closely to see what alternative initiatives the studio prioritizes moving forward."
-    ],
-    "highlights": [
-      "Project G.G development has been officially suspended by PlatinumGames.",
-      "The game was initially revealed to the public back in 2020 before going missing in action.",
-      "The studio stated the pause is the result of a fundamental rethink of its game creation process.",
-      "PlatinumGames has shifted its resources to other projects, though the game is not cancelled outright."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans on social media are expressing a mix of disappointment and resignation given the game's prolonged absence since its 2020 reveal. While many are sad to see the promising superhero concept put on hold, others are relieved that the studio is candidly re-evaluating its workload instead of letting the project languish in perpetual development hell.",
-      "viewpoints": [
-        {
-          "stance": "Disappointed by the Delay",
-          "detail": "Many community members expressed sadness that a unique superhero IP from PlatinumGames has stalled after years of anticipation. Fans were eager to see how the studio would handle the superhero genre following its past action game successes."
-        },
-        {
-          "stance": "Pragmatic Understanding",
-          "detail": "Other players noted that putting an inactive project on hold is a smart, transparent move for a studio refocusing its resources. They prefer an open admission of a suspension over years of silence and eventual quiet cancellation."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Project G.G",
-    "gameScale": "AA",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBD",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-GG-Paused_12-23-26.jpg",
-    "publishedAt": "2026-12-23T09:57:10.000Z"
-  },
-  {
     "id": "3e0b778fe149d12c",
     "title": "What Gamers Want Most From GTA 6 Online: Feature Wishlist and Community Hopes",
     "summary": "As fans await official details on GTA 6 Online, editors and players have shared their top feature requests for the upcoming multiplayer experience. The wishlist ranges from grounded realism and proximity chat to deeper crime networks and player business raids.",
@@ -964,6 +1016,56 @@
     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online",
     "image": "https://cdn.mos.cms.futurecdn.net/BMnB7YBg5GGG7phGyXkC5a-1920-80.jpg",
     "publishedAt": "2026-12-23T00:18:56.000Z"
+  },
+  {
+    "id": "a8cc711e8a30c053",
+    "title": "PlatinumGames Suspends MIA Superhero Title Project G.G After Strategic Rethink",
+    "summary": "PlatinumGames has suspended development on its long-absent superhero project, Project G.G, following a fundamental rethink of its game development strategy. Although the title is not officially cancelled, the studio has shifted its focus toward other projects.",
+    "content": [
+      "PlatinumGames has placed its long-delayed superhero title, Project G.G, into suspended development. The game was originally announced back in 2020 but had been largely missing in action ever since, leading to widespread speculation regarding its status within the studio.",
+      "According to the studio, the decision to halt work on the title stems from a fundamental rethink of how PlatinumGames approaches game development. Rather than pushing forward with the original plans for Project G.G, the development team has transitioned its efforts onto making other active projects.",
+      "Despite the suspension of development, representatives have clarified that Project G.G has not been cancelled outright. However, no immediate timeline or future roadmap has been provided regarding when or if the superhero project might eventually resume development at the studio.",
+      "The hiatus marks a notable shift for PlatinumGames as the independent developer re-evaluates its internal pipeline and long-term creative direction. Fans and industry observers will be watching closely to see what alternative initiatives the studio prioritizes moving forward."
+    ],
+    "highlights": [
+      "Project G.G development has been officially suspended by PlatinumGames.",
+      "The game was initially revealed to the public back in 2020 before going missing in action.",
+      "The studio stated the pause is the result of a fundamental rethink of its game creation process.",
+      "PlatinumGames has shifted its resources to other projects, though the game is not cancelled outright."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans on social media are expressing a mix of disappointment and resignation given the game's prolonged absence since its 2020 reveal. While many are sad to see the promising superhero concept put on hold, others are relieved that the studio is candidly re-evaluating its workload instead of letting the project languish in perpetual development hell.",
+      "viewpoints": [
+        {
+          "stance": "Disappointed by the Delay",
+          "detail": "Many community members expressed sadness that a unique superhero IP from PlatinumGames has stalled after years of anticipation. Fans were eager to see how the studio would handle the superhero genre following its past action game successes."
+        },
+        {
+          "stance": "Pragmatic Understanding",
+          "detail": "Other players noted that putting an inactive project on hold is a smart, transparent move for a studio refocusing its resources. They prefer an open admission of a suspension over years of silence and eventual quiet cancellation."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Project G.G",
+    "gameScale": "AA",
+    "fanbaseScore": 6,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBD",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-GG-Paused_12-23-26.jpg",
+    "publishedAt": "2026-12-23T09:57:10.000Z"
   },
   {
     "id": "a54e2a0b3286cc8e",
@@ -1068,57 +1170,6 @@
     "publishedAt": "2026-12-23T00:29:55.000Z"
   },
   {
-    "id": "35b8dc27299cbdf8",
-    "title": "Where to Find GTA 6's Hidden Ghost Cats and Pet Cemetery Easter Egg",
-    "summary": "Players exploring Grayson in Grand Theft Auto 6 can stumble upon a spooky Stephen King-inspired Easter egg involving ghostly feline apparitions. Tracking these cat spirits leads gamers to a hidden pet cemetery containing unique rewards, cash, and a zombie deer tattoo for Jason.",
-    "content": [
-      "While exploring the region of Grayson in Grand Theft Auto 6, players might encounter glowing cats that vanish in puffs of green smoke accompanied by an eerie yowl. These strange apparitions serve as the starting point for a well-hidden Easter egg inspired by Stephen King's famous novel Pet Sematary. Following the ghost cats eventually guides players straight to a secluded pet cemetery.",
-      "There are multiple spots around Grayson where these cat apparitions can be found, and time of day does not matter for their appearance. To progress the mystery, players need to find at least two apparitions, though the game can sometimes be finicky about resetting timers. If subsequent cats fail to appear, visiting the pet cemetery or returning home to sleep will help trigger the next stage of the hidden quest.",
-      "After tracking down the necessary apparitions, players must head to the real estate office in central Grayson, which features unsettling scribblings out front. Outside the office, a cat sits waiting, though visiting this location does involve graphic depictions of animal cruelty that some players may want to skip. Inside, you can collect cash, a notepad detailing gentrification problems, and a magazine that unlocks the zombie deer tattoo for Jason.",
-      "Following the cat up the hill from the office leads back to the pet cemetery, where players can use focus mode to track its wisp of smoke if they fall behind. Returning to the cemetery after 8:30 p.m. reveals a set of candles, with one remaining unlit. Lighting that final candle completes the secret side quest and registers the cemetery in your oddities collection using WAiNK."
-    ],
-    "highlights": [
-      "Discover Stephen King's Pet Sematary reference hidden in GTA 6's Grayson region.",
-      "Track ghost cats that vanish in puffs of green smoke at any time of day.",
-      "Unlock a zombie deer tattoo for Jason and collect extra cash and magazines.",
-      "Return to the cemetery after 8:30 p.m. to light the final candle and complete the secret quest."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Community discussions around Grand Theft Auto 6 span everything from deep dives into hidden Easter eggs like the pet cemetery to broader philosophical debates about gaming preferences. While some players love exploring every inch of the massive open world and uncovering secrets, others reflect on pacing, personal game tastes, and knowing when a game simply isn't tailored to their individual style.",
-      "viewpoints": [
-        {
-          "stance": "Appreciation for Deep Secrets",
-          "detail": "Many players love hunting down obscure Easter eggs like the Stephen King reference and exploring every creepy nook and cranny of the map. Finding unique cosmetic rewards like Jason's zombie deer tattoo makes the open-world exploration feel deeply rewarding."
-        },
-        {
-          "stance": "Accepting Personal Taste",
-          "detail": "Some community members point out that grand open-world blockbusters aren't going to appeal to every single gamer, and that is completely fine. Recognizing your own preferences leads to a much more enjoyable and stress-free hobby."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-ghost-cat-pet-sematery-easter-egg.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-22T22:30:28.000Z"
-  },
-  {
     "id": "88d0e1802ee1bc54",
     "title": "Elder Kings 2 Modders Split From Crusader Kings 3 in Protest Over Paradox AI Policy",
     "summary": "The team behind the popular Elder Kings 2 total conversion mod for Crusader Kings 3 has announced they will stop making compatibility patches for future game expansions. This decision comes in protest of Paradox Interactive's official company-wide policy permitting the use of generative AI tools to write game text and cut staffing costs.",
@@ -1169,6 +1220,57 @@
     "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
     "image": "https://assetsio.gnwcdn.com/crusader-kings-3-by-god-alone-key-art.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-22T15:43:30.000Z"
+  },
+  {
+    "id": "35b8dc27299cbdf8",
+    "title": "Where to Find GTA 6's Hidden Ghost Cats and Pet Cemetery Easter Egg",
+    "summary": "Players exploring Grayson in Grand Theft Auto 6 can stumble upon a spooky Stephen King-inspired Easter egg involving ghostly feline apparitions. Tracking these cat spirits leads gamers to a hidden pet cemetery containing unique rewards, cash, and a zombie deer tattoo for Jason.",
+    "content": [
+      "While exploring the region of Grayson in Grand Theft Auto 6, players might encounter glowing cats that vanish in puffs of green smoke accompanied by an eerie yowl. These strange apparitions serve as the starting point for a well-hidden Easter egg inspired by Stephen King's famous novel Pet Sematary. Following the ghost cats eventually guides players straight to a secluded pet cemetery.",
+      "There are multiple spots around Grayson where these cat apparitions can be found, and time of day does not matter for their appearance. To progress the mystery, players need to find at least two apparitions, though the game can sometimes be finicky about resetting timers. If subsequent cats fail to appear, visiting the pet cemetery or returning home to sleep will help trigger the next stage of the hidden quest.",
+      "After tracking down the necessary apparitions, players must head to the real estate office in central Grayson, which features unsettling scribblings out front. Outside the office, a cat sits waiting, though visiting this location does involve graphic depictions of animal cruelty that some players may want to skip. Inside, you can collect cash, a notepad detailing gentrification problems, and a magazine that unlocks the zombie deer tattoo for Jason.",
+      "Following the cat up the hill from the office leads back to the pet cemetery, where players can use focus mode to track its wisp of smoke if they fall behind. Returning to the cemetery after 8:30 p.m. reveals a set of candles, with one remaining unlit. Lighting that final candle completes the secret side quest and registers the cemetery in your oddities collection using WAiNK."
+    ],
+    "highlights": [
+      "Discover Stephen King's Pet Sematary reference hidden in GTA 6's Grayson region.",
+      "Track ghost cats that vanish in puffs of green smoke at any time of day.",
+      "Unlock a zombie deer tattoo for Jason and collect extra cash and magazines.",
+      "Return to the cemetery after 8:30 p.m. to light the final candle and complete the secret quest."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Community discussions around Grand Theft Auto 6 span everything from deep dives into hidden Easter eggs like the pet cemetery to broader philosophical debates about gaming preferences. While some players love exploring every inch of the massive open world and uncovering secrets, others reflect on pacing, personal game tastes, and knowing when a game simply isn't tailored to their individual style.",
+      "viewpoints": [
+        {
+          "stance": "Appreciation for Deep Secrets",
+          "detail": "Many players love hunting down obscure Easter eggs like the Stephen King reference and exploring every creepy nook and cranny of the map. Finding unique cosmetic rewards like Jason's zombie deer tattoo makes the open-world exploration feel deeply rewarding."
+        },
+        {
+          "stance": "Accepting Personal Taste",
+          "detail": "Some community members point out that grand open-world blockbusters aren't going to appeal to every single gamer, and that is completely fine. Recognizing your own preferences leads to a much more enjoyable and stress-free hobby."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-ghost-cat-pet-sematery-easter-egg.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-22T22:30:28.000Z"
   },
   {
     "id": "5d7f65ae5caf9a1f",
@@ -1782,6 +1884,58 @@
     "publishedAt": "2026-12-21T23:19:03.000Z"
   },
   {
+    "id": "6152560532980ccb",
+    "title": "Unseen Mass Effect Universe Prototype Footage Emerges Two Months After BioWare Closure",
+    "summary": "Two months after BioWare's sudden shutdown and the cancellation of Mass Effect Universe, former developers have shared early prototype footage showcasing new teleportation and combat mechanics. The leaks offer a bittersweet glimpse into what could have been before Electronic Arts scrapped the project during massive workforce reductions.",
+    "content": [
+      "Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but gamers are still being treated to brief, unfinished looks at what could have been. BioWare closed its doors two months ago, bringing an end to the Canadian studio's hugely influential run of roleplaying games that stretched over three decades. Mass Effect 5, referred to internally as Mass Effect Universe, also fell into EA's scrap bin as a result.",
+      "As reported by Polygon, former senior animator Charles Icay recently gave fans a peek behind the curtain of the cancelled RPG. The prototype gameplay clips show off a new biotic ability, and fans managed to save the footage before Icay scrubbed them from his personal X account. The prototype was designed as a versatile secondary ability combining teleportation, area-of-effect damage, and stun mechanics.",
+      "The first video features a player character throwing a projectile that stuns enemies, while the second shows the character teleporting into the projectile before it explodes. Both clips are from an early, unfinished prototype using placeholder assets and a whiteboxed environment. Icay noted that players could use the mechanic as a grenade, a traversal tool to teleport across the environment, or combine both functions during combat while retaining a cinematic camera.",
+      "Not much else is officially known outside of a leaked internal trailer revealing a spy-esque storyline set 600 years after the original trilogy featuring Liara and a commitment to deep choice inspired by Baldur's Gate 3 and The Witcher. BioWare's shutdown occurred just weeks after a group of investment firms took EA private in a $55bn leveraged buyout, leading to widespread workforce cuts across multiple internal studios.",
+      "Adding to the ongoing changes, Saudi Arabia's Public Investment Fund recently confirmed plans to merge EA with its Savvy Games Group. While the franchise remains shelved under EA's corporate restructuring, these glimpses offer fans a rare artifact of the studio's final developmental experiments."
+    ],
+    "highlights": [
+      "Former senior animator Charles Icay shared prototype gameplay clips from the cancelled Mass Effect Universe before scrubbing them from X.",
+      "The footage showcased a versatile biotic ability combining teleportation, AoE damage, and stun mechanics in a whiteboxed environment.",
+      "BioWare was shut down following EA's $55bn leveraged buyout and subsequent massive workforce reductions across multiple studios.",
+      "Previous leaks indicated the project was set 600 years after the original trilogy and aimed for high player autonomy inspired by Baldur's Gate 3."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing immense frustration and heartbreak over the loss of BioWare and the cancellation of Mass Effect Universe. Many are criticizing EA's corporate decisions and management, while others are fascinated by the leaked prototype mechanics and discussing what the potential direction of the franchise could have looked like.",
+      "viewpoints": [
+        {
+          "stance": "Frustrated by Corporate Cuts",
+          "detail": "Many players are heavily blaming EA's financial restructuring and buyout for destroying a legendary studio and robbing fans of a promising sci-fi RPG. Supporters feel the cancellation of BioWare is a tragic loss for the gaming industry as a whole."
+        },
+        {
+          "stance": "Fascinated by Prototype Mechanics",
+          "detail": "Other community members are excited to dissect the leaked traversal and combat footage, wishing developers could share more experimental concepts. Fans are analyzing how the new teleportation abilities would have changed traditional biotic gameplay."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Mass Effect Universe",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Studio Shutdown Backlash",
+    "isTrending": false,
+    "importance": 9,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
+    "image": "https://assetsio.gnwcdn.com/Untitled-2_81p0NEm.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-21T18:10:20.000Z"
+  },
+  {
     "id": "7a78d8cc096184eb",
     "title": "Alundra Devs Threaten Legal Action Over Shady Unauthorised Steam Remaster",
     "summary": "Matrix Corporation, the original developers of the classic PS1 RPG Alundra, have confirmed they had no involvement with a dubious Steam remaster that recently surfaced on the platform. The listing drew immediate community backlash and suspicion over alleged AI asset generation, shifting studio names, and questionable copyright ownership.",
@@ -1833,56 +1987,55 @@
     "publishedAt": "2026-12-22T10:35:20.000Z"
   },
   {
-    "id": "6152560532980ccb",
-    "title": "Unseen Mass Effect Universe Prototype Footage Emerges Two Months After BioWare Closure",
-    "summary": "Two months after BioWare's sudden shutdown and the cancellation of Mass Effect Universe, former developers have shared early prototype footage showcasing new teleportation and combat mechanics. The leaks offer a bittersweet glimpse into what could have been before Electronic Arts scrapped the project during massive workforce reductions.",
+    "id": "950799b5e84e940c",
+    "title": "Judge dismisses lawsuit against Sony over keeping over $500 million in tariff refunds",
+    "summary": "A federal judge has dismissed a lawsuit that sought to force Sony to return over $500 million in tariff refunds to consumers who purchased PlayStation 5 consoles. The court ruled that buyers received the exact product they paid for at an agreed-upon price, though plaintiffs were given 45 days to amend and refile their claims.",
     "content": [
-      "Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but gamers are still being treated to brief, unfinished looks at what could have been. BioWare closed its doors two months ago, bringing an end to the Canadian studio's hugely influential run of roleplaying games that stretched over three decades. Mass Effect 5, referred to internally as Mass Effect Universe, also fell into EA's scrap bin as a result.",
-      "As reported by Polygon, former senior animator Charles Icay recently gave fans a peek behind the curtain of the cancelled RPG. The prototype gameplay clips show off a new biotic ability, and fans managed to save the footage before Icay scrubbed them from his personal X account. The prototype was designed as a versatile secondary ability combining teleportation, area-of-effect damage, and stun mechanics.",
-      "The first video features a player character throwing a projectile that stuns enemies, while the second shows the character teleporting into the projectile before it explodes. Both clips are from an early, unfinished prototype using placeholder assets and a whiteboxed environment. Icay noted that players could use the mechanic as a grenade, a traversal tool to teleport across the environment, or combine both functions during combat while retaining a cinematic camera.",
-      "Not much else is officially known outside of a leaked internal trailer revealing a spy-esque storyline set 600 years after the original trilogy featuring Liara and a commitment to deep choice inspired by Baldur's Gate 3 and The Witcher. BioWare's shutdown occurred just weeks after a group of investment firms took EA private in a $55bn leveraged buyout, leading to widespread workforce cuts across multiple internal studios.",
-      "Adding to the ongoing changes, Saudi Arabia's Public Investment Fund recently confirmed plans to merge EA with its Savvy Games Group. While the franchise remains shelved under EA's corporate restructuring, these glimpses offer fans a rare artifact of the studio's final developmental experiments."
+      "A lawsuit filed against Sony over its decision to keep more than $500 million in tariff refunds rather than returning the money to customers has been dismissed by judge Charles R. Breyer. The judge ruled that plaintiffs paid Sony for PlayStations and received those PlayStations, rejecting the complaint on multiple points. While Sony had requested the complaint be dismissed with prejudice, the judge chose not to go that far, instead giving the plaintiffs 45 days to amend and refile their claim.",
+      "The legal action against Sony began in May, following a US Supreme Court ruling that found tariffs imposed by the Trump administration were unconstitutional. While many companies sought refunds on the higher costs they were forced to pay and chose to pass those savings back to customers, Sony decided not to issue consumer-level refunds. This prompted the lawsuit seeking monetary relief for anyone who purchased PlayStation 5 consoles while those tariffs were active.",
+      "Judge Breyer's December 19 ruling rejected the complaint by noting there was no misrepresentation by Sony, that the consoles were not defective or worth objectively less than what was paid, and that price increases could not be explicitly attributed to tariffs. Sony successfully argued that a later price increase in April 2026 occurred after tariffs were already halted, which undermined any direct causal link in the complaint. The judge further noted that customers knew the price they were paying and what they were getting at the time of purchase.",
+      "Despite dismissing the complaint entirely, the judge granted plaintiffs 45 days to refile, though he expressed skepticism by pointing out that they did not identify any additional facts they could plead. Meanwhile, a similar lawsuit filed against Microsoft over Xbox price hikes was voluntarily dismissed by the plaintiff, while a separate legal challenge against Nintendo remains ongoing."
     ],
     "highlights": [
-      "Former senior animator Charles Icay shared prototype gameplay clips from the cancelled Mass Effect Universe before scrubbing them from X.",
-      "The footage showcased a versatile biotic ability combining teleportation, AoE damage, and stun mechanics in a whiteboxed environment.",
-      "BioWare was shut down following EA's $55bn leveraged buyout and subsequent massive workforce reductions across multiple studios.",
-      "Previous leaks indicated the project was set 600 years after the original trilogy and aimed for high player autonomy inspired by Baldur's Gate 3."
+      "A federal judge dismissed a lawsuit seeking to force Sony to distribute over $500 million in tariff refunds to consumers.",
+      "The court ruled that buyers knowingly paid an agreed price for their PlayStation 5 consoles and suffered no misrepresentation.",
+      "Plaintiffs were given 45 days to amend and refile their claims, though the judge expressed doubt over new factual evidence.",
+      "A similar lawsuit against Microsoft over Xbox price hikes was recently dropped, while a suit against Nintendo continues."
     ],
     "socialPulse": {
-      "sentiment": "Heated",
+      "sentiment": "Backlash",
       "viralPlatforms": [
         "X / Twitter",
         "Reddit",
         "YouTube"
       ],
-      "summary": "Fans on social media are expressing immense frustration and heartbreak over the loss of BioWare and the cancellation of Mass Effect Universe. Many are criticizing EA's corporate decisions and management, while others are fascinated by the leaked prototype mechanics and discussing what the potential direction of the franchise could have looked like.",
+      "summary": "Players across social media have expressed widespread frustration and heavy criticism toward hardware manufacturers over pricing strategies and shifting industry practices. Recent community discussions have highlighted anger regarding physical media cutoffs, rising console costs, and the feeling that consumers shoulder the burden of corporate decisions. Many users have drawn parallels between pricing controversies and broader industry trends away from physical game ownership.",
       "viewpoints": [
         {
-          "stance": "Frustrated by Corporate Cuts",
-          "detail": "Many players are heavily blaming EA's financial restructuring and buyout for destroying a legendary studio and robbing fans of a promising sci-fi RPG. Supporters feel the cancellation of BioWare is a tragic loss for the gaming industry as a whole."
+          "stance": "Anti-Sony Consumer Advocacy",
+          "detail": "Many players feel cheated that companies kept massive tariff refunds instead of passing savings down to the consumer who ultimately absorbed the hiked costs. Critics argue that these legal dismissals ignore the financial pressure placed on everyday buyers."
         },
         {
-          "stance": "Fascinated by Prototype Mechanics",
-          "detail": "Other community members are excited to dissect the leaked traversal and combat footage, wishing developers could share more experimental concepts. Fans are analyzing how the new teleportation abilities would have changed traditional biotic gameplay."
+          "stance": "Console Fatigue",
+          "detail": "Frustrated gamers point out that rising hardware prices combined with a lack of exclusive generational titles make continuing with modern consoles unappealing. Some community members have stated they are done buying home consoles entirely due to these mounting costs and practices."
         }
       ]
     },
     "category": "Industry",
-    "gameTitle": "Mass Effect Universe",
+    "gameTitle": "",
     "gameScale": "AAA",
     "fanbaseScore": 10,
     "isUpcoming": false,
     "isRumor": false,
     "releaseWindow": "",
     "isControversy": true,
-    "controversyAngle": "Studio Shutdown Backlash",
+    "controversyAngle": "Tariff Refund Lawsuit",
     "isTrending": false,
-    "importance": 9,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
-    "image": "https://assetsio.gnwcdn.com/Untitled-2_81p0NEm.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-21T18:10:20.000Z"
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases",
+    "image": "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg",
+    "publishedAt": "2026-12-21T20:37:14.000Z"
   },
   {
     "id": "cc685739e23be952",
@@ -1983,57 +2136,6 @@
     "url": "https://kotaku.com/the-best-games-to-play-after-finishing-gta-6-2001012273",
     "image": "https://kotaku.com/app/uploads/2026/12/GTA-likes-1280x720.jpg",
     "publishedAt": "2026-12-22T17:37:00.000Z"
-  },
-  {
-    "id": "950799b5e84e940c",
-    "title": "Judge dismisses lawsuit against Sony over keeping over $500 million in tariff refunds",
-    "summary": "A federal judge has dismissed a lawsuit that sought to force Sony to return over $500 million in tariff refunds to consumers who purchased PlayStation 5 consoles. The court ruled that buyers received the exact product they paid for at an agreed-upon price, though plaintiffs were given 45 days to amend and refile their claims.",
-    "content": [
-      "A lawsuit filed against Sony over its decision to keep more than $500 million in tariff refunds rather than returning the money to customers has been dismissed by judge Charles R. Breyer. The judge ruled that plaintiffs paid Sony for PlayStations and received those PlayStations, rejecting the complaint on multiple points. While Sony had requested the complaint be dismissed with prejudice, the judge chose not to go that far, instead giving the plaintiffs 45 days to amend and refile their claim.",
-      "The legal action against Sony began in May, following a US Supreme Court ruling that found tariffs imposed by the Trump administration were unconstitutional. While many companies sought refunds on the higher costs they were forced to pay and chose to pass those savings back to customers, Sony decided not to issue consumer-level refunds. This prompted the lawsuit seeking monetary relief for anyone who purchased PlayStation 5 consoles while those tariffs were active.",
-      "Judge Breyer's December 19 ruling rejected the complaint by noting there was no misrepresentation by Sony, that the consoles were not defective or worth objectively less than what was paid, and that price increases could not be explicitly attributed to tariffs. Sony successfully argued that a later price increase in April 2026 occurred after tariffs were already halted, which undermined any direct causal link in the complaint. The judge further noted that customers knew the price they were paying and what they were getting at the time of purchase.",
-      "Despite dismissing the complaint entirely, the judge granted plaintiffs 45 days to refile, though he expressed skepticism by pointing out that they did not identify any additional facts they could plead. Meanwhile, a similar lawsuit filed against Microsoft over Xbox price hikes was voluntarily dismissed by the plaintiff, while a separate legal challenge against Nintendo remains ongoing."
-    ],
-    "highlights": [
-      "A federal judge dismissed a lawsuit seeking to force Sony to distribute over $500 million in tariff refunds to consumers.",
-      "The court ruled that buyers knowingly paid an agreed price for their PlayStation 5 consoles and suffered no misrepresentation.",
-      "Plaintiffs were given 45 days to amend and refile their claims, though the judge expressed doubt over new factual evidence.",
-      "A similar lawsuit against Microsoft over Xbox price hikes was recently dropped, while a suit against Nintendo continues."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players across social media have expressed widespread frustration and heavy criticism toward hardware manufacturers over pricing strategies and shifting industry practices. Recent community discussions have highlighted anger regarding physical media cutoffs, rising console costs, and the feeling that consumers shoulder the burden of corporate decisions. Many users have drawn parallels between pricing controversies and broader industry trends away from physical game ownership.",
-      "viewpoints": [
-        {
-          "stance": "Anti-Sony Consumer Advocacy",
-          "detail": "Many players feel cheated that companies kept massive tariff refunds instead of passing savings down to the consumer who ultimately absorbed the hiked costs. Critics argue that these legal dismissals ignore the financial pressure placed on everyday buyers."
-        },
-        {
-          "stance": "Console Fatigue",
-          "detail": "Frustrated gamers point out that rising hardware prices combined with a lack of exclusive generational titles make continuing with modern consoles unappealing. Some community members have stated they are done buying home consoles entirely due to these mounting costs and practices."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "Tariff Refund Lawsuit",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases",
-    "image": "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg",
-    "publishedAt": "2026-12-21T20:37:14.000Z"
   },
   {
     "id": "e1174dde9e5d82ec",
@@ -2190,6 +2292,55 @@
     "publishedAt": "2026-12-21T13:15:23.000Z"
   },
   {
+    "id": "5f00c4b9227f9211",
+    "title": "Doom Developer id Software Explored Creating a Perfect Dark Reboot",
+    "summary": "id Software explored the possibility of developing a reboot for the classic franchise Perfect Dark. The revelation confirms long-standing industry rumors regarding the iconic studio's past projects.",
+    "content": [
+      "Rumors that have circulated within the gaming community for years have finally been given some official weight. id Software, the legendary studio behind the Doom and Quake franchises, reportedly explored the possibility of developing a Perfect Dark reboot at one point in its history.",
+      "The confirmation sheds light on the behind-the-scenes explorations of major game studios under the umbrella of Xbox and Bethesda. Perfect Dark remains a beloved franchise among classic shooter fans, originally brought to fame by Rare on the Nintendo 64.",
+      "While an id Software-led Perfect Dark game never made it past the conceptual or exploratory stages into full production, the idea alone has sparked intense curiosity among fans of classic first-person shooters.",
+      "The project ultimately did not move forward with id Software at the helm, leaving fans to wonder what a fast-paced, id-style take on agent Joanna Dark's adventures might have looked like compared to other franchise entries."
+    ],
+    "highlights": [
+      "id Software explored making a Perfect Dark reboot in the past",
+      "News confirms long-standing industry rumors and community speculation",
+      "The project never advanced past early exploration phases"
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans on social media are expressing a mix of excitement and fascination over what could have been. Many are discussing how id Software's signature fast-paced gameplay mechanics would have completely altered the classic stealth-action formula of the original Perfect Dark.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Potential",
+          "detail": "Many players believe id Software's expertise in first-person shooters would have resulted in an incredible, high-octane reboot for Joanna Dark."
+        },
+        {
+          "stance": "Curious About Direction",
+          "detail": "Others wonder how the studio's action-heavy design philosophy would have meshed with Perfect Dark's traditional emphasis on gadgets and espionage."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Perfect Dark",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804",
+    "image": "https://kotaku.com/app/uploads/2025/09/Perfect-Dark-1280x720.jpg",
+    "publishedAt": "2026-12-21T23:45:02.000Z"
+  },
+  {
     "id": "d9819e45510415e0",
     "title": "FaZe Clan Unveils Revamped FaZe Up Next CS2 Academy Roster",
     "summary": "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster. This update is part of the ongoing FaZe Up Next academy project aimed at nurturing fresh talent.",
@@ -2238,55 +2389,6 @@
     "url": "https://insider-gaming.com/faze-unveil-revamped-faze-up-next-cs2-academy-roster",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
     "publishedAt": "2026-12-22T13:50:26.000Z"
-  },
-  {
-    "id": "5f00c4b9227f9211",
-    "title": "Doom Developer id Software Explored Creating a Perfect Dark Reboot",
-    "summary": "id Software explored the possibility of developing a reboot for the classic franchise Perfect Dark. The revelation confirms long-standing industry rumors regarding the iconic studio's past projects.",
-    "content": [
-      "Rumors that have circulated within the gaming community for years have finally been given some official weight. id Software, the legendary studio behind the Doom and Quake franchises, reportedly explored the possibility of developing a Perfect Dark reboot at one point in its history.",
-      "The confirmation sheds light on the behind-the-scenes explorations of major game studios under the umbrella of Xbox and Bethesda. Perfect Dark remains a beloved franchise among classic shooter fans, originally brought to fame by Rare on the Nintendo 64.",
-      "While an id Software-led Perfect Dark game never made it past the conceptual or exploratory stages into full production, the idea alone has sparked intense curiosity among fans of classic first-person shooters.",
-      "The project ultimately did not move forward with id Software at the helm, leaving fans to wonder what a fast-paced, id-style take on agent Joanna Dark's adventures might have looked like compared to other franchise entries."
-    ],
-    "highlights": [
-      "id Software explored making a Perfect Dark reboot in the past",
-      "News confirms long-standing industry rumors and community speculation",
-      "The project never advanced past early exploration phases"
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans on social media are expressing a mix of excitement and fascination over what could have been. Many are discussing how id Software's signature fast-paced gameplay mechanics would have completely altered the classic stealth-action formula of the original Perfect Dark.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Potential",
-          "detail": "Many players believe id Software's expertise in first-person shooters would have resulted in an incredible, high-octane reboot for Joanna Dark."
-        },
-        {
-          "stance": "Curious About Direction",
-          "detail": "Others wonder how the studio's action-heavy design philosophy would have meshed with Perfect Dark's traditional emphasis on gadgets and espionage."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Perfect Dark",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804",
-    "image": "https://kotaku.com/app/uploads/2025/09/Perfect-Dark-1280x720.jpg",
-    "publishedAt": "2026-12-21T23:45:02.000Z"
   },
   {
     "id": "0ba2b4924296f76f",
@@ -2341,56 +2443,6 @@
     "publishedAt": "2026-12-21T22:16:23.000Z"
   },
   {
-    "id": "ca29e1107b1e9f8f",
-    "title": "Destiny: Rising Mobile Spin-Off Shutting Down Next Year as NetEase Pulls the Plug",
-    "summary": "Publisher NetEase has announced that the mobile spin-off Destiny: Rising will officially shut down on February 21, 2027. The sudden closure comes alongside Destiny 2's final update, marking a bleak period for new content in the franchise.",
-    "content": [
-      "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update, the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future.",
-      "An end-of-service memo on the game's home page stated that Destiny: Rising will officially cease operations on February 21, 2027 at 23:00 PST. From that date forward, all online servers will be shut down after taking players through locations like Haven, Jiangshi Metro, and the Red Sea Rift.",
-      "The MMO FPS free-to-play spin-off has already been removed from digital storefronts, and NetEase has disabled new user registrations. In-game top-ups and microtransactions have also been disabled ahead of its imminent demise.",
-      "Destiny: Rising first came out in August 2025, taking players to an alternate timeline version of Bungie's popular sci-fi universe with a shared world and gacha elements. Meanwhile, Bungie gave its mainline live-service shooter a final hurrah this summer, though Sony and Bungie subsequently laid off most of the Destiny team despite player resurgences."
-    ],
-    "highlights": [
-      "Destiny: Rising will shut down its online servers on February 21, 2027.",
-      "The mobile game has already been removed from digital storefronts with registrations and microtransactions disabled.",
-      "The spin-off originally launched in August 2025 as an alternate-timeline gacha looter shooter."
-    ],
-    "socialPulse": {
-      "sentiment": "Backlash",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players and fans are expressing deep frustration over the rapid shutdown of Destiny: Rising and the broader state of the franchise following massive studio layoffs. Many are criticizing the fragile nature of live-service and mobile titles, while others feel disheartened that alternate-timeline stories are being erased so quickly.",
-      "viewpoints": [
-        {
-          "stance": "Mobile Game Frustration",
-          "detail": "Fans who enjoyed the alternate-timeline spin-off are upset that the game is disappearing entirely after such a short lifespan. Many point out how digital storefront removals and server shutdowns completely erase consumer purchases."
-        },
-        {
-          "stance": "Broader Franchise Anxiety",
-          "detail": "Community members are heavily worried about the future of the entire Destiny universe amid recent studio layoffs and Destiny 2 entering its final update phase. Players feel that management decisions continue to undermine the dedication of the fanbase."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Destiny: Rising",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "February 21, 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
-    "image": "https://assetsio.gnwcdn.com/destiny-2-cayde-6-dead.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-21T19:00:20.000Z"
-  },
-  {
     "id": "d84acf7b7b06269c",
     "title": "GTA 6 Actor Addresses Potential 'Ernesto and Raymond' DLC in New Interview",
     "summary": "The actor behind a character in Grand Theft Auto 6 has spoken out about a potential DLC exploring Ernesto and Raymond. Fans are closely monitoring any hints regarding future content for the blockbuster title.",
@@ -2439,6 +2491,56 @@
     "url": "https://insider-gaming.com/gta-6-dlc-ernesto-raymond-interview-actor",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261220202722.jpg?w=1200",
     "publishedAt": "2026-12-21T16:08:48.000Z"
+  },
+  {
+    "id": "ca29e1107b1e9f8f",
+    "title": "Destiny: Rising Mobile Spin-Off Shutting Down Next Year as NetEase Pulls the Plug",
+    "summary": "Publisher NetEase has announced that the mobile spin-off Destiny: Rising will officially shut down on February 21, 2027. The sudden closure comes alongside Destiny 2's final update, marking a bleak period for new content in the franchise.",
+    "content": [
+      "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update, the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future.",
+      "An end-of-service memo on the game's home page stated that Destiny: Rising will officially cease operations on February 21, 2027 at 23:00 PST. From that date forward, all online servers will be shut down after taking players through locations like Haven, Jiangshi Metro, and the Red Sea Rift.",
+      "The MMO FPS free-to-play spin-off has already been removed from digital storefronts, and NetEase has disabled new user registrations. In-game top-ups and microtransactions have also been disabled ahead of its imminent demise.",
+      "Destiny: Rising first came out in August 2025, taking players to an alternate timeline version of Bungie's popular sci-fi universe with a shared world and gacha elements. Meanwhile, Bungie gave its mainline live-service shooter a final hurrah this summer, though Sony and Bungie subsequently laid off most of the Destiny team despite player resurgences."
+    ],
+    "highlights": [
+      "Destiny: Rising will shut down its online servers on February 21, 2027.",
+      "The mobile game has already been removed from digital storefronts with registrations and microtransactions disabled.",
+      "The spin-off originally launched in August 2025 as an alternate-timeline gacha looter shooter."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Players and fans are expressing deep frustration over the rapid shutdown of Destiny: Rising and the broader state of the franchise following massive studio layoffs. Many are criticizing the fragile nature of live-service and mobile titles, while others feel disheartened that alternate-timeline stories are being erased so quickly.",
+      "viewpoints": [
+        {
+          "stance": "Mobile Game Frustration",
+          "detail": "Fans who enjoyed the alternate-timeline spin-off are upset that the game is disappearing entirely after such a short lifespan. Many point out how digital storefront removals and server shutdowns completely erase consumer purchases."
+        },
+        {
+          "stance": "Broader Franchise Anxiety",
+          "detail": "Community members are heavily worried about the future of the entire Destiny universe amid recent studio layoffs and Destiny 2 entering its final update phase. Players feel that management decisions continue to undermine the dedication of the fanbase."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Destiny: Rising",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "February 21, 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
+    "image": "https://assetsio.gnwcdn.com/destiny-2-cayde-6-dead.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-21T19:00:20.000Z"
   },
   {
     "id": "9fcc04a87a4dd89c",
@@ -2696,57 +2798,6 @@
     "publishedAt": "2026-12-21T14:37:13.000Z"
   },
   {
-    "id": "4b58eb1cb3925c59",
-    "title": "Ingenious Redditor Builds $5 DIY Board to Wake PC and TV Using Just a Steam Controller",
-    "summary": "A resourceful community member has engineered a clever $5 hardware workaround that replicates the classic Steam Machine wake-up feature using a Steam Controller. By configuring an inexpensive nRF52840 board alongside a Home Assistant, users can boot up both their television and gaming rig with a single button press.",
-    "content": [
-      "Convenience is often highlighted as a major selling point for console gaming, but a dedicated PC setup can occasionally lack that seamless plug-and-play feel. Emulating one of the smartest features found in the historical Steam Machine, a Reddit user named lxk98 has successfully developed a budget-friendly workaround for just $5. Shared on the Steam Controller subreddit, a video demonstrates how simply pressing the Steam button on the controller wakes up both the host PC and the connected TV simultaneously.",
-      "To achieve this functionality, the creator programmed an nRF52840 board to act as a fake Steam Controller puck. The device bridges communication between the controller and a Bluetooth-enabled Home Assistant, which in turn transmits the wake commands to the hardware before stepping aside to let the actual controller connect natively. According to the developer, the custom board does not introduce noticeable latency or interference, ensuring the real controller links up seamlessly by the time the PC has finished booting.",
-      "For hobbyists interested in replicating the setup, the project requires purchasing a cheap nRF52840 development board, flashing it with the creator's custom wake setup available via GitHub, and integrating it with a Home Assistant setup that supports Bluetooth. Users must also configure specific prerequisites on their host machines, including enabling Wake-on-LAN within the BIOS and disabling Fast Startup inside Windows to ensure the PC can process the wake signal properly via Ethernet.",
-      "Despite its ingenuity, the community project does come with a few notable limitations. The current prototype is restricted by Bluetooth range and requires continuous USB power, though the creator has indicated that a low-power battery mode is currently in development. Furthermore, compatibility with motherboards that retain constant USB power while shut down has not yet been thoroughly tested, as it could potentially interfere with how the real puck transitions to the fake one."
-    ],
-    "highlights": [
-      "A Reddit user created a $5 DIY hardware board that wakes up a PC and television using a Steam Controller.",
-      "The setup uses an nRF52840 board masquerading as a fake Steam puck to communicate with a Bluetooth Home Assistant.",
-      "Enabling Wake-on-LAN in the BIOS and turning off Windows Fast Startup are required prerequisites for the project.",
-      "Current limitations include Bluetooth range restrictions and the requirement for continuous USB power during operation."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Community members on the Steam Controller subreddit have reacted with immense enthusiasm and praise for the creator's technical ingenuity. Many hardware hobbyists are calling it a brilliant callback to the original Steam Machine era that solves one of the biggest friction points of using a PC in the living room.",
-      "viewpoints": [
-        {
-          "stance": "Brilliant Innovation",
-          "detail": "Many users praised the clever use of affordable hardware like the nRF52840 board to emulate features that official ecosystems often overlook. Supporters noted that it successfully bridges the gap between PC flexibility and console-like convenience."
-        },
-        {
-          "stance": "Practical Limitations",
-          "detail": "Some technical enthusiasts pointed out potential hurdles regarding range constraints and motherboards that keep USB ports powered down states. However, most agreed that for a five-dollar project, the troubleshooting effort is well worth the payoff."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too",
-    "image": "https://cdn.mos.cms.futurecdn.net/PPeUgPLyMSJCkf7eAxhwhZ-1920-80.jpg",
-    "publishedAt": "2026-12-22T13:44:09.000Z"
-  },
-  {
     "id": "ed51e7d507476df9",
     "title": "Legendary Actor Lance Henriksen, Voice of Mass Effect's Admiral Hackett, Passes Away at 84",
     "summary": "Renowned character actor Lance Henriksen, celebrated for his iconic roles in Aliens and The Terminator alongside unforgettable video game performances in Mass Effect and Call of Duty, has passed away at the age of 84. His family confirmed he died on Thursday in Washington state, leaving behind a massive legacy in both Hollywood cinema and interactive gaming.",
@@ -2799,55 +2850,55 @@
     "publishedAt": "2026-12-21T11:52:37.000Z"
   },
   {
-    "id": "447dfe43f0d2a9e6",
-    "title": "Unseen Footage of Cancelled Mass Effect Universe Project Surfaces Online",
-    "summary": "Newly leaked development footage has appeared online, offering gamers a rare look at the gameplay for a cancelled Mass Effect Universe project. The discovery has quickly sparked curiosity across the gaming community regarding what could have been.",
+    "id": "4b58eb1cb3925c59",
+    "title": "Ingenious Redditor Builds $5 DIY Board to Wake PC and TV Using Just a Steam Controller",
+    "summary": "A resourceful community member has engineered a clever $5 hardware workaround that replicates the classic Steam Machine wake-up feature using a Steam Controller. By configuring an inexpensive nRF52840 board alongside a Home Assistant, users can boot up both their television and gaming rig with a single button press.",
     "content": [
-      "New in-development footage for Mass Effect Universe has recently surfaced online, giving fans an unexpected glimpse into a cancelled title within the beloved franchise. The leaked video showcases early gameplay elements from the project, though details surrounding its original scope remain scarce.",
-      "The emergence of this footage highlights the often turbulent behind-the-scenes nature of game development, where ambitious spin-offs and side projects are frequently scrapped by major studios before ever seeing the light of day. Fans of the franchise have long been eager for any new content set in the Mass Effect universe, making this leak a major point of interest.",
-      "As the footage continues to circulate across various gaming forums and social media platforms, questions are being raised about what specific stage of development the project reached before its cancellation. However, neither the publisher nor the development team has officially commented on the newly surfaced material.",
-      "This discovery serves as another reminder of the vast amounts of unreleased content that occasionally escape from internal studio archives. For longtime fans of the sci-fi RPG series, it provides a bittersweet look at a path the franchise ultimately chose not to pursue."
+      "Convenience is often highlighted as a major selling point for console gaming, but a dedicated PC setup can occasionally lack that seamless plug-and-play feel. Emulating one of the smartest features found in the historical Steam Machine, a Reddit user named lxk98 has successfully developed a budget-friendly workaround for just $5. Shared on the Steam Controller subreddit, a video demonstrates how simply pressing the Steam button on the controller wakes up both the host PC and the connected TV simultaneously.",
+      "To achieve this functionality, the creator programmed an nRF52840 board to act as a fake Steam Controller puck. The device bridges communication between the controller and a Bluetooth-enabled Home Assistant, which in turn transmits the wake commands to the hardware before stepping aside to let the actual controller connect natively. According to the developer, the custom board does not introduce noticeable latency or interference, ensuring the real controller links up seamlessly by the time the PC has finished booting.",
+      "For hobbyists interested in replicating the setup, the project requires purchasing a cheap nRF52840 development board, flashing it with the creator's custom wake setup available via GitHub, and integrating it with a Home Assistant setup that supports Bluetooth. Users must also configure specific prerequisites on their host machines, including enabling Wake-on-LAN within the BIOS and disabling Fast Startup inside Windows to ensure the PC can process the wake signal properly via Ethernet.",
+      "Despite its ingenuity, the community project does come with a few notable limitations. The current prototype is restricted by Bluetooth range and requires continuous USB power, though the creator has indicated that a low-power battery mode is currently in development. Furthermore, compatibility with motherboards that retain constant USB power while shut down has not yet been thoroughly tested, as it could potentially interfere with how the real puck transitions to the fake one."
     ],
     "highlights": [
-      "Development footage for a cancelled Mass Effect Universe project leaked online.",
-      "The video provides a rare look at early gameplay and project concepts.",
-      "Fans have reacted with strong curiosity and nostalgia across social media platforms.",
-      "No official statements have been released by the studio regarding the leak."
+      "A Reddit user created a $5 DIY hardware board that wakes up a PC and television using a Steam Controller.",
+      "The setup uses an nRF52840 board masquerading as a fake Steam puck to communicate with a Bluetooth Home Assistant.",
+      "Enabling Wake-on-LAN in the BIOS and turning off Windows Fast Startup are required prerequisites for the project.",
+      "Current limitations include Bluetooth range restrictions and the requirement for continuous USB power during operation."
     ],
     "socialPulse": {
-      "sentiment": "Mixed",
+      "sentiment": "Hyped",
       "viralPlatforms": [
-        "X / Twitter",
         "Reddit",
+        "X / Twitter",
         "YouTube"
       ],
-      "summary": "Community reaction is split between intense fascination over seeing lost game footage and disappointment that the project was never completed. Many fans are dissecting every second of the video for clues about the game's mechanics, while others question the ethics of sharing leaked internal development files.",
+      "summary": "Community members on the Steam Controller subreddit have reacted with immense enthusiasm and praise for the creator's technical ingenuity. Many hardware hobbyists are calling it a brilliant callback to the original Steam Machine era that solves one of the biggest friction points of using a PC in the living room.",
       "viewpoints": [
         {
-          "stance": "Fascinated Archeology",
-          "detail": "Many players are thrilled to get any window into cancelled BioWare projects, comparing it to historical gaming artifacts. They argue that seeing raw development builds helps the community appreciate the realities of game design."
+          "stance": "Brilliant Innovation",
+          "detail": "Many users praised the clever use of affordable hardware like the nRF52840 board to emulate features that official ecosystems often overlook. Supporters noted that it successfully bridges the gap between PC flexibility and console-like convenience."
         },
         {
-          "stance": "Skeptical Caution",
-          "detail": "Other community members warn against reading too much into early prototypes that were clearly abandoned for valid reasons. They believe focusing on leaked scraps only stirs up unnecessary speculation about games that were never meant to be released."
+          "stance": "Practical Limitations",
+          "detail": "Some technical enthusiasts pointed out potential hurdles regarding range constraints and motherboards that keep USB ports powered down states. However, most agreed that for a five-dollar project, the troubleshooting effort is well worth the payoff."
         }
       ]
     },
-    "category": "Industry",
-    "gameTitle": "Mass Effect Universe",
+    "category": "PC",
+    "gameTitle": "",
     "gameScale": "AAA",
-    "fanbaseScore": 9,
+    "fanbaseScore": 7,
     "isUpcoming": false,
     "isRumor": false,
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/new-mass-effect-universe-development-footage-surfaces-online",
-    "image": "https://kotaku.com/app/uploads/2026/10/meuniverse-1280x720.jpg",
-    "publishedAt": "2026-12-21T20:41:12.000Z"
+    "importance": 5,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too",
+    "image": "https://cdn.mos.cms.futurecdn.net/PPeUgPLyMSJCkf7eAxhwhZ-1920-80.jpg",
+    "publishedAt": "2026-12-22T13:44:09.000Z"
   },
   {
     "id": "02b8b0f4930b0733",
@@ -2901,55 +2952,55 @@
     "publishedAt": "2026-12-21T11:45:00.000Z"
   },
   {
-    "id": "b371ff918552ceab",
-    "title": "Who Dies in 'Avengers: Doomsday' and Who Survives the Multiverse Collapse?",
-    "summary": "Avengers: Doomsday brings devastating consequences to the Marvel Cinematic Universe as Doctor Doom takes control of the multiverse. The epic crossover event features shocking deaths, massive battles, and sets the stage for Avengers: Secret Wars.",
+    "id": "447dfe43f0d2a9e6",
+    "title": "Unseen Footage of Cancelled Mass Effect Universe Project Surfaces Online",
+    "summary": "Newly leaked development footage has appeared online, offering gamers a rare look at the gameplay for a cancelled Mass Effect Universe project. The discovery has quickly sparked curiosity across the gaming community regarding what could have been.",
     "content": [
-      "Doomsday is finally here, and Marvel fans are already itching to find out what comes next with Avengers: Secret Wars slated to hit theaters at the tail end of next year. The latest MCU crossover event offers enticing hints at the future of the franchise, especially when it comes to which familiar faces might make it out alive. The arrival of Doctor Doom flips the entire universe on its head, but not every character gets the same chance of survival.",
-      "Doom's victory comes at an enormous cost, driven by a calculated deception that leaves the entire multiverse in ruins after duping Reed Richards, Steve Rogers, and the Avengers. After discovering Loki dead at Yggdrasil with his heart ripped out, the heroes attempt to fight back, but Doom kills Hank McCoy, kidnaps Reed, and uses the final cannon to obliterate the X-Men planet before retreating to Latveria.",
-      "With the universes hurtling toward a final collision, surviving heroes split up for a desperate last stand, leading to devastating sacrifices from characters like Yelena Belova and Gambit. Meanwhile, a strike team heading to Latveria to confront Doom faces massive casualties, culminating in a brutal showdown where Thor discovers Tony Stark's face beneath Doom's destroyed helmet before being defeated.",
-      "Doom's new kingdom leaves little room for mercy as several major characters receive definitive send-offs throughout the movie's runtime. Beast is killed when Doom snaps his neck, Nightcrawler succumbs to his injuries during the X-Men universe collapse, Cyclops sacrifices himself to destroy Sentinels, and Scott Lang meets a definitive end inside the cannon."
+      "New in-development footage for Mass Effect Universe has recently surfaced online, giving fans an unexpected glimpse into a cancelled title within the beloved franchise. The leaked video showcases early gameplay elements from the project, though details surrounding its original scope remain scarce.",
+      "The emergence of this footage highlights the often turbulent behind-the-scenes nature of game development, where ambitious spin-offs and side projects are frequently scrapped by major studios before ever seeing the light of day. Fans of the franchise have long been eager for any new content set in the Mass Effect universe, making this leak a major point of interest.",
+      "As the footage continues to circulate across various gaming forums and social media platforms, questions are being raised about what specific stage of development the project reached before its cancellation. However, neither the publisher nor the development team has officially commented on the newly surfaced material.",
+      "This discovery serves as another reminder of the vast amounts of unreleased content that occasionally escape from internal studio archives. For longtime fans of the sci-fi RPG series, it provides a bittersweet look at a path the franchise ultimately chose not to pursue."
     ],
     "highlights": [
-      "Doctor Doom arrives and wipes out multiple realities and familiar heroes.",
-      "Thor discovers Tony Stark's face beneath Doom's helmet during their final battle.",
-      "Major characters including Beast, Nightcrawler, Cyclops, and Ant-Man meet their ends.",
-      "Steve Rogers survives into the events of Secret Wars, appearing in the Killiseum."
+      "Development footage for a cancelled Mass Effect Universe project leaked online.",
+      "The video provides a rare look at early gameplay and project concepts.",
+      "Fans have reacted with strong curiosity and nostalgia across social media platforms.",
+      "No official statements have been released by the studio regarding the leak."
     ],
     "socialPulse": {
-      "sentiment": "Heated",
+      "sentiment": "Mixed",
       "viralPlatforms": [
         "X / Twitter",
         "Reddit",
         "YouTube"
       ],
-      "summary": "Fans on social media are fiercely debating the shocking twists, character deaths, and the controversial reveal of Robert Downey Jr. as Doctor Doom. While some viewers praise the high-stakes destruction and emotional exits of legacy characters, others express frustration over specific character fates and the bleak direction of the multiverse.",
+      "summary": "Community reaction is split between intense fascination over seeing lost game footage and disappointment that the project was never completed. Many fans are dissecting every second of the video for clues about the game's mechanics, while others question the ethics of sharing leaked internal development files.",
       "viewpoints": [
         {
-          "stance": "Praising the Stakes",
-          "detail": "Many fans love how high the stakes feel with real, definitive consequences and major character deaths. They argue that the MCU desperately needed a massive narrative reset of this scale."
+          "stance": "Fascinated Archeology",
+          "detail": "Many players are thrilled to get any window into cancelled BioWare projects, comparing it to historical gaming artifacts. They argue that seeing raw development builds helps the community appreciate the realities of game design."
         },
         {
-          "stance": "Frustrated by Character Fates",
-          "detail": "Other viewers are unhappy with how certain beloved heroes were sidelined or killed off abruptly. They feel some of the multi-universe send-offs deserved more emotional weight."
+          "stance": "Skeptical Caution",
+          "detail": "Other community members warn against reading too much into early prototypes that were clearly abandoned for valid reasons. They believe focusing on leaked scraps only stirs up unnecessary speculation about games that were never meant to be released."
         }
       ]
     },
-    "category": "Social Opinions",
-    "gameTitle": "",
+    "category": "Industry",
+    "gameTitle": "Mass Effect Universe",
     "gameScale": "AAA",
-    "fanbaseScore": 10,
+    "fanbaseScore": 9,
     "isUpcoming": false,
     "isRumor": false,
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 10,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-072026-c32e54dc0c884527bec953d8a23aaf8d.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-21T04:00:17.000Z"
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/new-mass-effect-universe-development-footage-surfaces-online",
+    "image": "https://kotaku.com/app/uploads/2026/10/meuniverse-1280x720.jpg",
+    "publishedAt": "2026-12-21T20:41:12.000Z"
   },
   {
     "id": "38ed97e30f5c14a6",
@@ -3000,54 +3051,5 @@
     "url": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027",
     "image": "https://cdn.mos.cms.futurecdn.net/nArC34Ecvopyb2Nkcd6a4C-1920-80.jpg",
     "publishedAt": "2026-12-21T15:35:22.000Z"
-  },
-  {
-    "id": "7cee8a67a79d8930",
-    "title": "Destiny: Rising Spin-Off Goes Offline Less Than Three Years After Launch",
-    "summary": "Bungie and NetEase's sci-fi looter shooter mobile experiment, Destiny: Rising, is shutting down its servers permanently in less than three years. The sudden closure marks a swift end for the portable spin-off in the broader Destiny universe.",
-    "content": [
-      "The sci-fi looter shooter mobile experiment known as Destiny: Rising is officially coming to an end. Sources indicate the title will go offline less than three years after its initial launch, cutting short its tenure in the mobile gaming space.",
-      "Developed as an ambitious portable spin-off exploring an alternate timeline within the beloved Bungie franchise, the game attempted to bring the iconic gunplay and looter shooter mechanics to smartphones and tablets.",
-      "Despite initial curiosity from fans looking to experience the universe on the go, the title struggled to maintain the necessary player retention and engagement to justify ongoing live-service support.",
-      "The impending shutdown highlights the persistent difficulties high-profile publishers face when translating complex AAA console and PC franchises into viable long-term mobile experiences."
-    ],
-    "highlights": [
-      "Destiny: Rising is officially shutting down its servers.",
-      "The mobile spin-off will go offline in under three years.",
-      "The game aimed to bring franchise mechanics to portable devices."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Community reaction on social media has been a mix of resignation and disappointment regarding the volatility of mobile spin-offs. While some mourn the loss of the alternate timeline lore, others point out that mobile live-service adaptations rarely survive long-term in a crowded market.",
-      "viewpoints": [
-        {
-          "stance": "Mobile Fatigue",
-          "detail": "Many players expressed little surprise, noting that big-budget mobile adaptations frequently struggle to retain audiences against established mobile giants. Fans argue that the core audience prefers playing the main franchise titles on PC and consoles."
-        },
-        {
-          "stance": "Lost Lore",
-          "detail": "Lore enthusiasts voiced frustration over the permanent loss of unique story content and alternate timeline world-building introduced exclusively in the spin-off. Several users criticized the live-service model for rendering games entirely inaccessible once servers close."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Destiny: Rising",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/gacha-spin-off-destiny-rising-will-officially-go-offline-less-than-three-years-after-launching-2001011651",
-    "image": "https://kotaku.com/app/uploads/2026/12/destiny-rising.jpg",
-    "publishedAt": "2026-12-21T14:12:56.000Z"
   }
 ]

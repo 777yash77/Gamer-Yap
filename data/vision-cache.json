@@ -1,4 +1,16 @@
 {
+  "https://assetsio.gnwcdn.com/world-of-warcraft-skyborne-jpg.jpg?width=1200&quality=85&format=jpg&auto=webp::world of warcraft": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-quality cinematic still from World of Warcraft, displaying a sharp, vibrant close-up portrait with glowing eyes that is exceptionally well-suited as a gam",
+    "checkedAt": "2026-12-24T04:02:44.302Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/rbotato.jpg::topic:valve-force-take-belov": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly depicts gameplay from the indie roguelike game 'Brotato', which is directly relevant to the article about an indie roguelike's Steam Workshop being targeted by ma",
+    "checkedAt": "2026-12-24T04:02:30.248Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/ow87x43UfLhj9G4EbyBbGZ-1920-80.jpg::lego the incredibles": {
     "ok": true,
     "score": 9,
@@ -1505,18 +1517,6 @@
     "reason": "The image is a high-quality in-game screenshot from Grand Theft Auto 6 depicting a character with subtitles matching the headline exactly, making it extremely relevant and visually",
     "checkedAt": "2026-12-14T10:01:57.207Z"
   },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::rainbow six mobile": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art for Rainbow Six Mobile, showing recognizable operators in front of a breaching charge. It is sharp, well-composed, visually appealing, and highl",
-    "checkedAt": "2026-12-14T04:01:56.516Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21852109/thrawn_treason_interview_tall.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:star-wars-offic-bring": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Grand Admiral Thrawn, directly tying into the headline about Star Wars bringing back Thrawn and Ezra for a new release. The artwork is high quality, visually str",
-    "checkedAt": "2026-12-14T04:01:47.402Z"
-  },
   "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=1200&quality=85&format=jpg&auto=webp::until dawn 2": {
     "ok": true,
     "score": 8,
@@ -1582,6 +1582,12 @@
     "score": 9,
     "reason": "The image is a high-quality, clear in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the headline about the game's release and online mode details. The compos",
     "checkedAt": "2026-12-10T12:01:59.777Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/WOW-year-in-review-1280x720.jpg::world of warcraft": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image is relevant to World of Warcraft as it features classic key art depicting iconic characters and the landscape, but it is marred by a large third-party watermark/logo ('Ko",
+    "checkedAt": "2026-12-24T04:02:39.944Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25331011/3_Body_Problem_n_S1_E3_00_14_55_07RC.jpg_3_Body_Problem_n_S1_E3_00_14_55_07RC.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::topic:netfl-sci-block-offic": {
     "ok": false,
@@ -2488,6 +2494,18 @@
     "score": 8,
     "reason": "The image directly depicts the subject of the headline regarding protests against Microsoft's involvement in political issues, making it topically relevant. Visually, the outdoor p",
     "checkedAt": "2026-12-14T04:02:22.192Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::rainbow six mobile": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art for Rainbow Six Mobile, showing recognizable operators in front of a breaching charge. It is sharp, well-composed, visually appealing, and highl",
+    "checkedAt": "2026-12-14T04:01:56.516Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21852109/thrawn_treason_interview_tall.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:star-wars-offic-bring": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Grand Admiral Thrawn, directly tying into the headline about Star Wars bringing back Thrawn and Ezra for a new release. The artwork is high quality, visually str",
+    "checkedAt": "2026-12-14T04:01:47.402Z"
   },
   "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg::doom": {
     "ok": true,
