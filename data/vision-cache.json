@@ -1,4 +1,16 @@
 {
+  "https://assetsio.gnwcdn.com/marathon-shells-header.png?width=1200&quality=85&format=jpg&auto=webp::marathon": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a striking in-game screenshot or cinematic key art directly featuring Bungie's Marathon, matching the article's game and positive review tone with moody, high-contrast",
+    "checkedAt": "2026-12-24T18:02:27.247Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/67sFgAeiuuDGrj6pofQk58-1920-80.jpg::deadlock": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an iconic in-game element from Deadlock, perfectly matching the headline about MOBAs. It is visually striking, sharp, and has a strong symmetrical composition id",
+    "checkedAt": "2026-12-24T18:02:02.346Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/e697504c414fced10e28a44730fec04d2a83b60b/ss_e697504c414fced10e28a44730fec04d2a83b60b.1920x1080.jpg?t=1798053425::the simpsons hit & run": {
     "ok": true,
     "score": 9,
@@ -1451,12 +1463,6 @@
     "reason": "The image features characters from The Witcher series, which is directly relevant to the article about The Witcher 4, despite the lack of direct Lady Gaga depiction. The compositio",
     "checkedAt": "2026-12-15T10:01:42.226Z"
   },
-  "https://assetsio.gnwcdn.com/spyro-a-realm-beyond_8C8Z8vc.jpg?width=1200&quality=85&format=jpg&auto=webp::spyro": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly features Spyro the Dragon in a vibrant, high-quality in-game screenshot that fits the article's topic well.",
-    "checkedAt": "2026-12-15T08:01:54.586Z"
-  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/kotorremake.png?w=1200::star wars: knights of the old republic remake": {
     "ok": true,
     "score": 9,
@@ -1516,12 +1522,6 @@
     "score": 10,
     "reason": "The image features an official, high-quality cutscene shot or key art from The Witcher 4 showing Ciri holding a sword, perfectly matching the article's subject matter and headline.",
     "checkedAt": "2026-12-14T18:03:32.886Z"
-  },
-  "https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=1200&quality=85&format=jpg&auto=webp::divinity": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features Swen Vincke's colleague or developer commentary alongside Larian cinematic art, which fits the news about Divinity's upcoming reveal.",
-    "checkedAt": "2026-12-14T18:02:14.358Z"
   },
   "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=1200&quality=85&format=jpg&auto=webp::until dawn 2": {
     "ok": true,
@@ -2417,6 +2417,12 @@
     "reason": "The image is an in-game screenshot from Cyberpunk 2077 showing a custom photo mode selfie, which fits the context of player-created content and modding. It is bright, clear, and vi",
     "checkedAt": "2026-12-15T10:03:34.545Z"
   },
+  "https://assetsio.gnwcdn.com/spyro-a-realm-beyond_8C8Z8vc.jpg?width=1200&quality=85&format=jpg&auto=webp::spyro": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly features Spyro the Dragon in a vibrant, high-quality in-game screenshot that fits the article's topic well.",
+    "checkedAt": "2026-12-15T08:01:54.586Z"
+  },
   "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=1200&quality=85&format=jpg&auto=webp::halo": {
     "ok": true,
     "score": 9,
@@ -2458,6 +2464,12 @@
     "score": 9,
     "reason": "The image features official key art of Hornet from Hollow Knight: Silksong, making it highly relevant to the article and visually striking with clear composition and vibrant colors",
     "checkedAt": "2026-12-14T18:02:42.523Z"
+  },
+  "https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=1200&quality=85&format=jpg&auto=webp::divinity": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Swen Vincke's colleague or developer commentary alongside Larian cinematic art, which fits the news about Divinity's upcoming reveal.",
+    "checkedAt": "2026-12-14T18:02:14.358Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/divinity-main-776x436.jpg::divinity": {
     "ok": false,
@@ -3376,29 +3388,5 @@
     "score": 9,
     "reason": "The image is a high-quality in-game screenshot/cutscene from Control Resonant showing a surreal urban setting fitting the game's aesthetic, making it an excellent and engaging thum",
     "checkedAt": "2026-12-10T18:05:20.421Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_15-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, highly detailed in-game screenshot/key art piece from Grand Theft Auto 6 showing a bank heist scene, perfectly matching the headline about sales and gamep",
-    "checkedAt": "2026-12-10T18:02:21.948Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/Layton-New-World-Steam-Sales_12-10-26.jpg::professor layton and the new world of steam": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features Professor Layton and Luke celebrating with confetti and a 'Thank You 500,000' graphic, directly matching the franchise and offering a vibrant, appealing visual f",
-    "checkedAt": "2026-12-10T18:02:08.262Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/professorlaytonsteam-1280x720.jpg::professor layton and the new world of steam": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a clear, high-quality in-game cutscene screenshot from Professor Layton and the New World of Steam, featuring Luke Triton operating machinery which fits the steampunk ",
-    "checkedAt": "2026-12-10T18:02:01.404Z"
-  },
-  "https://assetsio.gnwcdn.com/onimusha-sales.jpg?width=1200&quality=85&format=jpg&auto=webp::onimusha: way of the sword": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly depicts official promotional artwork and character renders for Onimusha: Way of the Sword, perfectly matching the sales milestone headline with vibrant, high-qual",
-    "checkedAt": "2026-12-10T16:06:52.581Z"
   }
 }

@@ -1,5 +1,108 @@
 [
   {
+    "id": "c231a4360272e2f4",
+    "title": "How Valve's Deadlock Finally Converted a Lifelong MOBA Skeptic",
+    "summary": "After years of avoiding MOBAs due to their steep learning curves, one writer finally found their footing in Valve's unreleased hit, Deadlock. Despite its complexity and obscure systems, the game's unique blend of third-person shooting and MOBA mechanics proved irresistible.",
+    "content": [
+      "For someone who has dabbled in just about every type of game there is, MOBAs were the one genre that always managed to slip by. Having spent a console-heavy teenagehood away from games like League of Legends and DOTA, the genre felt like a foreboding, impenetrable club with an insanely difficult learning curve.",
+      "That changed when a friend eventually convinced the writer to install League of Legends, an experience described as an absolute shitshow that left them totally out of their depth. However, the realization that they just needed to find the right game led them to Valve's Deadlock, a title that is technically not even out yet despite daily player counts ranging between 100,000 and 200,000 via a gated early access invite system.",
+      "Deadlock merges traditional MOBA macro gameplay—such as lanes, wave clearing, and item buying—with the movement tech and mechanics of a third-person hero shooter. After sinking around 130 hours into the game, the writer fell in love with its supernatural noir take on New York, its dense and vertical map design, and its memorable cast of characters like Dynamo and Viscous.",
+      "While the game currently features a terrifying amount of depth with very little in the way of official tutorials—requiring plenty of YouTube videos and advice from MOBA-brained friends—it successfully bridges the gap for players who traditionally avoid the genre. Valve has managed to make learning a complex MOBA feel genuinely fun, even if it brings an influx of hero shooter fans into the fold."
+    ],
+    "highlights": [
+      "Deadlock is currently a gated early access title on Steam with massive daily player counts.",
+      "The game combines third-person shooter mechanics with traditional MOBA macro gameplay.",
+      "Players praise its vertical map design, supernatural noir New York setting, and character roster.",
+      "Lack of thorough in-game tutorialization requires players to rely on community guides and friends."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Steam",
+        "Discord",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Community discussions around Deadlock highlight a fascinating cultural clash between traditional MOBA veterans and newcomers coming from hero shooters. While newcomers praise the shooter elements and vertical map design for easing them into the genre, veterans sometimes express frustration over players who haven't fully grasped complex macro strategies yet.",
+      "viewpoints": [
+        {
+          "stance": "Genre Newcomers Love the Shooter Blend",
+          "detail": "Players who typically avoid games like League of Legends find that Deadlock's third-person shooting mechanics provide a familiar entry point. This makes learning the intimidating MOBA elements much more approachable and rewarding."
+        },
+        {
+          "stance": "Macro Strategy Learning Curve Frustrations",
+          "detail": "Traditional MOBA enthusiasts note that the massive influx of shooter-focused players can lead to frustrating matches where teammates ignore overarching lane strategies. However, many acknowledge that Valve's unique design is successfully expanding the genre's audience."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Deadlock",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick",
+    "image": "https://cdn.mos.cms.futurecdn.net/67sFgAeiuuDGrj6pofQk58-1920-80.jpg",
+    "publishedAt": "2026-12-24T17:00:00.000Z"
+  },
+  {
+    "id": "2f6a78323c553938",
+    "title": "Bungie's Marathon Proves the Legendary Studio Still Has the Sauce",
+    "summary": "Bungie's ambitious extraction shooter Marathon brings a dark, horror-tinged twist to multiplayer gaming on the PS5. Featuring striking visuals, intense tactical gameplay, and substantial post-launch updates like the Marathon Evolve update dropping in March 2027, the game has captured the attention of players and critics alike.",
+    "content": [
+      "Bungie has a long history of subverting expectations, following up the iconic Halo series with Destiny, and subsequently pivoting toward the extraction shooter genre with Marathon. Taking inspiration from titles like Escape from Tarkov, Marathon offers a dense, dark, and deeply difficult experience that stands out as a premier multiplayer release.",
+      "Players step into the role of a Runner, a human consciousness uploaded to a biocybernetic shell to investigate a failed colony on Tau Ceti IV. The premise is set into motion when the UESC Marathon, a colony ship lost a century prior, sends out an ominous message stating that somewhere in the heavens, they are waiting, sending mega-corporations scrambling to investigate.",
+      "The game offers four distinct maps loaded with lore and high-end visuals, providing a vibrant alternative to homogenous shooter releases. The slow-paced, horror-tinged extraction gameplay encourages tactical caution, whether players are stalking hallways on Pinwheel or frantically navigating the corridors of Cryo Archive with a backpack full of loot.",
+      "Bungie has continued to support the title post-launch by addressing player feedback with substantial updates. Additions like a new social space with Limbo, team deathmatch modes, and a full PvE expedition have enhanced the package, with even more content slated for the Marathon Evolve update in March 2027."
+    ],
+    "highlights": [
+      "Marathon is Bungie's dark and difficult take on the extraction shooter genre.",
+      "Players explore four lore-rich maps as Runners investigating a failed colony on Tau Ceti IV.",
+      "Post-launch updates have introduced new social spaces, team deathmatch, and PvE expeditions.",
+      "The upcoming Marathon Evolve update is scheduled to drop in March 2027."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Community members are heavily discussing Marathon's distinct visual style and tense extraction mechanics, praising Bungie for breaking away from standard multiplayer templates. While some players initially debated the game's difficulty and PvP focus, subsequent updates introducing PvE content and team deathmatch have earned widespread approval and generated significant momentum.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Atmosphere and Tension",
+          "detail": "Fans love the slow-paced, horror-tinged atmosphere and emergent gameplay scenarios that make every extraction run feel like a unique story. The striking visuals provide a refreshing change of pace compared to other modern shooters."
+        },
+        {
+          "stance": "Appreciation for Post-Launch Support",
+          "detail": "Players are pleased that Bungie actively listened to community feedback by adding a social space, team deathmatch, and PvE expeditions. This ongoing support has turned the title into a much stronger offering than it was at launch."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Marathon",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 8,
+    "source": "Push Square",
+    "url": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
+    "image": "https://assetsio.gnwcdn.com/marathon-shells-header.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-24T16:00:00.000Z"
+  },
+  {
     "id": "2cc75d463f3abdb6",
     "title": "Grand Theft Auto 6 Permanent Stat Boost Locations for Jason and Lucia",
     "summary": "Players can permanently enhance Jason and Lucia's stats like health, focus, and stamina in Grand Theft Auto 6 using hidden missions and secret locations. This guide outlines every method available to boost your characters' attributes throughout the game world.",
@@ -901,7 +1004,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 8,
     "source": "Polygon",
     "url": "https://www.polygon.com/live-service-games-canceled-in-2026",
@@ -951,7 +1054,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 6,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch",
@@ -1002,7 +1105,7 @@
     "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 6,
     "source": "Polygon",
     "url": "https://www.polygon.com/gta-6-headliners-vip-club-guests-who-to-pick",
@@ -1112,57 +1215,6 @@
     "publishedAt": "2026-12-23T11:05:24.000Z"
   },
   {
-    "id": "1bdb74bc2b014937",
-    "title": "PlatinumGames Officially Confirms Hideki Kamiya's Project GG Is On Hold",
-    "summary": "Nearly seven years after its initial reveal, PlatinumGames has confirmed that the kaiju-fighting action game Project GG is officially on hold. Studio leadership cited a need to rethink internal development processes and prioritize a new mystery project.",
-    "content": [
-      "PlatinumGames has finally provided an official update on Project GG, revealing that the kaiju-fighting action game is currently on hold. The status of the game, which was first announced in February 2020, came to light during a recent studio roundtable featuring president and CEO Atsushi Inaba.",
-      "Inaba explained that development fell victim to shifting priorities and changes in how the studio approaches game design. Since assuming the top role in 2022, Inaba recognized that PlatinumGames had struggled to carry large-scale games to the finish line using their traditional trial-and-error development style.",
-      "The warning signs for Project GG had accumulated over the years, notably with director Hideki Kamiya leaving the studio in 2023 and all traces of the game being removed from PlatinumGames' website in 2025. Inaba confirmed that the project was being built using the old methods, and the fragility of its foundation ultimately forced the studio to suspend it.",
-      "Vice president and chief business officer Takao Yamane added that the studio opted to prioritize another unannounced project that they wanted to build even more strongly. While Yamane left the door open for a potential return to Project GG in the future, the departure of Kamiya and the studio's broader strategic shift make its eventual revival uncertain."
-    ],
-    "highlights": [
-      "Project GG is officially on hold nearly seven years after its 2020 reveal.",
-      "Studio CEO Atsushi Inaba cited unsustainable development methods and a need to restructure how PlatinumGames makes games.",
-      "Director Hideki Kamiya left the studio in 2023, and references to the game were scrubbed from the official website in 2025.",
-      "Leadership confirmed they shifted focus to prioritize another unannounced project."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing disappointment over the indefinite suspension of Project GG, though many are unsurprised given the lack of news since 2020. Some community members view the pause as a necessary reality check for PlatinumGames after years of development struggles, while others mourn the potential loss of Hideki Kamiya's planned superhero trilogy climax.",
-      "viewpoints": [
-        {
-          "stance": "Expected Outcome",
-          "detail": "Many players noted that with Hideki Kamiya leaving the studio and years of absolute silence, an official pause was writing on the wall. They feel relieved to finally get closure rather than false hope."
-        },
-        {
-          "stance": "Studio Restructuring Support",
-          "detail": "Some fans believe that PlatinumGames desperately needed to overhaul its chaotic development pipeline to avoid employee burnout and studio closure. They hope pausing the project leads to healthier and more stable game releases."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Project GG",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBD",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good",
-    "image": "https://cdn.mos.cms.futurecdn.net/igajSXiy2ZCVAo7VLQEyMU-1920-80.jpg",
-    "publishedAt": "2026-12-23T17:23:59.000Z"
-  },
-  {
     "id": "5d81ed62815e7af2",
     "title": "The US Government Is Officially Suing Roblox Over Child Safety Failures",
     "summary": "The United States government, alongside the states of Pennsylvania and Utah, has filed a massive lawsuit against Roblox and CEO David Baszucki. The FTC alleges the company failed to protect children from predators, deceived parents about safety features, and violated privacy laws.",
@@ -1212,6 +1264,57 @@
     "url": "https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/millions-of-immersive-experiences-on-roblox-2.png?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-22T21:20:51.000Z"
+  },
+  {
+    "id": "1bdb74bc2b014937",
+    "title": "PlatinumGames Officially Confirms Hideki Kamiya's Project GG Is On Hold",
+    "summary": "Nearly seven years after its initial reveal, PlatinumGames has confirmed that the kaiju-fighting action game Project GG is officially on hold. Studio leadership cited a need to rethink internal development processes and prioritize a new mystery project.",
+    "content": [
+      "PlatinumGames has finally provided an official update on Project GG, revealing that the kaiju-fighting action game is currently on hold. The status of the game, which was first announced in February 2020, came to light during a recent studio roundtable featuring president and CEO Atsushi Inaba.",
+      "Inaba explained that development fell victim to shifting priorities and changes in how the studio approaches game design. Since assuming the top role in 2022, Inaba recognized that PlatinumGames had struggled to carry large-scale games to the finish line using their traditional trial-and-error development style.",
+      "The warning signs for Project GG had accumulated over the years, notably with director Hideki Kamiya leaving the studio in 2023 and all traces of the game being removed from PlatinumGames' website in 2025. Inaba confirmed that the project was being built using the old methods, and the fragility of its foundation ultimately forced the studio to suspend it.",
+      "Vice president and chief business officer Takao Yamane added that the studio opted to prioritize another unannounced project that they wanted to build even more strongly. While Yamane left the door open for a potential return to Project GG in the future, the departure of Kamiya and the studio's broader strategic shift make its eventual revival uncertain."
+    ],
+    "highlights": [
+      "Project GG is officially on hold nearly seven years after its 2020 reveal.",
+      "Studio CEO Atsushi Inaba cited unsustainable development methods and a need to restructure how PlatinumGames makes games.",
+      "Director Hideki Kamiya left the studio in 2023, and references to the game were scrubbed from the official website in 2025.",
+      "Leadership confirmed they shifted focus to prioritize another unannounced project."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing disappointment over the indefinite suspension of Project GG, though many are unsurprised given the lack of news since 2020. Some community members view the pause as a necessary reality check for PlatinumGames after years of development struggles, while others mourn the potential loss of Hideki Kamiya's planned superhero trilogy climax.",
+      "viewpoints": [
+        {
+          "stance": "Expected Outcome",
+          "detail": "Many players noted that with Hideki Kamiya leaving the studio and years of absolute silence, an official pause was writing on the wall. They feel relieved to finally get closure rather than false hope."
+        },
+        {
+          "stance": "Studio Restructuring Support",
+          "detail": "Some fans believe that PlatinumGames desperately needed to overhaul its chaotic development pipeline to avoid employee burnout and studio closure. They hope pausing the project leads to healthier and more stable game releases."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Project GG",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBD",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good",
+    "image": "https://cdn.mos.cms.futurecdn.net/igajSXiy2ZCVAo7VLQEyMU-1920-80.jpg",
+    "publishedAt": "2026-12-23T17:23:59.000Z"
   },
   {
     "id": "5343372b676d73d9",
@@ -1316,6 +1419,58 @@
     "publishedAt": "2026-12-23T00:55:00.000Z"
   },
   {
+    "id": "a54e2a0b3286cc8e",
+    "title": "Streamer xQc AI-Clones Indie Game Live, Sparking Major Fears Over Public Demos",
+    "summary": "Streamer xQc recently streamed himself attempting to clone the indie rocket game Basement to the Sky using AI, reigniting intense debates about the risks indie developers face when releasing public demos. This comes as the flood of AI-generated content on Steam forces developers to stay silent and prompts Valve to cancel a major Next Fest event due to review delays.",
+    "content": [
+      "During a recent stream, popular content creator xQc browsed the Steam page for the upcoming rocket engineering indie game Basement to the Sky, remarking that he enjoyed its public demo. Responding to a viewer in chat, xQc decided it would be acceptable to copy the game using AI as long as he did not publicly release it, and proceeded to attempt to prompt out his own version of the game.",
+      "The developer of Basement to the Sky took to Reddit to voice their discouragement over the incident, stating that while they are well aware game ideas cannot be copyrighted, it highlights the terrifying risk of putting out a public demo to build an audience only for someone with millions of viewers to instantly clone the concept with AI before launch.",
+      "This high-profile incident touches on a much wider industry crisis regarding the explosive growth of AI-developed clones on Steam. Over 35,000 games have been released on the platform, compared to 21,000 the previous year, leading many developers to ditch public demos entirely or avoid discussing projects publicly before launch to prevent their concepts from being slurped up by AI.",
+      "The influx of AI-generated games and associated content has also severely impacted Valve's operational capacity, forcing the platform holder to cancel a planned Next Fest demo event due to overwhelming delays in the review process. Valve has stated it is working on structural changes, including hiring new staff, to better support future events amid the unprecedented volume of submissions."
+    ],
+    "highlights": [
+      "Streamer xQc attempted to use AI to clone the indie game Basement to the Sky live on stream.",
+      "Indie developers warn that releasing public demos now risks immediate AI cloning by high-profile creators.",
+      "The surge of AI-generated clones on Steam has caused prominent creators like Lucas Pope to advise against discussing unreleased projects.",
+      "Valve cancelled a planned Next Fest demo event because review submission queues became completely overwhelmed."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube",
+        "Steam"
+      ],
+      "summary": "Social media is heavily divided over the ethics of AI cloning and the casual manner in which popular streamers dismiss indie developers' hard work. While some defenders argue that ideas cannot be legally protected and experimenting with prompts is harmless, the overwhelming majority of community members and indie developers are expressing outrage over the blatant exploitation of public demos.",
+      "viewpoints": [
+        {
+          "stance": "Indie Protectionist",
+          "detail": "Many players and developers argue that streamers with massive platforms leveraging AI to copy indie concepts destroys the motivation to release public demos. They believe that larger creators have a responsibility not to trivialize the years of effort independent developers pour into their projects."
+        },
+        {
+          "stance": "Legal Realist",
+          "detail": "Other community members point out that game mechanics and general ideas cannot be copyrighted under current laws, meaning AI-assisted prototyping or cloning is entirely legal. They suggest that the industry must adapt to a new reality where public playtests carry inherent risks."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "AI Cloning Backlash",
+    "isTrending": false,
+    "importance": 9,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos",
+    "image": "https://cdn.mos.cms.futurecdn.net/UoEzWoavREo9zwpFLKCqC.jpg",
+    "publishedAt": "2026-12-22T18:40:04.000Z"
+  },
+  {
     "id": "3e0b778fe149d12c",
     "title": "What Gamers Want Most From GTA 6 Online: Feature Wishlist and Community Hopes",
     "summary": "As fans await official details on GTA 6 Online, editors and players have shared their top feature requests for the upcoming multiplayer experience. The wishlist ranges from grounded realism and proximity chat to deeper crime networks and player business raids.",
@@ -1418,58 +1573,6 @@
     "publishedAt": "2026-12-23T05:19:19.000Z"
   },
   {
-    "id": "a54e2a0b3286cc8e",
-    "title": "Streamer xQc AI-Clones Indie Game Live, Sparking Major Fears Over Public Demos",
-    "summary": "Streamer xQc recently streamed himself attempting to clone the indie rocket game Basement to the Sky using AI, reigniting intense debates about the risks indie developers face when releasing public demos. This comes as the flood of AI-generated content on Steam forces developers to stay silent and prompts Valve to cancel a major Next Fest event due to review delays.",
-    "content": [
-      "During a recent stream, popular content creator xQc browsed the Steam page for the upcoming rocket engineering indie game Basement to the Sky, remarking that he enjoyed its public demo. Responding to a viewer in chat, xQc decided it would be acceptable to copy the game using AI as long as he did not publicly release it, and proceeded to attempt to prompt out his own version of the game.",
-      "The developer of Basement to the Sky took to Reddit to voice their discouragement over the incident, stating that while they are well aware game ideas cannot be copyrighted, it highlights the terrifying risk of putting out a public demo to build an audience only for someone with millions of viewers to instantly clone the concept with AI before launch.",
-      "This high-profile incident touches on a much wider industry crisis regarding the explosive growth of AI-developed clones on Steam. Over 35,000 games have been released on the platform, compared to 21,000 the previous year, leading many developers to ditch public demos entirely or avoid discussing projects publicly before launch to prevent their concepts from being slurped up by AI.",
-      "The influx of AI-generated games and associated content has also severely impacted Valve's operational capacity, forcing the platform holder to cancel a planned Next Fest demo event due to overwhelming delays in the review process. Valve has stated it is working on structural changes, including hiring new staff, to better support future events amid the unprecedented volume of submissions."
-    ],
-    "highlights": [
-      "Streamer xQc attempted to use AI to clone the indie game Basement to the Sky live on stream.",
-      "Indie developers warn that releasing public demos now risks immediate AI cloning by high-profile creators.",
-      "The surge of AI-generated clones on Steam has caused prominent creators like Lucas Pope to advise against discussing unreleased projects.",
-      "Valve cancelled a planned Next Fest demo event because review submission queues became completely overwhelmed."
-    ],
-    "socialPulse": {
-      "sentiment": "Heated",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube",
-        "Steam"
-      ],
-      "summary": "Social media is heavily divided over the ethics of AI cloning and the casual manner in which popular streamers dismiss indie developers' hard work. While some defenders argue that ideas cannot be legally protected and experimenting with prompts is harmless, the overwhelming majority of community members and indie developers are expressing outrage over the blatant exploitation of public demos.",
-      "viewpoints": [
-        {
-          "stance": "Indie Protectionist",
-          "detail": "Many players and developers argue that streamers with massive platforms leveraging AI to copy indie concepts destroys the motivation to release public demos. They believe that larger creators have a responsibility not to trivialize the years of effort independent developers pour into their projects."
-        },
-        {
-          "stance": "Legal Realist",
-          "detail": "Other community members point out that game mechanics and general ideas cannot be copyrighted under current laws, meaning AI-assisted prototyping or cloning is entirely legal. They suggest that the industry must adapt to a new reality where public playtests carry inherent risks."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "AI Cloning Backlash",
-    "isTrending": false,
-    "importance": 9,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos",
-    "image": "https://cdn.mos.cms.futurecdn.net/UoEzWoavREo9zwpFLKCqC.jpg",
-    "publishedAt": "2026-12-22T18:40:04.000Z"
-  },
-  {
     "id": "88d0e1802ee1bc54",
     "title": "Elder Kings 2 Modders Split From Crusader Kings 3 in Protest Over Paradox AI Policy",
     "summary": "The team behind the popular Elder Kings 2 total conversion mod for Crusader Kings 3 has announced they will stop making compatibility patches for future game expansions. This decision comes in protest of Paradox Interactive's official company-wide policy permitting the use of generative AI tools to write game text and cut staffing costs.",
@@ -1570,58 +1673,6 @@
     "url": "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027",
     "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sonic-Racing-Evangelion_12-22-26.jpg",
     "publishedAt": "2026-12-23T00:29:55.000Z"
-  },
-  {
-    "id": "c3cd5f037bf5a503",
-    "title": "Mortal Shell 2 Smashes One Million Sales Milestone In Just Four Months",
-    "summary": "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold across PC, PS5, and Xbox Series X/S within four months of its August release. Publisher Playstack and developer Cold Symmetry celebrated the achievement, noting it reached the milestone six times faster than the original game.",
-    "content": [
-      "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months.",
-      "This is a significant moment for this Soulslike series, with Playstack adding that Mortal Shell 2 reached the milestone six times faster than the original game. And it doesn't look like the studio is done, as it also teased a substantial update for sometime in early 2027.",
-      "When we founded Cold Symmetry, our ambition was simply to make the kinds of games we ourselves wanted to play, the developer said. To see a million players embrace Mortal Shell 2 in such a short period of time is incredibly rewarding. Were immensely grateful to our community for giving us the opportunity to keep pursuing our creative vision.",
-      "Mortal Shell 2 has received a number of updates since release, the first of which arrived shortly after launch, tackling many of the criticisms levied against the full game, such as its frugal economy. The patch also rebalanced the games core boss fights, tweaked its weapons to better represent their individual classes, and added new Beacons to the games open world in areas that lacked them.",
-      "Another large update, Rotten Autumn, arrived in October to bring new dungeons, new Tarstones, and new cosmetics for the various classes in the game. It also added a photo mode and tweaked the games lighting in Nightmode, while a substantial 2027 update has been teased for early next year."
-    ],
-    "highlights": [
-      "Mortal Shell 2 surpassed 1 million copies sold in just four months.",
-      "The sequel reached the milestone six times faster than the original game.",
-      "Developer Cold Symmetry teased a substantial update for early 2027.",
-      "Post-launch updates have improved the economy, rebalanced boss fights, and added new dungeons."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Steam"
-      ],
-      "summary": "Fans of the franchise are expressing widespread excitement over the rapid sales milestone and the developer's commitment to post-launch support. Many players are praising how much the sequel improved upon the original game, while eagerly discussing what the teased 2027 update might include.",
-      "viewpoints": [
-        {
-          "stance": "Impressed by Sequel Growth",
-          "detail": "Many players feel the sequel is a massive step up from the original game in terms of polish and combat design. They believe reaching one million sales so quickly is fully deserved given the studio's responsiveness to early feedback."
-        },
-        {
-          "stance": "Excited for Future Content",
-          "detail": "Community members are already speculating about the teased 2027 update and whether it will feature a brand new Shell or a full expansion. The consistent rollout of patches, like the Rotten Autumn update, has built immense trust in the development team."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Mortal Shell 2",
-    "gameScale": "AA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-    "image": "https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-23T11:36:40.000Z"
   },
   {
     "id": "5d7f65ae5caf9a1f",
@@ -1775,6 +1826,58 @@
     "url": "https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-ghost-cat-pet-sematery-easter-egg.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-22T22:30:28.000Z"
+  },
+  {
+    "id": "c3cd5f037bf5a503",
+    "title": "Mortal Shell 2 Smashes One Million Sales Milestone In Just Four Months",
+    "summary": "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold across PC, PS5, and Xbox Series X/S within four months of its August release. Publisher Playstack and developer Cold Symmetry celebrated the achievement, noting it reached the milestone six times faster than the original game.",
+    "content": [
+      "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months.",
+      "This is a significant moment for this Soulslike series, with Playstack adding that Mortal Shell 2 reached the milestone six times faster than the original game. And it doesn't look like the studio is done, as it also teased a substantial update for sometime in early 2027.",
+      "When we founded Cold Symmetry, our ambition was simply to make the kinds of games we ourselves wanted to play, the developer said. To see a million players embrace Mortal Shell 2 in such a short period of time is incredibly rewarding. Were immensely grateful to our community for giving us the opportunity to keep pursuing our creative vision.",
+      "Mortal Shell 2 has received a number of updates since release, the first of which arrived shortly after launch, tackling many of the criticisms levied against the full game, such as its frugal economy. The patch also rebalanced the games core boss fights, tweaked its weapons to better represent their individual classes, and added new Beacons to the games open world in areas that lacked them.",
+      "Another large update, Rotten Autumn, arrived in October to bring new dungeons, new Tarstones, and new cosmetics for the various classes in the game. It also added a photo mode and tweaked the games lighting in Nightmode, while a substantial 2027 update has been teased for early next year."
+    ],
+    "highlights": [
+      "Mortal Shell 2 surpassed 1 million copies sold in just four months.",
+      "The sequel reached the milestone six times faster than the original game.",
+      "Developer Cold Symmetry teased a substantial update for early 2027.",
+      "Post-launch updates have improved the economy, rebalanced boss fights, and added new dungeons."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Steam"
+      ],
+      "summary": "Fans of the franchise are expressing widespread excitement over the rapid sales milestone and the developer's commitment to post-launch support. Many players are praising how much the sequel improved upon the original game, while eagerly discussing what the teased 2027 update might include.",
+      "viewpoints": [
+        {
+          "stance": "Impressed by Sequel Growth",
+          "detail": "Many players feel the sequel is a massive step up from the original game in terms of polish and combat design. They believe reaching one million sales so quickly is fully deserved given the studio's responsiveness to early feedback."
+        },
+        {
+          "stance": "Excited for Future Content",
+          "detail": "Community members are already speculating about the teased 2027 update and whether it will feature a brand new Shell or a full expansion. The consistent rollout of patches, like the Rotten Autumn update, has built immense trust in the development team."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Mortal Shell 2",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Eurogamer",
+    "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
+    "image": "https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-23T11:36:40.000Z"
   },
   {
     "id": "a8cc711e8a30c053",
@@ -2081,57 +2184,6 @@
     "publishedAt": "2026-12-22T18:38:19.000Z"
   },
   {
-    "id": "b08b5d116cecb33d",
-    "title": "Staehr to Depart Astralis After PGL Bucharest 2027",
-    "summary": "Astralis has officially announced that Victor 'Staehr' Staehr will be leaving its Counter-Strike roster, with his departure scheduled to take place after PGL Bucharest 2027. Fans are tracking the upcoming roster changes as the team prepares for the tournament.",
-    "content": [
-      "Astralis has confirmed that Victor 'Staehr' Staehr will part ways with the organization's Counter-Strike roster. However, the player will remain with the team through the upcoming PGL Bucharest 2027 event before completing his exit.",
-      "The announcement marks a significant upcoming shift for the Astralis lineup as they head toward the high-stakes tournament. Details regarding who will replace Staehr following the conclusion of PGL Bucharest 2027 have not yet been disclosed by the organization.",
-      "Staehr has been a notable presence on the roster, and his impending departure adds an extra layer of narrative to the team's performance at the upcoming event. Supporters are watching closely to see how the squad will fare in their final tournament run together.",
-      "The organization has indicated that further updates regarding the roster composition will be provided in due course following the conclusion of PGL Bucharest 2027."
-    ],
-    "highlights": [
-      "Victor 'Staehr' Staehr is leaving the Astralis Counter-Strike roster.",
-      "The departure will occur after the completion of PGL Bucharest 2027.",
-      "Astralis has not yet announced a replacement player for the lineup.",
-      "Further roster updates are expected following the tournament."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Fans on social media are discussing the timing of the roster change and what it means for the future of Astralis. While some are nostalgic about Staehr's tenure with the team, others are eager to see who the organization will bring in next.",
-      "viewpoints": [
-        {
-          "stance": "Curious About the Future",
-          "detail": "Some community members are eager to see how Astralis will restructure their lineup once the tournament concludes. They believe a fresh face could bring new momentum to the team's competitive strategy."
-        },
-        {
-          "stance": "Cautious on Timing",
-          "detail": "Other fans are questioning the announcement timing ahead of such a major tournament like PGL Bucharest 2027. They hope it will not disrupt the team's focus and synergy on the server."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Counter-Strike",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "After PGL Bucharest 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/staehr-to-depart-astralis-after-pgl-bucharest-2027",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
-    "publishedAt": "2026-12-22T15:58:09.000Z"
-  },
-  {
     "id": "67b03057973227b9",
     "title": "World of Warcraft: Forever Devs Promise Rapid-Fire Balance Changes Will Not Become the Standard",
     "summary": "Following a whirlwind of fast-paced adjustments and sweeping nerfs in World of Warcraft: Forever, the development team has reassured players that the high frequency of changes will not be the norm going forward. Blizzard explained that these decisive hotfixes were necessary during the early days as players tackle leveling, gearing, and new raids, but stability is on the horizon.",
@@ -2181,6 +2233,57 @@
     "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs",
     "image": "https://cdn.mos.cms.futurecdn.net/bfhGbCd7pmPGqWegbfudjC-1920-80.png",
     "publishedAt": "2026-12-22T11:43:27.000Z"
+  },
+  {
+    "id": "b08b5d116cecb33d",
+    "title": "Staehr to Depart Astralis After PGL Bucharest 2027",
+    "summary": "Astralis has officially announced that Victor 'Staehr' Staehr will be leaving its Counter-Strike roster, with his departure scheduled to take place after PGL Bucharest 2027. Fans are tracking the upcoming roster changes as the team prepares for the tournament.",
+    "content": [
+      "Astralis has confirmed that Victor 'Staehr' Staehr will part ways with the organization's Counter-Strike roster. However, the player will remain with the team through the upcoming PGL Bucharest 2027 event before completing his exit.",
+      "The announcement marks a significant upcoming shift for the Astralis lineup as they head toward the high-stakes tournament. Details regarding who will replace Staehr following the conclusion of PGL Bucharest 2027 have not yet been disclosed by the organization.",
+      "Staehr has been a notable presence on the roster, and his impending departure adds an extra layer of narrative to the team's performance at the upcoming event. Supporters are watching closely to see how the squad will fare in their final tournament run together.",
+      "The organization has indicated that further updates regarding the roster composition will be provided in due course following the conclusion of PGL Bucharest 2027."
+    ],
+    "highlights": [
+      "Victor 'Staehr' Staehr is leaving the Astralis Counter-Strike roster.",
+      "The departure will occur after the completion of PGL Bucharest 2027.",
+      "Astralis has not yet announced a replacement player for the lineup.",
+      "Further roster updates are expected following the tournament."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Fans on social media are discussing the timing of the roster change and what it means for the future of Astralis. While some are nostalgic about Staehr's tenure with the team, others are eager to see who the organization will bring in next.",
+      "viewpoints": [
+        {
+          "stance": "Curious About the Future",
+          "detail": "Some community members are eager to see how Astralis will restructure their lineup once the tournament concludes. They believe a fresh face could bring new momentum to the team's competitive strategy."
+        },
+        {
+          "stance": "Cautious on Timing",
+          "detail": "Other fans are questioning the announcement timing ahead of such a major tournament like PGL Bucharest 2027. They hope it will not disrupt the team's focus and synergy on the server."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Counter-Strike",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "After PGL Bucharest 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/staehr-to-depart-astralis-after-pgl-bucharest-2027",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
+    "publishedAt": "2026-12-22T15:58:09.000Z"
   },
   {
     "id": "4f37008a5e711294",
@@ -2591,57 +2694,6 @@
     "publishedAt": "2026-12-22T17:32:35.000Z"
   },
   {
-    "id": "cc685739e23be952",
-    "title": "Polygon Highlights the Best Video Game Hidden Gems of 2026",
-    "summary": "Polygon has highlighted an eclectic list of overlooked video game hidden gems from 2026 that missed their top 50 list. The selections feature unique titles ranging from match-3 fairy tales to record store management simulators.",
-    "content": [
-      "Polygon's review of 2026 notes that it was an exceptionally stacked year for gaming, making it a challenge to encapsulate the diverse landscape in just 50 games. Even some major heavy hitters missed the cut due to an overwhelming wave of smaller hidden gems that editors loved. To give these titles their flowers, critics curated a list of standout games that deserve a spot on player backlogs coming out of 2026.",
-      "Among the highlighted games is Titanium Court, an absurdist match-3 strategy game by AP Thomson that won the Seumas McNally Grand Prize at the Independent Game Festival. The title fuses multiple genres into a Shakespearean comedy about warring faeries, rules of war, and baseball. Another notable selection is Penguin Colony by Origame Digital, which reimagines H.P. Lovecraft's cosmic horror through the eyes of penguins in a narrative tackling fascism and geopolitics.",
-      "Other titles filling out the eclectic selection include Luna Abyss, a moody platforming-heavy action game drawing inspiration from Metroid Prime, and Creature Kitchen, a creepy-cozy game about cooking meals for woodland creatures during spooky nights. Meanwhile, solo Spanish developer ViJuDa delivered Rally Edge, a purist time-trial racing game featuring a gritty '90s aesthetic and serious upgrade trees.",
-      "The viral browser-based trivia game Krillion also made waves among Gen Z streamers on TikTok, challenging players to provide the most obscure answers possible. However, the game sparked some debate regarding developer 'kp' and the use of LLMs for instantaneous fact- and spell-checks, though the developer clarified that AI was only used to compile answer lists. These diverse selections showcase just how deep the creative well of gaming went throughout 2026 across PC, consoles, and mobile platforms."
-    ],
-    "highlights": [
-      "Polygon curated a special list of standout hidden gems from 2026 that missed their top 50 games list.",
-      "Featured titles span diverse genres, including Titanium Court, Penguin Colony, Luna Abyss, and Rally Edge.",
-      "The viral browser trivia game Krillion drew attention alongside minor discussions regarding LLM usage for spell-checks.",
-      "The hidden gems span across multiple platforms including Android, iOS, PS5, Switch, Windows PC, and Xbox Series X."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "TikTok",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players on social media are heavily praising the creativity and unique mechanics of smaller 2026 hidden gems like Krillion and Titanium Court. However, some community members have engaged in debates regarding development practices, specifically concerning the use of AI tools in browser trivia games.",
-      "viewpoints": [
-        {
-          "stance": "Praise for Indie Creativity",
-          "detail": "Fans on social platforms love how inventive and distinct smaller studio titles have been this year. Many argue these hidden gems deserve just as much attention as major AAA blockbusters."
-        },
-        {
-          "stance": "Curiosity Over AI Tools",
-          "detail": "Some community discussions have scrutinized how developers utilize LLMs for verification features in titles like Krillion. While some express caution, others defend the developer's limited implementation for compiling answers."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "",
-    "gameScale": "Indie",
-    "fanbaseScore": 6,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": true,
-    "controversyAngle": "AI Tool Usage",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/best-gaming-hidden-gems-2026",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/people-note-best-rpg.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-22T21:30:18.000Z"
-  },
-  {
     "id": "5f00c4b9227f9211",
     "title": "Doom Developer id Software Explored Creating a Perfect Dark Reboot",
     "summary": "id Software explored the possibility of developing a reboot for the classic franchise Perfect Dark. The revelation confirms long-standing industry rumors regarding the iconic studio's past projects.",
@@ -2691,54 +2743,55 @@
     "publishedAt": "2026-12-21T23:45:02.000Z"
   },
   {
-    "id": "d84acf7b7b06269c",
-    "title": "GTA 6 Actor Addresses Potential 'Ernesto and Raymond' DLC in New Interview",
-    "summary": "The actor behind a character in Grand Theft Auto 6 has spoken out about a potential DLC exploring Ernesto and Raymond. Fans are closely monitoring any hints regarding future content for the blockbuster title.",
+    "id": "cc685739e23be952",
+    "title": "Polygon Highlights the Best Video Game Hidden Gems of 2026",
+    "summary": "Polygon has highlighted an eclectic list of overlooked video game hidden gems from 2026 that missed their top 50 list. The selections feature unique titles ranging from match-3 fairy tales to record store management simulators.",
     "content": [
-      "In a recent interview, the actor behind Grand Theft Auto 6's character 'Ernesto' addressed questions concerning a potential downloadable content (DLC) expansion focused on Ernesto and Raymond. The brief mention has immediately caught the attention of the sprawling fanbase as they look for clues regarding Rockstar Games' post-launch plans.",
-      "While no official announcements have been made by Rockstar regarding specific story expansions for GTA 6, discussions surrounding potential future content continue to dominate gaming forums and social media platforms. The actor's commentary adds fuel to the speculation fire, even if tangible details remain scarce.",
-      "Grand Theft Auto 6 remains one of the most anticipated titles in gaming history, carrying massive expectations from a passionate global fanbase. Any potential expansion or additional narrative content naturally garners significant attention from players eager to extend their time in the game's world.",
-      "As fans await further official word from Rockstar Games, the community continues to dissect every piece of information and interview snippet related to the project. The possibility of an Ernesto and Raymond storyline remains purely speculative for now, but it highlights the immense appetite for future GTA 6 content."
+      "Polygon's review of 2026 notes that it was an exceptionally stacked year for gaming, making it a challenge to encapsulate the diverse landscape in just 50 games. Even some major heavy hitters missed the cut due to an overwhelming wave of smaller hidden gems that editors loved. To give these titles their flowers, critics curated a list of standout games that deserve a spot on player backlogs coming out of 2026.",
+      "Among the highlighted games is Titanium Court, an absurdist match-3 strategy game by AP Thomson that won the Seumas McNally Grand Prize at the Independent Game Festival. The title fuses multiple genres into a Shakespearean comedy about warring faeries, rules of war, and baseball. Another notable selection is Penguin Colony by Origame Digital, which reimagines H.P. Lovecraft's cosmic horror through the eyes of penguins in a narrative tackling fascism and geopolitics.",
+      "Other titles filling out the eclectic selection include Luna Abyss, a moody platforming-heavy action game drawing inspiration from Metroid Prime, and Creature Kitchen, a creepy-cozy game about cooking meals for woodland creatures during spooky nights. Meanwhile, solo Spanish developer ViJuDa delivered Rally Edge, a purist time-trial racing game featuring a gritty '90s aesthetic and serious upgrade trees.",
+      "The viral browser-based trivia game Krillion also made waves among Gen Z streamers on TikTok, challenging players to provide the most obscure answers possible. However, the game sparked some debate regarding developer 'kp' and the use of LLMs for instantaneous fact- and spell-checks, though the developer clarified that AI was only used to compile answer lists. These diverse selections showcase just how deep the creative well of gaming went throughout 2026 across PC, consoles, and mobile platforms."
     ],
     "highlights": [
-      "GTA 6 actor addresses potential 'Ernesto and Raymond' DLC in an interview",
-      "Rockstar Games has not officially announced any story expansions for the title",
-      "Speculation grows among fans regarding future post-launch content"
+      "Polygon curated a special list of standout hidden gems from 2026 that missed their top 50 games list.",
+      "Featured titles span diverse genres, including Titanium Court, Penguin Colony, Luna Abyss, and Rally Edge.",
+      "The viral browser trivia game Krillion drew attention alongside minor discussions regarding LLM usage for spell-checks.",
+      "The hidden gems span across multiple platforms including Android, iOS, PS5, Switch, Windows PC, and Xbox Series X."
     ],
     "socialPulse": {
-      "sentiment": "Hyped",
+      "sentiment": "Mixed",
       "viralPlatforms": [
-        "X / Twitter",
+        "TikTok",
         "Reddit",
-        "YouTube"
+        "X / Twitter"
       ],
-      "summary": "Gamers across social media are buzzing with excitement and speculation following the actor's comments about a potential DLC. While some fans are thrilled at the prospect of more narrative content featuring Ernesto and others are tempering their expectations until official confirmation arrives, the discussion remains overwhelmingly lively.",
+      "summary": "Players on social media are heavily praising the creativity and unique mechanics of smaller 2026 hidden gems like Krillion and Titanium Court. However, some community members have engaged in debates regarding development practices, specifically concerning the use of AI tools in browser trivia games.",
       "viewpoints": [
         {
-          "stance": "Excited for Expansion",
-          "detail": "Many fans believe that a dedicated DLC focusing on specific characters would be an incredible addition to the game. They are eager for Rockstar to expand the narrative scope beyond the base experience."
+          "stance": "Praise for Indie Creativity",
+          "detail": "Fans on social platforms love how inventive and distinct smaller studio titles have been this year. Many argue these hidden gems deserve just as much attention as major AAA blockbusters."
         },
         {
-          "stance": "Cautious Speculation",
-          "detail": "Other members of the community advise tempering expectations, noting that actors often speak casually without confirming actual corporate development plans. They prefer to wait for official Rockstar press releases before getting too excited."
+          "stance": "Curiosity Over AI Tools",
+          "detail": "Some community discussions have scrutinized how developers utilize LLMs for verification features in titles like Krillion. While some express caution, others defend the developer's limited implementation for compiling answers."
         }
       ]
     },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
+    "category": "Reviews",
+    "gameTitle": "",
+    "gameScale": "Indie",
+    "fanbaseScore": 6,
+    "isUpcoming": false,
     "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": false,
-    "controversyAngle": "",
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "AI Tool Usage",
     "isTrending": false,
-    "importance": 8,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-dlc-ernesto-raymond-interview-actor",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261220202722.jpg?w=1200",
-    "publishedAt": "2026-12-21T16:08:48.000Z"
+    "importance": 6,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-gaming-hidden-gems-2026",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/people-note-best-rpg.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-22T21:30:18.000Z"
   },
   {
     "id": "ca29e1107b1e9f8f",
@@ -2891,58 +2944,6 @@
     "url": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_lombank_lead.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-21T21:23:28.000Z"
-  },
-  {
-    "id": "fead9a38a2252e80",
-    "title": "Why Almost 90% of Grand Theft Auto 6 Players Still Haven't Finished the Campaign",
-    "summary": "Data from trophy tracking sites reveals that the vast majority of Grand Theft Auto 6 players have not rolled credits on the massive open-world game yet. While millions have jumped into the blockbuster title, most players get completely sidetracked by side activities and open-world exploration once they hit Chapter 3.",
-    "content": [
-      "A month is usually enough time to finish a single game, but for almost 90% of Grand Theft Auto 6 players, they still haven't rolled credits on the massive open-world experience. According to PSNProfiles, only 11% of PlayStation players have earned the trophy for completing the campaign, which consists of dozens of missions across five chapters. On Xbox, it's the same number, as the tracking site TrueAchievements also indicates that only 11% of the playerbase have unlocked that achievement.",
-      "So far, it looks like once players hit Chapter 3 of the campaign, that's when they get distracted by how much Grand Theft Auto 6 opens up. This is where the game expands with new opportunities and diversions, and while the previous two chapters weren't short on activities, Chapter 3 eclipses them as Jason and Lucia go all-in on a life of crime. While 65.7% of PlayStation players had left Chapter 1 behind and almost 60% had finished Chapter 2, only 28.2% of players had completed Chapter 3 at the time of writing, and that number drops to 13.2% for those who have completed Chapter 4.",
-      "Of course, some people have done everything in Grand Theft Auto 6, but they're part of an elite 1% club that's earned the Platinum trophy, including around 2,139 players at the time of tracking. Other rare trophies include completing a card collection, using a bowling ball for a melee attack, and having enough patience to win 20 races against notorious rubber-band drivers.",
-      "At the other end of the spectrum, 99% of players have completed the introductory Gone Fishing mission, proving that almost everyone who bought the game has at least started it. Meanwhile, 20% of PS5 players have discovered hidden easter eggs, and only 6.6% of players have helped Randy acquire a collection of cars through less-than-legal means.",
-      "Whether living a virtual mafia lifestyle or slowly working through missions, Grand Theft Auto 6 has emerged as a massive critical hit. BioShock creator Ken Levine even praised the title as the first true next-gen experience on consoles."
-    ],
-    "highlights": [
-      "Only 11% of players on PlayStation and Xbox have completed the Grand Theft Auto 6 campaign.",
-      "Chapter 3 serves as the major drop-off point where players get distracted by open-world activities.",
-      "An elite 1% of players have earned the Platinum trophy for completing all game challenges.",
-      "BioShock creator Ken Levine recently hailed the title as the first true next-gen console experience."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Community members are discussing their playing habits, with many admitting they prefer exploring the open world rather than rushing through the main story missions. Others are debating broader gaming philosophies, such as knowing when to put down a game that isn't suited to your personal tastes instead of demanding developers change it.",
-      "viewpoints": [
-        {
-          "stance": "Open-World Distractions",
-          "detail": "Many players admit they get completely lost in side activities, collectibles, and general chaos rather than focusing on the campaign narrative. This explains why completion percentages remain remarkably low even weeks after launch."
-        },
-        {
-          "stance": "Accepting Personal Taste",
-          "detail": "Some community members note that it is completely fine if a massive blockbuster game isn't for everyone, encouraging gamers to simply move on to titles they actually enjoy instead of forcing themselves through experiences they dislike."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261220202722.jpg?w=1200",
-    "publishedAt": "2026-12-21T16:09:46.000Z"
   },
   {
     "id": "4fb6dcabf6aec4e0",
