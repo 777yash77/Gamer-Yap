@@ -203,6 +203,58 @@
     "publishedAt": "2026-12-21T20:41:12.000Z"
   },
   {
+    "id": "f0fe75b1fc38069b",
+    "title": "How Capcom Used Real-World Impulse-Response Audio To Make Onimusha: Way Of The Sword Sound So Authentic",
+    "summary": "Capcom's Onimusha: Way of the Sword has captured critical acclaim, in large part due to its exceptional sound design and historical audio authenticity. By utilizing impulse-response recording inside active Japanese temples, the developers created hyper-realistic acoustic environments that enhance the game's atmosphere.",
+    "content": [
+      "Onimusha: Way of the Sword is a fantastic game, capturing a spot on GameSpot's top 10 list for 2026 and garnering plenty of acclaim around the industry. Much of the praise has been directed at the game's sword-combat mechanics thus far, but the way Onimusha uses sound also plays a key role in bringing its vision to life.",
+      "As detailed by Jean-Luc Seipke in a new GameSpot video, Capcom's push for authenticity in audio came from wanting to recreate historically significant Japanese temples as accurately as possible. This meant not just recreating the way they looked, but also accounting for how their architectural eccentricities can affect sound. One example shows protagonist Miyamoto Musashi swinging a sword while in a small building, then performing the same attack in Kyoto's Kenninji Temple. There's a noticeable difference, with the sword's slash reverberating in the temple, and it just makes the place feel bigger without even having to look at it.",
+      "To make this happen, Capcom's team made use of impulse-response (IR) recording. The team played a custom sweep signal using speakers positioned in very specific places around the temple. This process was then repeated with different speaker placements to account for where you could be positioned in the temple, and the recordings are brought back to Capcom.",
+      "From here, the team gathered the data it needs--the impulse response--and this can then be applied to specific sections of the game, ensuring a cutscene or gameplay segment set in this environment sounds correct. It's actually a very similar process to that used by modern rock bands, many of whom have ditched traditional amp setups and instead rely on a modeling device along with an IR that properly recreates the sound of a particular speaker cabinet.",
+      "In the case of Onimusha, Capcom also had to account for the environments they were recording sounds in. The delicate floors of traditional Japanese temples need lighter speakers than would typically be used, for example, and the team actually had to record beginning at 5 AM to account for the people who would come to visit before returning after it closed at 5 PM. It's a difficult approach, to be sure, but it appears to have paid off. In GameSpot's 8/10 Onimusha: Way of the Sword review, Richard Wakeling praised the combat and boss fights, though he wasn't as keen on the game's semi-open structure and side content."
+    ],
+    "highlights": [
+      "Capcom utilized impulse-response (IR) recording inside real historical Japanese temples to capture authentic acoustics.",
+      "The audio technique allows sword slashes and environmental sounds to realistically reverberate based on architecture.",
+      "Recording sessions required strict schedules starting at 5 AM and using lightweight speakers to protect delicate temple floors.",
+      "The game received an 8/10 review from GameSpot, praised for its combat and praised for its immersive sound design."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "YouTube",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players on social media are expressing immense admiration for the meticulous attention to detail Capcom put into Onimusha: Way of the Sword. Discussions highlight how much the realistic temple acoustics elevate the overall immersion and separate top-tier AAA game development from standard industry practices.",
+      "viewpoints": [
+        {
+          "stance": "Acoustic Immersion Praise",
+          "detail": "Fans are sharing clips comparing the acoustic differences between small buildings and grand temples, noting how much it enhances realism. Many point out that this level of audio engineering is rarely seen in modern gaming."
+        },
+        {
+          "stance": "Development Dedication",
+          "detail": "Community members are expressing deep respect for the development team's field work, such as recording at 5 AM in active temples. It reinforces player appreciation for Capcom's commitment to cultural and historical authenticity."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Onimusha: Way of the Sword",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/08/onimusha.webp?w=1200",
+    "publishedAt": "2026-12-21T19:18:01.000Z"
+  },
+  {
     "id": "38ed97e30f5c14a6",
     "title": "AMD GPU Price Hike Postponed for December, But Bigger Increases Loom for 2027",
     "summary": "A proposed December price increase on AMD Radeon graphics cards has reportedly been postponed to help clear out existing stock and meet market demand. However, PC gamers are facing an even more substantial price bump in the new year driven by rising GDDR6 memory costs.",
@@ -352,6 +404,57 @@
     "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
     "image": "https://assetsio.gnwcdn.com/onimusha-preview-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-21T13:59:10.000Z"
+  },
+  {
+    "id": "ed73a60d44edf4e3",
+    "title": "Why Grand Theft Auto 6 Claims VGC's Game of the Year 2026 Crown",
+    "summary": "Rockstar Games has secured VGC's Game of the Year 2026 title with its modern open-world masterpiece. Critics and players alike are celebrating the unprecedented depth and ambition of the latest entry in the iconic franchise.",
+    "content": [
+      "Rockstar's modern masterpiece has officially claimed the title of VGC's Game of the Year 2026. The monumental blockbuster has set new standards for the gaming industry with its staggering level of detail and immersive open-world design.",
+      "The studio's latest project pushed technical boundaries to unfathomable heights, captivating millions of players across current-generation consoles. Gamers and critics have praised the title's narrative ambition, visual fidelity, and sprawling sandbox environment.",
+      "Industry analysts and fans alike noted that the game's long development cycle ultimately paid off, delivering an experience that redefines contemporary expectations for AAA blockbuster releases.",
+      "As the gaming landscape moves forward, Grand Theft Auto 6 stands as a monumental achievement for Rockstar Games, leaving a lasting impact on both the fanbase and the broader entertainment industry."
+    ],
+    "highlights": [
+      "Named VGC's Game of the Year for 2026",
+      "Developed by Rockstar Games as a modern open-world masterpiece",
+      "Pushed technical boundaries and industry standards to new heights",
+      "Universal acclaim from both players and industry critics"
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans across social media are overwhelmingly ecstatic about the game securing the top spot for 2026. Communities are discussing the intricate details of the open world, sharing favorite gameplay moments, and praising Rockstar's dedication to quality. The excitement reflects the massive scale of the fanbase and the long-awaited nature of the release.",
+      "viewpoints": [
+        {
+          "stance": "Masterpiece Status",
+          "detail": "Many players argue that the game completely justifies the massive hype and long wait time. Fans emphasize that the sheer depth of the world design sets a new gold standard for open-world gaming."
+        },
+        {
+          "stance": "Industry Benchmark",
+          "detail": "Community members highlight how the title raises the bar so high that it will take years for competing studios to catch up. Observers point to the technical achievements as a defining moment for the current console generation."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 10,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026",
+    "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-21T13:15:23.000Z"
   },
   {
     "id": "ed51e7d507476df9",
@@ -5604,7 +5707,7 @@
     "importance": 9,
     "source": "Eurogamer",
     "url": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
-    "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&quality=85&format=jpg&auto=webp",
+    "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
     "publishedAt": "2026-12-17T13:29:40.000Z"
   },
   {
@@ -9893,158 +9996,5 @@
     "url": "https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher",
     "image": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
     "publishedAt": "2026-12-14T14:21:26.000Z"
-  },
-  {
-    "id": "25f1aca364cd455e",
-    "title": "Hollow Knight: Silksong - Sea Of Sorrow DLC Review: A Beautiful, Free Voyage Worth Plundering",
-    "summary": "The Sea of Sorrow expansion for Hollow Knight: Silksong delivers an entirely free 5-6 hour nautical adventure featuring multiple distinct island maps, sublime music, and memorable boss fights. While enemy variety is somewhat limited, the DLC offers a wonderful change of pace for returning players.",
-    "content": [
-      "Coming back to Hollow Knight: Silksong for the Sea of Sorrow expansion offers a fresh nautical twist on Pharloom's familiar hostility, especially for players diving in with a 100% save file in Act 3. While the expansion leans slightly on the easier side for veteran players, it quickly shakes off any rust and provides another compelling challenge.",
-      "Unlike the main game's sprawling interconnected world, Sea of Sorrow consists of a series of smaller, distinct maps reminiscent of the first half of Castlevania: Order of Ecclesia. Players sail to individual islands, explore, and uncover new paths, creating an experience that feels initially disjointed before opening up into larger, more cohesive locations.",
-      "Pharloom Bay and its surrounding islands boast a beautifully melancholic atmosphere, accompanied by what might be Christopher Larkin's best musical work yet, featuring soft violins and serene pianos set against crashing waves. Alongside tranquil activities like fishing, the DLC ramps up into explosive setpieces, such as a frantic dash across a storm-ravaged fleet of boats.",
-      "Combat remains a highlight, featuring manageable difficulty alongside brutal flying enemies and brilliant boss encounters, including a standout secret boss and an emotional final battle. Although the expansion suffers from limited enemy variety with fewer than ten new types, it provides an exceptional, completely free 5 to 6 hours of additional gameplay."
-    ],
-    "highlights": [
-      "Completely free DLC offering 5 to 6 hours of new gameplay set across multiple smaller island maps.",
-      "Features sublime music by Christopher Larkin and a beautifully melancholic nautical atmosphere.",
-      "Includes thrilling setpieces like storm-tossed boat dashes and an emotional final boss encounter.",
-      "Minor criticisms include limited enemy variety with fewer than ten new enemy types."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Fans are overwhelmingly thrilled that Team Cherry delivered a substantial, completely free expansion for Silksong. Players are heavily discussing the atmospheric music, the surprising addition of fishing mechanics, and the emotional impact of the new boss fights.",
-      "viewpoints": [
-        {
-          "stance": "Praise for Content Quality",
-          "detail": "Many players are amazed that an expansion of this scale and emotional depth was released completely free of charge. Fans are particularly highlighting the brilliant secret boss and Christopher Larkin's incredible soundtrack."
-        },
-        {
-          "stance": "Critique on Enemy Variety",
-          "detail": "Some community members note that the limited enemy variety becomes noticeable during late-game gauntlets. However, most agree that the stunning island design and fun nautical mechanics easily outweigh this minor drawback."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Hollow Knight: Silksong",
-    "gameScale": "AA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/hollow-knight-silksong-sea-of-sorrow",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/hollow-knight-silksong-dlc-sea-of-sorrow-special-announcement.jpg",
-    "publishedAt": "2026-12-14T14:00:00.000Z"
-  },
-  {
-    "id": "0ce8e69662fef8cd",
-    "title": "Team Ninja open to exploring Nioh 4 with a fresh perspective after final DLC",
-    "summary": "Team Ninja producer Kohei Shibata has revealed that while nothing has been officially decided yet, he would personally love to create a potential Nioh 4 with a fresh perspective. Meanwhile, Nioh 3 is preparing for its final DLC, Bloody Insurrection, on December 17th, alongside an upcoming Xbox debut on January 28th, 2027.",
-    "content": [
-      "In a recent interview regarding Nioh 3 and its final expansion, producer Kohei Shibata discussed the future of Team Ninja's acclaimed action RPG franchise. While reflecting on the series' evolution and upcoming 10th anniversary next year, Shibata confirmed that the second expansion, Bloody Insurrection, arriving on December 17th, will serve as the final chapter for Nioh 3.",
-      "Despite Nioh 3 acting as the culmination of everything the series has built so far, Shibata expressed deep personal attachment to the IP. He noted that although nothing has been decided at this point regarding a direct sequel, he would very much like to consider a follow-up title if given the opportunity, adding that they would want to approach a new entry with a fresh perspective.",
-      "The conversation also highlighted how Team Ninja has experimented with these mechanical foundations in the past, such as with 2024's Rise of the Ronin. While the studio explores new directions, fans of hard-hitting action can also look forward to Wo Long 2: Wings of Ember, slated for release on March 4th, 2027, which builds heavily on the lessons learned from Nioh and Ninja Gaiden.",
-      "In addition to future franchise prospects, Nioh is finally expanding its platform reach. The Nioh franchise is officially making its Xbox debut on January 28th, 2027, when Nioh 3 and its Complete Edition launch on Xbox Series X/S, bringing the historical dark fantasy action to a brand new audience."
-    ],
-    "highlights": [
-      "Team Ninja producer Kohei Shibata is personally interested in exploring a potential Nioh 4 with a fresh perspective.",
-      "Nioh 3's final expansion, Bloody Insurrection, is scheduled to launch on December 17th.",
-      "The Nioh franchise will make its long-awaited Xbox debut with Nioh 3 arriving on Xbox Series X/S on January 28th, 2027.",
-      "Team Ninja's spiritual successor, Wo Long 2: Wings of Ember, is slated for release on March 4th, 2027."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing strong excitement regarding the possibility of a Nioh 4 and the upcoming Xbox port. Players are eagerly discussing what a 'fresh perspective' could mean for the franchise's historical settings and combat systems. Community members are also sharing their anticipation for the final Nioh 3 DLC and Team Ninja's upcoming projects like Wo Long 2.",
-      "viewpoints": [
-        {
-          "stance": "Excited for a fresh take",
-          "detail": "Many veteran fans believe that Nioh 3 was a masterclass culmination of the formula and are thrilled at the prospect of the developers shaking up the setting or mechanics for a fourth installment. They feel that shifting away from traditional Spirit Stones or feudal Japan could breathe exciting new life into the action RPG genre."
-        },
-        {
-          "stance": "Satisfied with the trilogy's conclusion",
-          "detail": "Other community members feel that Nioh 3 serves as a complete and high-reaching trilogy finale, arguing that Team Ninja should focus purely on new IP experiments like Rise of the Ronin or Wo Long. These players are nonetheless glad to see the franchise finally expanding to Xbox players."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Nioh 3",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBD",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja",
-    "image": "https://assetsio.gnwcdn.com/nioh-series-header.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-14T13:06:30.000Z"
-  },
-  {
-    "id": "61c24c841e2ddb39",
-    "title": "Hollow Knight: Silksong Patch 1.1.33404 Fixes Abyss Screams and Groll Poop Bugs",
-    "summary": "Team Cherry has rolled out the first post-launch patch for Hollow Knight: Silksong's Sea of Sorrow expansion, addressing several frustrating bugs and quality-of-life issues. The update specifically tackles overly loud abyss screams and a bizarre glitch involving Groll poop hits while departing on the Boatbug.",
-    "content": [
-      "Hollow Knight: Silksong's first major expansion, Sea of Sorrow, arrived right at the end of last week, and Team Cherry has quickly followed up with a new patch. Version 1.1.33404 takes direct aim at a host of bugs afflicting various parts of Hornet's undersea adventure.",
-      "Among the standout notes is a much-needed volume reduction for Abyss screams while players are exploring Undersea areas. Another notable patch fix resolves an issue occurring when players get hit by Groll poop while departing an Undersea island with the Boatbug.",
-      "The remaining patch notes address several combat and boss interaction issues that could previously derail runs. These include fixing problems with the Seafarer stab when connecting to certain bosses, various enemies failing to take full damage from Pollip Pouch venom during specific moves, and a bug where Widow would not return to the fight if Hornet stayed in a particular position.",
-      "Additionally, the update ensures that the dead bodies of Grolls will no longer linger for too long before being neatly cleared away. Players currently battling through the Sea of Sorrow expansion or saving it for the holidays can also look forward to upcoming dedicated guides covering the new content."
-    ],
-    "highlights": [
-      "Version 1.1.33404 is the first post-release patch for the Sea of Sorrow expansion.",
-      "Abyss scream volume has been reduced during exploration of Undersea areas.",
-      "Fixed a specific bug involving Groll poop hits during Boatbug island departures.",
-      "Addressed several combat issues affecting Seafarer stab, Pollip Pouch venom, and boss tracking."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Fans are enthusiastically reacting to the swift post-launch support from Team Cherry for the Sea of Sorrow expansion. Much of the community discussion centers around humorous relief regarding specific patch notes like the Groll poop bug and reduced abyss scream volumes, alongside appreciation for quick bug fixes on difficult boss fights.",
-      "viewpoints": [
-        {
-          "stance": "Praising Dev Support",
-          "detail": "Many players are thrilled to see Team Cherry actively rolling out rapid hotfixes so soon after the Sea of Sorrow expansion launch. Fans appreciate that minor annoying glitches and disruptive boss bugs are being cleaned up immediately."
-        },
-        {
-          "stance": "Humorous Engagement",
-          "detail": "Community members on social media are having a great time memeing about the specific patch notes involving Groll poop and loud abyss screams. It has sparked plenty of playful commentary and lighthearted jokes across Reddit and Twitter."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Hollow Knight: Silksong",
-    "gameScale": "AA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/overly-loud-abyssal-screams-and-an-issue-when-getting-hit-by-groll-poop-have-been-fixed-in-hollow-knight-silksongs-first-post-sea-of-sorrow-update",
-    "image": "https://assetsio.gnwcdn.com/hollow-knight-silksong-expansion-sea-of-sorrow-01.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-14T12:30:00.000Z"
   }
 ]

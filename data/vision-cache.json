@@ -1,4 +1,34 @@
 {
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/e697504c414fced10e28a44730fec04d2a83b60b/ss_e697504c414fced10e28a44730fec04d2a83b60b.1920x1080.jpg?t=1798053425::the simpsons hit & run": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Homer Simpson driving his iconic pink car in front of the Simpsons house, perfectly matching the theme of The Simpsons Hit & Run remake article. It is bright, cl",
+    "checkedAt": "2026-12-24T14:02:35.024Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/gta-6-pcgamesn-games-of-the-year.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art clearly depicting characters styled in the Grand Theft Auto universe against a vibrant skyline backdrop, perfectly fitting an article discus",
+    "checkedAt": "2026-12-24T14:02:14.000Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Lucia from Grand Theft Auto 6 holding a gun in an in-game cutscene setting, which perfectly fits the headline discussing her character and representation in AAA ",
+    "checkedAt": "2026-12-24T14:01:55.652Z"
+  },
+  "https://assetsio.gnwcdn.com/gta-6-discord-respond-potential-subpoena-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the game and story context. It is sharp, well-composed, vibrant, and lacks any dist",
+    "checkedAt": "2026-12-24T14:01:49.170Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/rbotato.jpg::topic:valve-takes-belov-indie": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows gameplay from the popular indie roguelike game 'Brotato', which fits the article topic about an indie roguelike's Steam Workshop being taken offline. It is visually",
+    "checkedAt": "2026-12-24T14:01:46.034Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/07/big-walk-press-image-7.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:best-puzzl-2026-compl": {
     "ok": true,
     "score": 8,
@@ -1463,12 +1493,6 @@
     "reason": "The image directly features the logo and event details for the 'Discovery Days' event mentioned in the headline, making it highly relevant and visually clean despite the mismatch w",
     "checkedAt": "2026-12-14T22:02:50.640Z"
   },
-  "https://assetsio.gnwcdn.com/hollow-knight-silksong-expansion-sea-of-sorrow-01.jpg?width=1200&quality=85&format=jpg&auto=webp::hollow knight: silksong": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image features official key art of Hornet from Hollow Knight: Silksong, perfectly matching the headline about the game's recent update. It is visually striking, high-resolution",
-    "checkedAt": "2026-12-14T22:02:24.703Z"
-  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/geraltw4.png?w=1200::the witcher 4": {
     "ok": true,
     "score": 8,
@@ -1505,12 +1529,6 @@
     "reason": "The image features an official, high-quality cutscene shot or key art from The Witcher 4 showing Ciri holding a sword, perfectly matching the article's subject matter and headline.",
     "checkedAt": "2026-12-14T18:03:32.886Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/hollow-knight-silksong-dlc-sea-of-sorrow-special-announcement.jpg::hollow knight: silksong": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art of Hornet from Hollow Knight: Silksong, making it highly relevant to the article and visually striking with clear composition and vibrant colors",
-    "checkedAt": "2026-12-14T18:02:42.523Z"
-  },
   "https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=1200&quality=85&format=jpg&auto=webp::divinity": {
     "ok": true,
     "score": 8,
@@ -1522,12 +1540,6 @@
     "score": 10,
     "reason": "The image is official, high-quality Genshin Impact key art featuring prominent characters and the game logo, making it perfectly relevant and visually striking for an update releas",
     "checkedAt": "2026-12-14T16:05:32.610Z"
-  },
-  "https://assetsio.gnwcdn.com/nioh-series-header.jpg?width=1200&quality=85&format=jpg&auto=webp::nioh 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features promotional key art showing characters from the Nioh franchise, directly fitting the discussion about Nioh 3 and potential future installments. It is visually st",
-    "checkedAt": "2026-12-14T16:04:48.452Z"
   },
   "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=1200&quality=85&format=jpg&auto=webp::until dawn 2": {
     "ok": true,
@@ -2417,6 +2429,12 @@
     "reason": "The image features official key art of multiple Halo Spartans in co-op action, which perfectly matches the headline about a co-op PvE Firefight update for Halo. It is sharp, well-c",
     "checkedAt": "2026-12-15T08:01:38.391Z"
   },
+  "https://assetsio.gnwcdn.com/hollow-knight-silksong-expansion-sea-of-sorrow-01.jpg?width=1200&quality=85&format=jpg&auto=webp::hollow knight: silksong": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image features official key art of Hornet from Hollow Knight: Silksong, perfectly matching the headline about the game's recent update. It is visually striking, high-resolution",
+    "checkedAt": "2026-12-14T22:02:24.703Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/witcher-4-tankred-1280x720.jpg::the witcher 4": {
     "ok": false,
     "score": 3,
@@ -2435,6 +2453,12 @@
     "reason": "The image features Diana from Capcom's Pragmata holding up a drawing, perfectly matching the game and article topic. It is sharp, vibrant, and visually compelling.",
     "checkedAt": "2026-12-14T18:03:10.087Z"
   },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/hollow-knight-silksong-dlc-sea-of-sorrow-special-announcement.jpg::hollow knight: silksong": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art of Hornet from Hollow Knight: Silksong, making it highly relevant to the article and visually striking with clear composition and vibrant colors",
+    "checkedAt": "2026-12-14T18:02:42.523Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/divinity-main-776x436.jpg::divinity": {
     "ok": false,
     "score": 3,
@@ -2446,6 +2470,12 @@
     "score": 3,
     "reason": "The image appears to be a live-action or cosplay-style promotional photo rather than an in-game screenshot or official key art for the Divinity franchise, making it irrelevant for ",
     "checkedAt": "2026-12-14T18:02:03.064Z"
+  },
+  "https://assetsio.gnwcdn.com/nioh-series-header.jpg?width=1200&quality=85&format=jpg&auto=webp::nioh 3": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features promotional key art showing characters from the Nioh franchise, directly fitting the discussion about Nioh 3 and potential future installments. It is visually st",
+    "checkedAt": "2026-12-14T16:04:48.452Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/subnautica-2-tar-trek-update-release-date-gameplay-preview-unknown-worlds-survival-game.jpg::subnautica 2": {
     "ok": true,
