@@ -1,4 +1,22 @@
 {
+  "https://assetsio.gnwcdn.com/close-up-of-Joanna-Dark-from-Perfect-Dark.jfif?width=1200&quality=85&format=jpg&auto=webp::perfect dark": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Joanna Dark from the Perfect Dark series, making it completely relevant to the article. It is sharp, vibrant, and visually striking with great composition.",
+    "checkedAt": "2026-12-25T08:03:18.134Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/40e49fbd098140a69e897dcce736cba5eae8662f/ss_40e49fbd098140a69e897dcce736cba5eae8662f.1920x1080.jpg?t=1797296491::onimusha": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-action, visually striking samurai-themed combat scene with fantastic composition, lighting, and detail that fits the Onimusha franchise tone well.",
+    "checkedAt": "2026-12-25T08:02:44.285Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/PtwnLFKfjyUdppGfPnwpXY-1920-80.jpg::topic:plays-delet-nosta-chris": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a clean, high-quality promotional shot of the PlayStation console, which directly aligns with the hardware and industry nature of the article discussing PlayStat",
+    "checkedAt": "2026-12-25T08:01:53.149Z"
+  },
   "https://assetsio.gnwcdn.com/best-of-2026-header-village-2.jpg?width=1200&quality=85&format=jpg&auto=webp::village in the shade": {
     "ok": true,
     "score": 9,
@@ -1588,6 +1606,36 @@
     "score": 9,
     "reason": "The image features official-style key art of GTA 6 protagonists Lucia and Jason alongside The Game Awards trophy, perfectly matching the headline about GTA 6 winning big at TGA. Th",
     "checkedAt": "2026-12-11T16:02:34.052Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/FeS6q43BnJJKoPdLipuD8J.jpg::perfect dark": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts a post-apocalyptic soldier overlooking a ruined city, which strongly resembles a scene from Gears of War or an unrelated title, rather than Perfect Dark.",
+    "checkedAt": "2026-12-25T08:03:12.750Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/wqYDbSC8MLcbRczgQKCDS.jpg::perfect dark": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features an awkward close-up head crop of a character that does not appear to be from Perfect Dark, and it fails to represent the article topic about id Software explorin",
+    "checkedAt": "2026-12-25T08:03:07.572Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/SV4EqmWFf4gJaw5ie5QeYJ.jpg::perfect dark": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features the Doom Slayer from Doom, which is an unrelated franchise, even though the article discusses the Doom developer looking into a Perfect Dark reboot. Therefore, i",
+    "checkedAt": "2026-12-25T08:03:03.303Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/LJj6e234EYXPyPmaufE6Lb.jpg::perfect dark": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image shows the Doom Slayer from Doom, which represents the Doom developer, but the primary game discussed is Perfect Dark. Using a Doom character for a Perfect Dark article is",
+    "checkedAt": "2026-12-25T08:02:59.389Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/LJj6e234EYXPyPmaufE6Lb-1920-80.jpg::perfect dark": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features the Doom Slayer from Doom, but the article is about Perfect Dark. While visually high quality, it is completely off-topic for the headline.",
+    "checkedAt": "2026-12-25T08:02:55.305Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-ghost-ship-cursed-knife.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": false,
@@ -3352,17 +3400,5 @@
     "score": 3,
     "reason": "The image features characters from Crossfire, but the article is about Grand Theft Auto 6. Therefore, it is irrelevant despite being visually clear.",
     "checkedAt": "2026-12-11T10:02:39.756Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/Q8g2yxfo6GrySoLQSt25b4-1920-80.jpg::secret level": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Master Chief, directly tying into the article's focus on Halo being included in Secret Level Season 2. It is visually striking, high quality, and well-composed.",
-    "checkedAt": "2026-12-11T08:02:18.410Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dojacat4.JPG?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image directly depicts Doja Cat at The Game Awards presenting an award, which perfectly matches the specific headline and event context while being clean and clear.",
-    "checkedAt": "2026-12-11T08:01:54.677Z"
   }
 }
