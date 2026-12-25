@@ -1,4 +1,28 @@
 {
+  "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::topic:secre-capco-recen-succe": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features high-quality character art from Capcom's Pragmata, making it visually striking and directly relevant to an article discussing Capcom's game development success.",
+    "checkedAt": "2026-12-25T10:03:58.949Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/league-of-legends-2026-year-in-review-aram-mayhem-most-popular-mode-versus-summoners-rift-ranked.jpg::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features artwork from an entirely different franchise (likely League of Legends / Caitlyn), whereas the article is about making music in The Legend of Zelda: Ocarina of T",
+    "checkedAt": "2026-12-25T10:03:40.152Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Direct.jpg?w=1200::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image shows a fake or unrelated Zelda Direct presentation card with a future date, whereas the article is about making music in Ocarina of Time using the game, app, and instrum",
+    "checkedAt": "2026-12-25T10:03:35.176Z"
+  },
+  "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a dark, muddy, and unrecognizable character (appearing to be King Demitrios or similar from an entirely different game, possibly Elden Ring or another dark fanta",
+    "checkedAt": "2026-12-25T10:03:30.762Z"
+  },
   "https://assetsio.gnwcdn.com/close-up-of-Joanna-Dark-from-Perfect-Dark.jfif?width=1200&quality=85&format=jpg&auto=webp::perfect dark": {
     "ok": true,
     "score": 9,
@@ -1606,6 +1630,48 @@
     "score": 9,
     "reason": "The image features official-style key art of GTA 6 protagonists Lucia and Jason alongside The Game Awards trophy, perfectly matching the headline about GTA 6 winning big at TGA. Th",
     "checkedAt": "2026-12-11T16:02:34.052Z"
+  },
+  "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::topic:secre-capco-recen-succe": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features characters from Pragmata, a Capcom game, but the article is an industry/business piece about Capcom's QA processes in general rather than Pragmata specifically. ",
+    "checkedAt": "2026-12-25T10:03:53.894Z"
+  },
+  "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:secre-capco-recen-succe": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features characters from Pragmata, a Capcom game, but the article is about Capcom's general corporate QA success rather than a specific game announcement or guide. Additi",
+    "checkedAt": "2026-12-25T10:03:49.124Z"
+  },
+  "https://assetsio.gnwcdn.com/rayman-legends-retold_0002_cinematic-hero-shot.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features Rayman and characters from unrelated franchises, whereas the article is specifically about making music in The Legend of Zelda: Ocarina of Time. Therefore, it is",
+    "checkedAt": "2026-12-25T10:03:25.918Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-review.jpg::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features Rayman, which is completely unrelated to the primary game, The Legend of Zelda: Ocarina of Time, specified in the article headline.",
+    "checkedAt": "2026-12-25T10:03:21.356Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts a dragon boss from World of Warcraft (Onyxia or similar), which is completely unrelated to The Legend of Zelda: Ocarina of Time and the topic of making music in t",
+    "checkedAt": "2026-12-25T10:03:16.743Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features Rayman and unrelated platformer characters, which is completely off-topic for an article about making music in The Legend of Zelda: Ocarina of Time.",
+    "checkedAt": "2026-12-25T10:03:12.059Z"
+  },
+  "https://assetsio.gnwcdn.com/ocarina-of-time-remake-5.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: ocarina of time": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features Great Fairy from a modern Zelda game (likely Breath of the Wild or Tears of the Kingdom), but the headline specifically discusses The Legend of Zelda: Ocarina of",
+    "checkedAt": "2026-12-25T10:03:07.916Z"
   },
   "https://cdn.mos.cms.futurecdn.net/FeS6q43BnJJKoPdLipuD8J.jpg::perfect dark": {
     "ok": false,
@@ -3388,17 +3454,5 @@
     "score": 9,
     "reason": "The image directly depicts the event described in the headline (The Game Awards acceptance speech with the award trophy visible) and features sharp composition with clear relevance",
     "checkedAt": "2026-12-11T12:02:01.305Z"
-  },
-  "https://assetsio.gnwcdn.com/project-sanguis-header.jpg?width=1200&quality=85&format=jpg&auto=webp::project sanguis": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a relevant screenshot from Shinji Mikami's new studio project, showcasing a striking, cinematic horror aesthetic that fits the tone of the article well.",
-    "checkedAt": "2026-12-11T10:02:50.311Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/Crossfire-top-1280x720.jpg::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features characters from Crossfire, but the article is about Grand Theft Auto 6. Therefore, it is irrelevant despite being visually clear.",
-    "checkedAt": "2026-12-11T10:02:39.756Z"
   }
 }
