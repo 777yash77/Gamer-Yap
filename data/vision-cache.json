@@ -1,4 +1,22 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/B3ULyP68EiAPD55fRNR8S7-1920-80.jpg::topic:genui-quest-does-anyon": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game screenshot from Cyberpunk 2077, which is a premier title heavily associated with showcasing advanced hardware graphics and ray-tracing/",
+    "checkedAt": "2026-12-25T20:04:01.279Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_3ca2aae60b48796a57582034ff98c2e0ac0ca0b4-1920x1080.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::toem 2": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly shows gameplay from Toem 2 matching the article's game focus, and the black-and-white isometric visual style is charming, clear, and well-composed.",
+    "checkedAt": "2026-12-25T20:02:37.340Z"
+  },
+  "https://assetsio.gnwcdn.com/kotor-revan.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Darth Malak from the official Star Wars: Knights of the Old Republic Remake trailer, making it topically relevant. Visually, it is sharp, well-composed, vibrant ",
+    "checkedAt": "2026-12-25T20:01:44.277Z"
+  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Nintendo-PUX_12-24-26.jpg::topic:ninte-acqui-pux-corpo": {
     "ok": true,
     "score": 8,
@@ -1499,23 +1517,11 @@
     "reason": "The image features official-style character artwork for Fire Emblem: Fortune's Weave, perfectly matching the headline about the expansion pass and divine entities. The composition ",
     "checkedAt": "2026-12-16T10:02:37.816Z"
   },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/Aliens-Fireteam-Elite-2_12-15-26.jpg::aliens: fireteam elite 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly relates to the headline discussing physical editions for Aliens: Fireteam Elite 2 across multiple consoles, prominently showcasing the Switch 2 physical box alon",
-    "checkedAt": "2026-12-16T06:02:30.442Z"
-  },
   "https://kotaku.com/app/uploads/2026/12/Brave-Exvius-1280x720.jpg::final fantasy brave exvius": {
     "ok": true,
     "score": 9,
     "reason": "The image features official Yoshitaka Amano key art associated with Final Fantasy Brave Exvius, making it topically relevant. The artwork is vibrant, highly detailed, visually stri",
     "checkedAt": "2026-12-16T04:02:27.607Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg::s&box": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, vibrant in-game screenshot showcasing the physics sandbox and chaotic physics-based vehicle building characteristic of s&box and Garry's Mod, making it",
-    "checkedAt": "2026-12-16T00:02:15.781Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_17.jpg?w=1200::grand theft auto 6": {
     "ok": true,
@@ -1588,6 +1594,54 @@
     "score": 9,
     "reason": "The image features an iconic spaceship (resembling the Ebon Hawk from Star Wars: Knights of the Old Republic) flying in space with a planet backdrop, making it extremely relevant a",
     "checkedAt": "2026-12-12T02:02:01.488Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258880/2fdca0b7b7ed378da9aa174a454a64dbfdfc49df/page_bg_raw.jpg?t=1797939462::basement to the sky": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is visually clean and well-drawn key art, it depicts a quiet suburban street scene related to 'Basement to the Sky'. The headline specifically discusses streamer",
+    "checkedAt": "2026-12-25T20:03:31.542Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258880/5f21575fcd02a3b6bc21a51e1ee0d16cf3535893/ss_5f21575fcd02a3b6bc21a51e1ee0d16cf3535893.1920x1080.jpg?t=1797939462::basement to the sky": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image shows a rocket launch in space with UI elements, which is completely unrelated to the headline about streamer xQc AI-cloning the indie game 'Basement to the Sky'. Further",
+    "checkedAt": "2026-12-25T20:03:29.462Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258880/9f9ffb2c2de3ff9db849675c4ac4ad138522d9f1/ss_9f9ffb2c2de3ff9db849675c4ac4ad138522d9f1.1920x1080.jpg?t=1797939462::basement to the sky": {
+    "ok": false,
+    "score": 3,
+    "reason": "The headline is about streamer xQc AI-cloning an indie game called 'Basement to the Sky', but the provided image shows a top-down gameplay screenshot featuring a backyard and a roc",
+    "checkedAt": "2026-12-25T20:03:24.610Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258880/31a9c6c1268c9ac0f1128e7b86833fb1e21ee2e9/ss_31a9c6c1268c9ac0f1128e7b86833fb1e21ee2e9.1920x1080.jpg?t=1797939462::basement to the sky": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows in-game footage of 'Basement to the Sky', making it topically relevant to the article about cloning an indie game. However, it displays a cluttered user interface w",
+    "checkedAt": "2026-12-25T20:03:18.466Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258880/ca01de2af39310f7a6e2f26e1e233d99e8528992/ss_ca01de2af39310f7a6e2f26e1e233d99e8528992.1920x1080.jpg?t=1797939462::basement to the sky": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image shows a gameplay screenshot from the indie game Basement to the Sky, but the article is specifically about a streamer (xQc) AI-cloning the game live on camera, making thi",
+    "checkedAt": "2026-12-25T20:03:15.395Z"
+  },
+  "https://assetsio.gnwcdn.com/basement-to-the-sky-screen-1.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::basement to the sky": {
+    "ok": false,
+    "score": 2,
+    "reason": "The article is about a streamer AI-cloning an indie game, but the image shows gameplay from an unrelated physics/crafting game. Additionally, it contains cluttered UI elements and ",
+    "checkedAt": "2026-12-25T20:03:08.117Z"
+  },
+  "https://assetsio.gnwcdn.com/basement-to-the-sky-screen-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::basement to the sky": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image shows a game interface with a rocket made of a bottle and cardboard, which is unrelated to the headline about streamer xQc AI-cloning an indie game. Additionally, it feat",
+    "checkedAt": "2026-12-25T20:02:54.550Z"
+  },
+  "https://assetsio.gnwcdn.com/basement-to-the-sky-screen-1.jpg?width=1200&quality=85&format=jpg&auto=webp::basement to the sky": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image shows gameplay from a crafting/physics simulator game, whereas the article is about a streamer (xQc) AI-cloning an indie game. Additionally, it contains cluttered UI elem",
+    "checkedAt": "2026-12-25T20:02:47.441Z"
   },
   "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": false,
@@ -2537,6 +2591,12 @@
     "reason": "The image features high-quality cinematic key art from World of Warcraft, depicting a prominent character (Alleria Windrunner) which perfectly matches the subject matter of a Blizz",
     "checkedAt": "2026-12-16T06:02:43.248Z"
   },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Aliens-Fireteam-Elite-2_12-15-26.jpg::aliens: fireteam elite 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image directly relates to the headline discussing physical editions for Aliens: Fireteam Elite 2 across multiple consoles, prominently showcasing the Switch 2 physical box alon",
+    "checkedAt": "2026-12-16T06:02:30.442Z"
+  },
   "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::the witcher 4": {
     "ok": true,
     "score": 9,
@@ -2554,6 +2614,12 @@
     "score": 9,
     "reason": "The image features a high-quality, vibrant in-game space scene depicting a futuristic structure and a planet, perfectly fitting the open-universe survival theme of For the Stars.",
     "checkedAt": "2026-12-16T02:01:57.992Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg::s&box": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game screenshot showcasing the physics sandbox and chaotic physics-based vehicle building characteristic of s&box and Garry's Mod, making it",
+    "checkedAt": "2026-12-16T00:02:15.781Z"
   },
   "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=1200&quality=85&format=jpg&auto=webp::final fantasy 7 revelation": {
     "ok": true,
@@ -3412,47 +3478,5 @@
     "score": 9,
     "reason": "The image features an official in-game cutscene screenshot from the sci-fi RPG Exodus, displaying the protagonist in armor with high visual clarity, making it a great fit for the a",
     "checkedAt": "2026-12-11T22:02:13.580Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/M4t3obqZ265kThQrcF47Ga-1920-80.jpg::armored core: prisoner's vigil": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art of a mecha in a gritty, rainy setting, which perfectly fits the Armored Core franchise announcement and is visually striking for a news thum",
-    "checkedAt": "2026-12-11T20:03:18.867Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/11/ss-75ab42b83d6b8d47cfc703d89c5124ae79affb7f-1920x1080-1796997777007.jpg?width=1280&format=jpg&auto=webp&quality=80::star wars: knights of the old republic remake": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality in-game or promotional screenshot of a droid in a desert environment, perfectly fitting the Star Wars: Knights of the Old Republic Remake aestheti",
-    "checkedAt": "2026-12-11T20:03:00.136Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jasonlucia2.JPG?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows the real-life actors portraying Jason and Lucia in Grand Theft Auto 6 sitting together at an awards show, perfectly aligning with the article's headline about datin",
-    "checkedAt": "2026-12-11T20:02:42.429Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-ciri-1796986236753.jpg?width=1280&format=jpg&auto=webp&quality=80::the witcher 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Ciri from The Witcher series holding a sword in a dramatic, high-fidelity cinematic shot that perfectly aligns with an article discussing The Witcher 4's visual ",
-    "checkedAt": "2026-12-11T20:02:11.228Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-cintra-wide-1796991006727.jpg?width=1280&format=jpg&auto=webp&quality=80::the witcher 4": {
-    "ok": false,
-    "score": 3,
-    "reason": "While the image is visually stunning and depicts a high-fidelity medieval fantasy nautical scene, it is actually a screenshot from a different game or cinematic (specifically resem",
-    "checkedAt": "2026-12-11T20:02:08.388Z"
-  },
-  "https://assets-prd.ignimgs.com/2026/12/11/witcher-4-zayin-1796996273036.jpg?width=1280&format=jpg&auto=webp&quality=80::the witcher 4": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features a character from God of War Ragnarok (Tyr), which is completely unrelated to The Witcher 4, making it irrelevant despite being a visually clear screenshot.",
-    "checkedAt": "2026-12-11T20:02:04.780Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/the-witcher-4-forest-scenery.png::the witcher 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a direct in-engine/in-game screenshot from The Witcher 4 trailer as discussed in the headline. It features a cinematic, atmospheric composition of the protagonist by a",
-    "checkedAt": "2026-12-11T18:03:26.662Z"
   }
 }
