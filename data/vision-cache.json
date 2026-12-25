@@ -1,4 +1,16 @@
 {
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Nintendo-PUX_12-24-26.jpg::topic:ninte-acqui-pux-corpo": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly displays the corporate logos of both Nintendo and PUX Corporation side by side on a clean white background, perfectly matching the business acquisition news headl",
+    "checkedAt": "2026-12-25T18:02:54.772Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/9dodV2e5ccUenR7vaGRtN5-1920-80.jpg::topic:parad-big-walk-ai": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image humorously fits an article discussing industry-wide ethical dilemmas and controversies regarding AI and software development, featuring a man holding a laptop out of wate",
+    "checkedAt": "2026-12-25T18:01:47.697Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/9H5GEAmFenec3NQFjffz4N.jpg::lost ark": {
     "ok": true,
     "score": 8,
@@ -316,12 +328,6 @@
     "score": 9,
     "reason": "The image clearly features characters and the exact logo/title for the announced 'Steelslayer' expansion of Hollow Knight: Silksong. It is visually striking, high quality, and perf",
     "checkedAt": "2026-12-23T22:02:15.919Z"
-  },
-  "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an official-looking in-game cutscene screenshot from Grand Theft Auto 6, featuring the protagonists Jason and Lucia embracing at night. It is topically relevant to the",
-    "checkedAt": "2026-12-23T22:01:54.448Z"
   },
   "https://cdn.mos.cms.futurecdn.net/MtQiefncSrQf9TbVtJ5QE7-1920-80.jpg::final fantasy xiv": {
     "ok": true,
@@ -1175,12 +1181,6 @@
     "reason": "The image features sci-fi characters and neon green aesthetics which look visually sharp, but it belongs to a completely different franchise and game (likely a cyberpunk or shooter",
     "checkedAt": "2026-12-18T22:04:16.287Z"
   },
-  "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features Geralt of Rivia in high fidelity, fitting The Witcher 4 context well, though the crop is a bit tight on the head.",
-    "checkedAt": "2026-12-18T22:03:00.217Z"
-  },
   "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
     "ok": false,
     "score": 3,
@@ -1397,12 +1397,6 @@
     "reason": "The image is an in-game screenshot from Demi and the Fractured Dream, featuring the main character in a vibrant, sunlit environment with ruins and a waterfall, perfectly matching t",
     "checkedAt": "2026-12-17T10:01:56.741Z"
   },
-  "https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an in-game or promotional screenshot from Star Wars: Knights of the Old Republic Remake, showing an orange droid in a desert environment holding a weapon. It is ",
-    "checkedAt": "2026-12-17T08:03:00.628Z"
-  },
   "https://assetsio.gnwcdn.com/Marathon_N0UraGO.png?width=1200&quality=85&format=jpg&auto=webp::marathon": {
     "ok": true,
     "score": 9,
@@ -1505,18 +1499,6 @@
     "reason": "The image features official-style character artwork for Fire Emblem: Fortune's Weave, perfectly matching the headline about the expansion pass and divine entities. The composition ",
     "checkedAt": "2026-12-16T10:02:37.816Z"
   },
-  "https://assetsio.gnwcdn.com/vampire-survivors-final-update.jpg?width=1200&quality=85&format=jpg&auto=webp::vampire survivors": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features vibrant animated artwork representing Vampire Survivors characters, fitting the article about the upcoming DLC update.",
-    "checkedAt": "2026-12-16T08:02:32.820Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Midnight-Eclipse-Patch-Delayed.jpg?w=1200::world of warcraft": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality cinematic key art from World of Warcraft, depicting a prominent character (Alleria Windrunner) which perfectly matches the subject matter of a Blizz",
-    "checkedAt": "2026-12-16T06:02:43.248Z"
-  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Aliens-Fireteam-Elite-2_12-15-26.jpg::aliens: fireteam elite 2": {
     "ok": true,
     "score": 9,
@@ -1540,18 +1522,6 @@
     "score": 9,
     "reason": "The image features official high-quality key art from Grand Theft Auto 6, showing the main protagonists Lucia and Jason, making it extremely relevant and visually striking for the ",
     "checkedAt": "2026-12-15T22:02:06.418Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/vignettegta6-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clear, high-quality in-game screenshot from Grand Theft Auto 6 depicting a character on a sunny beach, perfectly fitting the article about early locations and making",
-    "checkedAt": "2026-12-15T20:03:41.989Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/5b3tAQ7Y2TBiUrXt2shrnJ-1920-80.jpg::subnautica 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an in-game cinematic screenshot directly from Subnautica 2, showing a character in a suit interacting with an alien creature. It is sharp, well-lit, visually app",
-    "checkedAt": "2026-12-15T18:05:16.498Z"
   },
   "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1619,11 +1589,11 @@
     "reason": "The image features an iconic spaceship (resembling the Ebon Hawk from Star Wars: Knights of the Old Republic) flying in space with a planet backdrop, making it extremely relevant a",
     "checkedAt": "2026-12-12T02:02:01.488Z"
   },
-  "https://assetsio.gnwcdn.com/kotor-revan.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Darth Malak, a central character from Star Wars: Knights of the Old Republic, depicted with high visual fidelity suitable for a remake announcement trailer. The ",
-    "checkedAt": "2026-12-11T18:02:39.066Z"
+  "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features official-style key art of Jason and Lucia from Grand Theft Auto 6, but it prominently includes The Game Awards trophy photoshopped into the scene, making it irre",
+    "checkedAt": "2026-12-25T18:01:49.450Z"
   },
   "https://cdn.mos.cms.futurecdn.net/AAbNkviHowV2MM3UkANkR.jpg::lost ark": {
     "ok": false,
@@ -1774,6 +1744,12 @@
     "score": 4,
     "reason": "The image is relevant to World of Warcraft as it features classic key art depicting iconic characters and the landscape, but it is marred by a large third-party watermark/logo ('Ko",
     "checkedAt": "2026-12-24T04:02:39.944Z"
+  },
+  "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is an official-looking in-game cutscene screenshot from Grand Theft Auto 6, featuring the protagonists Jason and Lucia embracing at night. It is topically relevant to the",
+    "checkedAt": "2026-12-23T22:01:54.448Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25331011/3_Body_Problem_n_S1_E3_00_14_55_07RC.jpg_3_Body_Problem_n_S1_E3_00_14_55_07RC.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::topic:netfl-sci-block-offic": {
     "ok": false,
@@ -2279,6 +2255,12 @@
     "reason": "The image features Rockstar Games and union logos, which are completely irrelevant to an article about the Star Wars: KOTOR Remake.",
     "checkedAt": "2026-12-18T22:03:14.364Z"
   },
+  "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Geralt of Rivia in high fidelity, fitting The Witcher 4 context well, though the crop is a bit tight on the head.",
+    "checkedAt": "2026-12-18T22:03:00.217Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2392,6 +2374,12 @@
     "score": 3,
     "reason": "The image features promotional key art for a fantasy RPG (resembling Dragon Age rather than The Witcher 4), but the article headline is about The Game Awards 2026, making the image",
     "checkedAt": "2026-12-17T14:02:33.042Z"
+  },
+  "https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an in-game or promotional screenshot from Star Wars: Knights of the Old Republic Remake, showing an orange droid in a desert environment holding a weapon. It is ",
+    "checkedAt": "2026-12-17T08:03:00.628Z"
   },
   "https://cdn.mos.cms.futurecdn.net/gKMnxWErMVmKHsj43Q7jx4.png::star wars: knights of the old republic remake": {
     "ok": false,
@@ -2537,6 +2525,18 @@
     "reason": "Although the image is a high-quality screenshot from the Warhammer 40k universe featuring Space Marines, the article specifically discusses Total War: Warhammer 40k highlighting th",
     "checkedAt": "2026-12-16T08:02:42.372Z"
   },
+  "https://assetsio.gnwcdn.com/vampire-survivors-final-update.jpg?width=1200&quality=85&format=jpg&auto=webp::vampire survivors": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features vibrant animated artwork representing Vampire Survivors characters, fitting the article about the upcoming DLC update.",
+    "checkedAt": "2026-12-16T08:02:32.820Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Midnight-Eclipse-Patch-Delayed.jpg?w=1200::world of warcraft": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality cinematic key art from World of Warcraft, depicting a prominent character (Alleria Windrunner) which perfectly matches the subject matter of a Blizz",
+    "checkedAt": "2026-12-16T06:02:43.248Z"
+  },
   "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::the witcher 4": {
     "ok": true,
     "score": 9,
@@ -2561,6 +2561,12 @@
     "reason": "The image features Cloud from Final Fantasy 7 with an expressive, shocked, or stressed facial reaction positioned directly in front of a system storage menu showing hard drive capa",
     "checkedAt": "2026-12-15T22:01:54.093Z"
   },
+  "https://kotaku.com/app/uploads/2026/12/vignettegta6-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clear, high-quality in-game screenshot from Grand Theft Auto 6 depicting a character on a sunny beach, perfectly fitting the article about early locations and making",
+    "checkedAt": "2026-12-15T20:03:41.989Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/gtadeer-1280x720.jpg::grand theft auto 6": {
     "ok": false,
     "score": 4,
@@ -2578,6 +2584,12 @@
     "score": 4,
     "reason": "While the image is visually stunning and features The Witcher 4 branding and protagonist, it is not topically relevant to an article specifically about rating The Game Awards 2026 ",
     "checkedAt": "2026-12-15T20:01:55.035Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/5b3tAQ7Y2TBiUrXt2shrnJ-1920-80.jpg::subnautica 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an in-game cinematic screenshot directly from Subnautica 2, showing a character in a suit interacting with an alien creature. It is sharp, well-lit, visually app",
+    "checkedAt": "2026-12-15T18:05:16.498Z"
   },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Metroid-Rav-Direct-Ann_12-15-26.jpg::metroid ravenous": {
     "ok": true,
@@ -3442,53 +3454,5 @@
     "score": 9,
     "reason": "The image is a direct in-engine/in-game screenshot from The Witcher 4 trailer as discussed in the headline. It features a cinematic, atmospheric composition of the protagonist by a",
     "checkedAt": "2026-12-11T18:03:26.662Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/Witcher-4-Geralt.jpg::the witcher 4": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features Geralt of Rivia in high fidelity, directly tying into the narrative about The Witcher franchise and the upcoming Witcher 4. Although slightly dark, the compositi",
-    "checkedAt": "2026-12-11T18:02:53.391Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4082030/684eef84938d871e9f693b07a8d26f774440c27d/ss_684eef84938d871e9f693b07a8d26f774440c27d.1920x1080.jpg?t=1794516600::barbie rewind": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a clean, high-resolution in-game screenshot featuring pixel art style fitting the Barbie Rewind title, complete with dialogue box and character art that makes it an ex",
-    "checkedAt": "2026-12-11T16:12:07.435Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/VS-19thegameawards-Twitch-22009-1280x720.jpg::ace attorney": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clear, high-quality in-game cutscene screenshot from the Ace Attorney franchise, featuring recognizable characters and fitting the headline perfectly despite minor e",
-    "checkedAt": "2026-12-11T16:11:36.637Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/KOTOR-Remake-Ann_12-10-26.jpg::star wars: knights of the old republic remake": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art for the Star Wars: Knights of the Old Republic Remake, making it perfectly relevant to the headline and visually appealing with crisp typography",
-    "checkedAt": "2026-12-11T16:03:59.307Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/steam-crop-portrait-4x5.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::star wars: knights of the old republic remake": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image shows the Steam logo with a neon pink glitch effect, which is completely unrelated to Star Wars: Knights of the Old Republic Remake.",
-    "checkedAt": "2026-12-11T16:03:55.014Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/12/star-wars-fate-of-the-old-republic-press-image-5.jpeg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::star wars: knights of the old republic remake": {
-    "ok": false,
-    "score": 4,
-    "reason": "Although the image has strong visual composition, it depicts Rey from the Disney Star Wars sequel trilogy (specifically from Star Wars Jedi: Survivor or a similar modern Star Wars ",
-    "checkedAt": "2026-12-11T16:03:52.515Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kotor-remake-bastila-shan.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::star wars: knights of the old republic remake": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image actually depicts Satele Shan from Star Wars: The Old Republic (SWTOR), an MMORPG, rather than the upcoming Knights of the Remake single-player RPG. While visually high qu",
-    "checkedAt": "2026-12-11T16:03:39.193Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kotor-remake-bastila-shan.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::star wars: knights of the old republic remake": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features Sulla from Star Wars Jedi: Survivor / Star Wars Jedi: Fallen Order rather than Star Wars: Knights of the Old Republic Remake, making it topically irrelevant desp",
-    "checkedAt": "2026-12-11T16:03:25.127Z"
   }
 }
