@@ -1,4 +1,28 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/9H5GEAmFenec3NQFjffz4N.jpg::lost ark": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly depicts an in-game character from Lost Ark holding a glowing book, fitting the topic and game perfectly. It is sharp, well-composed, and visually appealing as a w",
+    "checkedAt": "2026-12-25T16:03:24.972Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/9dodV2e5ccUenR7vaGRtN5-1920-80.jpg::topic:2026-ai-reach-ethic": {
+    "ok": true,
+    "score": 7,
+    "reason": "The image features a satirical, meme-like stock photo of a man holding a laptop out of water, which fits the editorial tone of an opinion piece about AI and industry capitalism in ",
+    "checkedAt": "2026-12-25T16:02:32.821Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:5-wild-aveng-dooms": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a high-quality live-action shot of Magneto which aligns well with the Marvel cinematic theme of the article about Avengers: Doomsday, and it is visually dynamic ",
+    "checkedAt": "2026-12-25T16:02:23.778Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tw3re_launch_character_close_up_geralt_pc_16x9_clean.png?w=1200&h=675&fit=crop&fm=webp&q=85::the witcher 3": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Geralt of Rivia in high fidelity, directly matching The Witcher 3 franchise mentioned in the headline. The composition is sharp, professional, and visually compe",
+    "checkedAt": "2026-12-25T16:01:57.633Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doctor-doom-king-of-latveria-art-marvel-super-heroes-commander-880-ac011c2d-d4d9-4f17-a1fb-7e30d25ca249-art.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:10-aveng-dooms-chara": {
     "ok": true,
     "score": 9,
@@ -1505,12 +1529,6 @@
     "reason": "The image features official Yoshitaka Amano key art associated with Final Fantasy Brave Exvius, making it topically relevant. The artwork is vibrant, highly detailed, visually stri",
     "checkedAt": "2026-12-16T04:02:27.607Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/mGAbwHEYqU99h2xFrdszPL-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, vibrant in-game screenshot from Grand Theft Auto 6 depicting a chaotic mud party scene that perfectly fits the game's Florida-inspired atmosphere and s",
-    "checkedAt": "2026-12-16T02:02:22.991Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg::s&box": {
     "ok": true,
     "score": 9,
@@ -1529,23 +1547,11 @@
     "reason": "The image is a clear, high-quality in-game screenshot from Grand Theft Auto 6 depicting a character on a sunny beach, perfectly fitting the article about early locations and making",
     "checkedAt": "2026-12-15T20:03:41.989Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Boobie.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, vibrant in-game or cinematic screenshot from Grand Theft Auto 6, perfectly matching the game and tone of the article.",
-    "checkedAt": "2026-12-15T20:02:31.138Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/5b3tAQ7Y2TBiUrXt2shrnJ-1920-80.jpg::subnautica 2": {
     "ok": true,
     "score": 9,
     "reason": "The image features an in-game cinematic screenshot directly from Subnautica 2, showing a character in a suit interacting with an alien creature. It is sharp, well-lit, visually app",
     "checkedAt": "2026-12-15T18:05:16.498Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-buckskin-swamp-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows an in-game screenshot of swamp airboats fitting the Grand Theft Auto 6 setting, particularly relevant to exploring swampy areas for easter eggs like a sea monster.",
-    "checkedAt": "2026-12-15T18:01:50.387Z"
   },
   "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1619,11 +1625,23 @@
     "reason": "The image features Darth Malak, a central character from Star Wars: Knights of the Old Republic, depicted with high visual fidelity suitable for a remake announcement trailer. The ",
     "checkedAt": "2026-12-11T18:02:39.066Z"
   },
-  "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official-style key art of GTA 6 protagonists Lucia and Jason alongside The Game Awards trophy, perfectly matching the headline about GTA 6 winning big at TGA. Th",
-    "checkedAt": "2026-12-11T16:02:34.052Z"
+  "https://cdn.mos.cms.futurecdn.net/AAbNkviHowV2MM3UkANkR.jpg::lost ark": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features key art from World of Warcraft (showing characters like Alleria Windrunner and the Void), which is completely unrelated to Lost Ark.",
+    "checkedAt": "2026-12-25T16:03:20.385Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/vrHSyeCAaUp3R3paJedNYC.jpg::lost ark": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features an official character model and artwork from Lost Ark, making it topically relevant. However, it is ruined by large, obnoxious 'NO NO!' text boxes plastered acro",
+    "checkedAt": "2026-12-25T16:03:15.945Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/vrHSyeCAaUp3R3paJedNYC-1920-80.jpg::lost ark": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features an official character model from Lost Ark, making it topically relevant. However, it is disqualified from being attractive due to the distracting white clickbait",
+    "checkedAt": "2026-12-25T16:03:11.944Z"
   },
   "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 3": {
     "ok": false,
@@ -2525,6 +2543,12 @@
     "reason": "The image clearly depicts the in-game character model featuring Lady Gaga in The Witcher 4 as described in the headline, with excellent lighting, high fidelity, and strong visual a",
     "checkedAt": "2026-12-16T04:02:16.741Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/mGAbwHEYqU99h2xFrdszPL-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game screenshot from Grand Theft Auto 6 depicting a chaotic mud party scene that perfectly fits the game's Florida-inspired atmosphere and s",
+    "checkedAt": "2026-12-16T02:02:22.991Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415230/ss_c3fa6e7d08106603981d0b8e19f1e2d8ac6774e0.1920x1080.jpg?t=1796958692::for the stars": {
     "ok": true,
     "score": 9,
@@ -2542,6 +2566,12 @@
     "score": 4,
     "reason": "Although the image is a high quality in-game screenshot, it is from Far Cry 5 rather than Grand Theft Auto 6, making it topically irrelevant for a GTA 6 guide.",
     "checkedAt": "2026-12-15T20:03:35.516Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Boobie.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, vibrant in-game or cinematic screenshot from Grand Theft Auto 6, perfectly matching the game and tone of the article.",
+    "checkedAt": "2026-12-15T20:02:31.138Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/witcher-4.jpg?w=1200::the witcher 4": {
     "ok": false,
@@ -2572,6 +2602,12 @@
     "score": 4,
     "reason": "While the image is a visually striking shot from The Witcher 4, the article headline is specifically about rating The Game Awards 2026, making the image topically irrelevant.",
     "checkedAt": "2026-12-15T18:01:55.513Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-buckskin-swamp-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows an in-game screenshot of swamp airboats fitting the Grand Theft Auto 6 setting, particularly relevant to exploring swampy areas for easter eggs like a sea monster.",
+    "checkedAt": "2026-12-15T18:01:50.387Z"
   },
   "https://kotaku.com/app/uploads/2026/12/enterprise.jpg::topic:hbo-takin-star-trek": {
     "ok": false,
@@ -3454,23 +3490,5 @@
     "score": 3,
     "reason": "The image features Sulla from Star Wars Jedi: Survivor / Star Wars Jedi: Fallen Order rather than Star Wars: Knights of the Old Republic Remake, making it topically irrelevant desp",
     "checkedAt": "2026-12-11T16:03:25.127Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_17_ad0113.jpg?w=1200::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "Although this is a high-quality, visually appealing in-game screenshot, the character depicted does not match Grand Theft Auto 6 protagonists like Jason or Lucia, making it irrelev",
-    "checkedAt": "2026-12-11T16:02:28.774Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/JHsxZEteNfanP9TcmK8mSf-1920-80.jpg::the fall of sil myrrha": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features vibrant and clean in-game key art from the newly revealed puzzle adventure game matching the article headline, showcasing distinct character designs and a striki",
-    "checkedAt": "2026-12-11T14:03:48.319Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/xH6w7AhnA9HAm92MxzKZYQ-1920-80.jpg::tales of the abyss reprise": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a sharp, vibrant, high-quality in-game screenshot/cutscene of Luke fon Fabre from the Tales series, making it directly relevant and visually engaging as a thumbn",
-    "checkedAt": "2026-12-11T14:03:12.076Z"
   }
 }
