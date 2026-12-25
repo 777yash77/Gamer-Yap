@@ -304,6 +304,108 @@
     "publishedAt": "2026-12-22T13:44:09.000Z"
   },
   {
+    "id": "52c48f330a0d8925",
+    "title": "Japanese Industry Figures Choose Ocarina Of Time Over GTA 6 As Game Of The Year",
+    "summary": "In Famitsu's yearly ballot of the Japanese games industry, Rockstar's epic secured second place behind a beloved classic. Meanwhile, online gaming communities are discussing personal tastes and why it is completely fine if a massive blockbuster just isn't for you.",
+    "content": [
+      "Famitsu's yearly ballot of the Japanese games industry has revealed a surprising outcome, with industry figures choosing Ocarina of Time over Rockstar's epic Grand Theft Auto 6 for top honors. Despite the massive global anticipation and blockbuster status of GTA 6, the Japanese industry ballot ultimately placed the Rockstar title in second place.",
+      "This industry recognition highlights the enduring legacy of classic titles among Japanese game creators. While Western markets often lean heavily into modern photorealistic blockbusters and massive open-world epics, industry veterans in Japan continue to hold foundational design achievements in the highest regard.",
+      "Parallel to the industry ballot results, fan discussions online have sparked broader conversations about personal gaming preferences. A popular community thread recently explored the realization that not every critically acclaimed or massively hyped game will appeal to every individual player.",
+      "Gamers across social platforms have chimed in with advice on how to handle games that do not align with personal tastes. Many users emphasized that accepting the simple truth that a game is not meant for you leads to a much happier and more fulfilling gaming experience overall."
+    ],
+    "highlights": [
+      "Famitsu's yearly ballot ranked Rockstar's epic in second place behind Ocarina of Time.",
+      "Japanese industry figures continue to show deep appreciation for foundational classic game design.",
+      "Online gaming communities discussed the importance of accepting when a massive blockbuster simply isn't for you.",
+      "Players noted that moving on from games that don't fit personal tastes makes hobby life much simpler."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Gamers on social media are discussing the Famitsu ballot results alongside personal gaming preferences. While some fans are amused or fascinated by the industry's choice of a classic over a modern blockbuster, others are using the moment to reflect on why it is healthy to walk away from highly rated games that do not match their personal playstyles.",
+      "viewpoints": [
+        {
+          "stance": "Embrace Personal Taste",
+          "detail": "Many players argue that life is simpler when you just move on from games you don't enjoy instead of forcing yourself to play them. Accepting that certain popular franchises are simply not meant for you prevents unnecessary frustration."
+        },
+        {
+          "stance": "Classic Appreciation",
+          "detail": "Community members found it fascinating that industry veterans still revere foundational masterpieces over modern technical giants. It highlights how timeless design principles continue to resonate deeply within the developer community."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-1010-murals-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-22T11:00:29.000Z"
+  },
+  {
+    "id": "7a78d8cc096184eb",
+    "title": "Alundra Devs Threaten Legal Action Over Shady Unauthorised Steam Remaster",
+    "summary": "Matrix Corporation, the original developers of the classic PS1 RPG Alundra, have confirmed they had no involvement with a dubious Steam remaster that recently surfaced on the platform. The listing drew immediate community backlash and suspicion over alleged AI asset generation, shifting studio names, and questionable copyright ownership.",
+    "content": [
+      "Matrix Corporation, the original developers of the classic PS1 action-RPG Alundra, have officially confirmed that they had nothing to do with a supposedly updated version that recently appeared on Steam. According to a machine translation of the studio's statement, the Japanese company is currently investigating the unauthorised port alongside original publishers Sony Interactive Entertainment.",
+      "The Steam listing immediately sparked skepticism due to several glaring red flags. The developer name shifted from 'Matrix Software' to 'Kaeru Interactive,' while promotional trailers credited yet another entity named Kawasaki Studios. This confusing web of studio names, combined with visual wonkiness in promotional materials, led to widespread community accusations of generative AI use and intellectual property theft on the Steam forums.",
+      "Responses from accounts identified as Kaeru or Kawasaki staff ranged from furious denials to boastful defiance when confronted by suspicious players. One defensive response argued that consumers shouldn't have to worry about rights ownership and that such checks should be handled entirely by Valve. However, the real developers are unlikely to find safety in that argument as they mount their formal response.",
+      "In their official statement, Matrix Corporation clarified that they are operating under their exact name on Steam and have no affiliation with the entities currently exploiting the franchise. They confirmed they are coordinating with Sony to thoroughly investigate the situation and intend to take firm action, including all necessary legal measures.",
+      "While Matrix's US trademark for Alundra lapsed nearly a decade ago, they maintain an active trademark registration in Japan, which will likely be pivotal in getting the questionable port removed from Valve's storefront. Nevertheless, industry observers note that combating the rising tide of AI-outsourced and unofficial ports remains a persistent challenge for rights holders."
+    ],
+    "highlights": [
+      "Matrix Corporation confirms zero involvement in the newly surfaced Steam version of Alundra.",
+      "The listing changed developer names multiple times, triggering widespread accusations of AI asset use and IP theft.",
+      "Original developers are investigating the issue alongside Sony Interactive Entertainment and plan to take firm legal action.",
+      "The game's US trademark lapsed years ago, though active Japanese trademark registrations remain in place."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit"
+      ],
+      "summary": "Gamers on Steam and Reddit have reacted with heavy criticism and mockery toward the suspicious Alundra remaster. Players are expressing outrage over shady asset-flipping practices and alleged generative AI usage, while condemning attempts to profit off classic IPs without proper authorization.",
+      "viewpoints": [
+        {
+          "stance": "Scummy Profit-Seeking",
+          "detail": "Many community members argue that while unofficial fan projects can be acceptable, trying to sell a dubious port for profit without the original creators' knowledge is outright fraudulent. Players feel strongly that storefronts need better safeguards to protect classic franchises from opportunistic actors."
+        },
+        {
+          "stance": "Skepticism of Storefront Oversight",
+          "detail": "Some users point out that ambiguous corporate ownership and lapsed trademarks make it far too easy for bad actors to exploit forgotten IP. Critics question how easily such titles can bypass initial checks and flood digital storefronts."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Alundra",
+    "gameScale": "AA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Unauthorized Port Backlash",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Rock Paper Shotgun",
+    "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
+    "image": "https://assetsio.gnwcdn.com/Alundra-Kaeru-Interactive-version.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-22T10:35:20.000Z"
+  },
+  {
     "id": "5f00c4b9227f9211",
     "title": "Doom Developer id Software Explored Creating a Perfect Dark Reboot",
     "summary": "id Software explored the possibility of developing a reboot for the classic franchise Perfect Dark. The revelation confirms long-standing industry rumors regarding the iconic studio's past projects.",

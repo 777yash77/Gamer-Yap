@@ -1,4 +1,16 @@
 {
+  "https://assetsio.gnwcdn.com/best-of-2026-header-village-2.jpg?width=1200&quality=85&format=jpg&auto=webp::village in the shade": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features beautiful, painterly key art depicting a character watering a plant, perfectly matching the farm-sim and atmospheric themes of the article about 'Village in the ",
+    "checkedAt": "2026-12-25T06:03:19.172Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/PtwnLFKfjyUdppGfPnwpXY-1920-80.jpg::topic:plays-socia-delet-nosta": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a PlayStation console with vibrant lighting and dynamic effects, which fits the industry and hardware focus of the headline regarding the PlayStation no-disk man",
+    "checkedAt": "2026-12-25T06:02:40.228Z"
+  },
   "https://assetsio.gnwcdn.com/Fortnite-Chapter-7-Season-2-trailer.jpg?width=1200&quality=85&format=jpg&auto=webp::fortnite": {
     "ok": true,
     "score": 9,
@@ -3352,17 +3364,5 @@
     "score": 8,
     "reason": "The image directly depicts Doja Cat at The Game Awards presenting an award, which perfectly matches the specific headline and event context while being clean and clear.",
     "checkedAt": "2026-12-11T08:01:54.677Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/3fNw4u5BhmPo4vVQ6WNMA3-1920-80.jpg::the simpsons: hit & run": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality 3D render of Homer Simpson on the iconic couch, fitting the theme of a potential The Simpsons: Hit & Run remaster. It is visually appealing, sharp",
-    "checkedAt": "2026-12-11T06:02:02.555Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/RE-Veronica-Date_12-10-26.jpg::resident evil veronica": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality character key art representing Resident Evil: Veronica with clear branding against a striking red background, making it extremely relevant and visua",
-    "checkedAt": "2026-12-11T06:01:47.901Z"
   }
 }
