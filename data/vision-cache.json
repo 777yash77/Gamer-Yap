@@ -1,4 +1,16 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doctor-doom-king-of-latveria-art-marvel-super-heroes-commander-880-ac011c2d-d4d9-4f17-a1fb-7e30d25ca249-art.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:10-aveng-dooms-chara": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Doctor Doom, a central character for Avengers: Doomsday, and depicts him holding magical energy which directly ties into the Magic: The Gathering card theme of t",
+    "checkedAt": "2026-12-25T14:02:42.460Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1797005586::the witcher 3": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Geralt of Rivia in a high-quality in-game screenshot from The Witcher 3, perfectly fitting the article about a major DLC expansion. It has sharp details, vibrant",
+    "checkedAt": "2026-12-25T14:02:14.427Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/9H5GEAmFenec3NQFjffz4N-1920-80.jpg::aion": {
     "ok": true,
     "score": 8,
@@ -1385,12 +1397,6 @@
     "reason": "The image features high-quality key art from Path of Exile 2, perfectly matching the article topic with great composition and visual appeal.",
     "checkedAt": "2026-12-17T04:01:53.445Z"
   },
-  "https://assetsio.gnwcdn.com/Ion-WoW.jpg?width=1200&quality=85&format=jpg&auto=webp::world of warcraft": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a portrait of a developer combined with World of Warcraft artwork, which directly fits an article about a new executive producer and update changes. It is visual",
-    "checkedAt": "2026-12-17T02:02:02.177Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-tattoos.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1535,23 +1541,11 @@
     "reason": "The image features an in-game cinematic screenshot directly from Subnautica 2, showing a character in a suit interacting with an alien creature. It is sharp, well-lit, visually app",
     "checkedAt": "2026-12-15T18:05:16.498Z"
   },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/Metroid-Rav-Direct-Ann_12-15-26.jpg::metroid ravenous": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly matches the headline about a Metroid Ravenous Direct event, featuring official-style key art, clean typography, and relevant branding for the announcement.",
-    "checkedAt": "2026-12-15T18:03:57.592Z"
-  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-buckskin-swamp-header.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": true,
     "score": 8,
     "reason": "The image shows an in-game screenshot of swamp airboats fitting the Grand Theft Auto 6 setting, particularly relevant to exploring swampy areas for easter eggs like a sea monster.",
     "checkedAt": "2026-12-15T18:01:50.387Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/The-Witcher-4_8aa558.jpg?w=1200::the witcher 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a dynamic, high-quality cinematic screenshot clearly from The Witcher franchise, matching the article about The Witcher 4 and previous entries with great visual ",
-    "checkedAt": "2026-12-15T16:02:25.934Z"
   },
   "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1630,6 +1624,12 @@
     "score": 9,
     "reason": "The image features official-style key art of GTA 6 protagonists Lucia and Jason alongside The Game Awards trophy, perfectly matching the headline about GTA 6 winning big at TGA. Th",
     "checkedAt": "2026-12-11T16:02:34.052Z"
+  },
+  "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 3": {
+    "ok": false,
+    "score": 3,
+    "reason": "Although the image is visually well-composed and features sharp character art, the character depicted is Iorveth from The Witcher 2: Assassins of Kings, not The Witcher 3 (where he",
+    "checkedAt": "2026-12-25T14:02:07.411Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1276800/ss_de987b07983c390b86771b1836789c04bd796225.1920x1080.jpg?t=1707178625::league of legends": {
     "ok": false,
@@ -2405,6 +2405,12 @@
     "reason": "Although the image is visually clear and high quality, it depicts a Battle Droid from Star Wars Battlefront / The Clone Wars era rather than anything specific to Star Wars: Knights",
     "checkedAt": "2026-12-17T08:02:25.340Z"
   },
+  "https://assetsio.gnwcdn.com/Ion-WoW.jpg?width=1200&quality=85&format=jpg&auto=webp::world of warcraft": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a portrait of a developer combined with World of Warcraft artwork, which directly fits an article about a new executive producer and update changes. It is visual",
+    "checkedAt": "2026-12-17T02:02:02.177Z"
+  },
   "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg?width=1280&format=jpg&auto=webp&quality=80::grand theft auto 6": {
     "ok": true,
     "score": 10,
@@ -2543,6 +2549,12 @@
     "reason": "While the image is visually stunning and features The Witcher 4 branding and protagonist, it is not topically relevant to an article specifically about rating The Game Awards 2026 ",
     "checkedAt": "2026-12-15T20:01:55.035Z"
   },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Metroid-Rav-Direct-Ann_12-15-26.jpg::metroid ravenous": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly matches the headline about a Metroid Ravenous Direct event, featuring official-style key art, clean typography, and relevant branding for the announcement.",
+    "checkedAt": "2026-12-15T18:03:57.592Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/The_Witcher_IV_Cinematic_Reveal_CLEAN-1280x720.jpg::the witcher 4": {
     "ok": false,
     "score": 4,
@@ -2566,6 +2578,12 @@
     "score": 3,
     "reason": "The image features the USS Enterprise-D from Star Trek, which is relevant to the topic of Star Trek. However, the headline specifically discusses an HBO project taking on Star Trek",
     "checkedAt": "2026-12-15T16:08:07.482Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/The-Witcher-4_8aa558.jpg?w=1200::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a dynamic, high-quality cinematic screenshot clearly from The Witcher franchise, matching the article about The Witcher 4 and previous entries with great visual ",
+    "checkedAt": "2026-12-15T16:02:25.934Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/13135149/PWAAT_HD_8.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::ace attorney: next chapter": {
     "ok": true,
