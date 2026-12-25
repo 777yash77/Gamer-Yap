@@ -51,6 +51,107 @@
     "publishedAt": "2026-12-22T22:47:31.000Z"
   },
   {
+    "id": "cc685739e23be952",
+    "title": "Polygon Highlights the Best Video Game Hidden Gems of 2026",
+    "summary": "Polygon has highlighted an eclectic list of overlooked video game hidden gems from 2026 that missed their top 50 list. The selections feature unique titles ranging from match-3 fairy tales to record store management simulators.",
+    "content": [
+      "Polygon's review of 2026 notes that it was an exceptionally stacked year for gaming, making it a challenge to encapsulate the diverse landscape in just 50 games. Even some major heavy hitters missed the cut due to an overwhelming wave of smaller hidden gems that editors loved. To give these titles their flowers, critics curated a list of standout games that deserve a spot on player backlogs coming out of 2026.",
+      "Among the highlighted games is Titanium Court, an absurdist match-3 strategy game by AP Thomson that won the Seumas McNally Grand Prize at the Independent Game Festival. The title fuses multiple genres into a Shakespearean comedy about warring faeries, rules of war, and baseball. Another notable selection is Penguin Colony by Origame Digital, which reimagines H.P. Lovecraft's cosmic horror through the eyes of penguins in a narrative tackling fascism and geopolitics.",
+      "Other titles filling out the eclectic selection include Luna Abyss, a moody platforming-heavy action game drawing inspiration from Metroid Prime, and Creature Kitchen, a creepy-cozy game about cooking meals for woodland creatures during spooky nights. Meanwhile, solo Spanish developer ViJuDa delivered Rally Edge, a purist time-trial racing game featuring a gritty '90s aesthetic and serious upgrade trees.",
+      "The viral browser-based trivia game Krillion also made waves among Gen Z streamers on TikTok, challenging players to provide the most obscure answers possible. However, the game sparked some debate regarding developer 'kp' and the use of LLMs for instantaneous fact- and spell-checks, though the developer clarified that AI was only used to compile answer lists. These diverse selections showcase just how deep the creative well of gaming went throughout 2026 across PC, consoles, and mobile platforms."
+    ],
+    "highlights": [
+      "Polygon curated a special list of standout hidden gems from 2026 that missed their top 50 games list.",
+      "Featured titles span diverse genres, including Titanium Court, Penguin Colony, Luna Abyss, and Rally Edge.",
+      "The viral browser trivia game Krillion drew attention alongside minor discussions regarding LLM usage for spell-checks.",
+      "The hidden gems span across multiple platforms including Android, iOS, PS5, Switch, Windows PC, and Xbox Series X."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "TikTok",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players on social media are heavily praising the creativity and unique mechanics of smaller 2026 hidden gems like Krillion and Titanium Court. However, some community members have engaged in debates regarding development practices, specifically concerning the use of AI tools in browser trivia games.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Indie Creativity",
+          "detail": "Fans on social platforms love how inventive and distinct smaller studio titles have been this year. Many argue these hidden gems deserve just as much attention as major AAA blockbusters."
+        },
+        {
+          "stance": "Curiosity Over AI Tools",
+          "detail": "Some community discussions have scrutinized how developers utilize LLMs for verification features in titles like Krillion. While some express caution, others defend the developer's limited implementation for compiling answers."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "",
+    "gameScale": "Indie",
+    "fanbaseScore": 6,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "AI Tool Usage",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-gaming-hidden-gems-2026",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/people-note-best-rpg.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-22T21:30:18.000Z"
+  },
+  {
+    "id": "d9819e45510415e0",
+    "title": "FaZe Clan Unveils Revamped FaZe Up Next CS2 Academy Roster",
+    "summary": "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster. This update is part of the ongoing FaZe Up Next academy project aimed at nurturing fresh talent.",
+    "content": [
+      "FaZe Clan has officially announced the signing of four new players to its Counter-Strike academy roster, marking a significant update for the organization's developmental pipeline. The fresh talent additions are part of the ongoing FaZe Up Next academy project, which focuses on identifying and cultivating rising players in the competitive scene.",
+      "Academy rosters serve as crucial stepping stones for aspiring esports athletes looking to break into the tier-one competitive circuit. By expanding and revamping their developmental lineup, FaZe Clan continues to invest in the grassroots level of Counter-Strike 2 esports.",
+      "The announcement highlights the organization's commitment to maintaining a competitive edge through both elite main rosters and structured talent pipelines. Fans and industry observers have closely monitored academy projects as major organizations increasingly look to homegrown talent for future success.",
+      "Further details regarding the exact player roster, coaching staff, and upcoming tournament schedules for the revamped academy team are expected to be revealed by the organization as the competitive season progresses."
+    ],
+    "highlights": [
+      "FaZe Clan signs four new players to its Counter-Strike academy roster.",
+      "The signings are part of the FaZe Up Next academy project.",
+      "The initiative focuses on nurturing and scouting fresh talent for competitive CS2."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans on social media are expressing excitement over FaZe Clan's continued investment in grassroots esports talent. Many community members are eager to see how the new academy players will perform in upcoming developmental tournaments.",
+      "viewpoints": [
+        {
+          "stance": "Talent Development Support",
+          "detail": "Fans praise the organization for investing in young, up-and-coming players rather than solely relying on established star transfers. Many believe robust academy systems are essential for the long-term health of the competitive scene."
+        },
+        {
+          "stance": "Curiosity on Performance",
+          "detail": "Some community members are eager to see how quickly this newly formed academy lineup can gel against other tier-two developmental teams. Observers are watching closely to see if any of these prospects will eventually transition to the main roster."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Counter-Strike 2",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/faze-unveil-revamped-faze-up-next-cs2-academy-roster",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
+    "publishedAt": "2026-12-22T13:50:26.000Z"
+  },
+  {
     "id": "4b58eb1cb3925c59",
     "title": "Ingenious Redditor Builds $5 DIY Board to Wake PC and TV Using Just a Steam Controller",
     "summary": "A resourceful community member has engineered a clever $5 hardware workaround that replicates the classic Steam Machine wake-up feature using a Steam Controller. By configuring an inexpensive nRF52840 board alongside a Home Assistant, users can boot up both their television and gaming rig with a single button press.",
@@ -9534,56 +9635,5 @@
     "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-might-not-be-a-numbered-sequel-but-fromsoft-want-you-to-know-its-a-true-followup-to-ac6-with-more-to-it-than-just-its-new-co-op-crossplay",
     "image": "https://assetsio.gnwcdn.com/Prisoner's-Vigil.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-15T10:45:10.000Z"
-  },
-  {
-    "id": "42240e9565f4ed05",
-    "title": "How to Find and Hunt the Snapmatic Black Bear in GTA 6 for $12,000",
-    "summary": "This walkthrough details the exact location of the Snapmatic Black Bear in GTA 6 and provides tips on how to hunt it in pristine condition. Players can earn a $12,000 payout by tracking down the bear in South Vice Dale County using the correct weapon and strategy.",
-    "content": [
-      "GTA 6 offers an incredible range of experiences in the world Rockstar Games created, allowing players to take a break from crime and enjoy hunting in the northern regions. This seemingly legal work pays well and lets you track down legendary animals for great cash rewards.",
-      "The Snapmatic Black Bear can be found in the southern region of the Hamlet district, located in South Vice Dale County. Players should avoid the marshlands, starting instead from the greenery underneath Boone Speedway and searching areas with dense groupings of trees.",
-      "Approaching the bear requires caution because multiple hunters have previously failed to catch it, leaving traps around its neck and tranquilizer darts stuck on its body. Taking a shot from a distance using any variant of the SM-69 rifle is essential, as any other weapon will ruin the score.",
-      "Before making the kill, players should buff their focus with drinks or coffee to ensure a clean shot. Successfully hunting the Snapmatic Black Bear in pristine condition will reward players with a lucrative $12,000 cash payout."
-    ],
-    "highlights": [
-      "Find the Snapmatic Black Bear in the southern region of the Hamlet district in South Vice Dale County.",
-      "Start your search in the greenery underneath Boone Speedway near dense tree groupings.",
-      "Use any variant of the SM-69 rifle; any other weapon will ruin the pristine condition score.",
-      "Buff your focus with drinks or coffee before taking a distance shot to earn a $12,000 cash payout."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Discord"
-      ],
-      "summary": "Players are discussing various gameplay aspects of GTA 6, including wildlife hunting payouts and separate community debates surrounding radio host song choices and band selections. While some appreciate the immersive side activities like hunting, others express frustration over music curation choices on the in-game radio stations.",
-      "viewpoints": [
-        {
-          "stance": "Appreciative of Side Activities",
-          "detail": "Many players enjoy taking a break from high-stakes criminal activities to engage in relaxing and rewarding side tasks like hunting legendary animals. Earning a solid $12,000 payout makes these wildlife tracking excursions feel worthwhile and engaging."
-        },
-        {
-          "stance": "Critical of Radio Curation",
-          "detail": "Some community members have voiced disappointment regarding in-game radio hosts rejecting certain bands or featuring overly old-school playlists. This leaves parts of the player base feeling disconnected from the curated music choices."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-snapmatic-black-bear-location",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=1200",
-    "publishedAt": "2026-12-15T00:46:27.000Z"
   }
 ]
