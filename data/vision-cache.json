@@ -1,4 +1,22 @@
 {
+  "https://kotaku.com/app/uploads/2026/12/legoracers.jpg::lego racers": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art from Lego Racers showing classic characters racing in their vehicles, making it perfectly relevant and visually appealing for an article about t",
+    "checkedAt": "2026-12-25T22:02:48.810Z"
+  },
+  "https://assetsio.gnwcdn.com/escape-from-tarkov-stylised-screen-1.jpg?width=1200&quality=85&format=jpg&auto=webp::escape from tarkov": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an official character model and gear setup directly from Escape from Tarkov, making it topically relevant. Visually, it is sharp, well-composed, and atmospheric,",
+    "checkedAt": "2026-12-25T22:02:25.126Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/B3ULyP68EiAPD55fRNR8S7-1920-80.jpg::topic:does-anyon-actua-care": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features high-end graphics from a demanding modern PC game, making it a great visual representation for an article about Nvidia DLSS hardware and graphics technology, and",
+    "checkedAt": "2026-12-25T22:01:53.672Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/B3ULyP68EiAPD55fRNR8S7-1920-80.jpg::topic:genui-quest-does-anyon": {
     "ok": true,
     "score": 9,
@@ -1517,18 +1535,6 @@
     "reason": "The image features official-style character artwork for Fire Emblem: Fortune's Weave, perfectly matching the headline about the expansion pass and divine entities. The composition ",
     "checkedAt": "2026-12-16T10:02:37.816Z"
   },
-  "https://kotaku.com/app/uploads/2026/12/Brave-Exvius-1280x720.jpg::final fantasy brave exvius": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official Yoshitaka Amano key art associated with Final Fantasy Brave Exvius, making it topically relevant. The artwork is vibrant, highly detailed, visually stri",
-    "checkedAt": "2026-12-16T04:02:27.607Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_17.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official high-quality key art from Grand Theft Auto 6, showing the main protagonists Lucia and Jason, making it extremely relevant and visually striking for the ",
-    "checkedAt": "2026-12-15T22:02:06.418Z"
-  },
   "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2597,6 +2603,12 @@
     "reason": "The image directly relates to the headline discussing physical editions for Aliens: Fireteam Elite 2 across multiple consoles, prominently showcasing the Switch 2 physical box alon",
     "checkedAt": "2026-12-16T06:02:30.442Z"
   },
+  "https://kotaku.com/app/uploads/2026/12/Brave-Exvius-1280x720.jpg::final fantasy brave exvius": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official Yoshitaka Amano key art associated with Final Fantasy Brave Exvius, making it topically relevant. The artwork is vibrant, highly detailed, visually stri",
+    "checkedAt": "2026-12-16T04:02:27.607Z"
+  },
   "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::the witcher 4": {
     "ok": true,
     "score": 9,
@@ -2620,6 +2632,12 @@
     "score": 9,
     "reason": "The image is a high-quality, vibrant in-game screenshot showcasing the physics sandbox and chaotic physics-based vehicle building characteristic of s&box and Garry's Mod, making it",
     "checkedAt": "2026-12-16T00:02:15.781Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_17.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official high-quality key art from Grand Theft Auto 6, showing the main protagonists Lucia and Jason, making it extremely relevant and visually striking for the ",
+    "checkedAt": "2026-12-15T22:02:06.418Z"
   },
   "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=1200&quality=85&format=jpg&auto=webp::final fantasy 7 revelation": {
     "ok": true,
@@ -3460,23 +3478,5 @@
     "score": 2,
     "reason": "The image features an awkward close-up crop of a character that does not appear to be from Final Fantasy 7, and the visual quality is low with blurry textures.",
     "checkedAt": "2026-12-12T00:01:42.349Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1796963379::final fantasy 7 revelation": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality in-game or cinematic artwork fitting for Final Fantasy 7 Revelation, displaying an airship flying over a scenic ocean with vibrant lighting and shar",
-    "checkedAt": "2026-12-11T22:02:38.314Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/SSD-cloud-ff7-1280x720.jpg::final fantasy 7 revelation": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image is relevant because the article discusses the massive 250 GB SSD requirement for Final Fantasy 7 Revelation, combining Cloud with an M.2 SSD. However, it is not attractiv",
-    "checkedAt": "2026-12-11T22:02:32.237Z"
-  },
-  "https://assetsio.gnwcdn.com/jun-exodus.jpg?width=1200&quality=85&format=jpg&auto=webp::exodus": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an official in-game cutscene screenshot from the sci-fi RPG Exodus, displaying the protagonist in armor with high visual clarity, making it a great fit for the a",
-    "checkedAt": "2026-12-11T22:02:13.580Z"
   }
 }
