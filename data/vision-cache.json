@@ -1,4 +1,10 @@
 {
+  "https://assetsio.gnwcdn.com/Fortnite-Chapter-7-Season-2-trailer.jpg?width=1200&quality=85&format=jpg&auto=webp::fortnite": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an official and highly vibrant Fortnite promotional or in-game key art shot, perfectly matching the primary game and offering strong visual appeal for the articl",
+    "checkedAt": "2026-12-25T04:02:45.803Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/prison-of-husks-art.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::prison of husks": {
     "ok": true,
     "score": 9,
@@ -1570,6 +1576,42 @@
     "score": 9,
     "reason": "The image features official-style key art of GTA 6 protagonists Lucia and Jason alongside The Game Awards trophy, perfectly matching the headline about GTA 6 winning big at TGA. Th",
     "checkedAt": "2026-12-11T16:02:34.052Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-ghost-ship-cursed-knife.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image is a dark in-game screenshot of a lighthouse, which has no topical relevance to the article headline about Al Pacino's gangster thriller leaving streaming. Visually, it i",
+    "checkedAt": "2026-12-25T04:03:32.770Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2024/12/mixcollage-18-dec-2024-09-08-pm-1295.jpg?q=85&fit=crop&w=1200&h=675&dpr=1.5&fm=webp::grand theft auto 6": {
+    "ok": false,
+    "score": 2,
+    "reason": "The headline refers to an Al Pacino movie leaving streaming, while the primary game listed is Grand Theft Auto 6. The image provided is the logo for the older video game Scarface: ",
+    "checkedAt": "2026-12-25T04:03:28.478Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/msdpufi_ec066.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a live-action film still (likely from Scarface or a similar movie) related to the headline about an Al Pacino film, but the primary game specified is Grand Theft",
+    "checkedAt": "2026-12-25T04:03:23.640Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/3426890/A1mLv0Xy50L._SL1500_.0.jpg?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp::grand theft auto 6": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features Al Pacino from the live-action movie Scarface, which violates the rule against using live-action movie actor photos for an article about Grand Theft Auto 6, even",
+    "checkedAt": "2026-12-25T04:03:18.711Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23985686/scarface.png?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Al Pacino from the live-action movie Scarface, but the article's primary game is Grand Theft Auto 6. Rules state to reject live-action actor photos and unrelated",
+    "checkedAt": "2026-12-25T04:03:02.561Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23985686/scarface.png?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Al Pacino from Scarface, which matches the article headline about an 80s gangster thriller, but it has no relevance to the primary game, Grand Theft Auto 6.",
+    "checkedAt": "2026-12-25T04:02:58.520Z"
   },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Story-Seasons-Grand-Bazaar-Sales_12-22-26.jpg::grand theft auto 6": {
     "ok": false,
@@ -3322,17 +3364,5 @@
     "score": 9,
     "reason": "The image features high-quality character key art representing Resident Evil: Veronica with clear branding against a striking red background, making it extremely relevant and visua",
     "checkedAt": "2026-12-11T06:01:47.901Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/THE-GAME-AWARDS-2026_-Official-4K60-Livestream-TODAY-7_30p-ET_4_30p-PT_12_30a-GMT-1-6-24-screenshot.png?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clear, high-quality in-game screenshot/cutscene from Grand Theft Auto 6, featuring the protagonist Lucia during a night scene that fits the context of The Game Award",
-    "checkedAt": "2026-12-11T04:02:05.775Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-033053.png?w=1200::armored core: prisoner's vigil": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, cinematic in-game screenshot featuring mechs from the Armored Core franchise, perfectly matching the article about a new Armored Core game announcement",
-    "checkedAt": "2026-12-11T04:01:56.753Z"
   }
 }
