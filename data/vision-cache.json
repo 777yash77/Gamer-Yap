@@ -1,4 +1,28 @@
 {
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/league-of-legends-2026-year-in-review-aram-mayhem-most-popular-mode-versus-summoners-rift-ranked.jpg::league of legends": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art of Caitlyn from League of Legends in her Winterblessed or Arctic-themed skin, perfectly matching the game and the seasonal tone of the headline.",
+    "checkedAt": "2026-12-25T00:02:40.813Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/wovx5y8i2dkyKRYRYwnggZ-1920-80.jpg::fortnite": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image perfectly matches the headline by combining the FTC logo (representing the US government refunds) with a Fortnite character on the phone, creating an eye-catching and rel",
+    "checkedAt": "2026-12-25T00:02:26.875Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg::star wars: knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art from the Star Wars: Knights of the Old Republic Remake, showing a Jedi with a double-bladed yellow lightsaber. It is visually striking, clea",
+    "checkedAt": "2026-12-25T00:02:19.081Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/zobmKNssCkztUXoX4gbGyC-1920-80.jpg::topic:ai-memor-crisi-compl": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a clean, professional product shot of Valve hardware (headset, controllers, console unit, gamepad) which directly aligns with the article headline about Valve's ",
+    "checkedAt": "2026-12-25T00:01:54.772Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/final-fantasy-resonance-future-of-final-fantasy.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::final fantasy resonance": {
     "ok": true,
     "score": 8,
@@ -220,6 +244,12 @@
     "score": 3,
     "reason": "The image features King Hyrule from The Legend of Zelda: Twilight Princess, making it topically relevant to the article. However, the screenshot is extremely dark, muddy, and awkwa",
     "checkedAt": "2026-12-23T16:04:01.559Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/league-of-legends-2026-year-in-review-aram-mayhem-most-popular-mode-versus-summoners-rift-ranked.jpg::the legend of zelda: twilight princess": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a sniper character from a completely different franchise and has nothing to do with The Legend of Zelda: Twilight Princess.",
+    "checkedAt": "2026-12-23T16:03:23.771Z"
   },
   "https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=1200&quality=85&format=jpg&auto=webp::mortal shell 2": {
     "ok": true,
@@ -1463,11 +1493,11 @@
     "reason": "The image features characters from The Witcher series, which is directly relevant to the article about The Witcher 4, despite the lack of direct Lady Gaga depiction. The compositio",
     "checkedAt": "2026-12-15T10:01:42.226Z"
   },
-  "https://kotaku.com/app/uploads/2026/12/geralt-1280x720.jpg::the witcher 3": {
+  "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg::star wars: knights of the old republic": {
     "ok": true,
-    "score": 8,
-    "reason": "The image features Geralt of Rivia in a high-quality cinematic shot that directly relates to The Witcher franchise and the article topic discussing narrative continuity from The Wi",
-    "checkedAt": "2026-12-15T02:02:16.387Z"
+    "score": 9,
+    "reason": "The image features high-quality key art from the Star Wars: Knights of the Old Republic remake, showing a Jedi with a double-bladed yellow lightsaber. It is visually striking, shar",
+    "checkedAt": "2026-12-14T20:02:26.619Z"
   },
   "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg::the witcher 4": {
     "ok": true,
@@ -1594,12 +1624,6 @@
     "score": 2,
     "reason": "The image features Rayman and unrelated characters, which has nothing to do with The Legend of Zelda: Twilight Princess.",
     "checkedAt": "2026-12-23T16:03:31.646Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/league-of-legends-2026-year-in-review-aram-mayhem-most-popular-mode-versus-summoners-rift-ranked.jpg::the legend of zelda: twilight princess": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image features a sniper character from a completely different franchise and has nothing to do with The Legend of Zelda: Twilight Princess.",
-    "checkedAt": "2026-12-23T16:03:23.771Z"
   },
   "https://assetsio.gnwcdn.com/platinum-games-reveals-futuristic-crime-fighting-action-game-astral-chain-1550100244695.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::project g.g": {
     "ok": false,
@@ -2417,6 +2441,12 @@
     "reason": "The image is a stunning, high-quality in-game cutscene screenshot from Wuthering Waves, perfectly matching the update article's theme with vibrant colors, excellent composition, an",
     "checkedAt": "2026-12-15T04:02:04.209Z"
   },
+  "https://kotaku.com/app/uploads/2026/12/geralt-1280x720.jpg::the witcher 3": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Geralt of Rivia in a high-quality cinematic shot that directly relates to The Witcher franchise and the article topic discussing narrative continuity from The Wi",
+    "checkedAt": "2026-12-15T02:02:16.387Z"
+  },
   "https://kotaku.com/app/uploads/2026/11/gta-6-fps-1280x715.jpg::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2458,12 +2488,6 @@
     "score": 9,
     "reason": "This is an in-game screenshot from Grand Theft Auto 6 depicting a car interior scene, which perfectly matches the guide article about stealing expensive cars and using car-related ",
     "checkedAt": "2026-12-14T20:02:38.421Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg::star wars: knights of the old republic": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art from the Star Wars: Knights of the Old Republic remake, showing a Jedi with a double-bladed yellow lightsaber. It is visually striking, shar",
-    "checkedAt": "2026-12-14T20:02:26.619Z"
   },
   "https://kotaku.com/app/uploads/2026/12/witcher-411.jpg::the witcher 4": {
     "ok": true,
@@ -3310,53 +3334,5 @@
     "score": 9,
     "reason": "The image clearly depicts Tifa from Final Fantasy in a style fitting a crossover announcement with Street Fighter 6, matching the headline's release date context and featuring cris",
     "checkedAt": "2026-12-11T02:01:45.571Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/BcwyFmKigZkQzv2yXvXxPS-1920-80.jpg::bioshock": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image features iconic, high-quality key art from BioShock showing a Big Daddy and a Little Sister, perfectly fitting an article about the BioShock Legacy Editions update.",
-    "checkedAt": "2026-12-11T00:02:31.768Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/wW5BHACDRceAm38wZ94cEH-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an in-game screenshot of a high-end gold vehicle fitting the description of the Pegassi Toros in Grand Theft Auto 6, perfectly matching the article's guide topic",
-    "checkedAt": "2026-12-11T00:02:20.685Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/joy-1280x648.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image directly matches the headline about a retirement home playing GTA 6, featuring happy elderly residents, making it a great emotional fit despite not showing in-game footag",
-    "checkedAt": "2026-12-11T00:02:05.169Z"
-  },
-  "https://insider-gaming.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI-2026_12_03-22_54_36-1024x576.png::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows an in-game screenshot matching the specific AudaCity mission/character theme from the headline for Grand Theft Auto 6. It features vibrant lighting and a clear comp",
-    "checkedAt": "2026-12-11T00:01:54.810Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/mtg-star-wars.jpg?w=1200::magic: the gathering": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art depicting a iconic Star Wars-style binary sunset scene, perfectly matching the Universes Beyond crossover announcement for Magic: The Gathering.",
-    "checkedAt": "2026-12-10T22:02:50.866Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4085376-skull-bones.jpg?w=1200::skull and bones": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art and imagery directly associated with Skull and Bones, showing a ship's wheel with a golden octopus emblem on a deck overlooking a stormy sea. It",
-    "checkedAt": "2026-12-10T22:02:40.522Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/EZ63vChDWhPSQ55Dnu6HWM.jpg::skull and bones": {
-    "ok": false,
-    "score": 1,
-    "reason": "The image features a chaotic collage of unrelated games like Lego Batman and shooter titles, completely unrelated to Skull and Bones or the Epic Games Store sale.",
-    "checkedAt": "2026-12-10T22:02:36.474Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/MLPRr23VzFqngRGaCLUv3R.jpg::skull and bones": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features SHODAN from System Shock, which is completely unrelated to Skull and Bones or an Epic Games Store sale.",
-    "checkedAt": "2026-12-10T22:02:31.387Z"
   }
 }
