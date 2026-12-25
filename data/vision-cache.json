@@ -1,4 +1,28 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/9H5GEAmFenec3NQFjffz4N-1920-80.jpg::aion": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clear, high-quality in-game screenshot from Aion showing a character casting magic, perfectly matching the game and story context with vibrant colors and good compos",
+    "checkedAt": "2026-12-25T12:02:52.327Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1276800/ss_0d182dfe251103d9bea94cc0d53b3d3e3061709b.1920x1080.jpg?t=1707178625::league of legends": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a clean, vibrant in-game screenshot from Convergence: A League of Legends Story (or similar League universe spinoff/art), making it highly relevant to League of Legend",
+    "checkedAt": "2026-12-25T12:02:40.363Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/assassins-creed-black-flag-resynced-review.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:13-best-video-remak": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a sharp, cinematic in-game screenshot/cutscene from a prominent title fitting for a general gaming article about 2026 remakes and remasters, displaying good visu",
+    "checkedAt": "2026-12-25T12:01:58.627Z"
+  },
+  "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::topic:capco-credi-exten-inter": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features high-quality character renders from Capcom's Pragmata, making it visually striking and relevant as general Capcom game artwork to accompany a story about the pub",
+    "checkedAt": "2026-12-25T12:01:50.054Z"
+  },
   "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::topic:secre-capco-recen-succe": {
     "ok": true,
     "score": 8,
@@ -1493,12 +1517,6 @@
     "reason": "The image features official high-quality key art from Grand Theft Auto 6, showing the main protagonists Lucia and Jason, making it extremely relevant and visually striking for the ",
     "checkedAt": "2026-12-15T22:02:06.418Z"
   },
-  "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=1200&quality=85&format=jpg&auto=webp::final fantasy 7 revelation": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Cloud from Final Fantasy 7 with an expressive, shocked, or stressed facial reaction positioned directly in front of a system storage menu showing hard drive capa",
-    "checkedAt": "2026-12-15T22:01:54.093Z"
-  },
   "https://kotaku.com/app/uploads/2026/12/vignettegta6-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1535,18 +1553,6 @@
     "reason": "The image features a dynamic, high-quality cinematic screenshot clearly from The Witcher franchise, matching the article about The Witcher 4 and previous entries with great visual ",
     "checkedAt": "2026-12-15T16:02:25.934Z"
   },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/13135149/PWAAT_HD_8.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::ace attorney: next chapter": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an iconic and sharp in-game screenshot of Phoenix Wright pointing, which is extremely relevant to the Ace Attorney franchise and very visually appealing for a ga",
-    "checkedAt": "2026-12-15T14:05:06.995Z"
-  },
-  "https://assetsio.gnwcdn.com/Prisoner's-Vigil.png?width=1200&quality=85&format=jpg&auto=webp::armored core prisoner's vigil": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly depicts a detailed mecha design fitting the Armored Core franchise, matching the headline topic. The composition is dramatic with nice lighting, although slightly",
-    "checkedAt": "2026-12-15T12:02:48.832Z"
-  },
   "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1582,12 +1588,6 @@
     "score": 8,
     "reason": "The image is a clear, high-quality in-game cutscene screenshot featuring the protagonist from Grand Theft Auto 6, perfectly matching the article's topic and maintaining high visual",
     "checkedAt": "2026-12-13T10:01:37.770Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-mods.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, authentic-looking screenshot from Grand Theft Auto 6 showing a character interacting with a smartphone in a rural setting, making it visually attractiv",
-    "checkedAt": "2026-12-13T08:01:48.524Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790::star wars knights of the old republic remake": {
     "ok": true,
@@ -1630,6 +1630,12 @@
     "score": 9,
     "reason": "The image features official-style key art of GTA 6 protagonists Lucia and Jason alongside The Game Awards trophy, perfectly matching the headline about GTA 6 winning big at TGA. Th",
     "checkedAt": "2026-12-11T16:02:34.052Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1276800/ss_de987b07983c390b86771b1836789c04bd796225.1920x1080.jpg?t=1707178625::league of legends": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features gameplay from Convergence: A League of Legends Story (or a similar related platformer), but it is a spin-off action platformer rather than the core League of Leg",
+    "checkedAt": "2026-12-25T12:02:33.751Z"
   },
   "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::topic:secre-capco-recen-succe": {
     "ok": false,
@@ -2519,6 +2525,12 @@
     "reason": "The image features a high-quality, vibrant in-game space scene depicting a futuristic structure and a planet, perfectly fitting the open-universe survival theme of For the Stars.",
     "checkedAt": "2026-12-16T02:01:57.992Z"
   },
+  "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=1200&quality=85&format=jpg&auto=webp::final fantasy 7 revelation": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Cloud from Final Fantasy 7 with an expressive, shocked, or stressed facial reaction positioned directly in front of a system storage menu showing hard drive capa",
+    "checkedAt": "2026-12-15T22:01:54.093Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/gtadeer-1280x720.jpg::grand theft auto 6": {
     "ok": false,
     "score": 4,
@@ -2555,6 +2567,12 @@
     "reason": "The image features the USS Enterprise-D from Star Trek, which is relevant to the topic of Star Trek. However, the headline specifically discusses an HBO project taking on Star Trek",
     "checkedAt": "2026-12-15T16:08:07.482Z"
   },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/13135149/PWAAT_HD_8.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::ace attorney: next chapter": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an iconic and sharp in-game screenshot of Phoenix Wright pointing, which is extremely relevant to the Ace Attorney franchise and very visually appealing for a ga",
+    "checkedAt": "2026-12-15T14:05:06.995Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/capcom-characters-key-art.png?fit=crop&w=1200&h=675&fm=webp&q=85::ace attorney: next chapter": {
     "ok": false,
     "score": 3,
@@ -2578,6 +2596,12 @@
     "score": 2,
     "reason": "The image features Doctor Doom from Marvel, which is completely unrelated to the Final Fantasy 7 franchise and the article's topic about file sizes.",
     "checkedAt": "2026-12-15T12:02:58.467Z"
+  },
+  "https://assetsio.gnwcdn.com/Prisoner's-Vigil.png?width=1200&quality=85&format=jpg&auto=webp::armored core prisoner's vigil": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly depicts a detailed mecha design fitting the Armored Core franchise, matching the headline topic. The composition is dramatic with nice lighting, although slightly",
+    "checkedAt": "2026-12-15T12:02:48.832Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/eshop.png?w=1200::topic:ninte-crack-down-eshop": {
     "ok": true,
@@ -2962,6 +2986,12 @@
     "score": 9,
     "reason": "The image is official, high-quality key art for Grand Theft Auto 6, perfectly fitting the article headline. It is sharp, vibrant, and visually compelling.",
     "checkedAt": "2026-12-13T08:01:52.961Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-mods.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, authentic-looking screenshot from Grand Theft Auto 6 showing a character interacting with a smartphone in a rural setting, making it visually attractiv",
+    "checkedAt": "2026-12-13T08:01:48.524Z"
   },
   "https://cdn.mos.cms.futurecdn.net/jNnrSAkT44FxraCRLhiKY9-1920-80.jpg::back 4 blood 2": {
     "ok": true,
@@ -3424,35 +3454,5 @@
     "score": 9,
     "reason": "The image features a sharp, vibrant, high-quality in-game screenshot/cutscene of Luke fon Fabre from the Tales series, making it directly relevant and visually engaging as a thumbn",
     "checkedAt": "2026-12-11T14:03:12.076Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/phCfLGu7pwPELiwbWc6ax9-1920-80.png::big walk": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image directly captures the speaker from Big Walk on stage at The Game Awards making the controversial statement, matching the news headline and featuring clear, high-quality e",
-    "checkedAt": "2026-12-11T12:02:28.993Z"
-  },
-  "https://assetsio.gnwcdn.com/big-jeff.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::topic:here-every-annou-award": {
-    "ok": false,
-    "score": 2,
-    "reason": "While the image references The Game Awards event (with the statue silhouette in the background), it features an awkward, unflattering low-angle crop of a person's face with exagger",
-    "checkedAt": "2026-12-11T12:02:18.513Z"
-  },
-  "https://assetsio.gnwcdn.com/big-jeff.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::topic:here-every-annou-award": {
-    "ok": false,
-    "score": 3,
-    "reason": "While the image depicts Geoff Keighley in front of The Game Awards statue, making it topically relevant to the article, the composition features an awkward, extreme low-angle head ",
-    "checkedAt": "2026-12-11T12:02:13.311Z"
-  },
-  "https://assetsio.gnwcdn.com/big-jeff.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:here-every-annou-award": {
-    "ok": false,
-    "score": 2,
-    "reason": "While the image references The Game Awards contextually, the extreme close-up head crop with awkward lighting and a shouting expression resembles low-quality YouTube clickbait rath",
-    "checkedAt": "2026-12-11T12:02:09.627Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-8.24.21-PM.png?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly depicts the event described in the headline (The Game Awards acceptance speech with the award trophy visible) and features sharp composition with clear relevance",
-    "checkedAt": "2026-12-11T12:02:01.305Z"
   }
 }
