@@ -1,4 +1,46 @@
 {
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Zeverland-EA-Date_12-24-26.jpg::zeverland": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is the official key art for Zeverland featuring the game's title, characters, and stylistic elements. It is vibrant, high-resolution, and perfectly suited as a thumbnail ",
+    "checkedAt": "2026-12-26T20:03:42.738Z"
+  },
+  "https://assetsio.gnwcdn.com/best-of-2026-header-ocarina.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: four swords adventures": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features Link playing the ocarina, which is associated with Ocarina of Time or Majora's Mask rather than The Legend of Zelda: Four Swords Adventures.",
+    "checkedAt": "2026-12-26T20:03:33.362Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/league-of-legends-2026-year-in-review-aram-mayhem-most-popular-mode-versus-summoners-rift-ranked.jpg::the legend of zelda: four swords adventures": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features promotional key art from an entirely different game (likely League of Legends featuring Caitlyn or a similar character) and has no relation to The Legend of Zeld",
+    "checkedAt": "2026-12-26T20:03:29.040Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Direct.jpg?w=1200::the legend of zelda: four swords adventures": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a generic Nintendo Direct logo with a date for a Zelda presentation, whereas the article is specifically a feature about The Legend of Zelda: Four Swords Adventu",
+    "checkedAt": "2026-12-26T20:03:24.396Z"
+  },
+  "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: four swords adventures": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a dark, muddy, and low-light character portrait that does not belong to The Legend of Zelda: Four Swords Adventures. It appears to be from a completely different",
+    "checkedAt": "2026-12-26T20:03:19.776Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hulk-alex-ross.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:marve-offic-reboo-hulk": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a close-up, dramatic illustration of the Hulk's face, perfectly matching the headline about Marvel rebooting the character. It is visually striking, high quality",
+    "checkedAt": "2026-12-26T20:02:41.064Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png::danganronpa 2x2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Monokuma from the Danganronpa series, making it highly relevant to the article about Danganronpa 2x2. It is visually striking, sharp, and well-composed as a wide",
+    "checkedAt": "2026-12-26T20:02:28.719Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25505194/cerulean_coast_elden_ring_24.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::elden ring": {
     "ok": true,
     "score": 9,
@@ -1151,6 +1193,18 @@
     "reason": "The headline discusses the 1990s dial-up Doom service growing into a Japanese gaming empire, making classic Doom imagery and retro retro-style screenshots relevant. The image displ",
     "checkedAt": "2026-12-20T06:01:47.953Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png::topic:1990s-dial-doom-servi": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Monokuma from the Danganronpa franchise, which is unrelated to the article topic about a 1990s dial-up Doom service and a multibillion-dollar Japanese gaming emp",
+    "checkedAt": "2026-12-20T06:01:40.074Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png::topic:one-world-first-inter": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Monokuma from Danganronpa, representing Spike Chunsoft (a famous Japanese developer known for the franchise), which fits the industry acquisition story well. Vis",
+    "checkedAt": "2026-12-20T04:02:09.283Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_unite_-_team_up-_take_down-_-_screenshot_1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::pokemon unite": {
     "ok": true,
     "score": 9,
@@ -1385,12 +1439,6 @@
     "reason": "The image features sci-fi characters and neon green aesthetics which look visually sharp, but it belongs to a completely different franchise and game (likely a cyberpunk or shooter",
     "checkedAt": "2026-12-18T22:04:16.287Z"
   },
-  "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image shows a character in sci-fi armor, but it does not represent Star Wars Galactic Racer or a winter sale, making it topically irrelevant despite decent visual quality.",
-    "checkedAt": "2026-12-18T22:02:44.496Z"
-  },
   "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
     "ok": false,
     "score": 3,
@@ -1559,12 +1607,6 @@
     "reason": "The image features high-quality promotional or in-game artwork from Grand Theft Auto 6, perfectly matching the headline about the game's music and themes. It is visually striking, ",
     "checkedAt": "2026-12-17T12:02:13.730Z"
   },
-  "https://assetsio.gnwcdn.com/Marathon_N0UraGO.png?width=1200&quality=85&format=jpg&auto=webp::marathon": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an official promotional screenshot from Bungie's Marathon, clearly depicting a Runner character with strong blue tones and glowing red eyes, making it highly rel",
-    "checkedAt": "2026-12-17T08:02:02.503Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/5uNkwGqXjukZ7npdorkcVS-1920-80.jpg::exodus": {
     "ok": true,
     "score": 9,
@@ -1576,18 +1618,6 @@
     "score": 8,
     "reason": "The image features the protagonists of Grand Theft Auto 6 in an in-game cutscene setting, making it highly relevant to the article. The visual quality is sharp, clear, and well-com",
     "checkedAt": "2026-12-17T00:02:19.529Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/HaloGame.png?w=1200::halo": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features iconic characters from the Halo franchise in a dynamic, high-quality action pose that fits the article about the franchise's development news perfectly.",
-    "checkedAt": "2026-12-16T22:02:13.647Z"
-  },
-  "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=1200&quality=85&format=jpg&auto=webp::squadron 42": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a high-quality in-game cutscene screenshot from Squadron 42, showing a detailed character model in sci-fi armor. It is sharp, visually appealing, and highly rele",
-    "checkedAt": "2026-12-16T20:02:00.215Z"
   },
   "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1625,11 +1655,53 @@
     "reason": "The image features the iconic Ebon Hawk spaceship from Star Wars: Knights of the Old Republic in a stunning, high-quality render set against a planet and deep space. It is extremel",
     "checkedAt": "2026-12-13T02:02:29.917Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/valorant-short-film-january-2027-fade.jpg::valorant": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features high-quality cinematic art relevant to Valorant and its universe, offering an engaging and sharp close-up shot that works well as a thumbnail.",
-    "checkedAt": "2026-12-12T18:04:31.918Z"
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-doomsday.avif?w=1200&h=675&fit=crop&fm=webp&q=85::the legend of zelda: four swords adventures": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image depicts a scene from a live-action movie (Fantastic Four), which is completely unrelated to the article about The Legend of Zelda: Four Swords Adventures.",
+    "checkedAt": "2026-12-26T20:03:14.891Z"
+  },
+  "https://assetsio.gnwcdn.com/rayman-legends-retold_0002_cinematic-hero-shot.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: four swords adventures": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features Rayman and characters from unrelated franchises rather than The Legend of Zelda: Four Swords Adventures, making it topically irrelevant despite its good visual q",
+    "checkedAt": "2026-12-26T20:03:10.612Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-review.jpg::the legend of zelda: four swords adventures": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image features Rayman, which is completely unrelated to The Legend of Zelda: Four Swords Adventures.",
+    "checkedAt": "2026-12-26T20:03:05.954Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/cities-skylines-2-park-adventures-free-update-leisure-rework.jpg::the legend of zelda: four swords adventures": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts an aerial view of a modern city builder game (likely Cities: Skylines), which is completely unrelated to the article topic about The Legend of Zelda: Four Swords ",
+    "checkedAt": "2026-12-26T20:03:01.990Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg::the legend of zelda: four swords adventures": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts Rayman Legends, which is completely unrelated to The Legend of Zelda: Four Swords Adventures.",
+    "checkedAt": "2026-12-26T20:02:56.493Z"
+  },
+  "https://assetsio.gnwcdn.com/ocarina-of-time-remake-5.jpg?width=1200&quality=85&format=jpg&auto=webp::the legend of zelda: four swords adventures": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features Great Fairy from The Legend of Zelda: Tears of the Kingdom or Breath of the Wild, which belongs to a completely different Zelda title than The Legend of Zelda: F",
+    "checkedAt": "2026-12-26T20:02:52.111Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Shade-Marionette-PV_12-24-26.jpg::mario tennis fever": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features promotional key art for 'Shade of the Marionette: The Story of Piyorita' by Kiwi Walks, which is unrelated to the primary game 'Mario Tennis Fever' or Nintendo's",
+    "checkedAt": "2026-12-26T20:02:18.399Z"
+  },
+  "https://assetsio.gnwcdn.com/A-lot-of-Yoshis-racing-in-Mario-Kart-World.jpg?width=1200&quality=85&format=jpg&auto=webp::mario tennis fever": {
+    "ok": false,
+    "score": 4,
+    "reason": "The article is about Mario Tennis Fever in an alternative game awards feature, but the image provided is clearly from Mario Kart, depicting Yoshis racing on motorcycles. While visu",
+    "checkedAt": "2026-12-26T20:02:13.324Z"
   },
   "https://cdn.mos.cms.futurecdn.net/vPhTH2n3yakQq35jPZvJQS.jpg::doom: the dark ages": {
     "ok": false,
@@ -2231,18 +2303,6 @@
     "reason": "The article is about a 1990s dial-up Doom service growing into a Japanese gaming empire (likely relating to a company like SoftBank or similar historical industry features), wherea",
     "checkedAt": "2026-12-20T06:01:43.601Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png::topic:1990s-dial-doom-servi": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features Monokuma from the Danganronpa franchise, which is unrelated to the article topic about a 1990s dial-up Doom service and a multibillion-dollar Japanese gaming emp",
-    "checkedAt": "2026-12-20T06:01:40.074Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png::topic:one-world-first-inter": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features Monokuma from Danganronpa, representing Spike Chunsoft (a famous Japanese developer known for the franchise), which fits the industry acquisition story well. Vis",
-    "checkedAt": "2026-12-20T04:02:09.283Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/pE9Z8iwCiorkE6FXZcoaZ4.png::phantom blade zero": {
     "ok": false,
     "score": 3,
@@ -2410,6 +2470,12 @@
     "score": 9,
     "reason": "The image features high-quality, vibrant in-game or promotional key art from Grand Theft Auto 6, showing a male character aiming a rifle out of a car window amidst action. It is vi",
     "checkedAt": "2026-12-18T22:02:50.452Z"
+  },
+  "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image shows a character in sci-fi armor, but it does not represent Star Wars Galactic Racer or a winter sale, making it topically irrelevant despite decent visual quality.",
+    "checkedAt": "2026-12-18T22:02:44.496Z"
   },
   "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-remake.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
     "ok": false,
@@ -2597,6 +2663,12 @@
     "reason": "Although the image is visually clear and high quality, it depicts a Battle Droid from Star Wars Battlefront / The Clone Wars era rather than anything specific to Star Wars: Knights",
     "checkedAt": "2026-12-17T08:02:25.340Z"
   },
+  "https://assetsio.gnwcdn.com/Marathon_N0UraGO.png?width=1200&quality=85&format=jpg&auto=webp::marathon": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an official promotional screenshot from Bungie's Marathon, clearly depicting a Runner character with strong blue tones and glowing red eyes, making it highly rel",
+    "checkedAt": "2026-12-17T08:02:02.503Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/path-of-exile-2-post-release-patch-notes-shadow-duelist-changes-conquerors-league.jpg::path of exile 2": {
     "ok": true,
     "score": 9,
@@ -2615,6 +2687,12 @@
     "reason": "The image features official key art from Grand Theft Auto 6 depicting the main protagonists, making it highly relevant to the article and visually striking with vibrant colors and ",
     "checkedAt": "2026-12-17T02:01:47.099Z"
   },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/HaloGame.png?w=1200::halo": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features iconic characters from the Halo franchise in a dynamic, high-quality action pose that fits the article about the franchise's development news perfectly.",
+    "checkedAt": "2026-12-16T22:02:13.647Z"
+  },
   "https://kotaku.com/app/uploads/2026/08/GTa-6-artwork-jason-lucia-1-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 10,
@@ -2632,6 +2710,12 @@
     "score": 10,
     "reason": "The image is official, high-quality promotional key art for DokeV, featuring vibrant colors, clear character models, and the game's logo against a bright sky, making it a perfect t",
     "checkedAt": "2026-12-16T20:03:33.760Z"
+  },
+  "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=1200&quality=85&format=jpg&auto=webp::squadron 42": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a high-quality in-game cutscene screenshot from Squadron 42, showing a detailed character model in sci-fi armor. It is sharp, visually appealing, and highly rele",
+    "checkedAt": "2026-12-16T20:02:00.215Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/10/GTA-6-Nightclub.jpg?w=1200::grand theft auto 6": {
     "ok": true,
@@ -3418,23 +3502,5 @@
     "score": 9,
     "reason": "The image clearly depicts an in-game scene or key art from Lost Order showing dramatic character and monster design with strong visual appeal and thematic relevance.",
     "checkedAt": "2026-12-12T22:02:12.243Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK.png::resident evil fragments": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features high-quality animated key art depicting a character from Resident Evil Fragments, making it visually appealing and directly relevant to the article's subject.",
-    "checkedAt": "2026-12-12T20:02:41.749Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK-1920-80.png::resident evil fragments": {
-    "ok": false,
-    "score": 4,
-    "reason": "The image shows an anime-style character which does not fit the Resident Evil franchise aesthetic or the specific Resident Evil Fragments anthology topic, making it irrelevant desp",
-    "checkedAt": "2026-12-12T20:02:36.983Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/signet-city.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:6-upcom-steam-wishl": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features striking black-and-white game art that fits a general gaming news article about upcoming Steam reveals well, offering strong composition and contrast.",
-    "checkedAt": "2026-12-12T20:02:14.604Z"
   }
 }
