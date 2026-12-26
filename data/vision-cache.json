@@ -1,4 +1,10 @@
 {
+  "https://assetsio.gnwcdn.com/escape-from-tarkov-stylised-screen-1.jpg?width=1200&quality=85&format=jpg&auto=webp::escape from tarkov: arena": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an operator from Escape from Tarkov holding a weapon in a tactical indoor setting, which fits the franchise well. Although the lighting is quite dark, the key ar",
+    "checkedAt": "2026-12-26T10:03:59.088Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/escape-from-tarkov-down-indefinitely-eft-battlestate-nikita-buyanov-response.jpg::escape from tarkov": {
     "ok": true,
     "score": 9,
@@ -1619,18 +1625,6 @@
     "reason": "The image is official key art from Path of Exile 2, depicting a menacing character with glowing elements and a dark magical atmosphere that fits the tone of the game and the articl",
     "checkedAt": "2026-12-16T16:04:11.842Z"
   },
-  "https://assetsio.gnwcdn.com/armored-core-prisoner-vigil.jpg?width=1200&quality=85&format=jpg&auto=webp::armored core 6 fires of rubicon": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an authentic, high-quality in-game screenshot/render from Armored Core 6 showcasing a mecha firing a weapon, making it exceptionally relevant to the article and ",
-    "checkedAt": "2026-12-16T10:03:08.843Z"
-  },
-  "https://assetsio.gnwcdn.com/fire-emblem-dlc-2.jpg?width=1200&quality=85&format=jpg&auto=webp::fire emblem: fortune's weave": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official-style character artwork for Fire Emblem: Fortune's Weave, perfectly matching the headline about the expansion pass and divine entities. The composition ",
-    "checkedAt": "2026-12-16T10:02:37.816Z"
-  },
   "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1678,6 +1672,18 @@
     "score": 8,
     "reason": "The image features high-quality cinematic art relevant to Valorant and its universe, offering an engaging and sharp close-up shot that works well as a thumbnail.",
     "checkedAt": "2026-12-12T18:04:31.918Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/runescape-osrs-data-breach-jagex-statement-old-school-mmorpg.jpg::escape from tarkov: arena": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features stylized fantasy artwork depicting a goblin-like creature with armor and a weapon, which has no relation to the tactical shooter Escape from Tarkov: Arena.",
+    "checkedAt": "2026-12-26T10:03:54.357Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/runescape-return-free-trial-jagex-mmorpg-update.jpg::escape from tarkov: arena": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts a character in stylized fantasy armor, which is completely unrelated to the tactical military shooter Escape from Tarkov: Arena.",
+    "checkedAt": "2026-12-26T10:03:51.830Z"
   },
   "https://static0.polygonimages.com/wordpress%2Fwp-content%2Fuploads%2F2024%2F08%2FOli-Welsh-Green-Purple-1.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:25-best-switc-2": {
     "ok": false,
@@ -2627,6 +2633,18 @@
     "reason": "The article is about The Game Awards 2026, but the image features a person in front of a Witcher-themed background, which does not match the headline topic of a general voting poll",
     "checkedAt": "2026-12-16T12:01:56.734Z"
   },
+  "https://assetsio.gnwcdn.com/armored-core-prisoner-vigil.jpg?width=1200&quality=85&format=jpg&auto=webp::armored core 6 fires of rubicon": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features an authentic, high-quality in-game screenshot/render from Armored Core 6 showcasing a mecha firing a weapon, making it exceptionally relevant to the article and ",
+    "checkedAt": "2026-12-16T10:03:08.843Z"
+  },
+  "https://assetsio.gnwcdn.com/fire-emblem-dlc-2.jpg?width=1200&quality=85&format=jpg&auto=webp::fire emblem: fortune's weave": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official-style character artwork for Fire Emblem: Fortune's Weave, perfectly matching the headline about the expansion pass and divine entities. The composition ",
+    "checkedAt": "2026-12-16T10:02:37.816Z"
+  },
   "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=1200&quality=85&format=jpg&auto=webp::phasmophobia": {
     "ok": true,
     "score": 9,
@@ -3400,29 +3418,5 @@
     "score": 3,
     "reason": "The image appears to be a collage of unrelated sources, specifically featuring a real-life photo of Lady Gaga in a red costume rather than an in-game asset or key art for The Witch",
     "checkedAt": "2026-12-12T10:04:06.124Z"
-  },
-  "https://assetsio.gnwcdn.com/lady-gaga-witcher-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::the witcher 4": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image is a side-by-side collage showing a character from The Witcher on the left and a real-life photo of Lady Gaga in a red outfit on the right. This falls under the rule to r",
-    "checkedAt": "2026-12-12T10:03:47.692Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-194237.png?w=1200::mass effect": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly shows the Game Awards stage which directly corresponds to the headline mentioning 'At The Game Awards', making it relevant and visually clear.",
-    "checkedAt": "2026-12-12T10:03:32.941Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg?t=1797015369::injustice 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Batman in what appears to be high-quality in-game character art fitting for Injustice 3. It is visually striking, sharp, dynamic, and perfectly matches the headl",
-    "checkedAt": "2026-12-12T08:02:17.899Z"
-  },
-  "https://assetsio.gnwcdn.com/injustice-free.jpg?width=1200&quality=85&format=jpg&auto=webp::injustice 3": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image is actually from Injustice: Gods Among Us, featuring Superman and Solomon Grundy, making it inaccurate for an Injustice 3 article. Additionally, the graphical fidelity lo",
-    "checkedAt": "2026-12-12T08:02:13.953Z"
   }
 }
