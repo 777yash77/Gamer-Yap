@@ -51,6 +51,56 @@
     "publishedAt": "2026-12-24T12:00:18.000Z"
   },
   {
+    "id": "20838b8ee65dd552",
+    "title": "Nintendo Acquires PUX Corporation to Bolster Digital Development",
+    "summary": "Nintendo has entered into a stock transfer agreement with Morpho to acquire additional shares of PUX Corporation. This strategic move aims to strengthen Nintendo's internal technological capabilities and support future product development.",
+    "content": [
+      "Nintendo has announced that it has entered into a transfer agreement with Morpho to acquire additional shares of PUX Corporation. The acquisition marks a significant step for the gaming giant as it looks to incorporate PUX Corporation more fully into its corporate structure.",
+      "While specific financial details of the share transfer agreement have not been heavily detailed in the initial announcements, the transaction centers around securing a tighter integration with PUX Corporation's technological expertise. Morpho, the parent seller, agreed to the transfer following negotiations.",
+      "PUX Corporation is well-known for its development of software, algorithms, and advanced technologies such as facial recognition and voice recognition. By bringing more of these operations under its direct umbrella, Nintendo is positioning itself to leverage these tools for upcoming software and hardware development.",
+      "Industry analysts view the acquisition as a routine yet strategic maneuver by Nintendo to safeguard and enhance its proprietary development pipelines. As game development grows more complex, owning specialized technology providers allows Nintendo to streamline its creative and technical output across platforms."
+    ],
+    "highlights": [
+      "Nintendo enters agreement to acquire additional shares of PUX Corporation.",
+      "Shares are being acquired from Morpho through a direct transfer agreement.",
+      "PUX Corporation specializes in advanced software technologies like facial and voice recognition.",
+      "The acquisition strengthens Nintendo's internal technical capabilities for future projects."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Gamers and industry followers on social media are largely discussing the business implications of the purchase, with some wondering how it will affect future hardware features or software optimization. Others view it as a standard corporate buyout that will likely go unnoticed by the average player.",
+      "viewpoints": [
+        {
+          "stance": "Tech Integration Supporter",
+          "detail": "Some fans believe acquiring tech companies like PUX will help Nintendo improve future UI performance, voice features, and overall console ecosystem usability."
+        },
+        {
+          "stance": "Indifferent Observer",
+          "detail": "Other community members point out that backend corporate acquisitions rarely result in immediate, noticeable changes for consumers playing mainstream games."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Gematsu",
+    "url": "https://www.gematsu.com/2026/12/nintendo-acquires-pux-corporation",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Nintendo-PUX_12-24-26.jpg",
+    "publishedAt": "2026-12-24T08:00:40.000Z"
+  },
+  {
     "id": "1bdb74bc2b014937",
     "title": "PlatinumGames Officially Confirms Hideki Kamiya's Project GG Is On Hold",
     "summary": "Nearly seven years after its initial reveal, PlatinumGames has confirmed that the kaiju-fighting action game Project GG is officially on hold. Studio leadership cited a need to rethink internal development processes and prioritize a new mystery project.",
@@ -254,6 +304,57 @@
     "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
     "image": "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Steelslayer-promo.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-23T11:17:20.000Z"
+  },
+  {
+    "id": "1166a946ca83610e",
+    "title": "Saber Interactive Open to Mass Effect Revival Amid Ongoing Work",
+    "summary": "Saber Interactive has revealed that the team has internally discussed the possibility of working on a Mass Effect revival. While nothing official has been announced, the studio behind the Star Wars: Knights of the Old Republic remake is clearly keeping its options open.",
+    "content": [
+      "Saber Interactive, the studio currently handling the Star Wars: Knights of the Old Republic remake, has sparked significant discussion across the gaming community by admitting it has internally talked about working on a Mass Effect revival.",
+      "The acknowledgment came to light when studio representatives discussed potential future projects they would love to tackle. Given their prominent role in developing major AAA remakes and handling large-scale intellectual properties, the mention of BioWare's legendary sci-fi RPG franchise instantly caught the attention of fans.",
+      "Mass Effect remains one of the most celebrated and influential science-fiction series in video game history, though the franchise has been relatively dormant following the mixed reception of Mass Effect: Andromeda and the subsequent Legendary Edition remaster. Fans have long clamored for a true continuation or revival of the original trilogy's legacy.",
+      "Whether Saber Interactive will formally pursue discussions with EA regarding the Mass Effect property remains entirely unconfirmed. For now, the studio's primary focus continues to be its active development slate, including the high-profile Star Wars: Knights of the Old Republic remake project."
+    ],
+    "highlights": [
+      "Saber Interactive confirms internal discussions regarding a potential Mass Effect revival.",
+      "The studio is currently working on the Star Wars: Knights of the Old Republic remake.",
+      "No official deal or partnership with EA has been announced regarding the franchise.",
+      "Fans continue to express strong interest in seeing the beloved sci-fi series return."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers across social media are expressing a mix of excitement and cautious optimism over Saber Interactive's interest in Mass Effect. While many fans are thrilled at the prospect of a capable studio taking on the beloved RPG franchise, others remain skeptical given the troubled development history of the KOTOR remake.",
+      "viewpoints": [
+        {
+          "stance": "Excited for a Return",
+          "detail": "Many long-time fans believe that Saber Interactive has the technical pedigree to handle a massive sci-fi franchise properly. They are eager to see the Mass Effect universe expanded or revived after years of quiet from EA."
+        },
+        {
+          "stance": "Cautiously Skeptical",
+          "detail": "Other community members point out that Saber's KOTOR remake has faced a lengthy and complicated development cycle. They prefer to wait for concrete announcements rather than getting overly excited about casual internal discussions."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Mass Effect",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBD",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival",
+    "image": "https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-23T11:05:24.000Z"
   },
   {
     "id": "d75f12912bf13058",
@@ -9836,361 +9937,5 @@
     "url": "https://www.rockpapershotgun.com/tainted-grail-a-king-foretold-is-the-final-entry-in-the-skyrim-esque-rpg-series-upping-the-wyrdness-by-making-its-open-world-a-more-vertical-climbing-challenge",
     "image": "https://assetsio.gnwcdn.com/tainted-grail-a-king-foretold.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-16T13:30:00.000Z"
-  },
-  {
-    "id": "7299310816456043",
-    "title": "CD Projekt Red Feels Validated by GTA 6 Success Ahead of The Witcher 4",
-    "summary": "Following the record-breaking success of Grand Theft Auto 6 at The Game Awards, CD Projekt Red directors shared renewed confidence in the enduring market for massive single-player RPGs. Team members expressed that the industry-wide celebration of narrative-driven experiences reaffirms their current development path for The Witcher 4.",
-    "content": [
-      "The Game Awards demonstrated a powerful ongoing appetite for single-player gaming experiences, punctuated by the massive sweep of awards claimed by Rockstar Games' Grand Theft Auto 6. For developers watching both live in the auditorium and from home, the night served as an encouraging rallying cry emphasizing the deep player desire for rich storytelling, expansive game worlds, and meaningful gameplay choices.",
-      "This sentiment resonated deeply at CD Projekt Red, according to production director Małgorzata Mitręga and cinematic director Kajetan Kapuscinski during an interview with Eurogamer. Reflecting on the impact of GTA 6's monumental launch, Mitręga noted that hearing creators champion single-player games felt like a validation that their studio's current creative direction is entirely on target.",
-      "The Witcher 4 was also notably recognized at the event as the most anticipated game of the year, a distinction that Kapuscinski described as both a major privilege and a heavy responsibility. While the studio is keeping specific details close to the chest regarding future DLC plans or exact release timelines following the upcoming Songs of the Past expansion for The Witcher 3, leadership confirmed that plans for a new trilogy released within a six-year window remain unchanged.",
-      "CD Projekt Red has previously drawn parallels between the technical and stylistic leap from The Witcher 3 to The Witcher 4 and the generational jump seen between GTA 5 and GTA 6. Addressing these comparisons and the inherent pressures involved, Kapuscinski emphasized that the team's primary focus is simply on delivering the most ambitious and impressive Witcher game to date."
-    ],
-    "highlights": [
-      "GTA 6's monumental success at The Game Awards reinforced CD Projekt Red's commitment to single-player storytelling.",
-      "The Witcher 4 was honored as the most anticipated game of the year at the awards ceremony.",
-      "CD Projekt Red confirmed that plans for a rapid multi-game trilogy release schedule remain intact, though the immediate focus is strictly on The Witcher 4.",
-      "Studio directors promise that the upcoming title will be the most ambitious and impressive entry in the franchise to date."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Community discussions are heavily buzzing with excitement over the future of single-player RPGs following recent industry milestones. Fans are actively debating how CD Projekt Red will handle the monumental technical leap from The Witcher 3 to the upcoming saga, while also discussing the studio's ambitious release timelines.",
-      "viewpoints": [
-        {
-          "stance": "Optimistic for Narrative RPGs",
-          "detail": "Many fans feel reassured that massive, story-driven blockbusters are still the king of the industry despite the rise of live-service titles. They believe the massive success of games like GTA 6 paves the way for CD Projekt Red to deliver an uncompromising single-player experience."
-        },
-        {
-          "stance": "Cautious About Timelines",
-          "detail": "Some community members express skepticism regarding the studio's plan to release a new trilogy within a tight six-year window. They worry that rushing development could lead to technical compromises similar to past industry launches."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "The Witcher 4",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
-    "image": "https://assetsio.gnwcdn.com/Witcher-4-Ma%C5%82gorzata.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp",
-    "publishedAt": "2026-12-16T11:40:30.000Z"
-  },
-  {
-    "id": "7f109c617eee8cf0",
-    "title": "Why CDPR Chose Lady Gaga and Travis Fimmel for The Witcher 4",
-    "summary": "CD Projekt Red recently unveiled a cinematic trailer for The Witcher 4, showcasing a star-studded cast featuring Lady Gaga and Travis Fimmel. Developers revealed that these celebrity castings were chosen strictly to elevate pre-written characters rather than leading the creative process.",
-    "content": [
-      "The Game Awards proved to be a significant event for CD Projekt Red, highlighted by the debut of a new cinematic trailer for The Witcher 4, targeting a tentative 2028 release. Fans quickly noticed high-profile figures attached to the project, including musician Lady Gaga and actor Travis Fimmel, who are set to play major roles in the start of a brand-new Witcher saga.",
-      "Speaking to Eurogamer, production director Małgorzata Mitręga and cinematic director Kajetan Kapuscinski explained that the studio deliberately avoided casting celebrities just for the sake of it. Characters and their deep narratives were fully developed first, and the team only later sought out ideal actors capable of elevating those roles even further.",
-      "Each cast member brought distinct qualities to their respective parts. Matthew Lewis, portraying King Tankred Thyssen, leveraged his pre-existing franchise knowledge to challenge the team on lore. Meanwhile, Lady Gaga contributed stage presence and complexity for the monstrous character Aurelia Vanderhoff, and Travis Fimmel offered a wild spark and humor to portray Zayin, a School of the Griffin witcher based in Kovir.",
-      "Fimmel's character will act as a companion to Ciri, who takes the front seat in this new narrative while Geralt steps into a background role. Kapuscinski noted that Fimmel's natural chemistry with Ciri's actor, Ciara Berkley, helps anchor a dynamic where both characters learn from one another, creating an entirely fresh experience compared to previous entries in the series."
-    ],
-    "highlights": [
-      "The Witcher 4 features a tentative release window of 2028.",
-      "Celebrities like Lady Gaga and Travis Fimmel were cast only after characters were written.",
-      "Ciri takes the lead role in the story while Geralt steps into the background.",
-      "Travis Fimmel plays Zayin, a rebellious School of the Griffin witcher and companion to Ciri."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans on social media are expressing intense excitement and curiosity regarding the star-studded cast announcements from The Game Awards. While some users are humorously reacting to unexpected additions like Lady Gaga, others are deeply analyzing the lore implications of the School of the Griffin and Zayin's rebellious nature.",
-      "viewpoints": [
-        {
-          "stance": "Cautious Optimism for Star Power",
-          "detail": "Some fans initially worried about celebrity casting gimmicks, but are relieved to hear CDPR prioritized writing first. They believe actors like Travis Fimmel and Lady Gaga could genuinely elevate the narrative if integrated properly."
-        },
-        {
-          "stance": "Lore and Character Intrigue",
-          "detail": "Lore enthusiasts are actively debating Zayin's role as a Griffin school witcher in Kovir and how his dynamic with Ciri will shape the game. Players are excited to see a fresh protagonist pairing while Geralt takes a back seat."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "The Witcher 4",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2028",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters",
-    "image": "https://assetsio.gnwcdn.com/Witcher-4-Kapuscinski.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "publishedAt": "2026-12-16T11:40:20.000Z"
-  },
-  {
-    "id": "2fdf799b12f366fc",
-    "title": "Capcom's Pragmata Surpasses 3 Million Copies Sold, Proving Original Sci-Fi IP Can Thrive",
-    "summary": "Capcom's sci-fi shooter Pragmata has officially crossed 3 million copies sold following its launch on April 17. The milestone highlights a major commercial victory for original AAA intellectual properties in an industry heavily dominated by sequels and remakes.",
-    "content": [
-      "Capcom announced in a press release that sales of Pragmata have continued to show solid growth since the game launched on April 17. Most of these sales occurred within the first three months of release, having already surpassed the 2.5 million mark back in July.",
-      "Pragmata proved to be a significant gamble for Capcom as a throwback to the Xbox 360 era of linear third-person shooters. It stood out with its peculiar infusion of hacking mechanics into gunplay and the dynamic of spending most of the game with a small child on your back.",
-      "The title endured a challenging development cycle following its initial 2020 announcement, featuring early playtests so difficult that Capcom's QA department reportedly questioned the project. However, the design team convinced leadership to persevere, leading to rave critical reception and strong commercial validation.",
-      "Reviewers highlighted its unique synthesis of shooting and hacking, praising the frantic improvisation and crunchy sound design that made it stand out from typical modern releases. Capcom has since hinted that Pragmata might eventually become an ongoing franchise alongside giants like Resident Evil and Monster Hunter, though no sequel has been formally confirmed yet."
-    ],
-    "highlights": [
-      "Pragmata officially crosses 3 million copies sold globally.",
-      "Most sales accumulated within the first three months after its April 17 launch.",
-      "The game overcame a troubled development cycle and poor early playtests.",
-      "Capcom hints the sci-fi shooter could evolve into a long-term franchise."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Players across social media are celebrating Pragmata's sales milestone as a major win for original video game IPs. Fans are praising Capcom for taking a creative risk on a linear, single-player shooter rather than relying on endless sequels and remakes. Many are sharing clips of the game's unique hacking gunplay and expressing hope that Capcom will officially greenlight a sequel.",
-      "viewpoints": [
-        {
-          "stance": "A Win for Originality",
-          "detail": "Many community members argue that hitting 3 million sales proves players are genuinely hungry for fresh AAA concepts. Fans hope other major publishers take note of Pragmata's success instead of playing it safe with constant remasters."
-        },
-        {
-          "stance": "Praise for Retro Design",
-          "detail": "Retro-focused shooter fans are thrilled to see a linear, single-player campaign succeed in the modern market. Players particularly love how the game avoids bloated open-world tropes in favor of tight, focused action."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Pragmata",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels",
-    "image": "https://cdn.mos.cms.futurecdn.net/DxMSRZdDDPki4VkVe8oL3f-1920-80.jpg",
-    "publishedAt": "2026-12-16T11:38:46.000Z"
-  },
-  {
-    "id": "87bd8e49f4bcd6c2",
-    "title": "Until Dawn 2 Locked at 30FPS on Both PS5 and PS5 Pro, Official Store Page Confirms",
-    "summary": "The upcoming horror sequel Until Dawn 2 will run at 30fps on both the base PlayStation 5 and the PS5 Pro with no graphical mode options. While lacking a higher frame rate, the PS5 Pro version will feature advanced ray tracing and PlayStation Spectral Super Resolution image upscaling.",
-    "content": [
-      "Until Dawn 2, the sequel to 2015's Until Dawn, is only going to run at 30fps on both PlayStation 5 and PS5 Pro. The game's PlayStation Store page confirmed the technical limitation, noting that it does not offer graphic mode options on either console.",
-      "The technical details were tucked away in an FAQ section at the end of the Store page. It confirms that the PS5 Pro version of Until Dawn 2 features a number of enhancements, among them PlayStation Spectral Super Resolution (PSSR) image upscaling as well as advanced ray tracing.",
-      "Beyond that, the FAQ does not mention anything more about the game's technical features. It remains unconfirmed whether the base PS5 version will support QSSR image upscaling, though as a first-party PlayStation game, there is a strong chance it will arrive either at launch or afterward.",
-      "Until Dawn 2 showed up briefly at The Game Awards 2026 with a new trailer to point players to a live presentation. Developed by Firesprite with narrative help from AdHoc Studio, the game is scheduled to arrive on January 28th on PS5."
-    ],
-    "highlights": [
-      "Until Dawn 2 will run at 30fps on both PS5 and PS5 Pro.",
-      "The PlayStation Store page confirms no graphical mode options are available.",
-      "PS5 Pro version includes advanced ray tracing and PSSR upscaling.",
-      "The game launches on January 28th on PS5."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers on social media are divided over the confirmation of a 30fps lock for the sequel, especially given that the game is launching on enhanced hardware like the PS5 Pro. While some players express disappointment over the lack of a 60fps performance mode, others argue that the cinematic, interactive movie nature of the franchise makes lower frame rates less impactful.",
-      "viewpoints": [
-        {
-          "stance": "Disappointed by 30FPS",
-          "detail": "Many players feel that locking a modern game to 30fps on current-gen hardware, particularly the high-end PS5 Pro, is a major step backward. They argue that higher frame rates should be an industry standard by now for smooth gameplay."
-        },
-        {
-          "stance": "Defending Cinematic Style",
-          "detail": "Other fans point out that Until Dawn functions primarily as a narrative-driven interactive horror movie rather than a fast-paced action game. From this perspective, visual enhancements like ray tracing and upscaling are far more important than hitting 60fps."
-        }
-      ]
-    },
-    "category": "Console",
-    "gameTitle": "Until Dawn 2",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "28th January 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Eurogamer",
-    "url": "https://www.eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro",
-    "image": "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-16T11:23:40.000Z"
-  },
-  {
-    "id": "50ce2a5be502a0b4",
-    "title": "Path of Exile 2 Dominates Steam at 1.0 Launch with New Hotfix, Maps, and Buffs",
-    "summary": "Path of Exile 2 has hit a massive all-time peak of over 682,000 concurrent players on Steam following its official 1.0 release. Developer Grinding Gear Games has rolled out a major update introducing missing unique items, ten endgame maps, and significant balance adjustments for League content and classes like the Shadow and Duelist.",
-    "content": [
-      "Path of Exile 2 is out now in version 1.0, and the ARPG has been dominating Steam with a new all-time peak of 682,105 concurrent players. Now entirely free to play and sitting at a 76% positive rating, players are actively exploring the full release, including the new Shadow and Duelist classes and the campaign finale. Meanwhile, Grinding Gear Games has been hard at work deploying essential post-launch fixes and adjustments to League content and character builds.",
-      "Several items missing from the initial 1.0 launch have now arrived in the game, including five unique items: Thunderstep, Zalatl's Ire, Gatecrasher, Graveturn Bell, and Grasp of Undeath. A sixth unique item, The Silver Wolves Heirloom, remains temporarily disabled due to ongoing issues. Additionally, ten endgame maps previously pulled due to significant problems are now live alongside three new hideouts, completing the integration of remaining Act 5 and 6 monsters across endgame mapping.",
-      "The Conquerors of Wraeclast League content has received a comprehensive balance sweep featuring halved gold costs for recruiting endgame units and a new map-owner loot cache designed to offset unit losses. Armies can now be reinforced with new Veteran and Elite troops boasting 50% and 100% more power respectively. The Sevira's Castle encounter was also streamlined with a clearer retreat button, and vampire stacking mechanics were removed from enemy Sevira troops while keeping player vampire synergies intact.",
-      "Class-specific adjustments target the Duelist and Shadow to improve gameplay flow and combat viability. The Duelist receives Cyclone buffs including a shorter channel time, a 28% base damage increase, and faster post-channel item pickup. The Shadow receives clearspeed enhancements, featuring a new Scattered Fragments support gem and reworked Multiple Traps support gem mechanics that improve poison builds and trap synergies like Shrapnel combined with Ice, Fire, or Electrocution traps."
-    ],
-    "highlights": [
-      "Path of Exile 2 reached a massive all-time peak of 682,105 concurrent players on Steam following its 1.0 free-to-play launch.",
-      "Grinding Gear Games added five missing unique items, ten endgame maps, and three new hideouts to the game.",
-      "Conquerors of Wraeclast League content received a major balance sweep, reducing endgame unit recruitment gold costs by half.",
-      "New buffs for Shadow and Duelist classes improve clearspeed, trap mechanics, and Cyclone ability performance."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players on Steam and community hubs are largely excited about the massive player counts and the transition to the full 1.0 release. While some users are discussing early balance quirks and the need for ongoing class tweaks, the overall community reception is enthusiastic as they dive into the new endgame maps and league systems.",
-      "viewpoints": [
-        {
-          "stance": "Impressed by Scale",
-          "detail": "Many players praise the massive peak concurrency numbers and the wealth of content available in version 1.0. Fans feel that the transition to free-to-play and the addition of new classes make it a strong competitor in the ARPG space."
-        },
-        {
-          "stance": "Eager for Balance",
-          "detail": "Community discussions highlight appreciation for the swift post-launch hotfixes addressing missing uniques and league balance. Players note that adjustments to classes like the Shadow are a step in the right direction for endgame clearspeeds."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Path of Exile 2",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "PCGamesN",
-    "url": "https://www.pcgamesn.com/path-of-exile-2/1-0-launch-conquerors-league-maps-uniques",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/path-of-exile-2-post-release-patch-notes-shadow-duelist-changes-conquerors-league.jpg",
-    "publishedAt": "2026-12-16T11:03:06.000Z"
-  },
-  {
-    "id": "24547de9f3f32398",
-    "title": "GTA 6 Chapter 2 Mission List: Every Mission in Order & Point Of No Return",
-    "summary": "Explore the complete mission list for GTA 6 Chapter 2, detailing every assignment in order alongside key points of no return. Meanwhile, the community is buzzing over a radio host who reportedly rejected bands he dislikes, sparking online debate.",
-    "content": [
-      "Players diving deep into Grand Theft Auto 6 are currently mapping out every major narrative arc, including the precise breakdown of missions in Chapter 2. Knowing the exact sequence of assignments and recognizing the point of no return is crucial for players looking to manage their side activities and progression effectively.",
-      "As the community works through these story chapters, discussions have naturally expanded beyond pure walkthrough strategies and into broader in-game details like the soundtrack and radio stations. A live community thread recently highlighted a surprising behind-the-scenes detail regarding a radio host who allegedly rejected specific songs because he disliked the bands.",
-      "Fan reactions to the radio station curation have been mixed, with some expressing disappointment over excluded genres or older track selections while others debated the realism of in-game personalities having strong musical biases. This intersection of gameplay progression and cultural details underscores the vast scope of Rockstar's latest blockbuster.",
-      "Whether players are looking up mission orders to optimize their playthrough or debating soundtrack choices on community forums, Grand Theft Auto 6 continues to generate massive engagement across multiple platforms. Stay tuned for further updates, comprehensive walkthrough guides, and detailed breakdowns of upcoming chapters."
-    ],
-    "highlights": [
-      "Complete breakdown of GTA 6 Chapter 2 missions in chronological order.",
-      "Identification of crucial points of no return to help players manage progression.",
-      "Community discussions focusing on in-game radio curation and host selections."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Fans are actively debating the music choices and host selections on the in-game radio stations, with some criticizing the exclusion of certain bands or genres. While some players find the curated playlists too old-school or restrictive, others view it as an authentic reflection of distinct in-game radio personalities.",
-      "viewpoints": [
-        {
-          "stance": "Disappointed by Curation",
-          "detail": "Some players feel that personal biases from the radio hosts limited the variety of music, resulting in playlists that miss out on broader fan appeal. Critics argue that even controversial bands could have been included for comedic or satirical radio commentary."
-        },
-        {
-          "stance": "Authentic Personality",
-          "detail": "Other members of the community believe that having hosts who actively dislike certain groups adds realism and character to the game world. They argue that fictional radio DJs having strong, subjective opinions mirrors real-world broadcasting."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-16T11:00:39.000Z"
-  },
-  {
-    "id": "13b6ea7ad577b579",
-    "title": "Grand Theft Auto 6 Guide: When to sell AudaCity’s Dacity Coin for maximum profit",
-    "summary": "This walkthrough guide covers how to maximize your in-game profit when selling Dacity Coin during Papa AudaCity's crypto questline in Grand Theft Auto 6. Players must time their cash-out precisely before the mission's motorcycle stunt triggers a total market crash.",
-    "content": [
-      "Grand Theft Auto 6 embraces modern satire by featuring a crypto bro ecosystem where characters hype up fake currencies. AudaCity promises a metaverse funded by Dacity Coin, a cryptocurrency that Papa AudaCity and his engineers attempt to shoot to the moon. Completing Papa AudaCity’s events rewards you with Dacity Coin rather than actual cash, leaving players wondering when to cash out for maximum payout.",
-      "You can meet Papa AudaCity starting in Chapter 3 by checking the apartment notice board or heading straight to his quest marker on the South side of Vice Beach. You will earn Dacity Coin for every event you participate in with him, with the option to sell your accumulated tokens during his final mission, titled The Audacity (Attend the Launch Party).",
-      "During the final mission's elevator ride, you can check the AudaCity App on your phone to see you have accumulated 5,000 DCTY worth $22,350. While you can cash out immediately without losing much, knowing Rockstar Games and crypto culture reveals this scheme is an inevitable rug pull where the token eventually becomes worthless.",
-      "To get the best return, hold your Dacity Coin until you reach the stairs leading to the motorcycle jump. At this exact moment, the token price peaks at $5.05 per coin, allowing you to net a total of $25,250. You must execute the sale before getting on the motorcycle, as the subsequent cutscene and stunt trigger an immediate crash that strips the coin of all value."
-    ],
-    "highlights": [
-      "Meet Papa AudaCity starting in Chapter 3 by locating his quest marker on the South side of Vice Beach.",
-      "Earn 5,000 DCTY by participating in crypto-themed events throughout the storyline.",
-      "Hold your Dacity Coin until the stairs before the motorcycle jump during the final mission.",
-      "Sell your coins when the price peaks at $5.05 per token to secure a maximum payout of $25,250 before the inevitable rug pull."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Community members are actively discussing the game's biting satire of modern cryptocurrency culture while also reacting to separate industry remarks about AI development. Players appreciate Rockstar's willingness to skewer real-world financial trends through engaging side missions. Meanwhile, related discussions debate the feasibility of executive claims regarding AI creating AAA games.",
-      "viewpoints": [
-        {
-          "stance": "Praising the Satire",
-          "detail": "Fans love how Rockstar accurately mimics real-life crypto schemes and rug pulls within the game's open-world setting. The side missions offer a hilarious parody that resonates strongly with players familiar with modern internet culture."
-        },
-        {
-          "stance": "Skeptical of Industry Claims",
-          "detail": "Community threads heavily criticized recent executive comments suggesting AI could easily replicate AAA game development. Gamers responded with widespread disbelief, challenging studio heads to produce quality titles themselves."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/guide/gta-6-sell-audacity-coin-profit",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-16T11:00:22.000Z"
   }
 ]
