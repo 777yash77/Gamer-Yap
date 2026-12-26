@@ -1,19 +1,121 @@
 [
   {
-    "id": "a25a15adbebe010a",
-    "title": "Razer Wolverine V4 Pro Controller Review: A $200 Masterpiece Worth Every Penny",
-    "summary": "The Razer Wolverine V4 Pro gaming controller has earned rave reviews for its exceptional build quality, ultra-fast 8K polling, and modular customization features. Despite its steep $200 price tag, it outperforms previous models with responsive capacitive thumbstick sensors and a robust design.",
+    "id": "c2f45f9a423f3320",
+    "title": "PC Gamer FPS Expert Reveals Top Games of the Year Featuring Doom and MGS4",
+    "summary": "PC Gamer FPS expert Morgan Park shares his top games of the year, highlighting standout titles like Doom: The Dark Ages Revelations and Metal Gear Solid 4's historic PC port. The list explores the highs and lows of modern releases, from brilliant combat mechanics to balancing struggles and studio layoffs.",
     "content": [
-      "The Razer Wolverine V4 Pro enters the market with a hefty $200 MSRP, positioning itself firmly as a luxury gaming controller. However, reviewers note that when it comes to gaming responses, overall build quality, customization options, and switch feel, there is currently none better on the market.",
-      "Building on the success of the older Wolverine V3 Pro, the V4 Pro introduces new capacitive thumbstick sensors that offer even quicker responsiveness than previous Hall effect versions. Combined with an 8K polling rate, the controller delivers a sharper and nippier feel during fast-paced gameplay sessions.",
-      "Razer has retained its excellent clicky face button switches while upgrading them with matte-finish PBT caps for improved grip. The controller maintains the tank-like chassis design of its predecessor while adding seamless magnetic customization options, allowing users to easily swap or block off rear paddles and change thumbsticks.",
-      "Additional features include powerful haptic feedback for strong wrist-shaking rumbles and a solid 26-hour battery life. While critics note that a $200 controller should ideally come with an included charging stand, the overall modularity and performance make it a standout piece of gaming hardware for 2026."
+      "PC Gamer's FPS expert Morgan Park has released his curated top 10 games of the year, highlighting a mix of massive blockbusters, long-awaited ports, and innovative indie or AA projects. Among the notable entries is Doom: The Dark Ages Revelations, a six-to-nine hour standalone campaign that introduces a chain spear weapon to dramatically increase player mobility and address fan concerns about the base game's pacing. However, the triumph of the expansion is bittersweet, as many of the developers who worked on it were reportedly laid off by Microsoft right as it launched.",
+      "Another major milestone featured on the list is Metal Gear Solid 4: Guns of the Patriots finally arriving on PC. Long considered a trapped classic, the celebrated and controversial stealth title holds up well on Steam Deck and modern PC hardware, offering deep stealth sandboxes in its first half despite a dragging back half. Capcom also shines brightly in the selections, with Onimusha: Way of the Sword delivering incredible combat ballet and cinematic swordplay over a 20-plus hour runtime, standing out as another major win for the publisher in a dominant year.",
+      "On the multiplayer and cooperative front, Bulkhead's Wardogs has captured significant attention with its persistent economy that rewards teamwork actions like healing and delivering supplies. Despite impressive shooting mechanics that sit comfortably between Battlefield and milsims, the game faces balancing hurdles regarding XP, cash loops, and power curves that alienate late-joining players. Meanwhile, Panic's cooperative puzzle game Big Walk focuses heavily on communication, turning casual co-op sessions into exercises in fluency and team-building among players.",
+      "These selections paint a vivid picture of the current gaming landscape, showcasing how studios continue to innovate with gameplay systems while battling industry-wide hurdles such as studio layoffs and economy balancing. Park's breakdown emphasizes both the artistic triumphs of modern game design and the persistent structural issues affecting developers across the AAA and AA spaces."
     ],
     "highlights": [
-      "Retails for a $200 MSRP with a robust, tank-like chassis design.",
-      "Features rapid capacitive thumbstick sensors and 8K polling.",
-      "Includes magnetic rear paddles and swappable thumbsticks for easy modular customization.",
-      "Offers a 26-hour battery life and powerful haptic feedback."
+      "Doom: The Dark Ages Revelations adds a chain spear and enhanced mobility to the base game.",
+      "Metal Gear Solid 4: Guns of the Patriots finally makes its long-awaited debut on PC.",
+      "Wardogs introduces a clever persistent economy that rewards teamwork with cash incentives.",
+      "Onimusha: Way of the Sword delivers exceptional swordplay and cinematic combat encounters."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers are actively discussing the list across social platforms, praising the inclusion of long-awaited ports like MGS4 and the incredible combat mechanics in Onimusha. At the same time, discussions are heated over the bittersweet nature of developer layoffs accompanying successful expansions like Doom, alongside debates on economic balancing in titles like Wardogs.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Classics and Ports",
+          "detail": "Many fans are thrilled to see titles like Metal Gear Solid 4 finally escape console exclusivity and run smoothly on modern PC hardware. Others celebrate Capcom's consistent output, especially highlighting Onimusha's stellar combat design."
+        },
+        {
+          "stance": "Industry Concerns and Balancing",
+          "detail": "Community members have expressed frustration over the layoffs tied to successful studio launches like Doom's expansion. Additionally, players debate whether persistent economy wipes in games like Wardogs genuinely fix late-game progression issues."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Doom: The Dark Ages",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Studio Layoffs",
+    "isTrending": true,
+    "importance": 7,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year",
+    "image": "https://cdn.mos.cms.futurecdn.net/SV4EqmWFf4gJaw5ie5QeYJ.jpg",
+    "publishedAt": "2026-12-26T17:00:00.000Z"
+  },
+  {
+    "id": "eaf5fc71c6637a00",
+    "title": "Roblox Pays $75 Million To Settle 'Pixel Predator' Lawsuit As Child Safety Concerns Mount",
+    "summary": "Roblox has agreed to pay $75 million to settle a major lawsuit regarding child safety concerns on its platform. The settlement comes amid intense scrutiny and ongoing backlash over how the company protects younger users.",
+    "content": [
+      "Roblox has agreed to a massive $75 million settlement to resolve the 'Pixel Predator' lawsuit, a legal battle that has brought intense scrutiny to the platform's child safety measures. The massive payout underscores the mounting legal and financial pressures facing major online gaming spaces that cater heavily to younger audiences.",
+      "The settlement arrives during a period of heightened tension between the platform and regulatory bodies. Notably, Roblox's CEO recently pushed back against the FTC, telling the agency to stop trying to push kids off its platform, sparking widespread debate about parental oversight and digital safety.",
+      "Critics and concerned parents have increasingly raised alarms regarding the moderation tools and security features available on Roblox. As one of the largest virtual universes for children and teens, the platform remains under a microscope from both legal experts and consumer protection advocates.",
+      "Industry analysts note that this financial resolution could set a significant precedent for how user-generated content platforms manage safety, moderation, and legal liabilities moving forward. The fallout from the lawsuit is expected to heavily influence future regulatory frameworks governing digital spaces for minors."
+    ],
+    "highlights": [
+      "Roblox settles the 'Pixel Predator' lawsuit for $75 million.",
+      "The payout highlights escalating concerns over child safety on the platform.",
+      "The CEO recently told the FTC not to push kids off the platform.",
+      "Regulatory scrutiny on virtual spaces for minors continues to intensify."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Social media users are heavily criticizing Roblox over its handling of child safety and moderation. While some community members defend the platform as a creative outlet for youth, the overwhelming sentiment highlights anger and deep concern regarding corporate accountability.",
+      "viewpoints": [
+        {
+          "stance": "Strict Regulation Needed",
+          "detail": "Many online commentators argue that $75 million is not enough and that stricter government oversight is urgently required. They believe companies prioritizing younger audiences should face mandatory safety standards and heavy penalties for failures."
+        },
+        {
+          "stance": "Platform Responsibility",
+          "detail": "Other users debate the balance between parental control and platform moderation, suggesting that parents must also share the responsibility of monitoring children online. However, critics counter that the platform itself must do far more to root out bad actors."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Roblox",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Child Safety Backlash",
+    "isTrending": true,
+    "importance": 9,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/roblox-pays-75-million-to-settle-pixel-predator-lawsuit-as-the-backlash-over-child-safety-intensifies-2001013671",
+    "image": "https://assetsio.gnwcdn.com/roblox-characters_LHW6U2o.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-26T16:01:32.000Z"
+  },
+  {
+    "id": "2eeaadb3b45db3e9",
+    "title": "How Elden Ring's Architecture Masterfully Shapes The Lands Between",
+    "summary": "A new book titled Videogame Architecture explores the complex design of games like Elden Ring, analyzing how FromSoftware used physical structures to guide players through its open world. Architectural designers Luke Caspar Pearson and Sandra Youkhana break down how game environments effectively communicate progression and challenge.",
+    "content": [
+      "Fans often remember games like Elden Ring for their brutal boss battles, but the scenery sets the true tone for those harrowing encounters. A hallway standing between the player and the respite of a Site of Grace can inspire sheer terror, while a dilapidated cathedral amid ruins offers a glimmer of hope.",
+      "Videogame Architecture, a new book by architectural designers Luke Caspar Pearson and Sandra Youkhana, explores these complexities by analyzing popular titles like Elden Ring and The Sims 4. The authors utilize comprehensive architectural plans and illustrations to give players a fresh understanding of the virtual realms they love, following up on their 2022 book, Videogame Atlas: Mapping Interactive Worlds.",
+      "The book is particularly insightful about Elden Ring, breaking down how FromSoftware successfully pulled off its first open-world design for the 2022 RPG. The game combines traditional open-world exploration with praised legacy dungeon design, directing players through the Lands Between and the Shadow Realm with giant architectural markers.",
+      "Massive structures such as Stormveil Castle, Leyndell, and Enir-Ilim act as natural destination points that encourage rather than force player exploration. Using community-made tools like Smithbox, the book highlights how the scale of these architectural designs grows alongside the game's difficulty curve and narrative progression, mirroring real-world comparative mapping techniques.",
+      "Elden Ring represents FromSoftware’s most ambitious worldbuilding achievement, utilizing architectural style and materials to convey divine power and challenge. As players journey from modest shacks to towering god-tier structures, the physical environment continually communicates the overarching story and the vision of its creators."
+    ],
+    "highlights": [
+      "New book Videogame Architecture analyzes the physical design choices behind Elden Ring and The Sims 4.",
+      "FromSoftware utilized monumental legacy dungeons to guide player progression and evoke divine power.",
+      "Architectural scale in the game grows hand-in-hand with difficulty scaling and narrative ascension."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
@@ -22,15 +124,66 @@
         "Reddit",
         "YouTube"
       ],
-      "summary": "Hardware enthusiasts and gamers on social media are buzzing about the impressive performance and modular features of the Razer Wolverine V4 Pro. While many acknowledge that the $200 price point is difficult to swallow, most agree that the quality, switch feel, and rapid response times justify the high cost for serious players.",
+      "summary": "Fans on social media are deeply fascinated by the architectural breakdowns of Elden Ring, praising the new insights into how FromSoftware crafts its memorable spaces. Community members on Reddit and YouTube have heavily engaged with comparisons of legacy dungeon heights and structural scales. Many are expressing appreciation for how academic lenses validate the environmental storytelling they felt intuitively while playing.",
+      "viewpoints": [
+        {
+          "stance": "Environmental Design Praise",
+          "detail": "Many players emphasize that FromSoftware's use of visual landmarks like the Erdtree and legacy dungeons makes open-world navigation feel completely natural without relying on standard waypoint markers. Fans argue this structural genius is the primary reason the Lands Between feels so memorable and immersive."
+        },
+        {
+          "stance": "Academic Appreciation",
+          "detail": "Community architecture enthusiasts note that applying real-world design theory to video games bridges a fascinating gap between art and interactive media. Commentators have praised the use of modding tools like Smithbox to calculate structural heights and visualize the game's monumental scale."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Elden Ring",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25505194/cerulean_coast_elden_ring_24.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-26T15:30:17.000Z"
+  },
+  {
+    "id": "a25a15adbebe010a",
+    "title": "Razer Wolverine V4 Pro Controller Review: A $200 Masterpiece That Justifies Its Hefty Price Tag",
+    "summary": "The Razer Wolverine V4 Pro emerges as an exceptional high-end gaming controller, building on its predecessor with faster capacitive thumbstick sensors, 8K polling, and seamless magnetic customisation. Despite its steep $200 MSRP and the lack of an included charging stand, it easily earns a top-tier 93% review score for its unmatched build quality and performance.",
+    "content": [
+      "Priced at $200, the Razer Wolverine V4 Pro is undoubtedly an expensive gaming controller, but it sets a new benchmark for responsiveness, build quality, and switch feel. Reviewing the hardware as part of the PC Gamer Hardware Awards 2026, the controller easily earned a rare 93% score and was named the best piece of kit tested all year.",
+      "While users of the previous Wolverine V3 Pro might hesitate to upgrade—especially given that older models can now be found on discount—the V4 Pro introduces meaningful hardware advancements. The new capacitive thumbstick sensors deliver even quicker responses than the older Hall effect versions, offering a noticeably sharper and nippier feel during fast-paced gameplay in titles like Control Resonant.",
+      "Razer has retained its excellent clicky face button switches while upgrading them with matte-finish PBT caps for improved grip. Housed in the same comfortable, tank-like chassis design as its predecessor, the controller now features robust magnetic customisation options that allow users to easily mix and match rear paddles or block them off entirely with flush magnetic plates.",
+      "Modularity shines throughout the design, with thumbsticks that can be swapped out effortlessly using just one hand, avoiding the feel of a flimsy prototype. Coupled with silly-strong haptics and a solid 26-hour battery life, the controller leaves little to be desired aside from a missing charging stand, which would have been a welcome inclusion at this price point."
+    ],
+    "highlights": [
+      "Retails for a $200 MSRP with an impressive 93% review score.",
+      "Features new capacitive thumbstick sensors and 8K polling for ultra-fast response times.",
+      "Includes magnetic rear buttons, swappable thumbsticks, and matte-finish PBT caps.",
+      "Delivers a 26-hour battery life alongside powerful haptic feedback."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers across social media are heavily debating the value proposition of the Razer Wolverine V4 Pro given its high price point. While enthusiasts praise its incredible build quality, modular magnetic features, and superior response times, budget-conscious players argue that a $200 controller is excessive, particularly when it lacks a bundled charging stand.",
       "viewpoints": [
         {
           "stance": "Performance Perfection",
-          "detail": "Many users praise the combination of 8K polling and capacitive thumbstick sensors for providing a noticeable competitive edge. Players note that the controller feels significantly sharper and faster than standard gamepads."
+          "detail": "Supporters argue that the combination of 8K polling, capacitive thumbstick sensors, and seamless magnetic modularity fully justifies the high price tag for serious players. They emphasize that the premium build quality and superior switch feel outclass almost every competing gamepad on the market."
         },
         {
-          "stance": "Price Hesitation",
-          "detail": "Some community members point out that $200 is an excessive amount for a gamepad, especially given the lack of an included charging dock. However, even critics admit the build quality is hard to fault."
+          "stance": "Price Tag Pushback",
+          "detail": "Critics point out that spending $200 on a controller is a massive luxury, especially when essential accessories like a charging stand are left out of the box. Many feel that discounted older models or cheaper third-party alternatives offer a much better value for the average consumer."
         }
       ]
     },
@@ -203,6 +356,56 @@
     "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns",
     "image": "https://cdn.mos.cms.futurecdn.net/XaX7DkdMjjXCtTcP8dKPjC-1920-80.jpg",
     "publishedAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "5194fbd86f8d6962",
+    "title": "Final Fantasy Director Looks Back Nostalgically At The PS3 Era",
+    "summary": "Final Fantasy director Naoki Hamaguchi recently reflected on the development of Final Fantasy 13, praising its real-time visuals from the PS3 era. Meanwhile, online gaming communities have been discussing personal tastes and why it is completely fine to walk away from games that do not fit your style.",
+    "content": [
+      "Final Fantasy 7 Remake and Rebirth director Naoki Hamaguchi recently opened up about how the gaming industry has evolved since the PlayStation 3 era. Reflecting on his past work, Hamaguchi specifically discussed working on Final Fantasy 13 and expressed admiration for its technical achievements. Looking back at the title, he noted how impressed he still is by the quality of its real-time visuals for that hardware generation.",
+      "While industry veterans look back at classic hardware milestones, players online have been busy debating broader philosophies about modern gaming experiences. A popular community thread recently sparked discussions around the realization that not every critically acclaimed blockbuster has to appeal to every single player. Gamers weighed in on how accepting personal tastes makes the hobby much more enjoyable.",
+      "Several community members pointed out that realizing a major title is simply not for you is a healthy mindset to adopt. Instead of demanding that developers alter their creative visions to suit individual preferences, players suggested simply moving on to titles that better match their personal tastes or comfort levels with difficulty and themes.",
+      "Others highlighted the importance of game design that respects a player's time, praising titles that let users launch in and start playing immediately. These discussions reflect a broader ongoing conversation within fanbases about how gamers curate their personal play libraries and balance expectations for modern AAA releases."
+    ],
+    "highlights": [
+      "Naoki Hamaguchi reflected on the technical achievements and real-time visuals of Final Fantasy 13 from the PS3 era.",
+      "Community discussions highlighted the importance of accepting when certain blockbuster games simply do not fit your personal taste.",
+      "Gamers debated the value of moving on from titles that are too difficult or spooky rather than demanding changes.",
+      "Players emphasized a preference for streamlined games that allow you to jump straight into the action quickly."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players are engaging in thoughtful debates regarding personal gaming tastes, game difficulty, and the freedom to walk away from popular titles. While some community members embrace the idea that not every game needs to appeal to everyone, others continue to share varied experiences about how they approach massive open-world releases and challenging mechanics.",
+      "viewpoints": [
+        {
+          "stance": "Accepting Personal Preferences",
+          "detail": "Many players believe life is much simpler if you just move on from games that do not fit your style instead of demanding developers change them. Recognizing that certain settings or difficulty levels are not meant for you leads to a much healthier gaming experience."
+        },
+        {
+          "stance": "Direct Action and Instant Access",
+          "detail": "Some community members place a high value on streamlined design where you can launch a game and start playing within seconds. These players prefer experiences that get straight to the point rather than getting bogged down by slow introductions."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Final Fantasy 13",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/final-fantasy-7-revelations-director-waxes-nostalgic-about-working-on-final-fantasy-13-i-look-at-it-and-think-how-good-the-real-time-visuals-are-2001013006",
+    "image": "https://kotaku.com/app/uploads/2021/06/b37aab25d1904a9112059350a592dac6-1280x720.jpg",
+    "publishedAt": "2026-12-26T15:19:01.000Z"
   },
   {
     "id": "c452b252f3eb3efa",
@@ -453,7 +656,7 @@
     "releaseWindow": "",
     "isControversy": true,
     "controversyAngle": "AI Tech Backlash",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now",
@@ -1584,58 +1787,6 @@
     "publishedAt": "2026-12-24T16:00:00.000Z"
   },
   {
-    "id": "370136997fe2d947",
-    "title": "Why Toem 2 Developers Had to Cut Their Favorite Features and Vertical Regions",
-    "summary": "The developers behind Toem 2 revealed how expanding the cozy indie adventure with a jump button and verticality led to hard choices during production. Team Something We Made ultimately had to cut an entire vertical region and roughly 15 percent of planned quests to meet their schedule.",
-    "content": [
-      "Toem 2 represents a gentle and delicate leap forward from the 2021 original game, introducing a simple yet seismic addition to its formula: a jump button and ladders that open up the world to vertical traversal. Where the first title made players wait for a character to climb, the sequel lets players do the climbing themselves. The developers at Something We Made got so excited about the new mechanics that they initially devoted an entire region entirely to vertical exploration.",
-      "However, the studio ultimately had to kill its darlings for the sake of time management. Mekesen told Polygon that after spending a couple of months trying to push the ambitious vertical region past its three-month limit, the team realized it simply could not work. They walked away from the substantial investment after genuinely trying to make it happen.",
-      "The vertical area was not the only casualty during the development cycle. Mekesen pointed to a massive Miro board tracking all the planned quests, estimating that the team cut about 15 percent of them because they either never fit the flow or the context changed over time.",
-      "The journey toward Toem 2 also took unexpected narrative and design detours. After expanding from two people to five following the first game's release, the team prototyped a black-and-white adventure starring a different character before realizing how much passion they still had for the original world. They eventually brought back the original protagonist to build a proper sequel focused on making things more expansive and refined.",
-      "Despite subtle improvements—such as fixing camera zoom angles and upgrading back-end tools to test ideas in seconds—the core philosophy of Something We Made remains unchanged. Designed with a tender ethos that both of their mothers could play, the team deliberately avoided modern violence and overly demanding lengths in favor of a comforting experience they genuinely enjoy making themselves."
-    ],
-    "highlights": [
-      "Toem 2 added player-controlled climbing and verticality, opening up new gameplay opportunities.",
-      "The development team ultimately had to cut an entire vertical region and roughly 15 percent of planned quests to stay on schedule.",
-      "Studio Something We Made expanded from two to five developers and briefly prototyped a different game before returning to the original protagonist.",
-      "The team aims to keep the game cozy and approachable, designing an experience that they and their mothers can comfortably enjoy."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Fans of the cozy original game are expressing excitement over the upcoming sequel's expanded mechanics like jumping and climbing. Community discussions praise the developer's transparency regarding difficult cuts like dropped quests and regions, while others appreciate the wholesome vision behind the franchise.",
-      "viewpoints": [
-        {
-          "stance": "Excited for New Mechanics",
-          "detail": "Many players are thrilled that the addition of a jump button and verticality will breathe new life into the photography-based exploration. Fans feel these additions make the sequel a meaningful evolution rather than just a simple carbon copy of the first game."
-        },
-        {
-          "stance": "Appreciative of Developer Transparency",
-          "detail": "Community members have praised the studio's open discussion about cutting features and quests to meet production goals. Gamers note that hearing about these behind-the-scenes realities highlights the genuine care and passion poured into indie development."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Toem 2",
-    "gameScale": "Indie",
-    "fanbaseScore": 5,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/toem-2-fourth-region",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_3ca2aae60b48796a57582034ff98c2e0ac0ca0b4-1920x1080.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-25T19:01:20.000Z"
-  },
-  {
     "id": "28e4718986cde5d2",
     "title": "The Simpsons Hit & Run Remake: What Can Fans Expect From Activision?",
     "summary": "The beloved classic The Simpsons Hit & Run is finally making a long-awaited return in 2027. Fans are eagerly discussing what kind of remake Activision and Beenox will deliver after more than two decades.",
@@ -1736,6 +1887,58 @@
     "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick",
     "image": "https://cdn.mos.cms.futurecdn.net/67sFgAeiuuDGrj6pofQk58-1920-80.jpg",
     "publishedAt": "2026-12-24T17:00:00.000Z"
+  },
+  {
+    "id": "370136997fe2d947",
+    "title": "Why Toem 2 Developers Had to Cut Their Favorite Features and Vertical Regions",
+    "summary": "The developers behind Toem 2 revealed how expanding the cozy indie adventure with a jump button and verticality led to hard choices during production. Team Something We Made ultimately had to cut an entire vertical region and roughly 15 percent of planned quests to meet their schedule.",
+    "content": [
+      "Toem 2 represents a gentle and delicate leap forward from the 2021 original game, introducing a simple yet seismic addition to its formula: a jump button and ladders that open up the world to vertical traversal. Where the first title made players wait for a character to climb, the sequel lets players do the climbing themselves. The developers at Something We Made got so excited about the new mechanics that they initially devoted an entire region entirely to vertical exploration.",
+      "However, the studio ultimately had to kill its darlings for the sake of time management. Mekesen told Polygon that after spending a couple of months trying to push the ambitious vertical region past its three-month limit, the team realized it simply could not work. They walked away from the substantial investment after genuinely trying to make it happen.",
+      "The vertical area was not the only casualty during the development cycle. Mekesen pointed to a massive Miro board tracking all the planned quests, estimating that the team cut about 15 percent of them because they either never fit the flow or the context changed over time.",
+      "The journey toward Toem 2 also took unexpected narrative and design detours. After expanding from two people to five following the first game's release, the team prototyped a black-and-white adventure starring a different character before realizing how much passion they still had for the original world. They eventually brought back the original protagonist to build a proper sequel focused on making things more expansive and refined.",
+      "Despite subtle improvements—such as fixing camera zoom angles and upgrading back-end tools to test ideas in seconds—the core philosophy of Something We Made remains unchanged. Designed with a tender ethos that both of their mothers could play, the team deliberately avoided modern violence and overly demanding lengths in favor of a comforting experience they genuinely enjoy making themselves."
+    ],
+    "highlights": [
+      "Toem 2 added player-controlled climbing and verticality, opening up new gameplay opportunities.",
+      "The development team ultimately had to cut an entire vertical region and roughly 15 percent of planned quests to stay on schedule.",
+      "Studio Something We Made expanded from two to five developers and briefly prototyped a different game before returning to the original protagonist.",
+      "The team aims to keep the game cozy and approachable, designing an experience that they and their mothers can comfortably enjoy."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Fans of the cozy original game are expressing excitement over the upcoming sequel's expanded mechanics like jumping and climbing. Community discussions praise the developer's transparency regarding difficult cuts like dropped quests and regions, while others appreciate the wholesome vision behind the franchise.",
+      "viewpoints": [
+        {
+          "stance": "Excited for New Mechanics",
+          "detail": "Many players are thrilled that the addition of a jump button and verticality will breathe new life into the photography-based exploration. Fans feel these additions make the sequel a meaningful evolution rather than just a simple carbon copy of the first game."
+        },
+        {
+          "stance": "Appreciative of Developer Transparency",
+          "detail": "Community members have praised the studio's open discussion about cutting features and quests to meet production goals. Gamers note that hearing about these behind-the-scenes realities highlights the genuine care and passion poured into indie development."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Toem 2",
+    "gameScale": "Indie",
+    "fanbaseScore": 5,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/toem-2-fourth-region",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_3ca2aae60b48796a57582034ff98c2e0ac0ca0b4-1920x1080.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-25T19:01:20.000Z"
   },
   {
     "id": "abeda1985bfc6a88",
@@ -1992,57 +2195,6 @@
     "publishedAt": "2026-12-24T10:00:50.000Z"
   },
   {
-    "id": "73791a2999e91713",
-    "title": "Al Pacino's 1983 Gangster Epic Scarface Is Leaving Netflix This Month",
-    "summary": "The influential 1983 crime classic Scarface is leaving Netflix on December 31, giving fans just a week to watch Al Pacino's iconic portrayal of Tony Montana before it exits the streaming platform. The film, which heavily influenced pop culture, hip-hop, and open-world crime games, will likely find a new home in the future.",
-    "content": [
-      "Millions of people have spent the last month back in a world of crime, thanks to Grand Theft Auto 6 and its sun-baked, neon-soaked take on Florida. If that has you craving some classic gangster cinema, one of the genre's most influential movies is about to leave Netflix.",
-      "Scarface is scheduled to leave the streaming service on Dec. 31, giving subscribers just a week to watch Al Pacino's Tony Montana rise and fall before it exits.",
-      "Directed by Brian De Palma and written by Oliver Stone, the 1983 crime epic follows Tony Montana (Pacino), a Cuban refugee who arrives in Miami with nothing and claws his way to the top of the city's cocaine trade. As his empire grows, so do his paranoia, his appetite and his list of enemies. Michelle Pfeiffer, Steven Bauer, Mary Elizabeth Mastrantonio, and Robert Loggia round out the cast.",
-      "Critics were divided when it opened, but the film has since become a pop culture fixture. It's endlessly quoted, from Montana's 'Say hello to my little friend' to the rest of its profane, operatic dialogue. It has also left a mark on hip-hop and on nearly every crime story that followed.",
-      "It even inspired a game. 2006's Scarface: The World Is Yours turned Montana's story into an open-world sandbox where players build their own criminal empires. It's one of the best open-world action games to play after GTA 6 — it's close to a GTA game of that era already with a few tweaks."
-    ],
-    "highlights": [
-      "Scarface leaves Netflix on December 31, 2024.",
-      "Directed by Brian De Palma and written by Oliver Stone in 1983.",
-      "Directly inspired the 2006 open-world video game Scarface: The World Is Yours.",
-      "Streaming rights mean the film could resurface on another platform eventually."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Film buffs and gamers are sharing mixed reactions regarding the departure of the cinematic classic from Netflix. While many are disappointed about losing easy access to the movie just as open-world crime games are trending again, others note that rotating streaming rights are completely normal.",
-      "viewpoints": [
-        {
-          "stance": "Disappointed Streamers",
-          "detail": "Many users expressed frustration that they only have a week left to watch the film. Fans pointed out that it is the perfect companion piece for players diving into modern open-world crime titles."
-        },
-        {
-          "stance": "Indifferent Cinephiles",
-          "detail": "Other community members noted that this is standard for licensing agreements and expect the film to pop up on a different platform soon. Some recommended owning physical copies or digital rentals to avoid streaming rotation."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261220202722.jpg?w=1200",
-    "publishedAt": "2026-12-25T02:15:17.000Z"
-  },
-  {
     "id": "4d12708f15a54b30",
     "title": "Inside PC Gamer's 2026 GOTY selection process and why three strategy games made the cut",
     "summary": "PC Gamer details its 2026 Game of the Year selection process, explaining how three distinct strategy titles—Zero Company, Endless Legend 2, and Dawn of War 4—managed to secure spots on the list. The editorial highlights a rare strong year for a genre that has faced dry spells and industry struggles over the past decade.",
@@ -2092,6 +2244,57 @@
     "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games",
     "image": "https://cdn.mos.cms.futurecdn.net/RNL6vYEAnkihvqnRV9oiSZ-1920-80.jpg",
     "publishedAt": "2026-12-24T16:00:00.000Z"
+  },
+  {
+    "id": "73791a2999e91713",
+    "title": "Al Pacino's 1983 Gangster Epic Scarface Is Leaving Netflix This Month",
+    "summary": "The influential 1983 crime classic Scarface is leaving Netflix on December 31, giving fans just a week to watch Al Pacino's iconic portrayal of Tony Montana before it exits the streaming platform. The film, which heavily influenced pop culture, hip-hop, and open-world crime games, will likely find a new home in the future.",
+    "content": [
+      "Millions of people have spent the last month back in a world of crime, thanks to Grand Theft Auto 6 and its sun-baked, neon-soaked take on Florida. If that has you craving some classic gangster cinema, one of the genre's most influential movies is about to leave Netflix.",
+      "Scarface is scheduled to leave the streaming service on Dec. 31, giving subscribers just a week to watch Al Pacino's Tony Montana rise and fall before it exits.",
+      "Directed by Brian De Palma and written by Oliver Stone, the 1983 crime epic follows Tony Montana (Pacino), a Cuban refugee who arrives in Miami with nothing and claws his way to the top of the city's cocaine trade. As his empire grows, so do his paranoia, his appetite and his list of enemies. Michelle Pfeiffer, Steven Bauer, Mary Elizabeth Mastrantonio, and Robert Loggia round out the cast.",
+      "Critics were divided when it opened, but the film has since become a pop culture fixture. It's endlessly quoted, from Montana's 'Say hello to my little friend' to the rest of its profane, operatic dialogue. It has also left a mark on hip-hop and on nearly every crime story that followed.",
+      "It even inspired a game. 2006's Scarface: The World Is Yours turned Montana's story into an open-world sandbox where players build their own criminal empires. It's one of the best open-world action games to play after GTA 6 — it's close to a GTA game of that era already with a few tweaks."
+    ],
+    "highlights": [
+      "Scarface leaves Netflix on December 31, 2024.",
+      "Directed by Brian De Palma and written by Oliver Stone in 1983.",
+      "Directly inspired the 2006 open-world video game Scarface: The World Is Yours.",
+      "Streaming rights mean the film could resurface on another platform eventually."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Film buffs and gamers are sharing mixed reactions regarding the departure of the cinematic classic from Netflix. While many are disappointed about losing easy access to the movie just as open-world crime games are trending again, others note that rotating streaming rights are completely normal.",
+      "viewpoints": [
+        {
+          "stance": "Disappointed Streamers",
+          "detail": "Many users expressed frustration that they only have a week left to watch the film. Fans pointed out that it is the perfect companion piece for players diving into modern open-world crime titles."
+        },
+        {
+          "stance": "Indifferent Cinephiles",
+          "detail": "Other community members noted that this is standard for licensing agreements and expect the film to pop up on a different platform soon. Some recommended owning physical copies or digital rentals to avoid streaming rotation."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261220202722.jpg?w=1200",
+    "publishedAt": "2026-12-25T02:15:17.000Z"
   },
   {
     "id": "3e468c0123c84d39",
@@ -2294,57 +2497,6 @@
     "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066",
     "image": "https://kotaku.com/app/uploads/2026/12/the-broker-1280x720.jpg",
     "publishedAt": "2026-12-23T23:30:52.000Z"
-  },
-  {
-    "id": "ace5bdcf5e050e6e",
-    "title": "Elon Musk's Promised AI Game Deadlines Approach Amid Tech Industry Hype",
-    "summary": "Last year, Elon Musk claimed his xAI studio would produce a great AI-generated game by the end of 2026, leaving only a week to deliver on the lofty promise. Meanwhile, executives across the tech industry continue to hype generative AI as a tool that could rapidly replicate monumental projects like Grand Theft Auto 6, sparking skepticism from critics and developers.",
-    "content": [
-      "Last year, Elon Musk announced that his new xAI game development studio would release a great AI-generated game before the end of 2026. With only about a week left to make that happen, observers note that unfulfilled tech promises are nothing new for the billionaire, pointing to past ventures like an aborted historically accurate AI film adaptation of The Odyssey that yielded just a single, poorly received seven-minute episode.",
-      "At the same time, Epic Games executives have gone hard in the paint for artificial intelligence, claiming it will soon be trivial to build elements of a massive blockbuster like Grand Theft Auto 6 in months rather than the decade it took Rockstar Games. While LLMs and AI tools have undeniably become standard among software development companies in Silicon Valley, experts argue that leaping from basic coding assistance to generating a critically acclaimed masterpiece is an entirely different challenge.",
-      "Critics emphasize that the granular details making games like Rockstar's fictional Florida compelling cannot simply be synthesized under the biased influences of AI generation. Crafting acclaimed art requires years of research, conceptualizing, writing, acting, building, testing, and iterating—a human-centric process that moves at what can only be described as people-speed.",
-      "Despite industry anxiety over AI integration, consumer sentiment remains nuanced; a GameDiscoverCo survey indicates Steam users care about AI disclosures, but the majority are willing to accept some AI use if a game ultimately looks cool. Musk's apparent failure to deliver a landmark AI game suggests to many that the tech entrepreneur is more interested in generating social media hype and culture war declarations than actually investing in the rigorous process of making great video games."
-    ],
-    "highlights": [
-      "Elon Musk's promised xAI game faces a looming end-of-2026 deadline with no release in sight.",
-      "Epic Games executives claim AI could soon compress years of development for massive titles like Grand Theft Auto 6 into mere months.",
-      "Industry critics argue that generative AI cannot replicate the deep creative iteration, writing, and human nuance required to build acclaimed video games.",
-      "While Steam player surveys show openness to AI tools if games look compelling, tech leaders are increasingly accused of prioritizing hype over execution."
-    ],
-    "socialPulse": {
-      "sentiment": "Heated",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Social media discussion is heavily heated over tech executives making sweeping claims about replacing human game developers with generative AI. While hype-driven posters defend the rapid acceleration of AI tools, the broader gaming community and developers express deep frustration, skepticism, and fatigue over empty promises and the undervaluing of artistic labor.",
-      "viewpoints": [
-        {
-          "stance": "Skeptical Gamers and Developers",
-          "detail": "Community members and creators argue that tech billionaires fundamentally misunderstand game development, treating art as a simple data-processing problem. They emphasize that genuine creative vision, writing, and intricate design cannot be manufactured by an AI shortcut."
-        },
-        {
-          "stance": "Tech Optimists and AI Hype Proponents",
-          "detail": "On the other side, tech enthusiasts and corporate executives insist that generative AI will exponentially speed up game production cycles. They believe tools will soon allow smaller teams to build AAA-scale content that previously required massive studios."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Late 2026",
-    "isControversy": true,
-    "controversyAngle": "AI Game Hype",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at",
-    "image": "https://cdn.mos.cms.futurecdn.net/D9FjQch5XWEdvFGiaWZEPQ-1920-80.jpg",
-    "publishedAt": "2026-12-23T17:42:30.000Z"
   },
   {
     "id": "4c68f18be869a0d3",
@@ -2550,59 +2702,6 @@
     "publishedAt": "2026-12-23T20:39:12.000Z"
   },
   {
-    "id": "d5c66d128f8ec02e",
-    "title": "2026 Year in Review: Resident Evil, GTA 6, and the Biggest Blockbuster Launches",
-    "summary": "Reflecting on an exceptional year for video games, 2026 delivered an incredible lineup of blockbuster titles, high-profile remakes, and expansive open-world adventures. From Resident Evil Requiem and Crimson Desert to Grand Theft Auto 6, gamers enjoyed a steady stream of top-tier quality and variety.",
-    "content": [
-      "As highlighted by the Game Awards, 2026 has proven to be an extraordinary year for video games, with nearly every month bringing standout releases that added immense variety and quality to the gaming landscape. Major franchises returned in grand fashion, while fresh open-world experiences captured player imaginations from start to finish.",
-      "Early highlights included Resident Evil Requiem, which brilliantly combined modern first-person survival horror with Leon's signature third-person brutal action. Following closely in March was Crimson Desert, an expansive open-world RPG by Pearl Abyss that offered a stunning amount of content, puzzles, and enemies, further improved by subsequent quality-of-life updates.",
-      "Racing fans finally got their wish when Forza Horizon 6 transported the acclaimed series to the beautiful landscapes of Japan, delivering top-class racing action. Meanwhile, Spring brought the return of James Bond in 007 First Light, utilizing IO Interactive's Hitman-style worldbuilding to craft a thrilling origin story, alongside the gorgeous summer remake Assassin's Creed: Black Flag Resynced.",
-      "The autumn months introduced original and ambitious RPGs like The Blood of Dawnwalker from veteran ex-The Witcher developers, featuring a compelling limited-time quest mechanic, and Remedy's mind-bending Control Resonant. Later in October, Phantom Blade Zero introduced players to stylish kung-fu punk action.",
-      "Rounding out the historic year was the launch of Grand Theft Auto 6 at the tail end of 2026, delivering a massive, alive world centered around Jason and Lucia in Leonida. Together with a diverse array of other major releases, the year cemented itself as one of the most memorable in gaming history."
-    ],
-    "highlights": [
-      "Resident Evil Requiem successfully blended first-person survival horror with third-person action.",
-      "Forza Horizon 6 finally fulfilled fan requests by setting its top-tier racing in Japan.",
-      "Grand Theft Auto 6 closed out the year with a massive, highly detailed open-world experience in Leonida.",
-      "A diverse slate of titles included major releases like Crimson Desert, Control Resonant, and Phantom Blade Zero."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube",
-        "Discord"
-      ],
-      "summary": "Players across social media are overwhelmingly thrilled by the sheer density and high quality of blockbuster releases throughout 2026. Discussions are heavily focused on comparing favorites like Grand Theft Auto 6, Phantom Blade Zero, and Resident Evil Requiem, with many praising the year as one of the strongest in modern gaming history.",
-      "viewpoints": [
-        {
-          "stance": "Open-World Excellence",
-          "detail": "Fans on Reddit and X are praising the incredible scale and detail found in titles like Crimson Desert and Grand Theft Auto 6. They highlight how living worlds have taken a massive leap forward this year."
-        },
-        {
-          "stance": "Remake Revival",
-          "detail": "Many veteran players express excitement over how well-executed legacy revivals like Assassin's Creed: Black Flag Resynced turned out. They feel these updates respect the source material while modernizing the gameplay wonderfully."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 9,
-    "source": "PCGamesN",
-    "url": "https://www.pcgamesn.com/g2a-2026-year-in-review",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/gta-6-pcgamesn-games-of-the-year.jpg",
-    "publishedAt": "2026-12-23T16:25:17.000Z"
-  },
-  {
     "id": "1ecfb38c1fc87fdf",
     "title": "GTA 6 Four Horses Mystery Walkthrough: How to Solve the Monument of Leonidan Supremacy Secret",
     "summary": "This comprehensive walkthrough details how to solve the four horses mystery in Grand Theft Auto 6, guiding players through the Monument of Leonidan Supremacy, Marcus Fielding's computer, and cryptic poem clues. Follow these spoiler-free and in-depth steps to uncover secret cult meeting spots and claim your special rewards.",
@@ -2757,55 +2856,6 @@
     "publishedAt": "2026-12-25T02:00:17.000Z"
   },
   {
-    "id": "e130d655bfec7945",
-    "title": "How to Register Advanced Tracker Cars in GTA 6 and Remove All Trackers",
-    "summary": "Discover tips on how to keep stolen cars in GTA 6 by registering advanced tracker cars and removing unwanted trackers. This guide helps players secure the best vehicles in the game.",
-    "content": [
-      "If you want to keep and register the game's best cars in GTA 6, there are specific tips to accomplish this and remove Advanced Trackers.",
-      "Players often look for reliable methods to secure high-end stolen vehicles without losing them to the game's tracking mechanics.",
-      "By following the proper steps to register advanced tracker cars, you can successfully bypass restrictions and keep your favorite stolen vehicles.",
-      "This guide provides the necessary information to clear trackers and make stolen cars a permanent part of your garage collection."
-    ],
-    "highlights": [
-      "Learn how to keep and register the game's best cars",
-      "Discover methods to remove Advanced Trackers from stolen vehicles",
-      "Secure high-end cars for your permanent garage collection"
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players are discussing various aspects of game design and difficulty preferences alongside gameplay mechanics. While some gamers debate personal tastes and moving on from games that aren't a fit, others focus on practical tips like vehicle tracking mechanics.",
-      "viewpoints": [
-        {
-          "stance": "Accepting Personal Taste",
-          "detail": "Some gamers believe that if a game isn't for you, it is completely okay to simply move on rather than trying to force developers to change their vision. Life is much simpler and more enjoyable when you play things that match your personal preferences."
-        },
-        {
-          "stance": "Quick Accessibility",
-          "detail": "Other players heavily prioritize games that allow you to launch and start playing instantly, whether it is your first time or your thousandth time playing."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/register-advanced-tracker-cars-gta-6",
-    "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-24T15:10:29.000Z"
-  },
-  {
     "id": "c31671bd6c3fd415",
     "title": "World of Warcraft's Tumultuous Year: A Tale of Highs and Lows",
     "summary": "World of Warcraft experienced a remarkably eventful year, marked by both incredible achievements and severe challenges. Players and critics alike noted the contrasting realities of the game's ongoing evolution.",
@@ -2857,6 +2907,55 @@
     "publishedAt": "2026-12-23T20:00:09.000Z"
   },
   {
+    "id": "e130d655bfec7945",
+    "title": "How to Register Advanced Tracker Cars in GTA 6 and Remove All Trackers",
+    "summary": "Discover tips on how to keep stolen cars in GTA 6 by registering advanced tracker cars and removing unwanted trackers. This guide helps players secure the best vehicles in the game.",
+    "content": [
+      "If you want to keep and register the game's best cars in GTA 6, there are specific tips to accomplish this and remove Advanced Trackers.",
+      "Players often look for reliable methods to secure high-end stolen vehicles without losing them to the game's tracking mechanics.",
+      "By following the proper steps to register advanced tracker cars, you can successfully bypass restrictions and keep your favorite stolen vehicles.",
+      "This guide provides the necessary information to clear trackers and make stolen cars a permanent part of your garage collection."
+    ],
+    "highlights": [
+      "Learn how to keep and register the game's best cars",
+      "Discover methods to remove Advanced Trackers from stolen vehicles",
+      "Secure high-end cars for your permanent garage collection"
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players are discussing various aspects of game design and difficulty preferences alongside gameplay mechanics. While some gamers debate personal tastes and moving on from games that aren't a fit, others focus on practical tips like vehicle tracking mechanics.",
+      "viewpoints": [
+        {
+          "stance": "Accepting Personal Taste",
+          "detail": "Some gamers believe that if a game isn't for you, it is completely okay to simply move on rather than trying to force developers to change their vision. Life is much simpler and more enjoyable when you play things that match your personal preferences."
+        },
+        {
+          "stance": "Quick Accessibility",
+          "detail": "Other players heavily prioritize games that allow you to launch and start playing instantly, whether it is your first time or your thousandth time playing."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/register-advanced-tracker-cars-gta-6",
+    "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-24T15:10:29.000Z"
+  },
+  {
     "id": "120f500aa9f4f569",
     "title": "Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument",
     "summary": "Team NL explores the musical versatility of the ocarina from The Legend of Zelda: Ocarina of Time across the 1998 classic, the Zelda Notes app, and real physical instruments. Despite its five main in-game buttons, pitch bending allows players to master far more than the standard 13 tracks.",
@@ -2906,108 +3005,6 @@
     "url": "https://www.nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-of-time-great-deku-tree-and-link.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-24T13:00:00.000Z"
-  },
-  {
-    "id": "98a977ce1937d6e7",
-    "title": "13 Biggest Canceled Live-Service Games in 2026: Anthem, Highguard, and Mario Kart Tour",
-    "summary": "The live-service landscape continues to see major titles shut down as publishers pull the plug on struggling projects and mobile spin-offs. Notable casualties heading into 2027 include Anthem, Highguard, Mario Kart Tour, and several others.",
-    "content": [
-      "The rise of live-service games has produced massive hits, but for every success, a dozen games struggle to find an audience or lose their player bases over time. As the industry reflects on the year, several high-profile console, PC, and mobile games have been permanently shut down or scheduled for server closures.",
-      "BioWare's Anthem was shut down on January 12, 2026, about seven years after its launch. While it nailed its flying mechanics and third-person shooting, it lacked the storytelling and character writing BioWare is known for. Meanwhile, Call of Duty: Warzone Mobile was pulled from storefronts in May 2025 and saw its servers shut off in April 2026 after struggling on Android devices.",
-      "Other notable failures include Wildlight Entertainment's Highguard, which launched as a free-to-play shooter in January 2026 and was shut down by early March following a mixed reception. Amazon's co-op platformer King of Meat peaked at just 320 concurrent players on Steam before being canceled in April 2026, and Nintendo ended support for Mario Kart Tour with its final tour wrapping up in September 2026.",
-      "Additional closures include Destruction AllStars, which finished a five-year run in May 2026, Fortnite Ballistic, which lasted less than a year and a half, and PUBG: Blindspot, which survived only 53 days in early access. NBA 2K25 is also losing its online servers at the end of the year, while Power Rangers: Battle for the Grid is shutting down its servers on December 31."
-    ],
-    "highlights": [
-      "Anthem's servers were shut down on January 12, 2026, after seven years online.",
-      "Highguard lasted just over a month before being shut down in early March 2026.",
-      "Nintendo ended Mario Kart Tour's run in September 2026.",
-      "PUBG: Blindspot was pulled after spending only 53 days in early access."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Steam",
-        "YouTube"
-      ],
-      "summary": "Gamers across social media are expressing a mix of nostalgia, frustration, and schadenfreude regarding the continuous wave of live-service shutdowns. While many lament the loss of games they genuinely enjoyed, such as Anthem or Power Rangers: Battle for the Grid, others criticize publishers for pushing unsustainable monetization models and abandoning projects too quickly.",
-      "viewpoints": [
-        {
-          "stance": "Preservation Concerns",
-          "detail": "Many players are frustrated that buying a game no longer guarantees permanent access, especially when server shutdowns completely brick online-dependent titles like Anthem and NBA 2K25. Fans argue that publishers should patch games to include offline modes before pulling the plug."
-        },
-        {
-          "stance": "Inevitable Failure",
-          "detail": "Other community members argue that the market was severely oversaturated with rushed hero shooters and live-service experiments that never had a chance. Commenters on Reddit and Steam pointed out that titles like Highguard and King of Meat launched with poor communication and weak player retention."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/live-service-games-canceled-in-2026",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/highguard-atticus.png?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-23T17:00:19.000Z"
-  },
-  {
-    "id": "99bb36fdde60efe7",
-    "title": "FF14’s Accidental Antelope Hero Gets Official Memorial Merch From Square Enix",
-    "summary": "Square Enix has immortalized a nameless level 1 antelope that accidentally spawned in a high-level Final Fantasy 14 zone with new t-shirts and a heat-sensitive coffee mug. The beloved creature, affectionately dubbed '.' or 'nothing' by fans, was quickly patched out in December 2025, sparking a wave of community affection.",
-    "content": [
-      "Square Enix has announced new merchandise featuring a fan-favorite monster: a level 1 antelope with no name that was mistakenly introduced into a level 50 zone and subsequently patched out. The antelope, whose nameplate in the game was blank, was accidentally added with the 7.4 patch that went live last December. It was almost immediately adopted by the community, which started calling it '.' or 'the level 1 nothing' in the Japanese community.",
-      "It started appearing in the Coerthas Western Highlands, a snowy level 50-55 zone. Despite the antelope's immediate and overwhelming popularity, the beast was doomed. Square Enix announced she would be removed in a hotfix, and on December 24, 2025, the creature was culled from the zone with a throwaway line in the patch notes.",
-      "The unnamed antelope has clearly stayed on the minds of the Final Fantasy 14 community, and Square Enix's new merch shows the developers remember her too. A newly announced T-shirt features the antelope on the front with its famous blank nameplate among snowy pine trees, while the back shows the scene empty with the message 'In the Coerthas western highlands…'",
-      "The product description notes that the shirt serves as a reminder of the impact one can have on the world, even if nameless and under-leveled. Additionally, Square Enix released a coffee mug featuring the critter in the snowy highlands that makes the antelope disappear when hot liquid is poured into it, cleverly referencing its fate."
-    ],
-    "highlights": [
-      "Square Enix released official t-shirts and a coffee mug memorializing the accidental Final Fantasy 14 antelope.",
-      "The nameless level 1 antelope was mistakenly added to the level 50-55 Coerthas Western Highlands zone in patch 7.4.",
-      "Players fondly called the creature '.' or 'the level 1 nothing' before it was patched out on December 24, 2025.",
-      "The coffee mug features a heat-sensitive design where the antelope disappears when hot liquid is added."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans are reacting with widespread affection and amusement over Square Enix embracing the community's meme and memorializing the glitch. Players are sharing photos of their pilgrimages to the Coerthas Western Highlands prior to the patch and expressing enthusiasm for the clever design of the heat-sensitive coffee mug.",
-      "viewpoints": [
-        {
-          "stance": "Praising the Devs",
-          "detail": "Fans love that Square Enix leaned into a funny community moment instead of ignoring the glitch. The clever disappearing trick on the coffee mug has been widely praised as top-tier merchandise design."
-        },
-        {
-          "stance": "Remembering the Fallen",
-          "detail": "Players fondly recount their last-minute pilgrimages to snap screenshots with the nameless antelope before the holiday patch removed it. The community is glad the accidental hero's legacy lives on through the new t-shirt and mug."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Final Fantasy XIV",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch",
-    "image": "https://cdn.mos.cms.futurecdn.net/MtQiefncSrQf9TbVtJ5QE7-1920-80.jpg",
-    "publishedAt": "2026-12-23T17:14:57.000Z"
   },
   {
     "id": "1d661cb833636afa",

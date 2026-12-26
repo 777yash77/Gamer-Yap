@@ -1,4 +1,34 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25505194/cerulean_coast_elden_ring_24.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::elden ring": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a stunning, high-quality in-game screenshot from Elden Ring showing the open world on horseback, perfectly matching the article headline about the open world design.",
+    "checkedAt": "2026-12-26T18:03:05.235Z"
+  },
+  "https://assetsio.gnwcdn.com/roblox-characters_LHW6U2o.png?width=1200&quality=85&format=jpg&auto=webp::roblox": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly features recognizable characters from Roblox, matching the primary game of the article. While the article is about a legal settlement regarding child safety rathe",
+    "checkedAt": "2026-12-26T18:02:51.348Z"
+  },
+  "https://kotaku.com/app/uploads/2021/06/b37aab25d1904a9112059350a592dac6-1280x720.jpg::final fantasy 13": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Lightning from Final Fantasy 13, directly matching the headline and primary game. It is a high-quality, sharp in-game or cinematic cutscene screenshot with stron",
+    "checkedAt": "2026-12-26T18:02:42.886Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/SV4EqmWFf4gJaw5ie5QeYJ.jpg::doom: the dark ages": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features the Doom Slayer from Doom: The Dark Ages, matching the primary game for the article. It is a high-quality, visually striking cinematic shot with great detail, ma",
+    "checkedAt": "2026-12-26T18:02:33.159Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/6Ao6hTH5MMdarDiU8WWj5o-1920-80.jpg::topic:razer-wolve-pro-contr": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image is relevant as it features a game controller for a hardware review article, but it is not attractive due to cluttered framing, external award graphics from another public",
+    "checkedAt": "2026-12-26T18:01:49.168Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/oswald-alternate.png?w=1200&h=675&fit=crop&fm=webp&q=85::epic mickey": {
     "ok": true,
     "score": 8,
@@ -173,12 +203,6 @@
     "reason": "The image clearly shows gameplay from Toem 2 matching the article's game focus, and the black-and-white isometric visual style is charming, clear, and well-composed.",
     "checkedAt": "2026-12-25T20:02:37.340Z"
   },
-  "https://assetsio.gnwcdn.com/kotor-revan.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Darth Malak from the official Star Wars: Knights of the Old Republic Remake trailer, making it topically relevant. Visually, it is sharp, well-composed, vibrant ",
-    "checkedAt": "2026-12-25T20:01:44.277Z"
-  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Nintendo-PUX_12-24-26.jpg::topic:ninte-acqui-pux-corpo": {
     "ok": true,
     "score": 8,
@@ -280,6 +304,12 @@
     "score": 9,
     "reason": "The image features Joanna Dark from the Perfect Dark series, making it completely relevant to the article. It is sharp, vibrant, and visually striking with great composition.",
     "checkedAt": "2026-12-25T08:03:18.134Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/SV4EqmWFf4gJaw5ie5QeYJ.jpg::perfect dark": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features the Doom Slayer from Doom, which is an unrelated franchise, even though the article discusses the Doom developer looking into a Perfect Dark reboot. Therefore, i",
+    "checkedAt": "2026-12-25T08:03:03.303Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/40e49fbd098140a69e897dcce736cba5eae8662f/ss_40e49fbd098140a69e897dcce736cba5eae8662f.1920x1080.jpg?t=1797296491::onimusha": {
     "ok": true,
@@ -1025,12 +1055,6 @@
     "reason": "The image features iconic and high-quality key art of a Big Daddy from BioShock, perfectly matching the topic of the article regarding the BioShock remake. It is visually striking,",
     "checkedAt": "2026-12-20T18:03:26.577Z"
   },
-  "https://assetsio.gnwcdn.com/demi-and-the-fractured-dream_7SfTAnR.jpg?width=1200&quality=85&format=jpg&auto=webp::tomodachi life: living the dream": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features a character in a desert ruin setting with strong sunlight, but the primary game specified is Tomodachi Life: Living the Dream, making this irrelevant. Additional",
-    "checkedAt": "2026-12-20T18:03:11.866Z"
-  },
   "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=1200&quality=85&format=jpg&auto=webp::topic:just-10-perce-steam": {
     "ok": true,
     "score": 8,
@@ -1415,23 +1439,11 @@
     "reason": "The image features an official, high-quality, vibrant in-game cinematic screenshot from Grand Theft Auto 6, perfectly fitting the primary game and the article's focus on GTA 6-tier",
     "checkedAt": "2026-12-18T16:01:45.682Z"
   },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Metacritic-Best-RPGs-2026.jpg?w=1200::the witcher 3: wild hunt": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a well-composed collage featuring various RPG characters and key art, perfectly fitting an article discussing the best RPGs of 2026. It is visually vibrant and engagin",
-    "checkedAt": "2026-12-18T14:05:36.831Z"
-  },
   "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-pool.jpg?w=1200::grand theft auto 6": {
     "ok": true,
     "score": 9,
     "reason": "This is an official, vibrant promotional screenshot from Grand Theft Auto 6 showing a character in a pool floatie, perfectly matching the game and story context while being visuall",
     "checkedAt": "2026-12-18T14:03:21.947Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/iuRU99tBoHCUomy9rvZHw8.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features in-game characters from Grand Theft Auto 6 sitting on a couch playing a game with a controller, making it relevant to a story about early access to GTA 6, and it",
-    "checkedAt": "2026-12-18T12:02:41.836Z"
   },
   "https://assetsio.gnwcdn.com/Dave-the-Diver-(Godzilla).png?width=1200&quality=85&format=jpg&auto=webp::dave the diver": {
     "ok": true,
@@ -1547,12 +1559,6 @@
     "reason": "The image features high-quality promotional or in-game artwork from Grand Theft Auto 6, perfectly matching the headline about the game's music and themes. It is visually striking, ",
     "checkedAt": "2026-12-17T12:02:13.730Z"
   },
-  "https://assetsio.gnwcdn.com/demi-and-the-fractured-dream_7SfTAnR.jpg?width=1200&quality=85&format=jpg&auto=webp::demi and the fractured dream": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an in-game screenshot from Demi and the Fractured Dream, featuring the main character in a vibrant, sunlit environment with ruins and a waterfall, perfectly matching t",
-    "checkedAt": "2026-12-17T10:01:56.741Z"
-  },
   "https://assetsio.gnwcdn.com/Marathon_N0UraGO.png?width=1200&quality=85&format=jpg&auto=webp::marathon": {
     "ok": true,
     "score": 9,
@@ -1577,35 +1583,11 @@
     "reason": "The image features iconic characters from the Halo franchise in a dynamic, high-quality action pose that fits the article about the franchise's development news perfectly.",
     "checkedAt": "2026-12-16T22:02:13.647Z"
   },
-  "https://kotaku.com/app/uploads/2026/08/GTa-6-artwork-jason-lucia-1-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image features official key art for Grand Theft Auto 6, perfectly matching the headline and primary game. It is vibrant, sharp, well-composed, and visually striking without any",
-    "checkedAt": "2026-12-16T22:02:00.903Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/DokeV_2026_12-16-26_002.jpg::dokev": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image is official, high-quality promotional key art for DokeV, featuring vibrant colors, clear character models, and the game's logo against a bright sky, making it a perfect t",
-    "checkedAt": "2026-12-16T20:03:33.760Z"
-  },
   "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=1200&quality=85&format=jpg&auto=webp::squadron 42": {
     "ok": true,
     "score": 8,
     "reason": "The image features a high-quality in-game cutscene screenshot from Squadron 42, showing a detailed character model in sci-fi armor. It is sharp, visually appealing, and highly rele",
     "checkedAt": "2026-12-16T20:02:00.215Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/10/GTA-6-Nightclub.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, vibrant, and high-quality screenshot from Grand Theft Auto 6 showing characters dancing in a club, making it very visually appealing for the article, even",
-    "checkedAt": "2026-12-16T20:01:51.240Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/haVaswfiLqmtHRQckYVFiA-1920-80.jpg::the witcher 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality cinematic screenshot clearly depicting the character Iorveth from The Witcher series, perfectly matching the headline about his return in The Witc",
-    "checkedAt": "2026-12-16T18:03:48.287Z"
   },
   "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1648,6 +1630,30 @@
     "score": 8,
     "reason": "The image features high-quality cinematic art relevant to Valorant and its universe, offering an engaging and sharp close-up shot that works well as a thumbnail.",
     "checkedAt": "2026-12-12T18:04:31.918Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/vPhTH2n3yakQq35jPZvJQS.jpg::doom: the dark ages": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts Ganondorf from The Legend of Zelda: Twilight Princess, which is completely unrelated to Doom: The Dark Ages or a PC Gamer top 10 games list.",
+    "checkedAt": "2026-12-26T18:02:28.553Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/vPhTH2n3yakQq35jPZvJQS-2074-80.jpg::doom: the dark ages": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features Ganondorf from The Legend of Zelda, which is completely unrelated to the primary game Doom: The Dark Ages or an article about PC Gamer's top games of the year. A",
+    "checkedAt": "2026-12-26T18:02:24.022Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/vPhTH2n3yakQq35jPZvJQS-1920-80.jpg::doom: the dark ages": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features Ganondorf from The Legend of Zelda, which is completely unrelated to Doom: The Dark Ages or an FPS expert's game of the year list. It is also an awkward, low-res",
+    "checkedAt": "2026-12-26T18:02:18.885Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/6Ao6hTH5MMdarDiU8WWj5o.jpg::topic:razer-wolve-pro-contr": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image is relevant as it features a gaming controller for a hardware review headline, but it contains third-party publication branding (PC Gamer) and author callouts, making it ",
+    "checkedAt": "2026-12-26T18:01:53.537Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/runescape-osrs-data-breach-jagex-statement-old-school-mmorpg.jpg::escape from tarkov: arena": {
     "ok": false,
@@ -1720,6 +1726,12 @@
     "score": 2,
     "reason": "The image shows gameplay from a crafting/physics simulator game, whereas the article is about a streamer (xQc) AI-cloning an indie game. Additionally, it contains cluttered UI elem",
     "checkedAt": "2026-12-25T20:02:47.441Z"
+  },
+  "https://assetsio.gnwcdn.com/kotor-revan.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Darth Malak from the official Star Wars: Knights of the Old Republic Remake trailer, making it topically relevant. Visually, it is sharp, well-composed, vibrant ",
+    "checkedAt": "2026-12-25T20:01:44.277Z"
   },
   "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": false,
@@ -1810,12 +1822,6 @@
     "score": 2,
     "reason": "The image features an awkward close-up head crop of a character that does not appear to be from Perfect Dark, and it fails to represent the article topic about id Software explorin",
     "checkedAt": "2026-12-25T08:03:07.572Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/SV4EqmWFf4gJaw5ie5QeYJ.jpg::perfect dark": {
-    "ok": false,
-    "score": 4,
-    "reason": "The image features the Doom Slayer from Doom, which is an unrelated franchise, even though the article discusses the Doom developer looking into a Perfect Dark reboot. Therefore, i",
-    "checkedAt": "2026-12-25T08:03:03.303Z"
   },
   "https://cdn.mos.cms.futurecdn.net/LJj6e234EYXPyPmaufE6Lb.jpg::perfect dark": {
     "ok": false,
@@ -2159,6 +2165,12 @@
     "reason": "The image contains third-party publication awards badges, reviewer headshots, and editorial branding unsuited for a clean article thumbnail on Gamer Yap.",
     "checkedAt": "2026-12-20T20:02:47.611Z"
   },
+  "https://assetsio.gnwcdn.com/demi-and-the-fractured-dream_7SfTAnR.jpg?width=1200&quality=85&format=jpg&auto=webp::tomodachi life: living the dream": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image features a character in a desert ruin setting with strong sunlight, but the primary game specified is Tomodachi Life: Living the Dream, making this irrelevant. Additional",
+    "checkedAt": "2026-12-20T18:03:11.866Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/rb6dXdQqbw9PMGNwL5V5ha.jpg::topic:steam-block-third-party": {
     "ok": false,
     "score": 3,
@@ -2429,6 +2441,18 @@
     "reason": "The image relates to The Witcher 4 and features a developer/spokesperson alongside game art, but the composition with the awkwardly cropped person superimposed over the scenic land",
     "checkedAt": "2026-12-18T18:03:27.153Z"
   },
+  "https://www.gamespot.com/wp-content/uploads/2026/12/Metacritic-Best-RPGs-2026.jpg?w=1200::the witcher 3: wild hunt": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image is a well-composed collage featuring various RPG characters and key art, perfectly fitting an article discussing the best RPGs of 2026. It is visually vibrant and engagin",
+    "checkedAt": "2026-12-18T14:05:36.831Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/iuRU99tBoHCUomy9rvZHw8.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features in-game characters from Grand Theft Auto 6 sitting on a couch playing a game with a controller, making it relevant to a story about early access to GTA 6, and it",
+    "checkedAt": "2026-12-18T12:02:41.836Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/bvQL82yRZZPWDccAo5xwMT.jpg::grand theft auto 6": {
     "ok": false,
     "score": 4,
@@ -2531,6 +2555,12 @@
     "reason": "The image features a character from The Witcher 4 alongside a developer or talent representative, directly fitting the article topic about casting and writing talent for the game.",
     "checkedAt": "2026-12-17T10:02:06.415Z"
   },
+  "https://assetsio.gnwcdn.com/demi-and-the-fractured-dream_7SfTAnR.jpg?width=1200&quality=85&format=jpg&auto=webp::demi and the fractured dream": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an in-game screenshot from Demi and the Fractured Dream, featuring the main character in a vibrant, sunlit environment with ruins and a waterfall, perfectly matching t",
+    "checkedAt": "2026-12-17T10:01:56.741Z"
+  },
   "https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic remake": {
     "ok": true,
     "score": 9,
@@ -2585,17 +2615,41 @@
     "reason": "The image features official key art from Grand Theft Auto 6 depicting the main protagonists, making it highly relevant to the article and visually striking with vibrant colors and ",
     "checkedAt": "2026-12-17T02:01:47.099Z"
   },
+  "https://kotaku.com/app/uploads/2026/08/GTa-6-artwork-jason-lucia-1-1280x720.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image features official key art for Grand Theft Auto 6, perfectly matching the headline and primary game. It is vibrant, sharp, well-composed, and visually striking without any",
+    "checkedAt": "2026-12-16T22:02:00.903Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/rdr2-steam-gta-6.jpg::grand theft auto 6": {
     "ok": false,
     "score": 2,
     "reason": "The image features Arthur Morgan from Red Dead Redemption, which is an unrelated franchise, superimposed over a Grand Theft Auto 6 background. This makes it topically irrelevant fo",
     "checkedAt": "2026-12-16T22:01:51.793Z"
   },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/DokeV_2026_12-16-26_002.jpg::dokev": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image is official, high-quality promotional key art for DokeV, featuring vibrant colors, clear character models, and the game's logo against a bright sky, making it a perfect t",
+    "checkedAt": "2026-12-16T20:03:33.760Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/2026/10/GTA-6-Nightclub.jpg?w=1200::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official, vibrant, and high-quality screenshot from Grand Theft Auto 6 showing characters dancing in a club, making it very visually appealing for the article, even",
+    "checkedAt": "2026-12-16T20:01:51.240Z"
+  },
   "https://assetsio.gnwcdn.com/gta-6-writer-on-politics-american-dream-satire-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": false,
     "score": 3,
     "reason": "Although the image is visually striking and high quality, it depicts a character that does not match the protagonist of Grand Theft Auto 6, making it irrelevant to the article topi",
     "checkedAt": "2026-12-16T20:01:46.774Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/haVaswfiLqmtHRQckYVFiA-1920-80.jpg::the witcher 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-quality cinematic screenshot clearly depicting the character Iorveth from The Witcher series, perfectly matching the headline about his return in The Witc",
+    "checkedAt": "2026-12-16T18:03:48.287Z"
   },
   "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-remake.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic": {
     "ok": true,
@@ -3382,11 +3436,5 @@
     "score": 8,
     "reason": "The image features striking black-and-white game art that fits a general gaming news article about upcoming Steam reveals well, offering strong composition and contrast.",
     "checkedAt": "2026-12-12T20:02:14.604Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/resident-evil-taz-screenshot.jpeg?w=1200&h=675&fit=crop&fm=webp&q=85::resident evil fragments": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a classic Resident Evil zombie in profile, perfectly matching the headline about an iconic zombie's origin story. The lighting is dramatic and fits the horror to",
-    "checkedAt": "2026-12-12T18:02:46.726Z"
   }
 }
