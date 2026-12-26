@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/XhzM96SBnwvZNqobaFNQVY-1920-80.jpg::hollow knight: silksong": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features Hornet from Hollow Knight: Silksong, making it perfectly relevant to the article. It is also sharp, atmospheric, and visually compelling for a gaming thumbnail.",
+    "checkedAt": "2026-12-26T06:02:32.893Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/sektori.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::topic:25-best-switc-2": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features vibrant, colorful in-game gameplay that fits well with a general listicle article about top games, showing bright neon visuals and action.",
+    "checkedAt": "2026-12-26T06:02:15.408Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22138241/Immortals_Fenyx_Rising_beginners_guide.png?w=1200&h=675&fit=crop&fm=webp&q=85::topic:8-must-play-open": {
     "ok": true,
     "score": 8,
@@ -1648,6 +1660,18 @@
     "score": 8,
     "reason": "The image features high-quality cinematic art relevant to Valorant and its universe, offering an engaging and sharp close-up shot that works well as a thumbnail.",
     "checkedAt": "2026-12-12T18:04:31.918Z"
+  },
+  "https://static0.polygonimages.com/wordpress%2Fwp-content%2Fuploads%2F2024%2F08%2FOli-Welsh-Green-Purple-1.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::topic:25-best-switc-2": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image is a heavily filtered portrait of a person with harsh neon green and magenta colors, which has no direct relevance to an article about Nintendo Switch 2 games and fails b",
+    "checkedAt": "2026-12-26T06:01:53.800Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/fortnite-infinite-ai-backlash.jpg::fortnite": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features Fortnite characters, but they are generic original skins rather than Doctor Doom or Cyclops, which are the specific subjects of the article headline.",
+    "checkedAt": "2026-12-26T06:01:43.997Z"
   },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258880/2fdca0b7b7ed378da9aa174a454a64dbfdfc49df/page_bg_raw.jpg?t=1797939462::basement to the sky": {
     "ok": false,
@@ -3382,17 +3406,5 @@
     "score": 3,
     "reason": "The image is actually from Injustice: Gods Among Us, featuring Superman and Solomon Grundy, making it inaccurate for an Injustice 3 article. Additionally, the graphical fidelity lo",
     "checkedAt": "2026-12-12T08:02:13.953Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg::hollow knight: silksong": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an in-game screenshot of Hollow Knight: Silksong showing Hornet using her grapple/tool, making it highly relevant and visually striking for an article about the ",
-    "checkedAt": "2026-12-12T06:02:29.714Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Echoes-of-Spencer.jpg?w=1200::resident evil requiem": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly depicts an in-game cutscene or key art moment from Resident Evil Requiem matching the story DLC theme, featuring a recognizable character in a tense situation. Wh",
-    "checkedAt": "2026-12-12T04:03:05.646Z"
   }
 }
