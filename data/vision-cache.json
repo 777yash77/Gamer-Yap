@@ -1,4 +1,16 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/D9FjQch5XWEdvFGiaWZEPQ-1920-80.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Elon Musk, the subject of the headline discussing AI-generated games, making it highly relevant and visually clear for the article despite Grand Theft Auto 6 bei",
+    "checkedAt": "2026-12-26T00:02:54.768Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Inazuma-Eleven-RE-Delay_12-23-26.jpg::inazuma eleven re": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features vibrant and official key art directly representing Inazuma Eleven RE, including the game's logo and primary characters, making it visually striking and completel",
+    "checkedAt": "2026-12-26T00:02:35.063Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/legoracers.jpg::lego racers": {
     "ok": true,
     "score": 9,
@@ -3448,35 +3460,5 @@
     "score": 2,
     "reason": "The image is a collage combining a character from The Witcher 4 with an unrelated live-action image of Lady Gaga in a red costume, making it inappropriate and irrelevant for a clea",
     "checkedAt": "2026-12-12T02:01:43.289Z"
-  },
-  "https://assetsio.gnwcdn.com/clutch-header.jpg?width=1200&quality=85&format=jpg&auto=webp::clutch": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality cinematic in-game key art depicting characters alongside a sports car, fitting the story-led racing game Clutch developed by Forza Horizon veterans.",
-    "checkedAt": "2026-12-12T00:02:32.496Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11534731/skull_and_bones_ship_classes_3840.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::skull and bones": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art from Skull and Bones showing pirate ships in action, making it topically relevant and visually striking for a gaming article thumbnail.",
-    "checkedAt": "2026-12-12T00:02:23.610Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/s-box.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::skull and bones": {
-    "ok": false,
-    "score": 4,
-    "reason": "The image shows a wacky homemade vehicle with a character flying through the air amidst shipping containers, which looks like a cheap indie game or a generic physics sandbox title.",
-    "checkedAt": "2026-12-12T00:02:18.322Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/s-box.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::skull and bones": {
-    "ok": false,
-    "score": 3,
-    "reason": "The article is about free games including Skull and Bones, but the image shows a generic indie game screenshot featuring a makeshift vehicle and shipping containers, which has no c",
-    "checkedAt": "2026-12-12T00:02:14.076Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/ff14-evercold-live-letter-94-summary-character-customization-details-mmorpg-final-fantasy-xiv.jpg::final fantasy 7 revelation": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image features an awkward close-up crop of a character that does not appear to be from Final Fantasy 7, and the visual quality is low with blurry textures.",
-    "checkedAt": "2026-12-12T00:01:42.349Z"
   }
 }
