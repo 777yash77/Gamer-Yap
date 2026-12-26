@@ -1,4 +1,22 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/oswald-alternate.png?w=1200&h=675&fit=crop&fm=webp&q=85::epic mickey": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Oswald the Lucky Rabbit in a setup that clearly ties into the headline about a Disney trailer, making it topically relevant and visually appealing with good comp",
+    "checkedAt": "2026-12-26T16:02:37.960Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/6Ao6hTH5MMdarDiU8WWj5o-1920-80.jpg::topic:razer-wolve-pro-best": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features the Razer Wolverine V4 Pro controller, making it directly relevant to the hardware headline. It is clear and well-composed, although it includes editorial elemen",
+    "checkedAt": "2026-12-26T16:02:13.277Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/XaX7DkdMjjXCtTcP8dKPjC-1920-80.jpg::topic:hope-valve-stick-steam": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly features gaming hardware and a setup that fits the article's focus on hardware discussion like the Steam Machine. It is visually appealing, sharp, and well-compo",
+    "checkedAt": "2026-12-26T16:01:55.223Z"
+  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/6f4dc2bfc34f503b0cdd5f768c28970e7443956e/ss_6f4dc2bfc34f503b0cdd5f768c28970e7443956e.1920x1080.jpg?t=1796847027::fable": {
     "ok": true,
     "score": 9,
@@ -1349,12 +1367,6 @@
     "reason": "The image shows a character in sci-fi armor, but it does not represent Star Wars Galactic Racer or a winter sale, making it topically irrelevant despite decent visual quality.",
     "checkedAt": "2026-12-18T22:02:44.496Z"
   },
-  "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-remake.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
-    "ok": false,
-    "score": 4,
-    "reason": "The image features Star Wars key art (specifically depicting a character holding a double-bladed yellow lightsaber, resembling Star Wars Jedi: Survivor or a similar action game), w",
-    "checkedAt": "2026-12-18T22:02:23.304Z"
-  },
   "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
     "ok": false,
     "score": 3,
@@ -1594,30 +1606,6 @@
     "score": 9,
     "reason": "The image features a high-quality cinematic screenshot clearly depicting the character Iorveth from The Witcher series, perfectly matching the headline about his return in The Witc",
     "checkedAt": "2026-12-16T18:03:48.287Z"
-  },
-  "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-remake.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality key art from Star Wars: Knights of the Old Republic, displaying a character with a double-bladed yellow lightsaber in a sharp, vibrant, and well-com",
-    "checkedAt": "2026-12-16T18:03:39.004Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/o9tP4wjvnzfaShCeWxMMZH-1920-80.jpg::topic:merge-saudi-arabi-savvy": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features an EA executive speaking in front of a prominent EA logo, perfectly matching an industry news article about EA merging with Savvy Games Group. It is sharp, clean",
-    "checkedAt": "2026-12-16T18:01:58.290Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/o9tP4wjvnzfaShCeWxMMZH-1920-80.jpg::topic:mergi-saudi-arabi-savvy": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a prominent EA logo and a corporate presentation setting, which directly fits an industry business news article about EA merging with Savvy Games Group. The comp",
-    "checkedAt": "2026-12-16T16:04:20.866Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/PhVjZbGy2wt3kcRcFUPNc7-1920-80.jpg::path of exile 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is official key art from Path of Exile 2, depicting a menacing character with glowing elements and a dark magical atmosphere that fits the tone of the game and the articl",
-    "checkedAt": "2026-12-16T16:04:11.842Z"
   },
   "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -2411,6 +2399,12 @@
     "reason": "The image features high-quality, vibrant in-game or promotional key art from Grand Theft Auto 6, showing a male character aiming a rifle out of a car window amidst action. It is vi",
     "checkedAt": "2026-12-18T22:02:50.452Z"
   },
+  "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-remake.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image features Star Wars key art (specifically depicting a character holding a double-bladed yellow lightsaber, resembling Star Wars Jedi: Survivor or a similar action game), w",
+    "checkedAt": "2026-12-18T22:02:23.304Z"
+  },
   "https://assetsio.gnwcdn.com/Screenshot-from-The-Duskbloods-showing-a-female-character-in-a-blue-jakcet-and-hat-standing-against-the-backdrop-of-a-dark-starry-sky.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars galactic racer": {
     "ok": false,
     "score": 3,
@@ -2603,6 +2597,12 @@
     "reason": "Although the image is visually striking and high quality, it depicts a character that does not match the protagonist of Grand Theft Auto 6, making it irrelevant to the article topi",
     "checkedAt": "2026-12-16T20:01:46.774Z"
   },
+  "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-remake.jpg?width=1200&quality=85&format=jpg&auto=webp::star wars: knights of the old republic": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality key art from Star Wars: Knights of the Old Republic, displaying a character with a double-bladed yellow lightsaber in a sharp, vibrant, and well-com",
+    "checkedAt": "2026-12-16T18:03:39.004Z"
+  },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2614,6 +2614,24 @@
     "score": 9,
     "reason": "The screenshot shows in-game first-person action that directly matches the Skyrim-esque and verticality themes mentioned in the headline for Tainted Grail: A King Foretold. The com",
     "checkedAt": "2026-12-16T18:02:03.638Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/o9tP4wjvnzfaShCeWxMMZH-1920-80.jpg::topic:merge-saudi-arabi-savvy": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an EA executive speaking in front of a prominent EA logo, perfectly matching an industry news article about EA merging with Savvy Games Group. It is sharp, clean",
+    "checkedAt": "2026-12-16T18:01:58.290Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/o9tP4wjvnzfaShCeWxMMZH-1920-80.jpg::topic:mergi-saudi-arabi-savvy": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a prominent EA logo and a corporate presentation setting, which directly fits an industry business news article about EA merging with Savvy Games Group. The comp",
+    "checkedAt": "2026-12-16T16:04:20.866Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/PhVjZbGy2wt3kcRcFUPNc7-1920-80.jpg::path of exile 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is official key art from Path of Exile 2, depicting a menacing character with glowing elements and a dark magical atmosphere that fits the tone of the game and the articl",
+    "checkedAt": "2026-12-16T16:04:11.842Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ciri-the-witcher-4-eyes.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::the witcher 4": {
     "ok": false,
@@ -3370,59 +3388,5 @@
     "score": 8,
     "reason": "The image features a classic Resident Evil zombie in profile, perfectly matching the headline about an iconic zombie's origin story. The lighting is dramatic and fits the horror to",
     "checkedAt": "2026-12-12T18:02:46.726Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official-looking, high-quality in-game screenshot/cutscene from Grand Theft Auto 6, featuring the protagonists Jason and Lucia, making it highly relevant to the hea",
-    "checkedAt": "2026-12-12T16:01:57.287Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/12881931/Veevee_Volley.png?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
-    "ok": false,
-    "score": 4,
-    "reason": "Although the image features vibrant Pokémon artwork, the headline and primary game are about Grand Theft Auto 6, making this image irrelevant to the story.",
-    "checkedAt": "2026-12-12T16:01:50.541Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/12881931/Veevee_Volley.png?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "While the artwork is vibrant and visually appealing, it depicts Pokémon rather than Grand Theft Auto 6, which is the primary game of the article. It fails relevance despite the hea",
-    "checkedAt": "2026-12-12T16:01:46.364Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_4d25ad6f263d48f04550c8ed0d4e787e5a1b6080.1920x1080.jpg?t=1768866317::phoenix wright: ace attorney": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features iconic 'Objection!' artwork directly representing the Ace Attorney series mentioned in the sale article. It is vibrant and visually appealing, although the massi",
-    "checkedAt": "2026-12-12T14:05:32.843Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/b1b119b739b485c0ab0d6778712a622639107d17/ss_b1b119b739b485c0ab0d6778712a622639107d17.1920x1080.jpg?t=1796999425::witchfire": {
-    "ok": true,
-    "score": 9,
-    "reason": "This is an official in-game screenshot from Witchfire showing first-person combat against a distinct enemy in a dark, atmospheric forest setting. The lighting and composition are s",
-    "checkedAt": "2026-12-12T14:05:09.946Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/TQuo94UemUGU2iraPfmqHb.png::witchfire": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image is extremely dark, muddy, and blurry with an overwhelming red filter, making it difficult to discern any details or connect it specifically to the game Witchfire.",
-    "checkedAt": "2026-12-12T14:05:04.485Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/7jeV8RTuxU7GH3ZjrbGvLH.png::witchfire": {
-    "ok": false,
-    "score": 1,
-    "reason": "The image is a heavily deep-fried, low-quality meme graphic featuring a person in a witch mask holding a gun, which has no connection to the actual game Witchfire and fails profess",
-    "checkedAt": "2026-12-12T14:05:00.258Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/9kHrVWkvexSA3zchspfSgN-2560-80.jpg::witchfire": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features a character from Witchfire, making it relevant, but the composition is an awkward extreme close-up head crop with very muddy and dark lighting, rendering it unat",
-    "checkedAt": "2026-12-12T14:04:54.565Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/9kHrVWkvexSA3zchspfSgN-1920-80.jpg::witchfire": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features a close-up character render likely from Witchfire, making it topically relevant, but it is extremely dark, poorly lit, and features an awkward low-angle head cro",
-    "checkedAt": "2026-12-12T14:04:40.516Z"
   }
 }
