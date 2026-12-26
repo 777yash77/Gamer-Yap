@@ -1,4 +1,22 @@
 {
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Console-Archives-Raiden-DX_12-23-26.jpg::raiden dx": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly shows gameplay and branding for Console Archives Raiden DX, matching the headline and making it a suitable and engaging thumbnail.",
+    "checkedAt": "2026-12-26T02:02:57.175Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1797360964::call of duty: modern warfare 4": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality, professional key art/screenshot from Call of Duty, perfectly fitting the article about Call of Duty Modern Warfare 4. It features a detailed character ",
+    "checkedAt": "2026-12-26T02:02:34.423Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/c2135-climbing-wall.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:6-upcom-steam-wishl": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a striking, high-fidelity in-game screenshot showing a character scaling a brick wall next to a massive, imposing stone statue in a foggy environment. This works",
+    "checkedAt": "2026-12-26T02:02:22.199Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/D9FjQch5XWEdvFGiaWZEPQ-1920-80.jpg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -772,6 +790,12 @@
     "score": 9,
     "reason": "The image is an infographic directly relevant to the article's headline about the most pre-ordered 2027 PlayStation games, featuring Fable and other titles clearly displayed.",
     "checkedAt": "2026-12-21T12:02:18.338Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1797360964::call of duty": {
+    "ok": false,
+    "score": 4,
+    "reason": "Although the image is visually striking and high quality, it is not relevant to the headline which is an obituary for actor Lance Henriksen. The image shows a Call of Duty soldier ",
+    "checkedAt": "2026-12-21T12:01:50.999Z"
   },
   "https://cdn.mos.cms.futurecdn.net/qC25EMQMhVatGEy8CA7uHW.jpg::the witcher 4": {
     "ok": true,
@@ -1601,18 +1625,6 @@
     "reason": "The image features high-quality key art or render assets featuring characters likely associated with Fortnite, fitting the leaked trailer and update theme well. It is visually stri",
     "checkedAt": "2026-12-12T02:03:06.268Z"
   },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-roger-craig-smith.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image features official key art for Grand Theft Auto 6, perfectly matching the headline about the game's award nominations. It is vibrant, high-resolution, and visually strikin",
-    "checkedAt": "2026-12-12T02:02:31.460Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790::star wars: knights of the old republic remake": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features an iconic spaceship (resembling the Ebon Hawk from Star Wars: Knights of the Old Republic) flying in space with a planet backdrop, making it extremely relevant a",
-    "checkedAt": "2026-12-12T02:02:01.488Z"
-  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258880/2fdca0b7b7ed378da9aa174a454a64dbfdfc49df/page_bg_raw.jpg?t=1797939462::basement to the sky": {
     "ok": false,
     "score": 3,
@@ -2008,12 +2020,6 @@
     "score": 4,
     "reason": "The image features a character from Call of Duty, but the article is an obituary for actor Lance Henriksen. Using an unrelated game character instead of a photo of the deceased act",
     "checkedAt": "2026-12-21T12:01:56.460Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1797360964::call of duty": {
-    "ok": false,
-    "score": 4,
-    "reason": "Although the image is visually striking and high quality, it is not relevant to the headline which is an obituary for actor Lance Henriksen. The image shows a Call of Duty soldier ",
-    "checkedAt": "2026-12-21T12:01:50.999Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -3394,71 +3400,5 @@
     "score": 9,
     "reason": "The image features a sharp, vibrant, and well-composed close-up of Dracula from Marvel Rivals, perfectly aligning with the article headline about the new Vanguard hero.",
     "checkedAt": "2026-12-12T02:02:59.152Z"
-  },
-  "https://assetsio.gnwcdn.com/marvel-iron-man-steam-genai-disclosure-briefly-gone-01.jpg?width=1200&quality=85&format=jpg&auto=webp::marvel's iron man": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features high-quality, vibrant in-game key art of Marvel's Iron Man hovering above a detailed cityscape at sunset, which is perfectly relevant to the article and visually",
-    "checkedAt": "2026-12-12T02:02:53.145Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-dslr-camera-zoom.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is an in-game screenshot from Grand Theft Auto 6 featuring the in-game camera UI, fitting the game's setting and the article topic well.",
-    "checkedAt": "2026-12-12T02:02:48.143Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/gta-6-dancing-1280x731.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art / cutscene imagery from Grand Theft Auto 6 showing the main protagonists, Lucia and her partner, in a club setting. It is visually striking, vib",
-    "checkedAt": "2026-12-12T02:02:26.741Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2025/12/Jason_and_Lucia_11.jpg?w=1200::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "This is a high-quality, official in-game screenshot/cutscene from Grand Theft Auto 6 showing the main characters Jason and Lucia in a convertible. It is exceptionally well-composed",
-    "checkedAt": "2026-12-12T02:02:21.989Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/ss_3cfdbd8a5d94f9005d33ba17bb6b163dc458ddf7.1920x1080.jpg?t=1777395134::mass effect legendary edition": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Garrus Vakarian from Mass Effect Legendary Edition, making it highly relevant to the article's headline. It is a sharp, clean, and well-composed in-game screensh",
-    "checkedAt": "2026-12-12T02:02:15.307Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/d6dde427b695492ec7b36c2bcf1d49c38143a017/ss_d6dde427b695492ec7b36c2bcf1d49c38143a017.1920x1080.jpg?t=1796114035::minecraft": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features Minecraft gameplay with striking blue glowing entities and effects, making it visually appealing and directly relevant to the game franchise mentioned in the hea",
-    "checkedAt": "2026-12-12T02:02:11.033Z"
-  },
-  "https://assetsio.gnwcdn.com/twin-peaks-header-2.jpg?width=1200&quality=85&format=jpg&auto=webp::twin peaks": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly depicts an in-game scene or key art for a Twin Peaks video game, specifically featuring the iconic framed portrait of Laura Palmer which is instantly recognizable",
-    "checkedAt": "2026-12-12T02:02:05.988Z"
-  },
-  "https://kotaku.com/app/uploads/2026/08/gta-6-top-art-1280x720.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official-style key art for Grand Theft Auto 6 depicting the main protagonists, making it highly relevant and visually appealing as a thumbnail for an in-game gui",
-    "checkedAt": "2026-12-12T02:01:56.949Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg?t=1796997076::the witcher 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a stunning, high-fidelity in-game capture or cinematic shot directly tied to The Witcher 4, perfectly matching the article about the game's in-engine trailer. It featu",
-    "checkedAt": "2026-12-12T02:01:52.589Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/witchergaga.png?w=1200::the witcher 4": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image depicts Lady Gaga from a live-action production or music video (such as her work on Joker 2 or similar), which is completely unrelated to The Witcher 4.",
-    "checkedAt": "2026-12-12T02:01:47.977Z"
-  },
-  "https://assetsio.gnwcdn.com/lady-gaga-witcher-4.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image is a collage combining a character from The Witcher 4 with an unrelated live-action image of Lady Gaga in a red costume, making it inappropriate and irrelevant for a clea",
-    "checkedAt": "2026-12-12T02:01:43.289Z"
   }
 }
