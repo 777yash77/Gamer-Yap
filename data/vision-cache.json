@@ -1,4 +1,28 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:aveng-dooms-direc-revea": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Magneto from the X-Men franchise, which is directly relevant to the article's topic regarding X-Men characters in Avengers: Doomsday. Visually, it is a high-reso",
+    "checkedAt": "2026-12-26T22:02:34.537Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/valorant-short-film-january-2027-fade.jpg::valorant": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features high-quality official cinematic art of the Valorant agent Deadlock, fitting the game's aesthetic perfectly and providing a striking, professional visual for an e",
+    "checkedAt": "2026-12-26T22:02:03.815Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/6Ao6hTH5MMdarDiU8WWj5o-1920-80.jpg::topic:razer-wolve-pro-revie": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image is relevant to the hardware review headline, but it features third-party branding overlays (PC Gamer badge) and author attribution, making it unsuitable as a clean public",
+    "checkedAt": "2026-12-26T22:01:52.335Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hulk-alex-ross.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:marve-comic-annou-major": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an artistic close-up of the Hulk, directly fitting the headline about the Marvel Comics Hulk reboot and series launch. The visual style is striking and well-comp",
+    "checkedAt": "2026-12-26T22:01:47.121Z"
+  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Zeverland-EA-Date_12-24-26.jpg::zeverland": {
     "ok": true,
     "score": 9,
@@ -1307,12 +1331,6 @@
     "reason": "While the artwork is vibrant and visually appealing, it depicts a specific character and setting from Grand Theft Auto, whereas the article headline is about general gaming industr",
     "checkedAt": "2026-12-19T16:02:35.835Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/dqZaALCQZnYquUqr5afbRF-1920-80.jpg::marathon": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features official character key art and cinematic style imagery from Bungie's Marathon, making it fully relevant to the headline and visually striking.",
-    "checkedAt": "2026-12-19T16:01:52.756Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg::raft": {
     "ok": true,
     "score": 8,
@@ -1654,6 +1672,12 @@
     "score": 9,
     "reason": "The image features the iconic Ebon Hawk spaceship from Star Wars: Knights of the Old Republic in a stunning, high-quality render set against a planet and deep space. It is extremel",
     "checkedAt": "2026-12-13T02:02:29.917Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/6Ao6hTH5MMdarDiU8WWj5o.jpg::topic:razer-wolve-pro-revie": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image is relevant because the headline is specifically about a hardware review of the Razer Wolverine V4 Pro controller and the image shows a controller. However, it is not att",
+    "checkedAt": "2026-12-26T22:01:56.840Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-doomsday.avif?w=1200&h=675&fit=crop&fm=webp&q=85::the legend of zelda: four swords adventures": {
     "ok": false,
@@ -2386,6 +2410,12 @@
     "score": 4,
     "reason": "While the image is a clean in-game screenshot, the article is about the gaming industry and release dates generally, making a specific gameplay screenshot from an unidentified game",
     "checkedAt": "2026-12-19T16:02:17.255Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/dqZaALCQZnYquUqr5afbRF-1920-80.jpg::marathon": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features official character key art and cinematic style imagery from Bungie's Marathon, making it fully relevant to the headline and visually striking.",
+    "checkedAt": "2026-12-19T16:01:52.756Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688595/LuciaPham_210623_ecl1087_Marvel.png?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": false,
@@ -3490,17 +3520,5 @@
     "score": 9,
     "reason": "The image effectively pairs Johnny Silverhand from Cyberpunk 2077 with Ciri from The Witcher 4, perfectly matching the article's focus on how The Witcher 4 is taking cues from Cybe",
     "checkedAt": "2026-12-13T00:02:24.542Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-boat-chase.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image directly depicts a boat chase involving police boats and a helicopter, perfectly matching the headline about GTA 6 boat chases. The composition, colors, and perspective a",
-    "checkedAt": "2026-12-12T22:02:21.813Z"
-  },
-  "https://assetsio.gnwcdn.com/lost-order.jpg?width=1200&quality=85&format=jpg&auto=webp::lost order": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly depicts an in-game scene or key art from Lost Order showing dramatic character and monster design with strong visual appeal and thematic relevance.",
-    "checkedAt": "2026-12-12T22:02:12.243Z"
   }
 }
