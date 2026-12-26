@@ -1,5 +1,107 @@
 [
   {
+    "id": "5527363bc8f9b293",
+    "title": "After Years of Delays, Will Playground's Fable Finally Arrive in February 2027?",
+    "summary": "Playground Games' highly anticipated Fable reboot is currently slated to arrive in February 2027 following numerous delays. Fans are eagerly watching to see if the upcoming title can capture the distinct magic and charm of Lionhead Studios' beloved original classics.",
+    "content": [
+      "The development cycle for Playground Games' Fable has been notably extended, marked by multiple delays that have pushed the project back significantly from initial expectations. Despite the bumpy roadmap, recent updates point toward a release window of February 2027 for the ambitious franchise revival.",
+      "As an iconic British role-playing game property, the original entries by Lionhead Studios left a massive legacy defined by quirky humor, moral choices, and distinct fairytale atmospheres. Community expectations remain extraordinarily high as Playground takes the reins, aiming to translate those foundational elements into a modern AAA open-world framework.",
+      "Details on exact gameplay mechanics, narrative scope, and platform specifics remain closely guarded, though industry observers expect deeper dives as the 2027 release window draws closer. The studio faces immense pressure to prove that the long wait and developmental turbulence will ultimately culminate in a worthy successor.",
+      "Whether the new Fable can successfully balance modern technical advancements with the whimsical DNA of its predecessors is a central talking point across the gaming landscape. Gamers and critics alike will be scrutinizing upcoming promotional beats to see if the February 2027 target will finally hold firm."
+    ],
+    "highlights": [
+      "Fable is currently projected for release in February 2027.",
+      "Playground Games is handling the development of the franchise reboot.",
+      "Fans are eager to see if the title maintains Lionhead's classic charm."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Social media discussion around Fable is heavily split between excitement for the franchise's return and skepticism fueled by the extensive delays. While many fans are thrilled to see Playground Games tackle the beloved IP, others worry that prolonged development trouble might impact the final product's quality.",
+      "viewpoints": [
+        {
+          "stance": "Cautiously Optimistic",
+          "detail": "Many veteran fans believe Playground Games has the technical prowess to deliver a stunning open world that honors the original series. They are willing to overlook past delays as long as the signature British humor and charm remain intact."
+        },
+        {
+          "stance": "Deeply Skeptical",
+          "detail": "Other members of the community feel that the repeated delays point to underlying production troubles. These players worry the reboot may struggle to match the unique identity established by Lionhead Studios."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Fable",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "February 2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 8,
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/features/fable-2027",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/6f4dc2bfc34f503b0cdd5f768c28970e7443956e/ss_6f4dc2bfc34f503b0cdd5f768c28970e7443956e.1920x1080.jpg?t=1796847027",
+    "publishedAt": "2026-12-26T14:00:32.000Z"
+  },
+  {
+    "id": "ba9f10a02a548eeb",
+    "title": "Why I Hope Valve Sticks With Its Steam Machine Despite The Internet Backlash",
+    "summary": "Despite facing criticism over its high retail price caused by the RAM crisis and a modest 62% review score, one writer explains why Valve's new first-party Steam Machine delivers the ultimate living-room gaming experience. Combining the complete freedom of PC gaming with console-like convenience, the device handles mods, custom frame-rate tweaking, and seamless play effortlessly.",
+    "content": [
+      "Over a decade after releasing its first go at third-party Linux boxes, Valve introduced new, first-party Steam Machines powered by SteamOS 3.0 and Proton. However, the hardware launch faced headwinds, receiving a 62% review score from PC Gamer as an ongoing RAM crisis significantly jacked up retail pricing past the point of reason.",
+      "Despite these early commercial and critical hurdles, the hardware offers a frictionless living-room experience. Users can activate the Steam Controller and immediately spring everything into life—from the television to the console itself—picking up right where they left off and handling background downloads effortlessly during sleep mode.",
+      "The primary advantage over traditional consoles like PlayStation, Xbox, or Nintendo systems lies in PC flexibility. Players can use mods to restore missing radio content in Grand Theft Auto: Vice City, install cut content restoration projects like TSLRCM for Knights of the Old Republic 2, run Morrowind in OpenMW, or leverage Luxtorpeda for fan modifications.",
+      "Additionally, players retain complete control over performance settings to target smooth frame rates rather than waiting for developers to patch in tailored performance modes. While the current box suffers from high pricing due to market conditions and may not satisfy players who demand ultra settings, its potential for future optimizations like automated game presets highlights a bright future for living-room PC hardware."
+    ],
+    "highlights": [
+      "Valve's new first-party Steam Machines combine SteamOS 3.0 and Proton for living-room PC gaming.",
+      "The hardware received mixed reviews and a high price point due to a broader RAM crisis.",
+      "Users enjoy full PC freedom, including mods, custom performance tweaking, and classic game preservation.",
+      "Future improvements could include automated performance presets powered by Valve's user data."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "Steam",
+        "YouTube"
+      ],
+      "summary": "Community discussion surrounding the Steam Machine is heavily split between enthusiasts who praise its unmatched flexibility and critics who point out its steep price tag. While some players celebrate the ability to mod games and bypass traditional console limitations on their living room TVs, others argue that soaring hardware costs make the device a tough sell compared to traditional consoles or standard desktop setups.",
+      "viewpoints": [
+        {
+          "stance": "Enthusiast Support",
+          "detail": "Fans of the hardware argue that the seamless integration of mods, custom frame-rate settings, and access to a massive PC library on a living room TV outweighs any hardware costs. They believe Valve is carving out an essential niche that bridges the gap between PC freedom and console convenience."
+        },
+        {
+          "stance": "Price Skepticism",
+          "detail": "Critics and more budget-conscious gamers point out that the inflated retail price, driven by current RAM market conditions, makes the device too expensive for what it offers. Many feel that building a custom PC or sticking to traditional consoles provides better value for money."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns",
+    "image": "https://cdn.mos.cms.futurecdn.net/XaX7DkdMjjXCtTcP8dKPjC-1920-80.jpg",
+    "publishedAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
     "id": "c452b252f3eb3efa",
     "title": "Talking Point: What Are You Playing This Weekend? (26th December)",
     "summary": "As the holiday season winds down, Nintendo Life reflects on a quiet week highlighted by the unexpected drop of the first official trailer for the upcoming Legend of Zelda movie. Meanwhile, communities are looking back at the biggest hits of 2026, featuring staff picks, player-voted top 50 lists, and Metacritic's worst games of the year.",
@@ -256,56 +358,6 @@
     "publishedAt": "2026-12-25T18:00:00.000Z"
   },
   {
-    "id": "9922900f2acca8d4",
-    "title": "Every Escape from Tarkov Season 2 Modifier—UNTAR Control, Explained",
-    "summary": "Escape from Tarkov has launched its second season alongside the UNTAR Control event, bringing a brand new batch of game-changing modifiers to the extraction shooter. Players are now tasked with evaluating which of these seasonal gameplay changes are worth using and which to avoid.",
-    "content": [
-      "Escape from Tarkov has officially kicked off its second season, introducing the UNTAR Control update to the tactical extraction shooter. Alongside this new seasonal shift comes a fresh collection of gameplay modifiers designed to alter raid dynamics and test seasoned players.",
-      "The introduction of UNTAR Control forces survivalists to rethink their standard loadouts, routes, and tactical approaches. With numerous modifiers available to select from, the community has immediately begun testing each option to discover the most effective combinations for survival.",
-      "Battlestate Games continues to shake up the meta through these seasonal modifiers, encouraging players to adapt to shifting rulesets during their high-stakes raids. Whether players are looking for aggressive firefights or passive survival gains, understanding these modifiers is key to staying ahead.",
-      "As the community dives deeper into Escape from Tarkov Season 2, discussions surrounding the optimal UNTAR Control modifiers are dominating forums and social feeds. Players are comparing notes on how these rule adjustments impact overall loot extraction and combat survivability."
-    ],
-    "highlights": [
-      "Escape from Tarkov Season 2 is live with the new UNTAR Control event.",
-      "Players can choose from a fresh batch of tactical gameplay modifiers.",
-      "The update forces extraction shooters to adapt their usual raid strategies."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "The Escape from Tarkov community is actively discussing the new Season 2 modifiers introduced with UNTAR Control. Players are sharing their preferred modifier setups, debating the meta implications, and posting early raid results across various social platforms.",
-      "viewpoints": [
-        {
-          "stance": "Meta Experimentation",
-          "detail": "Many players are thrilled to test out the new UNTAR Control modifiers to see how they completely change standard raid pacing. Experimenting with different combinations has breathed fresh life into the seasonal gameplay loop."
-        },
-        {
-          "stance": "Tactical Caution",
-          "detail": "Some veterans advise approaching the new modifiers carefully to avoid unnecessary gear loss during early season raids. Figuring out the optimal choices before committing high-value loadouts is seen as crucial for survival."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Escape from Tarkov",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained",
-    "image": "https://assetsio.gnwcdn.com/escape-from-tarkov-stylised-screen-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-25T21:26:36.000Z"
-  },
-  {
     "id": "beb3593c3c8547d2",
     "title": "Grand Theft Auto 6 Chapters Ranked: Which Part of the Massive Blockbuster Reigns Supreme?",
     "summary": "Insider Gaming has released a complete ranking of all five chapters featured in Grand Theft Auto 6, evaluating the game's expansive story progression. While every chapter offers hours of content, critics and fans continue to debate how the narrative pacing holds up across the entire experience.",
@@ -354,6 +406,56 @@
     "url": "https://insider-gaming.com/gta-6-chapters-ranked",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Jason.jpg?w=1200",
     "publishedAt": "2026-12-25T20:00:00.000Z"
+  },
+  {
+    "id": "9922900f2acca8d4",
+    "title": "Every Escape from Tarkov Season 2 Modifier—UNTAR Control, Explained",
+    "summary": "Escape from Tarkov has launched its second season alongside the UNTAR Control event, bringing a brand new batch of game-changing modifiers to the extraction shooter. Players are now tasked with evaluating which of these seasonal gameplay changes are worth using and which to avoid.",
+    "content": [
+      "Escape from Tarkov has officially kicked off its second season, introducing the UNTAR Control update to the tactical extraction shooter. Alongside this new seasonal shift comes a fresh collection of gameplay modifiers designed to alter raid dynamics and test seasoned players.",
+      "The introduction of UNTAR Control forces survivalists to rethink their standard loadouts, routes, and tactical approaches. With numerous modifiers available to select from, the community has immediately begun testing each option to discover the most effective combinations for survival.",
+      "Battlestate Games continues to shake up the meta through these seasonal modifiers, encouraging players to adapt to shifting rulesets during their high-stakes raids. Whether players are looking for aggressive firefights or passive survival gains, understanding these modifiers is key to staying ahead.",
+      "As the community dives deeper into Escape from Tarkov Season 2, discussions surrounding the optimal UNTAR Control modifiers are dominating forums and social feeds. Players are comparing notes on how these rule adjustments impact overall loot extraction and combat survivability."
+    ],
+    "highlights": [
+      "Escape from Tarkov Season 2 is live with the new UNTAR Control event.",
+      "Players can choose from a fresh batch of tactical gameplay modifiers.",
+      "The update forces extraction shooters to adapt their usual raid strategies."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "The Escape from Tarkov community is actively discussing the new Season 2 modifiers introduced with UNTAR Control. Players are sharing their preferred modifier setups, debating the meta implications, and posting early raid results across various social platforms.",
+      "viewpoints": [
+        {
+          "stance": "Meta Experimentation",
+          "detail": "Many players are thrilled to test out the new UNTAR Control modifiers to see how they completely change standard raid pacing. Experimenting with different combinations has breathed fresh life into the seasonal gameplay loop."
+        },
+        {
+          "stance": "Tactical Caution",
+          "detail": "Some veterans advise approaching the new modifiers carefully to avoid unnecessary gear loss during early season raids. Figuring out the optimal choices before committing high-value loadouts is seen as crucial for survival."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Escape from Tarkov",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained",
+    "image": "https://assetsio.gnwcdn.com/escape-from-tarkov-stylised-screen-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-25T21:26:36.000Z"
   },
   {
     "id": "3e8119ad971df458",
@@ -408,6 +510,56 @@
     "publishedAt": "2026-12-25T16:00:00.000Z"
   },
   {
+    "id": "42fec92acdba3cf7",
+    "title": "5 Wild 'Avengers: Doomsday' Theories Marvel Fans Desperately Want to Believe",
+    "summary": "As Avengers: Doomsday sparks intense discussion among critics and fans alike, the internet is flooded with wild theories regarding how the MCU will handle Avengers: Secret Wars. From Rune King Thor power-ups to elaborate Quantum Realm survival codes, fans are debating every possible plot twist.",
+    "content": [
+      "With Avengers: Doomsday fast on its way to becoming the biggest movie of 2026 despite its divisive reception among both critics and fans, rumors and theories already abound about what Marvel is cooking up for Avengers: Secret Wars. Slated to hit theaters at the end of next year, the MCU's next major ensemble event and Marvel's only feature film of 2027 is set to pull out all the stops in the wake of the multiversal collapse and rise of God Emperor Doom.",
+      "One prevailing fan theory centers on Thor after his fierce confrontation with Doom in Latveria, where Doom notes Thor stayed worthy right up until his final breath. Drawing from the comics, this idea suggests Thor must die to unlock the full Odinforce and master rune magic as Rune King Thor, giving the Avengers in Battleworld a hero strong enough to go toe-to-toe with God Emperor Doom.",
+      "Another heavily discussed theory dismisses Scott Lang's emotional final phone call to Cassie as an encrypted survival protocol rather than a tragic goodbye. Fans argue that his rambling baking instructions serve as a coded message regarding Pym Particles and looping in Kate Bishop and Kamala Khan, though critics point out that Scott already grabbed the particles himself before leaving.",
+      "A third major theory looks to the abandoned TVA sequence and a passing mention of a backup archive containing every memory across the multiverse. Fans believe surviving heroes will raid this cosmic hard drive in Secret Wars to download everyone's pre-Battleworld memories and trigger an Endgame-style awakening that undoes Doom's control over the patchwork reality."
+    ],
+    "highlights": [
+      "Fans speculate that Thor could return as Rune King Thor to fight God Emperor Doom.",
+      "Internet sleuths decode Scott Lang's final phone call as an elaborate Pym Particle survival cipher.",
+      "Theories suggest surviving heroes will raid TVA memory terminals to restore pre-Battleworld memories."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Fans are heavily divided across social media platforms regarding the plausibility and storytelling merit of various MCU theories. While some viewers embrace the creative comic book connections and deep cuts, others argue that many fan theories amount to little more than wishful thinking and hopium that would undermine dramatic stakes.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Theory Believers",
+          "detail": "Many enthusiastic fans argue that Marvel is planting clever, subtle breadcrumbs in the dialogue and background details for future payoff. They believe leaning into comic book storylines like Rune King Thor or TVA memory vaults is the best way to deliver an epic cinematic spectacle."
+        },
+        {
+          "stance": "Skeptical Realists",
+          "detail": "Other community members point out that many popular theories rely on massive reaches and misinterpreting routine character dialogue. They caution that using instant cosmic resets or convoluted survival ciphers risks robbing upcoming movies of genuine emotional weight and friction."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": true,
+    "releaseWindow": "2026-2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 8,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/avengers-doomsday-secret-wars-fan-theories-hopium",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-25T15:00:17.000Z"
+  },
+  {
     "id": "be36f9d149299e63",
     "title": "8 Must-Play Open-World RPGs for Gamers With Real-Life Schedules",
     "summary": "Massive open-world role-playing games can be intimidating when you have limited free time, but several titles offer bite-sized adventures tailored for busy schedules. From Cat Quest 2 to Sea of Stars, these games let players explore expansive worlds without requiring hundreds of uninterrupted hours.",
@@ -458,56 +610,6 @@
     "url": "https://www.polygon.com/low-commitment-open-world-rpgs",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22138241/Immortals_Fenyx_Rising_beginners_guide.png?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-26T01:01:17.000Z"
-  },
-  {
-    "id": "42fec92acdba3cf7",
-    "title": "5 Wild 'Avengers: Doomsday' Theories Marvel Fans Desperately Want to Believe",
-    "summary": "As Avengers: Doomsday sparks intense discussion among critics and fans alike, the internet is flooded with wild theories regarding how the MCU will handle Avengers: Secret Wars. From Rune King Thor power-ups to elaborate Quantum Realm survival codes, fans are debating every possible plot twist.",
-    "content": [
-      "With Avengers: Doomsday fast on its way to becoming the biggest movie of 2026 despite its divisive reception among both critics and fans, rumors and theories already abound about what Marvel is cooking up for Avengers: Secret Wars. Slated to hit theaters at the end of next year, the MCU's next major ensemble event and Marvel's only feature film of 2027 is set to pull out all the stops in the wake of the multiversal collapse and rise of God Emperor Doom.",
-      "One prevailing fan theory centers on Thor after his fierce confrontation with Doom in Latveria, where Doom notes Thor stayed worthy right up until his final breath. Drawing from the comics, this idea suggests Thor must die to unlock the full Odinforce and master rune magic as Rune King Thor, giving the Avengers in Battleworld a hero strong enough to go toe-to-toe with God Emperor Doom.",
-      "Another heavily discussed theory dismisses Scott Lang's emotional final phone call to Cassie as an encrypted survival protocol rather than a tragic goodbye. Fans argue that his rambling baking instructions serve as a coded message regarding Pym Particles and looping in Kate Bishop and Kamala Khan, though critics point out that Scott already grabbed the particles himself before leaving.",
-      "A third major theory looks to the abandoned TVA sequence and a passing mention of a backup archive containing every memory across the multiverse. Fans believe surviving heroes will raid this cosmic hard drive in Secret Wars to download everyone's pre-Battleworld memories and trigger an Endgame-style awakening that undoes Doom's control over the patchwork reality."
-    ],
-    "highlights": [
-      "Fans speculate that Thor could return as Rune King Thor to fight God Emperor Doom.",
-      "Internet sleuths decode Scott Lang's final phone call as an elaborate Pym Particle survival cipher.",
-      "Theories suggest surviving heroes will raid TVA memory terminals to restore pre-Battleworld memories."
-    ],
-    "socialPulse": {
-      "sentiment": "Divided",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Fans are heavily divided across social media platforms regarding the plausibility and storytelling merit of various MCU theories. While some viewers embrace the creative comic book connections and deep cuts, others argue that many fan theories amount to little more than wishful thinking and hopium that would undermine dramatic stakes.",
-      "viewpoints": [
-        {
-          "stance": "Pro-Theory Believers",
-          "detail": "Many enthusiastic fans argue that Marvel is planting clever, subtle breadcrumbs in the dialogue and background details for future payoff. They believe leaning into comic book storylines like Rune King Thor or TVA memory vaults is the best way to deliver an epic cinematic spectacle."
-        },
-        {
-          "stance": "Skeptical Realists",
-          "detail": "Other community members point out that many popular theories rely on massive reaches and misinterpreting routine character dialogue. They caution that using instant cosmic resets or convoluted survival ciphers risks robbing upcoming movies of genuine emotional weight and friction."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": true,
-    "releaseWindow": "2026-2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 8,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/avengers-doomsday-secret-wars-fan-theories-hopium",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-25T15:00:17.000Z"
   },
   {
     "id": "3c79be53dc9e9070",
@@ -603,7 +705,7 @@
     "releaseWindow": "2027",
     "isControversy": false,
     "controversyAngle": "",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 9,
     "source": "VGC",
     "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory",
@@ -711,107 +813,6 @@
     "publishedAt": "2026-12-25T16:00:00.000Z"
   },
   {
-    "id": "bb59b7f343c8e0e6",
-    "title": "6 Indie and AA Steam Gems You Missed During The Game Awards Showcase Blitz",
-    "summary": "Following December's massive showcase season, Polygon highlighted six smaller games that deserve a spot on your Steam wishlist alongside major blockbusters like The Witcher 4. The list includes intriguing new titles ranging from moody mythological adventures to a Twin Peaks adaptation.",
-    "content": [
-      "We are a few weeks removed from The Game Awards and its surrounding showcases, giving players plenty of time to digest the biggest announcements heading into 2027. While massive titles like The Witcher 4, Star Wars: Knights of the Old Republic Remake, and Resident Evil Veronica dominated headlines, a wealth of smaller indie and AA games got lost in the crowded week. To remedy this, a recent review of showcases like Day of the Devs, the Women-Led Games Showcase, and the Latin American Games Showcase uncovered six standout titles worth adding to your Steam wishlist.",
-      "Kicking things off, C2135 opened The Game Awards pre-show with a short, moody teaser about killing God. Although concrete details are scarce, its striking tone evokes comparisons to Clair Obscur: Expedition 33. Meanwhile, Observer Interactive and Radical Forge are tackling the daunting challenge of adapting Twin Peaks into a video game, leaning heavily into fan service and mysterious imagery despite lacking direct involvement from David Lynch.",
-      "For sci-fi fans, Tempus Vitae from developer Whiteboard Games is a Metroidvania set across the years 2185 and 2385. The game promises unique mechanics that let players jump between timelines and freeze time, combining influences from Superhot, Metroid Prime, and System Shock. On the narrative side, Insertdisc 5—the team behind In Stars and Time—is returning with Truth Scrapper, a point-and-click mystery romance set inside a magical scrapbook.",
-      "Co-op enthusiasts also have plenty to look forward to with Besiege Together, a multiplayer follow-up to the physics chaos of Besiege. Teaming up with friends to build unhinged war machines to destroy enemy castles and steal loot will offer a fresh spin on the formula. Finally, Studio Imugi's Tainted rounds out the list as a hydropunk narrative RPG featuring a dystopian totalitarian regime and card-based systems reminiscent of Citizen Sleeper.",
-      "These six games showcase the incredible variety bubbling underneath the surface of major AAA announcements. Whether players are looking for time-bending sci-fi action, point-and-click romance mysteries, or cooperative physics destruction, December's showcase blitz provided plenty of hidden gems to watch out for as development continues."
-    ],
-    "highlights": [
-      "Polygon highlighted six standout indie and AA games from December's showcase blitz that deserve a Steam wishlist spot.",
-      "Notable titles include C2135, an atmospheric adventure about killing God, and an official Twin Peaks video game adaptation.",
-      "Gameplay diversity ranges from the time-bending sci-fi Metroidvania Tempus Vitae to the co-op siege building of Besiege Together.",
-      "Narrative fans have Truth Scrapper and the hydropunk card-based RPG Tainted to anticipate."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Gamers across social media are expressing excitement over the unexpected indie gems highlighted from December's showcase events. Many fans are praising the creative premise of titles like Truth Scrapper and Besiege Together while discussing skepticism and intrigue surrounding the Twin Peaks adaptation.",
-      "viewpoints": [
-        {
-          "stance": "Indie Showcase Appreciation",
-          "detail": "Many players are thrilled that smaller developers are getting attention amidst the massive blockbuster announcements. Fans on social media are actively sharing these lesser-known trailers and adding them to their wishlists."
-        },
-        {
-          "stance": "Twin Peaks Skepticism",
-          "detail": "Some community members are voicing cautious skepticism about whether a video game can capture the essence of Twin Peaks without David Lynch. However, others are intrigued by the atmospheric screenshots and fan service shown in the debut trailer."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "",
-    "gameScale": "Indie",
-    "fanbaseScore": 7,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/wishlister-dec-25",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/c2135-climbing-wall.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-26T00:30:16.000Z"
-  },
-  {
-    "id": "91cc7a570b8647d7",
-    "title": "Can You Make Mandy Naked in GTA 6? Romance and Relationship Details Explained",
-    "summary": "Players looking for romance and relationship options in Grand Theft Auto 6 have raised questions regarding a character named Mandy. Insider Gaming addresses these player inquiries about whether romance mechanics or adult content exist for the character.",
-    "content": [
-      "As anticipation continues to build for Grand Theft Auto 6, player curiosity has extended into the more granular details of the game's social interactions, relationship systems, and romance mechanics. Specifically, searches and community queries have popped up asking about relationship options involving a character named Mandy.",
-      "While Rockstar Games has historically included various social activities, dating mechanics, and nightlife interactions in past titles like GTA IV and GTA San Andreas, the exact depth of the relationship systems in GTA 6 remains a subject of intense speculation and frequent search queries from fans.",
-      "Insider Gaming has addressed these specific player inquiries regarding Mandy, providing clarity on what players can expect from the game's interaction systems and whether certain adult content features are present within the upcoming blockbuster.",
-      "As release approaches, players continue to comb through every official trailer, leak rumor, and preview detail to understand how deep the simulated world interactions and character relationship mechanics will go when the title finally launches."
-    ],
-    "highlights": [
-      "Insider Gaming addresses player questions regarding romance features for Mandy in GTA 6.",
-      "Speculation continues surrounding the depth of relationship mechanics in Rockstar's upcoming open-world title.",
-      "Fans frequently search for details regarding nightlife and character interaction systems."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "The community holds widely varying views on gameplay preferences, with some players discussing open-world design philosophies while others debate the types of content and features they expect from modern AAA blockbusters. Some users emphasize that not every game appeals to every player, while others focus heavily on the minutiae of character details and side activities.",
-      "viewpoints": [
-        {
-          "stance": "Gameplay Acceptance",
-          "detail": "Some gamers believe that players should simply accept when a game does not align with their personal tastes instead of demanding that developers alter their creative vision. This perspective encourages moving on to titles that better match individual preferences rather than lingering on disappointment."
-        },
-        {
-          "stance": "Curiosity on Details",
-          "detail": "Other members of the community remain deeply invested in uncovering every minor feature, character interaction, and systemic detail leading up to release. This group eagerly discusses rumors and specific character roles across social media platforms."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/mandy-naked-gta-6",
-    "image": "https://assetsio.gnwcdn.com/gta6-all-unique-weapons-locations-00.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
     "id": "5a8268485cb28697",
     "title": "League of Legends New Dawn: Five Updates Players Are Hoping For",
     "summary": "Riot Games is preparing to release League New Dawn in 2027, marking the biggest update to League of Legends in over a decade. Fans are already speculating on what major improvements and modernizations this massive overhaul will bring to the beloved MOBA.",
@@ -863,6 +864,55 @@
     "publishedAt": "2026-12-25T10:00:00.000Z"
   },
   {
+    "id": "91cc7a570b8647d7",
+    "title": "Can You Make Mandy Naked in GTA 6? Romance and Relationship Details Explained",
+    "summary": "Players looking for romance and relationship options in Grand Theft Auto 6 have raised questions regarding a character named Mandy. Insider Gaming addresses these player inquiries about whether romance mechanics or adult content exist for the character.",
+    "content": [
+      "As anticipation continues to build for Grand Theft Auto 6, player curiosity has extended into the more granular details of the game's social interactions, relationship systems, and romance mechanics. Specifically, searches and community queries have popped up asking about relationship options involving a character named Mandy.",
+      "While Rockstar Games has historically included various social activities, dating mechanics, and nightlife interactions in past titles like GTA IV and GTA San Andreas, the exact depth of the relationship systems in GTA 6 remains a subject of intense speculation and frequent search queries from fans.",
+      "Insider Gaming has addressed these specific player inquiries regarding Mandy, providing clarity on what players can expect from the game's interaction systems and whether certain adult content features are present within the upcoming blockbuster.",
+      "As release approaches, players continue to comb through every official trailer, leak rumor, and preview detail to understand how deep the simulated world interactions and character relationship mechanics will go when the title finally launches."
+    ],
+    "highlights": [
+      "Insider Gaming addresses player questions regarding romance features for Mandy in GTA 6.",
+      "Speculation continues surrounding the depth of relationship mechanics in Rockstar's upcoming open-world title.",
+      "Fans frequently search for details regarding nightlife and character interaction systems."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "The community holds widely varying views on gameplay preferences, with some players discussing open-world design philosophies while others debate the types of content and features they expect from modern AAA blockbusters. Some users emphasize that not every game appeals to every player, while others focus heavily on the minutiae of character details and side activities.",
+      "viewpoints": [
+        {
+          "stance": "Gameplay Acceptance",
+          "detail": "Some gamers believe that players should simply accept when a game does not align with their personal tastes instead of demanding that developers alter their creative vision. This perspective encourages moving on to titles that better match individual preferences rather than lingering on disappointment."
+        },
+        {
+          "stance": "Curiosity on Details",
+          "detail": "Other members of the community remain deeply invested in uncovering every minor feature, character interaction, and systemic detail leading up to release. This group eagerly discusses rumors and specific character roles across social media platforms."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "Fall 2025",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/mandy-naked-gta-6",
+    "image": "https://assetsio.gnwcdn.com/gta6-all-unique-weapons-locations-00.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-25T12:00:00.000Z"
+  },
+  {
     "id": "c2f3198c74225426",
     "title": "The 13 Best Video Game Remakes and Remasters of 2026",
     "summary": "The year 2026 has brought a massive wave of nostalgia plays, highlighted by standout remakes and remasters of legendary titles. Polygon editors break down the 13 best retro glow-ups of the year, spanning everything from Assassin's Creed Black Flag Resynced to the Ocarina of Time remake.",
@@ -912,6 +962,58 @@
     "url": "https://www.polygon.com/best-video-game-remakes-remasters-2026",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/assassins-creed-black-flag-resynced-review.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-25T12:00:17.000Z"
+  },
+  {
+    "id": "bb59b7f343c8e0e6",
+    "title": "6 Indie and AA Steam Gems You Missed During The Game Awards Showcase Blitz",
+    "summary": "Following December's massive showcase season, Polygon highlighted six smaller games that deserve a spot on your Steam wishlist alongside major blockbusters like The Witcher 4. The list includes intriguing new titles ranging from moody mythological adventures to a Twin Peaks adaptation.",
+    "content": [
+      "We are a few weeks removed from The Game Awards and its surrounding showcases, giving players plenty of time to digest the biggest announcements heading into 2027. While massive titles like The Witcher 4, Star Wars: Knights of the Old Republic Remake, and Resident Evil Veronica dominated headlines, a wealth of smaller indie and AA games got lost in the crowded week. To remedy this, a recent review of showcases like Day of the Devs, the Women-Led Games Showcase, and the Latin American Games Showcase uncovered six standout titles worth adding to your Steam wishlist.",
+      "Kicking things off, C2135 opened The Game Awards pre-show with a short, moody teaser about killing God. Although concrete details are scarce, its striking tone evokes comparisons to Clair Obscur: Expedition 33. Meanwhile, Observer Interactive and Radical Forge are tackling the daunting challenge of adapting Twin Peaks into a video game, leaning heavily into fan service and mysterious imagery despite lacking direct involvement from David Lynch.",
+      "For sci-fi fans, Tempus Vitae from developer Whiteboard Games is a Metroidvania set across the years 2185 and 2385. The game promises unique mechanics that let players jump between timelines and freeze time, combining influences from Superhot, Metroid Prime, and System Shock. On the narrative side, Insertdisc 5—the team behind In Stars and Time—is returning with Truth Scrapper, a point-and-click mystery romance set inside a magical scrapbook.",
+      "Co-op enthusiasts also have plenty to look forward to with Besiege Together, a multiplayer follow-up to the physics chaos of Besiege. Teaming up with friends to build unhinged war machines to destroy enemy castles and steal loot will offer a fresh spin on the formula. Finally, Studio Imugi's Tainted rounds out the list as a hydropunk narrative RPG featuring a dystopian totalitarian regime and card-based systems reminiscent of Citizen Sleeper.",
+      "These six games showcase the incredible variety bubbling underneath the surface of major AAA announcements. Whether players are looking for time-bending sci-fi action, point-and-click romance mysteries, or cooperative physics destruction, December's showcase blitz provided plenty of hidden gems to watch out for as development continues."
+    ],
+    "highlights": [
+      "Polygon highlighted six standout indie and AA games from December's showcase blitz that deserve a Steam wishlist spot.",
+      "Notable titles include C2135, an atmospheric adventure about killing God, and an official Twin Peaks video game adaptation.",
+      "Gameplay diversity ranges from the time-bending sci-fi Metroidvania Tempus Vitae to the co-op siege building of Besiege Together.",
+      "Narrative fans have Truth Scrapper and the hydropunk card-based RPG Tainted to anticipate."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Gamers across social media are expressing excitement over the unexpected indie gems highlighted from December's showcase events. Many fans are praising the creative premise of titles like Truth Scrapper and Besiege Together while discussing skepticism and intrigue surrounding the Twin Peaks adaptation.",
+      "viewpoints": [
+        {
+          "stance": "Indie Showcase Appreciation",
+          "detail": "Many players are thrilled that smaller developers are getting attention amidst the massive blockbuster announcements. Fans on social media are actively sharing these lesser-known trailers and adding them to their wishlists."
+        },
+        {
+          "stance": "Twin Peaks Skepticism",
+          "detail": "Some community members are voicing cautious skepticism about whether a video game can capture the essence of Twin Peaks without David Lynch. However, others are intrigued by the atmospheric screenshots and fan service shown in the debut trailer."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "",
+    "gameScale": "Indie",
+    "fanbaseScore": 7,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/wishlister-dec-25",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/c2135-climbing-wall.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-26T00:30:16.000Z"
   },
   {
     "id": "629c70caa432c932",
@@ -1173,58 +1275,6 @@
     "publishedAt": "2026-12-24T21:55:31.000Z"
   },
   {
-    "id": "370136997fe2d947",
-    "title": "Why Toem 2 Developers Had to Cut Their Favorite Features and Vertical Regions",
-    "summary": "The developers behind Toem 2 revealed how expanding the cozy indie adventure with a jump button and verticality led to hard choices during production. Team Something We Made ultimately had to cut an entire vertical region and roughly 15 percent of planned quests to meet their schedule.",
-    "content": [
-      "Toem 2 represents a gentle and delicate leap forward from the 2021 original game, introducing a simple yet seismic addition to its formula: a jump button and ladders that open up the world to vertical traversal. Where the first title made players wait for a character to climb, the sequel lets players do the climbing themselves. The developers at Something We Made got so excited about the new mechanics that they initially devoted an entire region entirely to vertical exploration.",
-      "However, the studio ultimately had to kill its darlings for the sake of time management. Mekesen told Polygon that after spending a couple of months trying to push the ambitious vertical region past its three-month limit, the team realized it simply could not work. They walked away from the substantial investment after genuinely trying to make it happen.",
-      "The vertical area was not the only casualty during the development cycle. Mekesen pointed to a massive Miro board tracking all the planned quests, estimating that the team cut about 15 percent of them because they either never fit the flow or the context changed over time.",
-      "The journey toward Toem 2 also took unexpected narrative and design detours. After expanding from two people to five following the first game's release, the team prototyped a black-and-white adventure starring a different character before realizing how much passion they still had for the original world. They eventually brought back the original protagonist to build a proper sequel focused on making things more expansive and refined.",
-      "Despite subtle improvements—such as fixing camera zoom angles and upgrading back-end tools to test ideas in seconds—the core philosophy of Something We Made remains unchanged. Designed with a tender ethos that both of their mothers could play, the team deliberately avoided modern violence and overly demanding lengths in favor of a comforting experience they genuinely enjoy making themselves."
-    ],
-    "highlights": [
-      "Toem 2 added player-controlled climbing and verticality, opening up new gameplay opportunities.",
-      "The development team ultimately had to cut an entire vertical region and roughly 15 percent of planned quests to stay on schedule.",
-      "Studio Something We Made expanded from two to five developers and briefly prototyped a different game before returning to the original protagonist.",
-      "The team aims to keep the game cozy and approachable, designing an experience that they and their mothers can comfortably enjoy."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Fans of the cozy original game are expressing excitement over the upcoming sequel's expanded mechanics like jumping and climbing. Community discussions praise the developer's transparency regarding difficult cuts like dropped quests and regions, while others appreciate the wholesome vision behind the franchise.",
-      "viewpoints": [
-        {
-          "stance": "Excited for New Mechanics",
-          "detail": "Many players are thrilled that the addition of a jump button and verticality will breathe new life into the photography-based exploration. Fans feel these additions make the sequel a meaningful evolution rather than just a simple carbon copy of the first game."
-        },
-        {
-          "stance": "Appreciative of Developer Transparency",
-          "detail": "Community members have praised the studio's open discussion about cutting features and quests to meet production goals. Gamers note that hearing about these behind-the-scenes realities highlights the genuine care and passion poured into indie development."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Toem 2",
-    "gameScale": "Indie",
-    "fanbaseScore": 5,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/toem-2-fourth-region",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_3ca2aae60b48796a57582034ff98c2e0ac0ca0b4-1920x1080.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-25T19:01:20.000Z"
-  },
-  {
     "id": "42f7def8475a016f",
     "title": "How the AI memory crisis completely derailed Valve's grand 2026 hardware ecosystem",
     "summary": "Valve's ambitious 2025 hardware rollout of the Steam Machine, Steam Controller, and Steam Frame ultimately sputtered out amid a brutal global memory crisis driven by AI datacentres. Sky-high component costs, crippling shortages, and steep price tags turned what was supposed to be a triumphant ecosystem expansion into an expensive headache.",
@@ -1378,6 +1428,58 @@
     "url": "https://www.polygon.com/overwatch-2026-blizzard-interview-aaron-keller-alec-dawson",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/ow_s1_herolineup_keyart.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-24T18:31:19.000Z"
+  },
+  {
+    "id": "370136997fe2d947",
+    "title": "Why Toem 2 Developers Had to Cut Their Favorite Features and Vertical Regions",
+    "summary": "The developers behind Toem 2 revealed how expanding the cozy indie adventure with a jump button and verticality led to hard choices during production. Team Something We Made ultimately had to cut an entire vertical region and roughly 15 percent of planned quests to meet their schedule.",
+    "content": [
+      "Toem 2 represents a gentle and delicate leap forward from the 2021 original game, introducing a simple yet seismic addition to its formula: a jump button and ladders that open up the world to vertical traversal. Where the first title made players wait for a character to climb, the sequel lets players do the climbing themselves. The developers at Something We Made got so excited about the new mechanics that they initially devoted an entire region entirely to vertical exploration.",
+      "However, the studio ultimately had to kill its darlings for the sake of time management. Mekesen told Polygon that after spending a couple of months trying to push the ambitious vertical region past its three-month limit, the team realized it simply could not work. They walked away from the substantial investment after genuinely trying to make it happen.",
+      "The vertical area was not the only casualty during the development cycle. Mekesen pointed to a massive Miro board tracking all the planned quests, estimating that the team cut about 15 percent of them because they either never fit the flow or the context changed over time.",
+      "The journey toward Toem 2 also took unexpected narrative and design detours. After expanding from two people to five following the first game's release, the team prototyped a black-and-white adventure starring a different character before realizing how much passion they still had for the original world. They eventually brought back the original protagonist to build a proper sequel focused on making things more expansive and refined.",
+      "Despite subtle improvements—such as fixing camera zoom angles and upgrading back-end tools to test ideas in seconds—the core philosophy of Something We Made remains unchanged. Designed with a tender ethos that both of their mothers could play, the team deliberately avoided modern violence and overly demanding lengths in favor of a comforting experience they genuinely enjoy making themselves."
+    ],
+    "highlights": [
+      "Toem 2 added player-controlled climbing and verticality, opening up new gameplay opportunities.",
+      "The development team ultimately had to cut an entire vertical region and roughly 15 percent of planned quests to stay on schedule.",
+      "Studio Something We Made expanded from two to five developers and briefly prototyped a different game before returning to the original protagonist.",
+      "The team aims to keep the game cozy and approachable, designing an experience that they and their mothers can comfortably enjoy."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Fans of the cozy original game are expressing excitement over the upcoming sequel's expanded mechanics like jumping and climbing. Community discussions praise the developer's transparency regarding difficult cuts like dropped quests and regions, while others appreciate the wholesome vision behind the franchise.",
+      "viewpoints": [
+        {
+          "stance": "Excited for New Mechanics",
+          "detail": "Many players are thrilled that the addition of a jump button and verticality will breathe new life into the photography-based exploration. Fans feel these additions make the sequel a meaningful evolution rather than just a simple carbon copy of the first game."
+        },
+        {
+          "stance": "Appreciative of Developer Transparency",
+          "detail": "Community members have praised the studio's open discussion about cutting features and quests to meet production goals. Gamers note that hearing about these behind-the-scenes realities highlights the genuine care and passion poured into indie development."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Toem 2",
+    "gameScale": "Indie",
+    "fanbaseScore": 5,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 5,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/toem-2-fourth-region",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_3ca2aae60b48796a57582034ff98c2e0ac0ca0b4-1920x1080.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-25T19:01:20.000Z"
   },
   {
     "id": "2f6a78323c553938",
@@ -1637,55 +1739,6 @@
     "publishedAt": "2026-12-24T12:41:10.000Z"
   },
   {
-    "id": "2cc75d463f3abdb6",
-    "title": "Grand Theft Auto 6 Permanent Stat Boost Locations for Jason and Lucia",
-    "summary": "Players can permanently enhance Jason and Lucia's stats like health, focus, and stamina in Grand Theft Auto 6 using hidden missions and secret locations. This guide outlines every method available to boost your characters' attributes throughout the game world.",
-    "content": [
-      "In Grand Theft Auto 6, players have the opportunity to permanently increase the core stats of both protagonists, Jason and Lucia. By uncovering secret missions and specific methods scattered across the game world, players can enhance attributes including health, focus, and stamina to make traversal and combat easier.",
-      "Stat boosting mechanics have long been a staple of open-world Rockstar titles, rewarding thorough exploration and engagement with side activities. Finding these hidden locations requires careful attention to the environment and tracking down specific non-playable characters or special objects.",
-      "Maximizing these attributes can provide a significant advantage during intense missions and open-world encounters. Whether you are looking to survive longer in gunfights or maintain peak performance during high-speed getaways, tracking down these permanent boosts is a worthwhile endeavor.",
-      "This guide covers the exact locations and requirements needed to secure every permanent stat boost for both Jason and Lucia. Be sure to check back as more secrets and hidden methods are discovered by the community across the massive game map."
-    ],
-    "highlights": [
-      "Permanently boost health, focus, and stamina for both Jason and Lucia",
-      "Discover secret missions and hidden locations across the map",
-      "Gain significant advantages in combat and open-world traversal"
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Community members have been discussing broader gaming habits and personal tastes sparked by open-world titles, with some reflecting on whether certain blockbuster games fit their personal preferences. Other players emphasize the importance of simply moving on from games that do not match their playstyle rather than demanding developer changes. Meanwhile, optimization and fast load times remain a common point of praise for quick-start arcade-style experiences.",
-      "viewpoints": [
-        {
-          "stance": "Accepting Personal Preferences",
-          "detail": "Some gamers argue that it is completely fine if certain acclaimed titles do not click with your personal taste. Players suggest that instead of trying to force developers to alter their vision, it is simpler to just move on and enjoy other games."
-        },
-        {
-          "stance": "Instant Action Appeal",
-          "detail": "Other community members highlight a preference for streamlined experiences where you can launch the game and immediately start playing within seconds. This sentiment reflects an appreciation for snappy pacing whether it is your first playthrough or your thousandth."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-permanent-stat-boost",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-24T14:39:46.000Z"
-  },
-  {
     "id": "8e2071678f2ec0c8",
     "title": "Push Square Deputy Editor Liam Croft Reveals Personal Top 5 PS5 Games of 2026",
     "summary": "Push Square deputy editor Liam Croft shares his personal Top 5 PlayStation 5 games of 2026, highlighting major titles like Grand Theft Auto 6, Control Resonant, and 007 First Light. The list explores personal favorites, shifting opinions over time, and standout experiences from a massive year in gaming.",
@@ -1734,6 +1787,55 @@
     "url": "https://www.pushsquare.com/features/game-of-the-year-liams-top-5-ps5-games-of-2026",
     "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/gta-6-pcgamesn-games-of-the-year.jpg",
     "publishedAt": "2026-12-24T11:00:00.000Z"
+  },
+  {
+    "id": "2cc75d463f3abdb6",
+    "title": "Grand Theft Auto 6 Permanent Stat Boost Locations for Jason and Lucia",
+    "summary": "Players can permanently enhance Jason and Lucia's stats like health, focus, and stamina in Grand Theft Auto 6 using hidden missions and secret locations. This guide outlines every method available to boost your characters' attributes throughout the game world.",
+    "content": [
+      "In Grand Theft Auto 6, players have the opportunity to permanently increase the core stats of both protagonists, Jason and Lucia. By uncovering secret missions and specific methods scattered across the game world, players can enhance attributes including health, focus, and stamina to make traversal and combat easier.",
+      "Stat boosting mechanics have long been a staple of open-world Rockstar titles, rewarding thorough exploration and engagement with side activities. Finding these hidden locations requires careful attention to the environment and tracking down specific non-playable characters or special objects.",
+      "Maximizing these attributes can provide a significant advantage during intense missions and open-world encounters. Whether you are looking to survive longer in gunfights or maintain peak performance during high-speed getaways, tracking down these permanent boosts is a worthwhile endeavor.",
+      "This guide covers the exact locations and requirements needed to secure every permanent stat boost for both Jason and Lucia. Be sure to check back as more secrets and hidden methods are discovered by the community across the massive game map."
+    ],
+    "highlights": [
+      "Permanently boost health, focus, and stamina for both Jason and Lucia",
+      "Discover secret missions and hidden locations across the map",
+      "Gain significant advantages in combat and open-world traversal"
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Community members have been discussing broader gaming habits and personal tastes sparked by open-world titles, with some reflecting on whether certain blockbuster games fit their personal preferences. Other players emphasize the importance of simply moving on from games that do not match their playstyle rather than demanding developer changes. Meanwhile, optimization and fast load times remain a common point of praise for quick-start arcade-style experiences.",
+      "viewpoints": [
+        {
+          "stance": "Accepting Personal Preferences",
+          "detail": "Some gamers argue that it is completely fine if certain acclaimed titles do not click with your personal taste. Players suggest that instead of trying to force developers to alter their vision, it is simpler to just move on and enjoy other games."
+        },
+        {
+          "stance": "Instant Action Appeal",
+          "detail": "Other community members highlight a preference for streamlined experiences where you can launch the game and immediately start playing within seconds. This sentiment reflects an appreciation for snappy pacing whether it is your first playthrough or your thousandth."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/gta-6-permanent-stat-boost",
+    "image": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-24T14:39:46.000Z"
   },
   {
     "id": "73791a2999e91713",
@@ -2345,57 +2447,6 @@
     "publishedAt": "2026-12-23T20:39:12.000Z"
   },
   {
-    "id": "1ecfb38c1fc87fdf",
-    "title": "GTA 6 Four Horses Mystery Walkthrough: How to Solve the Monument of Leonidan Supremacy Secret",
-    "summary": "This comprehensive walkthrough details how to solve the four horses mystery in Grand Theft Auto 6, guiding players through the Monument of Leonidan Supremacy, Marcus Fielding's computer, and cryptic poem clues. Follow these spoiler-free and in-depth steps to uncover secret cult meeting spots and claim your special rewards.",
-    "content": [
-      "The four horses mystery in Grand Theft Auto 6 is tied directly to the Monument of Leonidan Supremacy, a landmark located north of Port Gellhorn in the Manifest Canyon area of Kelly County. Composed of a central pillar surrounded by four horse statues, the monument features cryptic symbols on both the horses' heads and their pedestals that hint at a secret cult meeting spot and a special reward.",
-      "To begin investigating, players must visit the Poppers Convenience Store in Watson Bay to access Marcus Fielding's computer in the office. After breaking in or using a snap gun, players must navigate to the email tab to find instructions on deciphering the horse symbols, making sure to use the in-game photo prompt on PlayStation 5 or Xbox Series X to snap a picture of the screen.",
-      "The next crucial piece of the puzzle involves discovering a mysterious poem that connects the Monument of Leonidan Supremacy to surrounding areas like Lake Tallaloko and Mount Kalaga. Players can find this information either by checking a Snapmatic feed post by 'REALEONIDA' with a comment from user 'alphabajones,' or by exploring an underwater Burg research facility west of Mile Zero Air Station to read Zanda Burg's email signature.",
-      "Once the poem and cipher are acquired, players must cross-reference their findings to locate four specific statues and structures corresponding to the verses. These include the Blanco Memorial on Salton Memorial Island, the 'Big Entrance - Bronze' art structure by Innis B. Gray in Dalton Islands, and additional secret locations tied to the broader, ongoing mystery."
-    ],
-    "highlights": [
-      "Locate the Monument of Leonidan Supremacy north of Port Gellhorn to spot the four horse statues and their cryptic symbols.",
-      "Access Marcus Fielding's computer at the Poppers Convenience Store in Watson Bay and take a photo of the decoding email.",
-      "Find the mysterious poem through the Snapmatic feed or by diving to the underwater Burg research facility near Mile Zero Air Station.",
-      "Cross-reference clues to track down four specific locations matching the poem's verses, such as the Blanco Memorial."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players are extremely excited and deeply engaged in hunting down Grand Theft Auto 6's complex easter eggs and hidden mysteries. The community is actively sharing theories, comparing notes on the four horses puzzle, and praising Rockstar's dedication to building an intricate, exploration-heavy open world.",
-      "viewpoints": [
-        {
-          "stance": "Mystery Hunters Thrilled",
-          "detail": "Many players love diving into deep, cryptic scavenger hunts that require cross-referencing in-game emails, photos, and poems. They praise Rockstar for bringing back the kind of intricate community-driven mysteries not seen since older franchise entries."
-        },
-        {
-          "stance": "Overwhelming Complexity",
-          "detail": "Some casual gamers find navigating multiple hidden locations and obscure clues to be overly tedious without a guide. However, most agree that the satisfaction of finally unlocking the secret reward makes the investigative legwork worthwhile."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_horsesmystery_lead2.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-23T19:23:08.000Z"
-  },
-  {
     "id": "d5c66d128f8ec02e",
     "title": "2026 Year in Review: Resident Evil, GTA 6, and the Biggest Blockbuster Launches",
     "summary": "Reflecting on an exceptional year for video games, 2026 delivered an incredible lineup of blockbuster titles, high-profile remakes, and expansive open-world adventures. From Resident Evil Requiem and Crimson Desert to Grand Theft Auto 6, gamers enjoyed a steady stream of top-tier quality and variety.",
@@ -2449,6 +2500,107 @@
     "publishedAt": "2026-12-23T16:25:17.000Z"
   },
   {
+    "id": "1ecfb38c1fc87fdf",
+    "title": "GTA 6 Four Horses Mystery Walkthrough: How to Solve the Monument of Leonidan Supremacy Secret",
+    "summary": "This comprehensive walkthrough details how to solve the four horses mystery in Grand Theft Auto 6, guiding players through the Monument of Leonidan Supremacy, Marcus Fielding's computer, and cryptic poem clues. Follow these spoiler-free and in-depth steps to uncover secret cult meeting spots and claim your special rewards.",
+    "content": [
+      "The four horses mystery in Grand Theft Auto 6 is tied directly to the Monument of Leonidan Supremacy, a landmark located north of Port Gellhorn in the Manifest Canyon area of Kelly County. Composed of a central pillar surrounded by four horse statues, the monument features cryptic symbols on both the horses' heads and their pedestals that hint at a secret cult meeting spot and a special reward.",
+      "To begin investigating, players must visit the Poppers Convenience Store in Watson Bay to access Marcus Fielding's computer in the office. After breaking in or using a snap gun, players must navigate to the email tab to find instructions on deciphering the horse symbols, making sure to use the in-game photo prompt on PlayStation 5 or Xbox Series X to snap a picture of the screen.",
+      "The next crucial piece of the puzzle involves discovering a mysterious poem that connects the Monument of Leonidan Supremacy to surrounding areas like Lake Tallaloko and Mount Kalaga. Players can find this information either by checking a Snapmatic feed post by 'REALEONIDA' with a comment from user 'alphabajones,' or by exploring an underwater Burg research facility west of Mile Zero Air Station to read Zanda Burg's email signature.",
+      "Once the poem and cipher are acquired, players must cross-reference their findings to locate four specific statues and structures corresponding to the verses. These include the Blanco Memorial on Salton Memorial Island, the 'Big Entrance - Bronze' art structure by Innis B. Gray in Dalton Islands, and additional secret locations tied to the broader, ongoing mystery."
+    ],
+    "highlights": [
+      "Locate the Monument of Leonidan Supremacy north of Port Gellhorn to spot the four horse statues and their cryptic symbols.",
+      "Access Marcus Fielding's computer at the Poppers Convenience Store in Watson Bay and take a photo of the decoding email.",
+      "Find the mysterious poem through the Snapmatic feed or by diving to the underwater Burg research facility near Mile Zero Air Station.",
+      "Cross-reference clues to track down four specific locations matching the poem's verses, such as the Blanco Memorial."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players are extremely excited and deeply engaged in hunting down Grand Theft Auto 6's complex easter eggs and hidden mysteries. The community is actively sharing theories, comparing notes on the four horses puzzle, and praising Rockstar's dedication to building an intricate, exploration-heavy open world.",
+      "viewpoints": [
+        {
+          "stance": "Mystery Hunters Thrilled",
+          "detail": "Many players love diving into deep, cryptic scavenger hunts that require cross-referencing in-game emails, photos, and poems. They praise Rockstar for bringing back the kind of intricate community-driven mysteries not seen since older franchise entries."
+        },
+        {
+          "stance": "Overwhelming Complexity",
+          "detail": "Some casual gamers find navigating multiple hidden locations and obscure clues to be overly tedious without a guide. However, most agree that the satisfaction of finally unlocking the secret reward makes the investigative legwork worthwhile."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 8,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_horsesmystery_lead2.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-23T19:23:08.000Z"
+  },
+  {
+    "id": "5e7b90a5c0fc2615",
+    "title": "How Devolver's Joke Game 'Volvy's Adventure: Reslimed' Accidentally Raced GTA 6",
+    "summary": "What started as a cheeky social media gag against Rockstar Games turned into a real, fully realized retro platformer by developer Doinksoft and publisher Devolver Digital. Released on November 19 for Windows PC, Volvy's Adventure: Reslimed evolved from a joke tweet into an actual Game Boy-inspired project that matched Rockstar's release date rollout.",
+    "content": [
+      "Devolver Digital has long cultivated a reputation for doing things differently, from publishing quirky indie titles to turning showcases into comedy bits. However, it still caught people by surprise when the company announced it would release a game on the exact same day as Grand Theft Auto 6, especially since they initially did not even have a game to release.",
+      "According to Devolver brand strategist Robbie Paterson, the entire stunt started with a tweet aimed at Rockstar claiming Devolver would launch a title alongside the industry's massive blockbuster. When the post went viral, Devolver doubled down every time Rockstar made an announcement, even jokingly delaying their mystery project whenever GTA 6 shifted its release date.",
+      "As fate would have it, developer Brit Brady of Doinksoft had quietly been working on a retro project, eventually sending Devolver founder Nigel Lowrie an Analogue Pocket and a Game Boy cartridge containing a playable level featuring Devolver's fictional mascot, Volvy. Recognizing both a brilliant marketing opportunity and a genuinely fun concept, Devolver greenlit the project into a full release.",
+      "Developed by a team passionate about the 8-bit and 16-bit eras, Doinksoft expanded Volvy's adventure to include superpowers, intricate boss fights, and plenty of replay value. Volvy's Adventure: Reslimed officially launched on November 19 for Windows PC, proving that a clever marketing joke could successfully transform into a legitimate, enjoyable retro platformer."
+    ],
+    "highlights": [
+      "Volvy's Adventure: Reslimed launched on November 19 for Windows PC.",
+      "The game started purely as a joke tweet challenging Rockstar's GTA 6 release date.",
+      "Developer Doinksoft built the retro platformer out of an original Game Boy cartridge prototype.",
+      "Devolver Digital leaned heavily into the marketing gag by syncing their fake and real delays with Rockstar."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Community members on Reddit and X have been discussing the bizarre rivalry between Devolver's joke game and massive AAA blockbusters, with many users debating personal gaming preferences and the nature of difficult titles. While some players shared lighthearted appreciation for Devolver's marketing stunts, others used the community threads to reflect on why certain high-profile games aren't for everyone.",
+      "viewpoints": [
+        {
+          "stance": "Appreciation for Devolver's Humor",
+          "detail": "Many fans praised Devolver Digital for leaning into the absurdity of challenging a giant AAA blockbuster with a retro platformer. They found the entire marketing campaign refreshing and genuinely entertaining."
+        },
+        {
+          "stance": "Broader Gaming Realizations",
+          "detail": "Some community members used the discussion thread to talk about personal gaming habits, noting that it is completely fine to walk away from games that do not fit personal tastes or difficulty preferences rather than forcing developers to change."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/volvy.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-24T01:00:17.000Z"
+  },
+  {
     "id": "e0b71600499e0cba",
     "title": "Prison Of Husks Looks Like A Bloodborne Demake And Launches Next Month",
     "summary": "While a true Bloodborne sequel remains elusive, developer Glass Head Dolls is launching Prison of Husks on January 27, 2027, for PlayStation 5 and Windows PC. The debut Soulslike title features PS2-era retro visuals, an adrenaline-boosting combat system, and a unique lack of traditional leveling.",
@@ -2500,56 +2652,6 @@
     "url": "https://www.polygon.com/prison-of-husks-fyi",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/prison-of-husks-art.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-25T02:00:17.000Z"
-  },
-  {
-    "id": "5e7b90a5c0fc2615",
-    "title": "How Devolver's Joke Game 'Volvy's Adventure: Reslimed' Accidentally Raced GTA 6",
-    "summary": "What started as a cheeky social media gag against Rockstar Games turned into a real, fully realized retro platformer by developer Doinksoft and publisher Devolver Digital. Released on November 19 for Windows PC, Volvy's Adventure: Reslimed evolved from a joke tweet into an actual Game Boy-inspired project that matched Rockstar's release date rollout.",
-    "content": [
-      "Devolver Digital has long cultivated a reputation for doing things differently, from publishing quirky indie titles to turning showcases into comedy bits. However, it still caught people by surprise when the company announced it would release a game on the exact same day as Grand Theft Auto 6, especially since they initially did not even have a game to release.",
-      "According to Devolver brand strategist Robbie Paterson, the entire stunt started with a tweet aimed at Rockstar claiming Devolver would launch a title alongside the industry's massive blockbuster. When the post went viral, Devolver doubled down every time Rockstar made an announcement, even jokingly delaying their mystery project whenever GTA 6 shifted its release date.",
-      "As fate would have it, developer Brit Brady of Doinksoft had quietly been working on a retro project, eventually sending Devolver founder Nigel Lowrie an Analogue Pocket and a Game Boy cartridge containing a playable level featuring Devolver's fictional mascot, Volvy. Recognizing both a brilliant marketing opportunity and a genuinely fun concept, Devolver greenlit the project into a full release.",
-      "Developed by a team passionate about the 8-bit and 16-bit eras, Doinksoft expanded Volvy's adventure to include superpowers, intricate boss fights, and plenty of replay value. Volvy's Adventure: Reslimed officially launched on November 19 for Windows PC, proving that a clever marketing joke could successfully transform into a legitimate, enjoyable retro platformer."
-    ],
-    "highlights": [
-      "Volvy's Adventure: Reslimed launched on November 19 for Windows PC.",
-      "The game started purely as a joke tweet challenging Rockstar's GTA 6 release date.",
-      "Developer Doinksoft built the retro platformer out of an original Game Boy cartridge prototype.",
-      "Devolver Digital leaned heavily into the marketing gag by syncing their fake and real delays with Rockstar."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Community members on Reddit and X have been discussing the bizarre rivalry between Devolver's joke game and massive AAA blockbusters, with many users debating personal gaming preferences and the nature of difficult titles. While some players shared lighthearted appreciation for Devolver's marketing stunts, others used the community threads to reflect on why certain high-profile games aren't for everyone.",
-      "viewpoints": [
-        {
-          "stance": "Appreciation for Devolver's Humor",
-          "detail": "Many fans praised Devolver Digital for leaning into the absurdity of challenging a giant AAA blockbuster with a retro platformer. They found the entire marketing campaign refreshing and genuinely entertaining."
-        },
-        {
-          "stance": "Broader Gaming Realizations",
-          "detail": "Some community members used the discussion thread to talk about personal gaming habits, noting that it is completely fine to walk away from games that do not fit personal tastes or difficulty preferences rather than forcing developers to change."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/volvy.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-24T01:00:17.000Z"
   },
   {
     "id": "9d8fa388e1b60125",
@@ -2907,56 +3009,6 @@
     "publishedAt": "2026-12-23T18:29:09.000Z"
   },
   {
-    "id": "8eb71c38590628ae",
-    "title": "Review: Schrodinger's Call Is a Thrillingly Well-Told, Heavy Narrative",
-    "summary": "Schrodinger's Call is a spooky and pensive visual novel released on the Switch eShop that explores existential questions about regret, trauma, and death. Players step into the shoes of a morose girl named Mary, who must talk to the spirits of the dead through a rotary phone just before the apocalypse.",
-    "content": [
-      "Schrodinger's Call launched on the Switch 1 eShop in May 2026 and later in October on Switch 2. Developed by indie studio Acrobatic Chirimenjako, the game places players in the shoes of a Wednesday Addams-esque girl named Mary who awakens in a dark room with a black rotary phone and a talking cat named Hamlet.",
-      "Mary is told she is the world's last Confidant and must talk to the spirits of the dead through the phone to help them pass on as the apocalypse is about to take place in approximately 21 nanoseconds. Over a dozen hours, players work through five individuals across multiple calls, piecing together their histories while Mary uncovers memories of her own past.",
-      "Gameplay progression is minimal, as players mostly progress the narrative by reading dialogue and making occasional choices that slightly change conversation responses. The game features a relatively linear storytelling style without branching narratives, which allows developers to strictly dictate the pacing of the emotional storylines.",
-      "The visuals feature a sketchy, artistic look reflecting Mary's notebook drawings alongside kaleidoscopic, dreamlike backgrounds, film grain, and black-and-white photographs. Because there is little action and no voice acting outside of Animal Crossing-esque chatter, the melancholic soundtrack heavily relies on soft pianos, woodwinds, and strings to heighten the emotional depth."
-    ],
-    "highlights": [
-      "Explores deep existential themes including love, loneliness, loss, and trauma.",
-      "Features a linear narrative across a roughly dozen-hour playtime.",
-      "Includes a sketchy, artistic visual style paired with an atmospheric soundtrack.",
-      "Limited gameplay interactivity focused purely on reading dialogue and occasional choices."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Nintendo Life",
-        "Reddit"
-      ],
-      "summary": "Players are generally divided on the game's minimal interactivity and strictly linear narrative structure. While story enthusiasts praise the deep thematic exploration and emotional writing, others find the lack of gameplay and choices to be somewhat disempowering.",
-      "viewpoints": [
-        {
-          "stance": "Praise for Narrative",
-          "detail": "Fans of visual novels appreciate the well-crafted pacing and heavy, emotional storytelling that lingers long after finishing. The single-minded approach ensures a focused and cohesive conclusion without diluted branching paths."
-        },
-        {
-          "stance": "Criticism of Interactivity",
-          "detail": "Some players feel disappointed by the lack of puzzles or branching outcomes, describing the progression as merely pressing a button through a long cutscene. Those looking for tactical elements or real gameplay mechanics find it lacking."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Schrodinger's Call",
-    "gameScale": "Indie",
-    "fanbaseScore": 3,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 5,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2090390/80b7bc7732bf0370a012eb1a872bf563abc28849/ss_80b7bc7732bf0370a012eb1a872bf563abc28849.1920x1080.jpg?t=1798009807",
-    "publishedAt": "2026-12-25T16:00:00.000Z"
-  },
-  {
     "id": "625b59e204f1b22f",
     "title": "GTA 6 Headliners Mission Guide: Which VIP Guests Should You Pick?",
     "summary": "Learn how to choose the best VIP guests during the 'Headliners' mission in Grand Theft Auto 6 to maximize your club profits and unlock hidden easter eggs. This guide breaks down the earnings, follower counts, and specific character interactions for every potential guest group.",
@@ -3006,56 +3058,5 @@
     "url": "https://www.polygon.com/gta-6-headliners-vip-club-guests-who-to-pick",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-headliners-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-23T17:05:16.000Z"
-  },
-  {
-    "id": "7f6cfd52da4e669a",
-    "title": "Western League of Legends Teams Urged To Stop Discussing Scrim Results Forever",
-    "summary": "An exasperated esports writer has made a direct appeal to Western League of Legends teams to finally put an end to talking about scrim results. The playful yet tired complaint highlights the persistent discourse surrounding practice matches in the competitive gaming community.",
-    "content": [
-      "The competitive League of Legends scene has long been plagued by the endless discussion, leaks, and rumors surrounding scrim results. Practice matches between professional teams are meant to be private environments for testing strategies, trying out new team compositions, and making mistakes without public scrutiny.",
-      "However, information regarding how teams perform behind closed doors frequently leaks or becomes a point of boastful discussion among players, coaches, and analysts. These rumors often set unrealistic expectations for fans and create unnecessary psychological pressure for the competing rosters heading into official tournament matches.",
-      "An esports writer from Insider Gaming published an exasperated holiday-style plea titled 'Dear Santa, Can We Please Never Talk About Scrims Again?', capturing the widespread fatigue surrounding this recurring phenomenon. The commentary reflects a broader sentiment within professional gaming journalism that practice performance rarely translates accurately to actual stage success.",
-      "As major regional leagues and international tournaments approach, the community continues to grapple with the double-edged sword of scrim culture. While fans crave any hint of information about how their favorite teams are shaping up, the constant obsession with practice outcomes often damages team morale and skews public perception."
-    ],
-    "highlights": [
-      "Esports writer publishes an exasperated appeal to Western League of Legends teams.",
-      "Call to action demands an end to public discussion and leaks regarding scrim results.",
-      "Practice matches are intended to be private environments for testing strategies.",
-      "Obsession with scrim outcomes often creates unrealistic fan expectations and pressure."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "Discord"
-      ],
-      "summary": "Fans and community members are divided over the perennial debate surrounding scrim culture in professional esports. Some agree that publicizing practice results is counterproductive and harms team mental health, while others argue that the leaks generate much-needed hype and engagement during the off-season.",
-      "viewpoints": [
-        {
-          "stance": "Anti-Scrim Talk",
-          "detail": "Many community members believe discussing practice matches ruins the surprise of official tournaments and puts unfair pressure on players. Leaks and boasts from scrims rarely reflect actual stage performance and only serve to mislead fans."
-        },
-        {
-          "stance": "Pro-Hype Discussion",
-          "detail": "Other fans argue that scrim rumors are an entertaining part of the off-season discourse that keeps the community engaged during lulls in the competitive calendar. Without insider whispers and practice gossip, the lead-up to major events would feel much quieter."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "League of Legends",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 4,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/dear-santa-league-of-legends-scrims",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/league-of-legends-2026-year-in-review-aram-mayhem-most-popular-mode-versus-summoners-rift-ranked.jpg",
-    "publishedAt": "2026-12-24T12:00:00.000Z"
   }
 ]

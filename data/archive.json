@@ -1,5 +1,55 @@
 [
   {
+    "id": "8eb71c38590628ae",
+    "title": "Review: Schrodinger's Call Is a Thrillingly Well-Told, Heavy Narrative",
+    "summary": "Schrodinger's Call is a spooky and pensive visual novel released on the Switch eShop that explores existential questions about regret, trauma, and death. Players step into the shoes of a morose girl named Mary, who must talk to the spirits of the dead through a rotary phone just before the apocalypse.",
+    "content": [
+      "Schrodinger's Call launched on the Switch 1 eShop in May 2026 and later in October on Switch 2. Developed by indie studio Acrobatic Chirimenjako, the game places players in the shoes of a Wednesday Addams-esque girl named Mary who awakens in a dark room with a black rotary phone and a talking cat named Hamlet.",
+      "Mary is told she is the world's last Confidant and must talk to the spirits of the dead through the phone to help them pass on as the apocalypse is about to take place in approximately 21 nanoseconds. Over a dozen hours, players work through five individuals across multiple calls, piecing together their histories while Mary uncovers memories of her own past.",
+      "Gameplay progression is minimal, as players mostly progress the narrative by reading dialogue and making occasional choices that slightly change conversation responses. The game features a relatively linear storytelling style without branching narratives, which allows developers to strictly dictate the pacing of the emotional storylines.",
+      "The visuals feature a sketchy, artistic look reflecting Mary's notebook drawings alongside kaleidoscopic, dreamlike backgrounds, film grain, and black-and-white photographs. Because there is little action and no voice acting outside of Animal Crossing-esque chatter, the melancholic soundtrack heavily relies on soft pianos, woodwinds, and strings to heighten the emotional depth."
+    ],
+    "highlights": [
+      "Explores deep existential themes including love, loneliness, loss, and trauma.",
+      "Features a linear narrative across a roughly dozen-hour playtime.",
+      "Includes a sketchy, artistic visual style paired with an atmospheric soundtrack.",
+      "Limited gameplay interactivity focused purely on reading dialogue and occasional choices."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Nintendo Life",
+        "Reddit"
+      ],
+      "summary": "Players are generally divided on the game's minimal interactivity and strictly linear narrative structure. While story enthusiasts praise the deep thematic exploration and emotional writing, others find the lack of gameplay and choices to be somewhat disempowering.",
+      "viewpoints": [
+        {
+          "stance": "Praise for Narrative",
+          "detail": "Fans of visual novels appreciate the well-crafted pacing and heavy, emotional storytelling that lingers long after finishing. The single-minded approach ensures a focused and cohesive conclusion without diluted branching paths."
+        },
+        {
+          "stance": "Criticism of Interactivity",
+          "detail": "Some players feel disappointed by the lack of puzzles or branching outcomes, describing the progression as merely pressing a button through a long cutscene. Those looking for tactical elements or real gameplay mechanics find it lacking."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Schrodinger's Call",
+    "gameScale": "Indie",
+    "fanbaseScore": 3,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Nintendo Life",
+    "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2090390/80b7bc7732bf0370a012eb1a872bf563abc28849/ss_80b7bc7732bf0370a012eb1a872bf563abc28849.1920x1080.jpg?t=1798009807",
+    "publishedAt": "2026-12-25T16:00:00.000Z"
+  },
+  {
     "id": "9b82c0b2403c03f9",
     "title": "The Best Puzzle Games of 2026 That Completely Broke Our Brains",
     "summary": "Polygon rounds up 10 of the most inventive and brain-bending puzzle games released in 2026, highlighting standout titles like Big Walk, The Artisan of Glimmith, and He Who Watches. Despite being frequently overlooked at major industry award shows, the puzzle genre has proven to be more creative than ever this year.",
@@ -49,6 +99,57 @@
     "url": "https://www.polygon.com/best-puzzle-games-of-2026",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/07/big-walk-press-image-7.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-24T12:00:18.000Z"
+  },
+  {
+    "id": "7f6cfd52da4e669a",
+    "title": "Western League of Legends Teams Urged To Stop Discussing Scrim Results Forever",
+    "summary": "An exasperated esports writer has made a direct appeal to Western League of Legends teams to finally put an end to talking about scrim results. The playful yet tired complaint highlights the persistent discourse surrounding practice matches in the competitive gaming community.",
+    "content": [
+      "The competitive League of Legends scene has long been plagued by the endless discussion, leaks, and rumors surrounding scrim results. Practice matches between professional teams are meant to be private environments for testing strategies, trying out new team compositions, and making mistakes without public scrutiny.",
+      "However, information regarding how teams perform behind closed doors frequently leaks or becomes a point of boastful discussion among players, coaches, and analysts. These rumors often set unrealistic expectations for fans and create unnecessary psychological pressure for the competing rosters heading into official tournament matches.",
+      "An esports writer from Insider Gaming published an exasperated holiday-style plea titled 'Dear Santa, Can We Please Never Talk About Scrims Again?', capturing the widespread fatigue surrounding this recurring phenomenon. The commentary reflects a broader sentiment within professional gaming journalism that practice performance rarely translates accurately to actual stage success.",
+      "As major regional leagues and international tournaments approach, the community continues to grapple with the double-edged sword of scrim culture. While fans crave any hint of information about how their favorite teams are shaping up, the constant obsession with practice outcomes often damages team morale and skews public perception."
+    ],
+    "highlights": [
+      "Esports writer publishes an exasperated appeal to Western League of Legends teams.",
+      "Call to action demands an end to public discussion and leaks regarding scrim results.",
+      "Practice matches are intended to be private environments for testing strategies.",
+      "Obsession with scrim outcomes often creates unrealistic fan expectations and pressure."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Fans and community members are divided over the perennial debate surrounding scrim culture in professional esports. Some agree that publicizing practice results is counterproductive and harms team mental health, while others argue that the leaks generate much-needed hype and engagement during the off-season.",
+      "viewpoints": [
+        {
+          "stance": "Anti-Scrim Talk",
+          "detail": "Many community members believe discussing practice matches ruins the surprise of official tournaments and puts unfair pressure on players. Leaks and boasts from scrims rarely reflect actual stage performance and only serve to mislead fans."
+        },
+        {
+          "stance": "Pro-Hype Discussion",
+          "detail": "Other fans argue that scrim rumors are an entertaining part of the off-season discourse that keeps the community engaged during lulls in the competitive calendar. Without insider whispers and practice gossip, the lead-up to major events would feel much quieter."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "League of Legends",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 4,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/dear-santa-league-of-legends-scrims",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/league-of-legends-2026-year-in-review-aram-mayhem-most-popular-mode-versus-summoners-rift-ranked.jpg",
+    "publishedAt": "2026-12-24T12:00:00.000Z"
   },
   {
     "id": "20838b8ee65dd552",
@@ -9885,57 +9986,5 @@
     "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch",
     "image": "https://cdn.mos.cms.futurecdn.net/PhVjZbGy2wt3kcRcFUPNc7-1920-80.jpg",
     "publishedAt": "2026-12-16T14:06:53.000Z"
-  },
-  {
-    "id": "cc503a142f32ee23",
-    "title": "Tainted Grail: A King Foretold Announced as Skyrim-Esque RPG Sequel with Major Verticality",
-    "summary": "Developer Questline has announced Tainted Grail: A King Foretold, a sequel to Tainted Grail: The Fall of Avalon that evolved from planned DLC. Set in a vertical realm of immortals called Wyrdness, the game introduces new traversal tools like grappling hooks and wings.",
-    "content": [
-      "A year and a half after the release of Tainted Grail: The Fall of Avalon, developer Questline has revealed a sequel titled Tainted Grail: A King Foretold. The follow-up shifts its focus to the heart of Wyrdness, described as a realm of immortals fascinated by mortal life. Unlike its predecessor, this new entry features a much more vertical open world, dominated by a massive hanging city-structure looming overhead.",
-      "The primary design focus of the sequel is verticality, offering players traversal mechanics such as a grappling hook to scale platforms or close in on distant enemies, alongside wings for gliding across chasms. Questline encourages exploration on the game's Steam page, noting that players who spot drifting sky islands can find ways to reach them.",
-      "The game is designed to be substantial yet approachable, featuring around 50 dungeons while taking approximately 20 to 25 hours to complete. Additionally, it introduces new crafting systems focused on spellcrafting, a revamped progression system, and mysterious Fore-Dweller powers.",
-      "Internally, Questline refers to A King Foretold as Tainted Grail 1.5 because the project originally began as a piece of downloadable content for The Fall of Avalon before expanding into a full sequel due to the team's growing ambitions.",
-      "There is currently no exact release date attached to the game, though Questline has established a release window of Spring 2027. In the meantime, players can wishlist the title on Steam."
-    ],
-    "highlights": [
-      "Tainted Grail: A King Foretold evolved from planned DLC into a full standalone sequel.",
-      "The open world heavily emphasizes verticality, featuring a massive hanging city and floating sky islands.",
-      "Players gain access to new traversal tools including a grappling hook and gliding wings.",
-      "The game will include 50 dungeons and an estimated completion time of 20 to 25 hours."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Steam",
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Fans are expressing strong enthusiasm for the sequel announcement, particularly praising the decision to make the game more focused in length rather than an endless timesink. Players are also intrigued by the new vertical exploration mechanics, though some are curious about how the scope expanded so drastically from initial DLC plans.",
-      "viewpoints": [
-        {
-          "stance": "Appreciation for Shorter Runtime",
-          "detail": "Many players on social media are thrilled that the game targets a 20 to 25-hour completion time instead of demanding hundreds of hours. This concise scope makes a sprawling RPG feel much more manageable for busy adults."
-        },
-        {
-          "stance": "Excitement for Vertical Traversal",
-          "detail": "Community discussions highlight enthusiasm for the addition of grappling hooks and gliding wings in a Skyrim-style RPG. Exploring a vertical world with floating islands is seen as a refreshing twist for the genre."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Tainted Grail: A King Foretold",
-    "gameScale": "AA",
-    "fanbaseScore": 6,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Spring 2027",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Rock Paper Shotgun",
-    "url": "https://www.rockpapershotgun.com/tainted-grail-a-king-foretold-is-the-final-entry-in-the-skyrim-esque-rpg-series-upping-the-wyrdness-by-making-its-open-world-a-more-vertical-climbing-challenge",
-    "image": "https://assetsio.gnwcdn.com/tainted-grail-a-king-foretold.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-16T13:30:00.000Z"
   }
 ]

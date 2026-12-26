@@ -1,4 +1,16 @@
 {
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/6f4dc2bfc34f503b0cdd5f768c28970e7443956e/ss_6f4dc2bfc34f503b0cdd5f768c28970e7443956e.1920x1080.jpg?t=1796847027::fable": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a stunning, high-quality in-game screenshot depicting a fantasy castle and a character on horseback, perfectly capturing the whimsical and grand aesthetic associated w",
+    "checkedAt": "2026-12-26T14:02:22.600Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/XaX7DkdMjjXCtTcP8dKPjC-1920-80.jpg::topic:blood-love-steam-machi": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image directly depicts a Steam Machine console setup with gaming hardware and a UI in the background, making it perfectly relevant and visually engaging for an opinion piece ab",
+    "checkedAt": "2026-12-26T14:02:01.952Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-of-time-great-deku-tree-and-link.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::the legend of zelda: ocarina of time": {
     "ok": true,
     "score": 9,
@@ -1589,12 +1601,6 @@
     "reason": "The image features high-quality key art from Star Wars: Knights of the Old Republic, displaying a character with a double-bladed yellow lightsaber in a sharp, vibrant, and well-com",
     "checkedAt": "2026-12-16T18:03:39.004Z"
   },
-  "https://assetsio.gnwcdn.com/tainted-grail-a-king-foretold.jpg?width=1200&quality=85&format=jpg&auto=webp::tainted grail: a king foretold": {
-    "ok": true,
-    "score": 9,
-    "reason": "The screenshot shows in-game first-person action that directly matches the Skyrim-esque and verticality themes mentioned in the headline for Tainted Grail: A King Foretold. The com",
-    "checkedAt": "2026-12-16T18:02:03.638Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/o9tP4wjvnzfaShCeWxMMZH-1920-80.jpg::topic:merge-saudi-arabi-savvy": {
     "ok": true,
     "score": 8,
@@ -2603,6 +2609,12 @@
     "reason": "The image is a high-quality, vibrant Grand Theft Auto 6 screenshot showing Vice City at dusk with police lights and a yacht, perfectly matching the headline topic.",
     "checkedAt": "2026-12-16T18:02:15.477Z"
   },
+  "https://assetsio.gnwcdn.com/tainted-grail-a-king-foretold.jpg?width=1200&quality=85&format=jpg&auto=webp::tainted grail: a king foretold": {
+    "ok": true,
+    "score": 9,
+    "reason": "The screenshot shows in-game first-person action that directly matches the Skyrim-esque and verticality themes mentioned in the headline for Tainted Grail: A King Foretold. The com",
+    "checkedAt": "2026-12-16T18:02:03.638Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ciri-the-witcher-4-eyes.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::the witcher 4": {
     "ok": false,
     "score": 4,
@@ -3412,11 +3424,5 @@
     "score": 3,
     "reason": "The image features a close-up character render likely from Witchfire, making it topically relevant, but it is extremely dark, poorly lit, and features an awkward low-angle head cro",
     "checkedAt": "2026-12-12T14:04:40.516Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj.jpg::bioshock": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-fidelity, atmospheric in-game screenshot depicting a Splicer character in an art deco setting that strongly evokes the updated visual style of Rapture for",
-    "checkedAt": "2026-12-12T12:02:25.928Z"
   }
 }
