@@ -1643,12 +1643,6 @@
     "reason": "The image features high-quality promotional or in-game artwork from Grand Theft Auto 6, perfectly matching the headline about the game's music and themes. It is visually striking, ",
     "checkedAt": "2026-12-17T12:02:13.730Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/5uNkwGqXjukZ7npdorkcVS-1920-80.jpg::exodus": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a high-quality, sharp character close-up from the sci-fi RPG Exodus, perfectly aligning with the article's topic and maintaining strong visual appeal.",
-    "checkedAt": "2026-12-17T04:02:07.047Z"
-  },
   "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -2728,6 +2722,12 @@
     "score": 9,
     "reason": "The image features an official promotional screenshot from Bungie's Marathon, clearly depicting a Runner character with strong blue tones and glowing red eyes, making it highly rel",
     "checkedAt": "2026-12-17T08:02:02.503Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/5uNkwGqXjukZ7npdorkcVS-1920-80.jpg::exodus": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features a high-quality, sharp character close-up from the sci-fi RPG Exodus, perfectly aligning with the article's topic and maintaining strong visual appeal.",
+    "checkedAt": "2026-12-17T04:02:07.047Z"
   },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/path-of-exile-2-post-release-patch-notes-shadow-duelist-changes-conquerors-league.jpg::path of exile 2": {
     "ok": true,
