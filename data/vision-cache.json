@@ -1,4 +1,40 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/project-gg-teaser.png?w=1200&h=675&fit=crop&fm=webp&q=85::project g.g.": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an official screenshot/teaser element directly associated with PlatinumGames and Project G.G., showing the studio logo and fitting the article topic about the st",
+    "checkedAt": "2026-12-27T16:05:24.984Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Sugar-Lies-Switch_12-25-26.jpg::nintendo switch 2": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features promotional key art for a game releasing in 2027 on Nintendo Switch, perfectly fitting the article topic about wishlisting upcoming Switch 2 / Switch games for 2",
+    "checkedAt": "2026-12-27T16:05:03.446Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/fables-1280x728.jpg::fable": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a high-quality in-game screenshot from Fable, clearly showing two characters interacting in a colorful, detailed setting that fits the article's tone regarding marriag",
+    "checkedAt": "2026-12-27T16:04:52.293Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/dntyB9wTmKY7ttJdnmfura-1920-80.jpg::silent hill: townfall": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image shows a high-detail in-game cutscene screenshot from Silent Hill: Townfall featuring a character's face. It is clear, sharp, and directly fits the game and topic of the a",
+    "checkedAt": "2026-12-27T16:04:15.102Z"
+  },
+  "https://assetsio.gnwcdn.com/world-of-warcraft-skyborne-jpg.jpg?width=1200&quality=85&format=jpg&auto=webp::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image depicts a blue-skinned sci-fi or fantasy character with glowing yellow eyes, which is completely unrelated to Professor Layton and the New World of Steam, a puzzle-advent",
+    "checkedAt": "2026-12-27T16:03:49.809Z"
+  },
+  "https://assetsio.gnwcdn.com/EG26_EOY_Header_40-31.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:eurog-best-2026-count": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a well-designed compilation graphic directly matching an article about Eurogamer's best games countdown, featuring multiple recognizable characters and vibrant collage",
+    "checkedAt": "2026-12-27T16:02:01.146Z"
+  },
   "https://assetsio.gnwcdn.com/EG26_EOY_Header_40-31.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:50-best-2026-ranke": {
     "ok": true,
     "score": 9,
@@ -1421,12 +1457,6 @@
     "reason": "The image depicts a massive, action-packed battle scene directly matching Warhammer 40,000: Dawn of War 4. It is vibrant, well-composed, high resolution, and captures the chaotic s",
     "checkedAt": "2026-12-19T12:02:58.735Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/fbcc354766866314c13b429b3d14aabfda4ec3ef/ss_fbcc354766866314c13b429b3d14aabfda4ec3ef.1920x1080.jpg?t=1797579352::professor layton and the new world of steam": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features direct, high-quality gameplay from Professor Layton and the New World of Steam, showing an intricate puzzle interface and steampunk aesthetics, making it fully r",
-    "checkedAt": "2026-12-19T08:02:35.714Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg::queen's domain": {
     "ok": true,
     "score": 8,
@@ -1450,12 +1480,6 @@
     "score": 9,
     "reason": "The image features official key art of Alundra, perfectly matching the primary game and the article's topic about the classic PS1 RPG appearing on Steam. The artwork is vibrant, sh",
     "checkedAt": "2026-12-19T06:02:19.958Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-HEAVEN-Demo_12-17-26.jpg::stranger than heaven": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art for STRANGER THAN HEAVEN along with the game's title and 'PROLOGUE DEMO' text, matching the headline perfectly and offering sharp, professional ",
-    "checkedAt": "2026-12-19T04:02:20.852Z"
   },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Ever-After-Again-Date_12-17-26.jpg::ever after again: a stories adventure": {
     "ok": true,
@@ -1589,12 +1613,6 @@
     "reason": "The image depicts a high-quality in-game cutscene from Grand Theft Auto 6 featuring the protagonist Lucia holding a firearm. While the headline is about official figures, using a h",
     "checkedAt": "2026-12-17T22:02:00.660Z"
   },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/Conscript-DC_12-17-26.jpg::conscript": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art for CONSCRIPT Director's Cut, perfectly matching the headline and game with clear, high-quality visuals and good composition.",
-    "checkedAt": "2026-12-17T20:03:01.674Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/zBXjPfrsDijbDn8itHz9CE.jpg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -1654,6 +1672,102 @@
     "score": 10,
     "reason": "The image features an official, high-quality cutscene shot or key art from The Witcher 4 showing Ciri holding a sword, perfectly matching the article's subject matter and headline.",
     "checkedAt": "2026-12-14T18:03:32.886Z"
+  },
+  "https://assetsio.gnwcdn.com/wiedzmin-4-headline-steam2.jpg?width=1200&quality=85&format=jpg&auto=webp::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts Lady Gaga from American Horror Story, which has nothing to do with Professor Layton and the New World of Steam.",
+    "checkedAt": "2026-12-27T16:03:41.863Z"
+  },
+  "https://assetsio.gnwcdn.com/steam_ROoZJs3.jpg?width=1200&quality=85&format=jpg&auto=webp::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image shows a generic collage of various Steam game tiles and the Steam logo rather than official key art or screenshots specifically for Professor Layton and the New World of ",
+    "checkedAt": "2026-12-27T16:03:37.162Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/world-of-warcraft-forever-raid-logs-netease-wow-china-group-leaders.jpg::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a character from World of Warcraft, which is completely unrelated to Professor Layton and the New World of Steam.",
+    "checkedAt": "2026-12-27T16:03:33.259Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-1-health-damage-reworks-blizzard-mmorpg.jpg::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts characters from World of Warcraft, which is completely unrelated to Professor Layton and the New World of Steam.",
+    "checkedAt": "2026-12-27T16:03:31.470Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/dan-houser-absurdaverse-open-world-action-adventure-game-smilegate.jpg::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features an unrelated illustration style and characters that do not belong to Professor Layton and the New World of Steam, making it completely irrelevant to the article.",
+    "checkedAt": "2026-12-27T16:03:11.164Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/gray-zone-warfare-breakthrough-update-patch-notes-realistic-tactical-fps-game-steam-madfinger.jpg::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a military tactical shooter character, which is completely unrelated to Professor Layton and the New World of Steam.",
+    "checkedAt": "2026-12-27T16:03:06.364Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/dungeons-and-dragons-long-rest-tavern-cozy-dnd-game-new-steam-demo-preview.jpg::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image depicts a fantasy character drinking from a mug, which appears to be from a completely different game (likely an MMORPG or fantasy title) and is completely unrelated to P",
+    "checkedAt": "2026-12-27T16:03:02.964Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-3-raid-reset-times.jpg::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts a dragon creature from an entirely different game or franchise, completely unrelated to Professor Layton and the New World of Steam.",
+    "checkedAt": "2026-12-27T16:02:57.318Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rimworld-update-1-7-new-game-engine-performance-improvements.jpg::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image depicts a sci-fi character that does not match Professor Layton and the New World of Steam, making it irrelevant to the article.",
+    "checkedAt": "2026-12-27T16:02:52.484Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-7-class-tuning-balance-changes-blizzard-mmorpg.jpg::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image features an unrelated character from a completely different game (World of Warcraft) and does not depict Professor Layton and the New World of Steam.",
+    "checkedAt": "2026-12-27T16:02:48.112Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-podcast-raid-design-blizzard-mmorpg.jpg::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image shows a character in heavy fantasy armor, which belongs to an entirely different franchise (resembling World of Warcraft) and is completely unrelated to Professor Layton ",
+    "checkedAt": "2026-12-27T16:02:44.121Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/back-4-blood-2-closed-beta-test-sequel-spotted-steam-backend-left-4-dead-spiritual-successor.jpg::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts a character holding a gun from an unrelated shooter game, which does not match Professor Layton and the New World of Steam.",
+    "checkedAt": "2026-12-27T16:02:38.859Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-new-raids-oraxias-lair.jpg::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image depicts a dragon creature from an entirely different game (likely World of Warcraft or similar MMORPG), whereas the article is about Professor Layton and the New World of",
+    "checkedAt": "2026-12-27T16:02:37.184Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/World-of-warcraft-forever-wow-hardcore-realms-1.jpg::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a character from World of Warcraft, which is completely unrelated to Professor Layton and the New World of Steam.",
+    "checkedAt": "2026-12-27T16:02:29.105Z"
+  },
+  "https://assetsio.gnwcdn.com/A-lot-of-Yoshis-racing-in-Mario-Kart-World.jpg?width=1200&quality=85&format=jpg&auto=webp::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features characters from Mario Kart rather than Professor Layton and the New World of Steam, making it completely irrelevant to the article.",
+    "checkedAt": "2026-12-27T16:02:24.609Z"
+  },
+  "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=1200&quality=85&format=jpg&auto=webp::professor layton and the new world of steam": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image depicts World of Warcraft, which is completely unrelated to Professor Layton and the New World of Steam.",
+    "checkedAt": "2026-12-27T16:02:07.894Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25098980/image_w1280.jpg?q=85&fit=crop&w=1200&dpr=1&h=675&fm=webp::topic:battl-royal-inspi-moder": {
     "ok": false,
@@ -2483,6 +2597,12 @@
     "reason": "The image features a colorful Marvel logo and aesthetic, which is completely unrelated to Grand Theft Auto 6 or the specific guide mentioned in the headline.",
     "checkedAt": "2026-12-19T10:01:43.384Z"
   },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/fbcc354766866314c13b429b3d14aabfda4ec3ef/ss_fbcc354766866314c13b429b3d14aabfda4ec3ef.1920x1080.jpg?t=1797579352::professor layton and the new world of steam": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features direct, high-quality gameplay from Professor Layton and the New World of Steam, showing an intricate puzzle interface and steampunk aesthetics, making it fully r",
+    "checkedAt": "2026-12-19T08:02:35.714Z"
+  },
   "https://kotaku.com/app/uploads/2026/12/GTA-6-Taiwan-flag-from-Threads-post-1280x720.jpg::grand theft auto 6": {
     "ok": true,
     "score": 8,
@@ -2494,6 +2614,12 @@
     "score": 2,
     "reason": "The image shows a modified or fan-made meme screenshot featuring Star Wars AT-ST walkers and sci-fi elements on a beach rather than legitimate Grand Theft Auto 6 gameplay, and the ",
     "checkedAt": "2026-12-19T08:01:53.944Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-HEAVEN-Demo_12-17-26.jpg::stranger than heaven": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art for STRANGER THAN HEAVEN along with the game's title and 'PROLOGUE DEMO' text, matching the headline perfectly and offering sharp, professional ",
+    "checkedAt": "2026-12-19T04:02:20.852Z"
   },
   "https://www.gamespot.com/wp-content/uploads/2026/12/firstlightbond.jpg?w=1200::007 first light": {
     "ok": false,
@@ -2692,6 +2818,12 @@
     "score": 3,
     "reason": "The image features a character from The Witcher universe, but the article's primary subject and focus game is Grand Theft Auto 6, making this image topically irrelevant despite bei",
     "checkedAt": "2026-12-17T22:02:20.766Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Conscript-DC_12-17-26.jpg::conscript": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features official key art for CONSCRIPT Director's Cut, perfectly matching the headline and game with clear, high-quality visuals and good composition.",
+    "checkedAt": "2026-12-17T20:03:01.674Z"
   },
   "https://cdn.mos.cms.futurecdn.net/GiHMgpjWfcavDaW57cSuHF.jpg::grand theft auto 6": {
     "ok": false,
@@ -3466,41 +3598,5 @@
     "score": 8,
     "reason": "The image features an in-game screenshot of Grand Theft Auto 6, depicting Jason inside a store holding a sandwich, which is highly relevant to the article and visually clear and ap",
     "checkedAt": "2026-12-13T20:01:50.431Z"
-  },
-  "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality in-game screenshot/cutscene from Grand Theft Auto 6, showing a character in a dramatic setting with excellent lighting, making it highly relevant and vi",
-    "checkedAt": "2026-12-13T20:01:48.916Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lady-gaga-witcher-4.png?w=1200&h=675&fit=crop&fm=webp&q=85::the witcher 4": {
-    "ok": false,
-    "score": 1,
-    "reason": "The image features Lady Gaga from a live-action production or music video rather than The Witcher 4 or The Witcher 3, making it completely irrelevant to the article topic.",
-    "checkedAt": "2026-12-13T20:01:40.265Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/W5734Y9sbGgVqVEejKtj9a-1920-80.jpg::armored core 6: fires of rubicon": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly shows an in-game boss fight from Armored Core VI, matching the article's topic about a streamer fighting a boss. It is a sharp, well-composed, and dynamic screens",
-    "checkedAt": "2026-12-13T18:02:00.577Z"
-  },
-  "https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=1200&quality=85&format=jpg&auto=webp::persona 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly features promotional artwork and the logo for Persona 6, making it topically relevant and visually striking for an article discussing its appearance at The Game A",
-    "checkedAt": "2026-12-13T18:01:51.683Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/dQcQxtUhjK7tpNhFNpfj2T-1920-80.png::hollow knight: silksong": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an authentic, high-quality in-game screenshot from Hollow Knight: Silksong featuring Hornet. It directly fits the guide headline and maintains the game's distinctive a",
-    "checkedAt": "2026-12-13T16:02:39.948Z"
-  },
-  "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=1200&quality=85&format=jpg&auto=webp::topic:sega-asks-vote-class": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly shows a voting screen featuring various classic Sega franchises directly related to the article about the Sega Universe 2027 Lineup poll. The visual quality is cl",
-    "checkedAt": "2026-12-13T16:01:37.704Z"
   }
 }
