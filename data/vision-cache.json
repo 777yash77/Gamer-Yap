@@ -1,4 +1,10 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sephiroth-fortnite.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::fortnite": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly shows the Sephiroth character skin rendered in the Fortnite engine against a recognizable Fortnite island background, perfectly matching the article headline abou",
+    "checkedAt": "2026-12-27T22:01:54.950Z"
+  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Bringer-Mobile-Tech-Alpha_12-27-26.jpg::bringer": {
     "ok": true,
     "score": 9,
@@ -1313,12 +1319,6 @@
     "reason": "The image clearly shows gameplay or character art from the game Megabonk, featuring the distinctive low-poly ape character wearing sunglasses, making it topically relevant and visu",
     "checkedAt": "2026-12-20T14:02:33.731Z"
   },
-  "https://cdn.mos.cms.futurecdn.net/3yhvmXABMTiUYvTKkm3X27-1920-80.jpg::world of warcraft": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly depicts a character from World of Warcraft in a snowy environment, fitting the theme of the article regarding the permadeath mode update. The composition and colo",
-    "checkedAt": "2026-12-20T12:02:36.855Z"
-  },
   "https://www.gematsu.com/wp-content/uploads/2026/12/Rabi-x-Laby-Forgotten-Story_12-18-26.jpg::rabi x laby: the forgotten story": {
     "ok": true,
     "score": 9,
@@ -1582,12 +1582,6 @@
     "score": 8,
     "reason": "The image features concept art of a fantasy humanoid creature with distinct features, which fits the headline about a newly revealed playable species in Guild Wars 3. The artwork i",
     "checkedAt": "2026-12-18T10:03:21.374Z"
-  },
-  "https://kotaku.com/app/uploads/2026/12/injustice3.jpg::injustice 3": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features Superman and Batman in a dynamic stance that strongly aligns with the Injustice franchise themes (Regime Superman with glowing red eyes standing behind Batman), ",
-    "checkedAt": "2026-12-18T06:02:12.718Z"
   },
   "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -2471,6 +2465,12 @@
     "reason": "The image features a striking, high-quality in-game cutscene character portrait that fits the atmospheric aesthetic of 'Stranger Than Heaven'. It is visually appealing, sharp, well",
     "checkedAt": "2026-12-20T12:02:52.700Z"
   },
+  "https://cdn.mos.cms.futurecdn.net/3yhvmXABMTiUYvTKkm3X27-1920-80.jpg::world of warcraft": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly depicts a character from World of Warcraft in a snowy environment, fitting the theme of the article regarding the permadeath mode update. The composition and colo",
+    "checkedAt": "2026-12-20T12:02:36.855Z"
+  },
   "https://www.gamespot.com/wp-content/uploads/2026/09/Marathon-runner.jpg?w=1200::marathon": {
     "ok": true,
     "score": 9,
@@ -2848,6 +2848,12 @@
     "score": 8,
     "reason": "The image directly shows the new fire system and fuel-selection UI mechanics discussed in the article, making it highly relevant. Although it contains UI menus, the in-game scene i",
     "checkedAt": "2026-12-18T08:03:37.237Z"
+  },
+  "https://kotaku.com/app/uploads/2026/12/injustice3.jpg::injustice 3": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Superman and Batman in a dynamic stance that strongly aligns with the Injustice franchise themes (Regime Superman with glowing red eyes standing behind Batman), ",
+    "checkedAt": "2026-12-18T06:02:12.718Z"
   },
   "https://kotaku.com/app/uploads/2026/12/trails-3.jpg::trails": {
     "ok": true,
@@ -3592,11 +3598,5 @@
     "score": 9,
     "reason": "The image features an official in-game screenshot/cutscene from Armed Fantasia, showing the protagonist wielding a weapon, which is directly relevant to the article and visually st",
     "checkedAt": "2026-12-14T08:02:09.013Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/QRtkHyqE2jDm6nwbNrUkbV-1920-80.jpg::state of decay 3": {
-    "ok": true,
-    "score": 9,
-    "reason": "This is an official, high-quality in-game screenshot/key art from State of Decay 3 showing a survivor facing off against zombies, fitting the game and article topic perfectly while",
-    "checkedAt": "2026-12-14T06:02:27.187Z"
   }
 }
