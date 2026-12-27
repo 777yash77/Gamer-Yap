@@ -1,4 +1,40 @@
 {
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Bringer-Mobile-Tech-Alpha_12-27-26.jpg::bringer": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an attractive high-quality character render from the game Bringer, fitting the article about its mobile tech alpha nicely despite minor work-in-progress text in the co",
+    "checkedAt": "2026-12-27T20:04:36.623Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/10/AION-2-codes.jpg::resident evil code: veronica": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features fantasy character art that is completely unrelated to Resident Evil Code: Veronica, making it irrelevant despite its artistic quality.",
+    "checkedAt": "2026-12-27T20:04:20.361Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/htMfhRxpTQ2dZPcMDCVZhU-1920-80.jpg::final fantasy xiv": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features Doja Cat, who is explicitly mentioned in the headline regarding her public criticism of Square Enix, making it highly relevant and visually compelling.",
+    "checkedAt": "2026-12-27T20:03:05.972Z"
+  },
+  "https://assetsio.gnwcdn.com/best-of-2026-header-onimusha.jpg?width=1200&quality=85&format=jpg&auto=webp::onimusha: way of the sword": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an in-game cinematic cutscene shot from Onimusha: Way of the Sword, fitting the article's focus on the final boss fight. The composition has strong emotional imp",
+    "checkedAt": "2026-12-27T20:02:43.956Z"
+  },
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875580/636e604435af8a62f88589f15c8ef24f38000e51/ss_636e604435af8a62f88589f15c8ef24f38000e51.1920x1080.jpg?t=1797527209::mina the hollower": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is a clean, sharp, and vibrant in-game screenshot of Mina The Hollower, directly matching the primary game for the opinion piece comparing it to a Zelda game. The pixel a",
+    "checkedAt": "2026-12-27T20:02:14.523Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/TiFXLx436hauFoJUnuwmgG-1920-80.jpg::topic:bette-devel-embra-secre": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features an artistic depiction of an armored adventurer exploring ancient ruins, perfectly capturing the sense of discovery, secrets, and hidden content discussed in the ",
+    "checkedAt": "2026-12-27T20:01:55.549Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/TiFXLx436hauFoJUnuwmgG-1920-80.jpg::topic:bette-they-don-worry": {
     "ok": true,
     "score": 8,
@@ -1289,12 +1325,6 @@
     "reason": "The image features official, high-quality key art for 'Rabi x Laby: The Forgotten Story', showing the game's title logo and main characters in a vibrant, sharp, and visually appeal",
     "checkedAt": "2026-12-20T08:02:21.639Z"
   },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/Everholme-Console_12-17-26.jpg::everholm": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image is official, highly vibrant, and charming key art for Everholm featuring the game's title, characters, and environment, making it a perfect fit for the headline.",
-    "checkedAt": "2026-12-20T06:01:57.766Z"
-  },
   "https://cdn.mos.cms.futurecdn.net/qLPx2oUXGMtiS7tpZwsSMk.jpg::topic:1990s-dial-doom-servi": {
     "ok": true,
     "score": 8,
@@ -1559,29 +1589,11 @@
     "reason": "The image features Superman and Batman in a dynamic stance that strongly aligns with the Injustice franchise themes (Regime Superman with glowing red eyes standing behind Batman), ",
     "checkedAt": "2026-12-18T06:02:12.718Z"
   },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-lucia-holds-gun.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is an official, high-quality promotional screenshot from Grand Theft Auto 6 featuring the protagonist Lucia holding a gun, making it extremely relevant and visually compe",
-    "checkedAt": "2026-12-18T00:02:08.320Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-take-steroids-decline-decision-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly shows Lucia from GTA 6 outside a gym looking muscular and fit, fitting the 'Making Gainz' mission headline perfectly with high visual fidelity and good compositio",
-    "checkedAt": "2026-12-17T22:02:39.566Z"
-  },
   "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 8,
     "reason": "The image depicts a high-quality in-game cutscene from Grand Theft Auto 6 featuring the protagonist Lucia holding a firearm. While the headline is about official figures, using a h",
     "checkedAt": "2026-12-17T22:02:00.660Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/zBXjPfrsDijbDn8itHz9CE.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a high-quality in-game character model and scene from Grand Theft Auto 6, perfectly matching the article's subject with sharp visual fidelity and engaging compos",
-    "checkedAt": "2026-12-17T20:02:54.612Z"
   },
   "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
@@ -1618,6 +1630,66 @@
     "score": 10,
     "reason": "The image features an official, high-quality cutscene shot or key art from The Witcher 4 showing Ciri holding a sword, perfectly matching the article's subject matter and headline.",
     "checkedAt": "2026-12-14T18:03:32.886Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/10/roblox-drift-36-codes.jpg::resident evil code: veronica": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image features a Roblox avatar and unrelated graphics instead of Resident Evil Code: Veronica.",
+    "checkedAt": "2026-12-27T20:04:15.222Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/10/roblox-wanted-codes.jpg::resident evil code: veronica": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image features a Roblox avatar with a Matrix t-shirt, which is completely unrelated to Resident Evil Code: Veronica and has poor visual appeal for a professional gaming news ar",
+    "checkedAt": "2026-12-27T20:04:07.364Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/evil-crawling-things-codes-pcgn.jpg::resident evil code: veronica": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image shows a Roblox avatar instead of Resident Evil Code: Veronica, making it completely irrelevant and visually inappropriate for the article.",
+    "checkedAt": "2026-12-27T20:03:50.360Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/throw-a-friend-for-monsters-codes-one.jpg::resident evil code: veronica": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image depicts a Roblox game scene, which is completely unrelated to Resident Evil Code: Veronica.",
+    "checkedAt": "2026-12-27T20:03:48.654Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/adopt-me-codes-header-pcgn.jpeg::resident evil code: veronica": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image shows an unrelated Roblox-style avatar in front of presents, which has nothing to do with Resident Evil Code: Veronica.",
+    "checkedAt": "2026-12-27T20:03:41.047Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/throw-food-for-baddies-codes-pcgn.jpg::resident evil code: veronica": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image depicts a Roblox avatar resembling an anime character in a generic blocky environment, which is completely unrelated to Resident Evil Code: Veronica.",
+    "checkedAt": "2026-12-27T20:03:35.637Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2023/11/zzz-codes-billy.jpg::resident evil code: veronica": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features a character from an unrelated franchise (likely Zenless Zone Zero or a similar anime-style action game) rather than Resident Evil Code: Veronica, making it compl",
+    "checkedAt": "2026-12-27T20:03:32.682Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/practical-basketball-codes-header-pcgn.jpeg::resident evil code: veronica": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image shows a Roblox-style basketball game, which has no relevance to Resident Evil Code: Veronica.",
+    "checkedAt": "2026-12-27T20:03:29.214Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/YVi67A2AP6U5rdbCTp74AK.jpg::topic:may-not-most-power": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image is relevant because the article is about the Asus ROG Ally X20 hardware, but it is not attractive for a clean thumbnail due to the awkward composition, overlaid author gr",
+    "checkedAt": "2026-12-27T20:02:29.770Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/YVi67A2AP6U5rdbCTp74AK-1920-80.jpg::topic:may-not-most-power": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image is relevant to the hardware article, but it features disruptive third-party website badges, award stamps, and author headshots that ruin the clean widescreen thumbnail pr",
+    "checkedAt": "2026-12-27T20:02:25.113Z"
   },
   "https://assetsio.gnwcdn.com/wiedzmin-4-headline-steam2.jpg?width=1200&quality=85&format=jpg&auto=webp::professor layton and the new world of steam": {
     "ok": false,
@@ -2447,6 +2519,12 @@
     "reason": "The article is about fantasy miniseries/television shows, but Gamer Yap is a gaming publication and the image shows live-action actors from a TV series rather than gaming content, ",
     "checkedAt": "2026-12-20T08:02:31.910Z"
   },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Everholme-Console_12-17-26.jpg::everholm": {
+    "ok": true,
+    "score": 10,
+    "reason": "The image is official, highly vibrant, and charming key art for Everholm featuring the game's title, characters, and environment, making it a perfect fit for the headline.",
+    "checkedAt": "2026-12-20T06:01:57.766Z"
+  },
   "https://cdn.mos.cms.futurecdn.net/cLDGhcbcyPNKSiShp9zEsA.jpg::topic:1990s-dial-doom-servi": {
     "ok": false,
     "score": 2,
@@ -2783,6 +2861,12 @@
     "reason": "The image relates to the Steam Winter Sale, making it topically relevant, but it features loud YouTube-style green dollar sign overlays that make it look cluttered and cheap, viola",
     "checkedAt": "2026-12-18T02:02:33.458Z"
   },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-lucia-holds-gun.jpg?q=85&fit=crop&w=1200&h=675&dpr=2&fm=webp::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image is an official, high-quality promotional screenshot from Grand Theft Auto 6 featuring the protagonist Lucia holding a gun, making it extremely relevant and visually compe",
+    "checkedAt": "2026-12-18T00:02:08.320Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason2.JPG?fit=crop&w=1200&h=675&fm=webp&q=85::grand theft auto 6": {
     "ok": false,
     "score": 4,
@@ -2794,6 +2878,12 @@
     "score": 4,
     "reason": "Although the image has decent visual fidelity featuring an explosion on a rooftop, the person pictured does not match Grand Theft Auto 6 characters or official media, making it irr",
     "checkedAt": "2026-12-18T00:01:58.937Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-take-steroids-decline-decision-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image clearly shows Lucia from GTA 6 outside a gym looking muscular and fit, fitting the 'Making Gainz' mission headline perfectly with high visual fidelity and good compositio",
+    "checkedAt": "2026-12-17T22:02:39.566Z"
   },
   "https://kotaku.com/app/uploads/2026/12/gtaending-1280x720.jpg::grand theft auto 6": {
     "ok": false,
@@ -2812,6 +2902,12 @@
     "score": 9,
     "reason": "The image features official key art for CONSCRIPT Director's Cut, perfectly matching the headline and game with clear, high-quality visuals and good composition.",
     "checkedAt": "2026-12-17T20:03:01.674Z"
+  },
+  "https://cdn.mos.cms.futurecdn.net/zBXjPfrsDijbDn8itHz9CE.jpg::grand theft auto 6": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features a high-quality in-game character model and scene from Grand Theft Auto 6, perfectly matching the article's subject with sharp visual fidelity and engaging compos",
+    "checkedAt": "2026-12-17T20:02:54.612Z"
   },
   "https://cdn.mos.cms.futurecdn.net/GiHMgpjWfcavDaW57cSuHF.jpg::grand theft auto 6": {
     "ok": false,
@@ -3502,101 +3598,5 @@
     "score": 9,
     "reason": "This is an official, high-quality in-game screenshot/key art from State of Decay 3 showing a survivor facing off against zombies, fitting the game and article topic perfectly while",
     "checkedAt": "2026-12-14T06:02:27.187Z"
-  },
-  "https://assetsio.gnwcdn.com/MSFT-blood-2_TA2utcq.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:micro-defen-human-right": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image directly depicts a protest scene at the Microsoft campus involving red paint/liquid, perfectly aligning with an article about developers calling for an Xbox boycott and M",
-    "checkedAt": "2026-12-14T06:01:37.508Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dr-doom-avengers-fortnite.jpg?q=85&fit=crop&w=1200&dpr=2&h=675&fm=webp::fortnite": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly features Fortnite characters and Doctor Doom, perfectly tying into the Avengers collaboration theme of the article with high visual appeal.",
-    "checkedAt": "2026-12-14T04:02:49.880Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday.jpg?fit=crop&w=1200&h=675&fm=webp&q=85::fortnite": {
-    "ok": false,
-    "score": 1,
-    "reason": "The image features a live-action actor (Sir Ian McKellen) from an unrelated franchise rather than Fortnite or Avengers: Doomsday, failing both relevance and attractiveness rules.",
-    "checkedAt": "2026-12-14T04:02:44.602Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::fortnite": {
-    "ok": false,
-    "score": 1,
-    "reason": "The image features an actor (Ian McKellen) from an unrelated franchise rather than anything related to Fortnite or Avengers: Doomsday gameplay/collaboration.",
-    "checkedAt": "2026-12-14T04:02:40.747Z"
-  },
-  "https://www.gematsu.com/wp-content/uploads/2026/12/Halo-Firefight_12-12-26.jpg::halo: campaign evolved": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is high-quality key art featuring multiple Spartans in combat, perfectly fitting a Halo update story like Firefight. It is vibrant, dynamic, and visually engaging.",
-    "checkedAt": "2026-12-14T04:02:31.274Z"
-  },
-  "https://assetsio.gnwcdn.com/MSFT-blood-2_TA2utcq.jpg?width=1200&quality=85&format=jpg&auto=webp::topic:take-human-right-serio": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image directly depicts the subject of the headline regarding protests against Microsoft's involvement in political issues, making it topically relevant. Visually, the outdoor p",
-    "checkedAt": "2026-12-14T04:02:22.192Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::rainbow six mobile": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art for Rainbow Six Mobile, showing recognizable operators in front of a breaching charge. It is sharp, well-composed, visually appealing, and highl",
-    "checkedAt": "2026-12-14T04:01:56.516Z"
-  },
-  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21852109/thrawn_treason_interview_tall.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:star-wars-offic-bring": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Grand Admiral Thrawn, directly tying into the headline about Star Wars bringing back Thrawn and Ezra for a new release. The artwork is high quality, visually str",
-    "checkedAt": "2026-12-14T04:01:47.402Z"
-  },
-  "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=1200&quality=85&format=jpg&auto=webp::until dawn 2": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features a high-quality, cinematic character close-up from Until Dawn 2 showing realistic lighting and emotional depth, fitting the horror theme well, though it is a tigh",
-    "checkedAt": "2026-12-14T02:02:46.481Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg::doom": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image features the iconic original key art for Doom, which is perfectly relevant to an article discussing the history, creation, and technical aspects of the original game. The",
-    "checkedAt": "2026-12-14T02:02:29.713Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/KH4_TGA_4K_3.jpg?w=1200::kingdom hearts 4": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Vincent Valentine as he appears in Kingdom Hearts 4, perfectly matching the headline and the primary game. It is a sharp, high-quality, and visually striking cut",
-    "checkedAt": "2026-12-14T02:02:15.557Z"
-  },
-  "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, official-looking in-game screenshot or cutscene from Grand Theft Auto 6 showing characters inside a car with firearms, which fits the crime and gamepla",
-    "checkedAt": "2026-12-14T02:01:53.510Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/oSkZFntjoJSp2WERSC49od-1920-80.jpg::marathon": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image clearly depicts an atmospheric, sci-fi environment matching the Marathon aesthetic and the update's 'alien and weird' theme, featuring sharp composition, vibrant lighting",
-    "checkedAt": "2026-12-14T00:02:40.494Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/path-of-exile-2-1-0-improvements-transforming-the-arpg-genre.jpg::path of exile 2": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features official key art from Path of Exile 2 showing a sorceress casting fire magic, perfectly matching the game and article headline with high visual appeal.",
-    "checkedAt": "2026-12-13T22:02:46.182Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/tLSMqadpch44gnK34XX8MG-1920-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features characters from Grand Theft Auto 6 in a vibrant club setting, which fits the article's focus on the game's music and soundtrack. It is high quality and visually ",
-    "checkedAt": "2026-12-13T20:02:16.340Z"
-  },
-  "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=1200&quality=85&format=jpg&auto=webp::the simpsons: hit & run": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Homer Simpson and his pink car outside the iconic Simpsons house, perfectly matching the theme of The Simpsons: Hit & Run. It is sharp, vibrant, well-composed, a",
-    "checkedAt": "2026-12-13T20:02:05.069Z"
   }
 }
