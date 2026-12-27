@@ -202,6 +202,157 @@
     "publishedAt": "2026-12-24T08:00:40.000Z"
   },
   {
+    "id": "416bc2db464274fd",
+    "title": "Lego The Incredibles Delisted From Steam Mid-Sale Without Warning",
+    "summary": "Lego: The Incredibles has been abruptly removed from Steam and other digital storefronts while it was featured in a 95% off sale. The sudden delisting highlights the ongoing issue of expiring digital licenses affecting video game preservation.",
+    "content": [
+      "Licensed video games frequently face delisting when their distribution rights expire, but the lack of advance warning often catches the gaming community off guard. Lego: The Incredibles, a 2018 title adapting both Pixar films, has been pulled from Steam and other storefronts without any prior notice given to players or prospective buyers.",
+      "The abrupt removal occurred right in the middle of a massive Steam Winter Sale where the game was heavily discounted by 95%. Gamers who waited to purchase the title to complete their digital Lego collections now have to rely on third-party key resellers if they hope to acquire a copy.",
+      "This situation mirrors previous abrupt removals in the Lego catalog, such as when Lego The Lord of the Rings and The Hobbit were delisted without warning before eventually returning to Steam years later in 2020. Other Lego titles, including online-focused games like Lego Universe, Lego Minifigures Online, and the kart racer Lego 2K Drive, have also faced removal or shut down entirely.",
+      "While users who already own Lego: The Incredibles can still download and play the game through their Steam libraries, the sudden disappearance frustrates fans of physical and digital preservation alike. Whether the game will eventually return to storefronts remains entirely uncertain as licensing agreements dictate its availability."
+    ],
+    "highlights": [
+      "Lego: The Incredibles removed from Steam and other digital storefronts without warning.",
+      "The sudden delisting happened while the game was on sale for 95% off during the Steam Winter Sale.",
+      "Existing owners can still download and play the game despite its removal from the storefront.",
+      "Similar unexpected delistings previously affected Lego Lord of the Rings and The Hobbit."
+    ],
+    "socialPulse": {
+      "sentiment": "Backlash",
+      "viralPlatforms": [
+        "Steam",
+        "Reddit",
+        "X / Twitter"
+      ],
+      "summary": "Players and digital preservation advocates are expressing frustration over the abrupt removal of licensed games without prior warning. Many community members are criticizing the lack of transparency from publishers regarding expiring licenses, while others debate the reliability of digital storefront ownership.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Preservation",
+          "detail": "Many players argue that sudden delistings highlight the major flaws of purely digital distribution models for video games. Consumers feel penalized when games disappear overnight without giving fans a fair chance to purchase them before their licenses expire."
+        },
+        {
+          "stance": "Resigned Realism",
+          "detail": "Other community members point out that this is an inevitable consequence of corporate licensing agreements for movie-tie-in games. Veterans of the platform note that past Lego games have returned eventually, suggesting there is still a small chance of a future comeback."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Lego The Incredibles",
+    "gameScale": "AAA",
+    "fanbaseScore": 7,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Digital Delisting Backlash",
+    "isTrending": false,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale",
+    "image": "https://cdn.mos.cms.futurecdn.net/ow87x43UfLhj9G4EbyBbGZ-1920-80.jpg",
+    "publishedAt": "2026-12-23T23:59:30.000Z"
+  },
+  {
+    "id": "5bdd4a7b3a6a17ae",
+    "title": "Valve Drops 67 Christmas Items Into Deadlock And Breaks Ranked Mode",
+    "summary": "Valve has introduced 67 Christmas-themed items into Deadlock, unexpectedly disrupting the game's competitive ranked mode. Players are reacting to the holiday update as it fundamentally impacts current gameplay balance.",
+    "content": [
+      "Valve has officially surprised the Deadlock community by rolling out a massive update containing 67 Christmas-themed items. The seasonal rollout was not accompanied by the usual competitive safeguards, leading to immediate disruptions across matchmaking.",
+      "Competitive players quickly discovered that the holiday additions introduce heavy mechanical disruptions to the game's ranked mode. Rather than serving as purely cosmetic additions, the sheer volume and nature of the items have upended traditional strategies.",
+      "The unexpected patch has generated significant discussion within the community regarding how seasonal events should be handled in competitive hero shooters. Valve has yet to issue a hotfix or statement addressing the balance concerns raised by ranked participants.",
+      "As the community continues to test the boundaries of these new items, players are left wondering if a rollback or quick patch will arrive before the weekend. For now, the competitive landscape of Deadlock remains heavily impacted by the holiday cheer."
+    ],
+    "highlights": [
+      "Valve adds 67 Christmas-themed items to Deadlock.",
+      "The new additions heavily disrupt the game's ranked mode.",
+      "Players are divided over the impact on competitive balance.",
+      "No official hotfix or statement has been released by Valve yet."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "Discord"
+      ],
+      "summary": "Players are sharing humorous clips and frustration in equal measure as ranked matches are thrown into chaos by the sudden holiday drop. While casual fans appreciate the festive injection of content, competitive grinders are frustrated by the lack of separation between casual and ranked item pools.",
+      "viewpoints": [
+        {
+          "stance": "Casual Fun",
+          "detail": "Many players enjoy the chaotic nature of the new holiday items and welcome the festive spirit into matches. They believe it injects much-needed fun into the gameplay loop while the game is still evolving."
+        },
+        {
+          "stance": "Competitive Integrity",
+          "detail": "Ranked enthusiasts argue that dumping 67 unvetted items directly into competitive modes ruins match integrity. They feel Valve should have isolated the seasonal content to casual queues until balance could be assured."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Deadlock",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "Ranked Mode Disruption",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066",
+    "image": "https://kotaku.com/app/uploads/2026/12/the-broker-1280x720.jpg",
+    "publishedAt": "2026-12-23T23:30:52.000Z"
+  },
+  {
+    "id": "1f076a953ffbbbc8",
+    "title": "Epic Games Uses AI to Build Games While Banning Players Using AI in Fortnite",
+    "summary": "Epic Games is testing new OpenAI tools for internal game development while strictly prohibiting players from utilizing artificial intelligence to play Fortnite. This apparent double standard has sparked intense discussion within the gaming community regarding the ethical boundaries of AI usage.",
+    "content": [
+      "Epic Games has found itself at the center of an industry debate after reports emerged regarding its internal development practices. The company has begun utilizing a new OpenAI tool to assist with various aspects of game creation, testing the limits of what major studios are willing to adopt when it comes to generative technology.",
+      "At the same time, Epic Games maintains a zero-tolerance policy for players attempting to use artificial intelligence or automated machine-learning tools to play Fortnite. The contrast between corporate adoption of AI for profit and development versus strict punitive measures against consumer-side usage has raised eyebrows across the gaming sphere.",
+      "The duality of this approach highlights a broader industry trend where studios embrace generative artificial intelligence to streamline production pipelines and cut costs. Meanwhile, competitive integrity and anti-cheat enforcement remain paramount for multiplayer experiences, leaving little room for players experimenting with similar technologies.",
+      "As artificial intelligence continues to infiltrate both development studios and consumer hardware, questions surrounding hypocrisy and fair usage remain unresolved. The gaming community continues to monitor how major publishers like Epic will balance internal efficiency tools with strict community guidelines."
+    ],
+    "highlights": [
+      "Epic Games is utilizing a new OpenAI tool for internal game development processes.",
+      "The studio maintains a strict ban on players using artificial intelligence tools to play Fortnite.",
+      "The situation highlights a growing gap between corporate AI adoption and consumer restrictions."
+    ],
+    "socialPulse": {
+      "sentiment": "Heated",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Players and developers are fiercely debating the double standard of a major studio utilizing generative AI tools to make games while simultaneously punishing consumers for using similar technologies. Many users on social media argue that if AI is acceptable for corporate cost-cutting and development, it should not be strictly outlawed for player-side assistance or experimentation.",
+      "viewpoints": [
+        {
+          "stance": "Corporate Hypocrisy",
+          "detail": "Many community members argue that it is hypocritical for multi-billion-dollar publishers to use AI to maximize profits while banning players from experimenting with automated tools. Critics feel that rules regarding artificial intelligence should apply equally to creators and consumers alike."
+        },
+        {
+          "stance": "Competitive Integrity",
+          "detail": "On the other side, supporters of the ban point out that game development and competitive multiplayer gameplay are entirely different contexts. Using AI tools to build game assets does not give an unfair competitive advantage in a live match, whereas using AI to play Fortnite directly violates anti-cheat policies."
+        }
+      ]
+    },
+    "category": "Industry",
+    "gameTitle": "Fortnite",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": true,
+    "controversyAngle": "AI Policy Hypocrisy",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
+    "image": "https://kotaku.com/app/uploads/2026/12/terminator-a.jpg",
+    "publishedAt": "2026-12-23T22:30:16.000Z"
+  },
+  {
     "id": "ae88d1a1a0286b5b",
     "title": "Grand Theft Auto 6 Lucia Actor Manni Perez Shines in New Travis Scott Music Video",
     "summary": "Manni Perez, the actor portraying Lucia in Grand Theft Auto 6, stars in a new Travis Scott music video where she kicks ass and brings her iconic character energy to life. Fans are celebrating her appearance as the much-anticipated game continues to dominate gaming culture.",
@@ -9687,156 +9838,5 @@
     "url": "https://www.pcgamer.com/games/rpg/exodus-guide",
     "image": "https://cdn.mos.cms.futurecdn.net/5uNkwGqXjukZ7npdorkcVS-1920-80.jpg",
     "publishedAt": "2026-12-17T01:59:34.000Z"
-  },
-  {
-    "id": "995c9011a79efcd0",
-    "title": "How to Find the Iconic Cuban Hermes From Vice City in GTA 6",
-    "summary": "The classic Cuban Hermes vehicle from Grand Theft Auto: Vice City is making a return in Grand Theft Auto 6. Players looking to track down this fan-favorite car can follow specific in-game location guides to secure the ride.",
-    "content": [
-      "The Cuban Hermes, which stands out as one of the most iconic vehicles from Grand Theft Auto: Vice City, has been confirmed to make a return in the upcoming Grand Theft Auto 6. For longtime fans of the franchise, finding classic vehicles holds a special place in the open-world experience, and Rockstar Games is carrying that tradition forward into the next-gen setting.",
-      "Players eager to secure the car can locate it by exploring specific regions within the game's expansive map. While navigation and exact spawn points require careful exploration, tracking down the Cuban Hermes offers a nostalgic nod to the series' roots in Vice City.",
-      "Alongside vehicle hunts, the community has been actively engaged with broader gaming news surrounding the franchise. Recent discussions have also touched upon industry commentary regarding the feasibility of developing massive titles using modern technology.",
-      "As players continue to dissect every detail of Grand Theft Auto 6 ahead of its launch, guides detailing classic vehicle locations are expected to remain a primary focus for fans hunting down easter eggs and nostalgic throwbacks."
-    ],
-    "highlights": [
-      "The Cuban Hermes returns from GTA Vice City.",
-      "Location details allow players to track down the classic vehicle.",
-      "Offers a nostalgic throwback for longtime franchise fans."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter"
-      ],
-      "summary": "Players are discussing vehicle finds and easter eggs alongside separate industry debates regarding executive comments on AI development. While some fans focus on nostalgic car hunts, others express skepticism toward corporate statements about replicating blockbuster game scopes.",
-      "viewpoints": [
-        {
-          "stance": "Nostalgic Exploration",
-          "detail": "Fans of classic entries are excited to track down returning vehicles like the Cuban Hermes to experience a piece of Vice City nostalgia in the new map."
-        },
-        {
-          "stance": "Industry Skepticism",
-          "detail": "Community members remain cynical about executive claims regarding game development speeds and automated design tools."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/how-to-find-cuban-hermes-gta-6",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-tattoos.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-16T23:14:37.000Z"
-  },
-  {
-    "id": "af21f96306aea5c2",
-    "title": "Classic Halo Lead Joins Activision To Help Build A New Halo Rival",
-    "summary": "A classic Halo lead has moved to Activision to assist in building a new Halo-style experience. Meanwhile, what remains of Halo Studios faces leadership changes as boss Pierre Hintze exits.",
-    "content": [
-      "In a significant industry development, a veteran lead from the classic era of Halo has reportedly transitioned to Activision. Their new mission involves helping the publisher build a major new project within the space.",
-      "This high-profile studio shift comes at a turbulent time for the franchise's original home. Halo Studios is currently undergoing a major restructuring phase following the departure of its studio boss, Pierre Hintze.",
-      "The combination of veteran talent leaving established studios for rival publishers like Activision highlights a broader talent shuffle across major AAA developers. Industry watchers are closely monitoring how these personnel shifts will impact future multiplayer and shooter projects.",
-      "As details regarding Activision's mysterious new title remain sparse, fans of the classic shooter era are hopeful that this experienced leadership can inject fresh life into the genre."
-    ],
-    "highlights": [
-      "A classic Halo franchise lead has joined Activision.",
-      "The developer is helping build a new project at Activision.",
-      "Halo Studios boss Pierre Hintze has exited his role.",
-      "Halo Studios is left under new leadership amidst the restructuring."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers on social media are expressing a mix of nostalgia for the classic Halo days and skepticism about Activision's upcoming projects. Many are discussing what Pierre Hintze's departure means for the future of Halo Studios.",
-      "viewpoints": [
-        {
-          "stance": "Excited for Veteran Talent",
-          "detail": "Some fans believe that bringing classic Halo leadership to a new project could finally spark some genuine competition in the shooter space. They are eager to see what the veteran developer can accomplish with fresh resources."
-        },
-        {
-          "stance": "Worried About Halo's Future",
-          "detail": "Other community members feel anxious about the state of Halo Studios following Pierre Hintze's departure. They worry the franchise is losing its foundational identity as key figures continue to move on."
-        }
-      ]
-    },
-    "category": "Industry",
-    "gameTitle": "Halo",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/classic-halo-lead-is-now-helping-build-activisions-new-halo-2001010042",
-    "image": "https://kotaku.com/app/uploads/2026/06/Halo-Campaign-Evolved-official-artwork-Xbox.jpg",
-    "publishedAt": "2026-12-16T23:00:36.000Z"
-  },
-  {
-    "id": "ed34e31dd78fce9d",
-    "title": "GTA 6 Tattoo Parlors Guide: Locations, Exclusive Ink, Piercings & Grillz",
-    "summary": "Discover every tattoo parlor location across Leonida in Grand Theft Auto 6, featuring unique regional styles, custom body art options, piercings, and grillz for both Jason and Lucia. Different shops feature distinct artistic themes ranging from traditional and tribal designs to anime, watercolor, and biker aesthetics.",
-    "content": [
-      "Grand Theft Auto 6's tattoo parlors offer plenty of new ink options for both protagonist characters, alongside a selection of piercings and grillz. While piercings and grillz selections remain consistent across all parlors, tattoo styles and exclusive designs vary significantly by location. Players looking for specific body art will need to explore different regions across Leonida.",
-      "There are 11 standard tattoo parlors scattered throughout the map, primarily clustered in Vice City with individual locations in Hamlet, Key Lento, Ambrosia, and Port Gellhorn, plus one ultimate edition exclusive parlor. Key Lento features fantasy-inspired designs like dramatic dragons and masked figures, while Hamlet opts for traditional, bold linework such as crime-of-passion sleeves.",
-      "Other regional shops offer entirely unique visual identities. Port Gellhorn's parlor operates out of an unhygienic kitchen with tribal-style random motifs, Cross My Heart brings watercolor-blurred edges near Chapter 3 housing, and Dominion Ink serves up anime-inspired mecha women and lucky cats. Specialized locations like Blood Sugar cater to biker aesthetics with matching couple tattoos for Jason and Lucia.",
-      "An ultimate edition exclusive parlor named Electric Fang provides a grab bag of cute and weird designs, featuring winged skeletons and thorned roses. Alongside regional cosmetic hunting, players can utilize additional beginner guides for Leonida, helping them manage money, keep stolen cars and weapons, and tackle open-ended side activities."
-    ],
-    "highlights": [
-      "11 distinct tattoo parlors are scattered across Vice City and regional areas like Hamlet, Key Lento, and Port Gellhorn.",
-      "Tattoo designs vary heavily by shop, featuring everything from watercolor and anime themes to biker and traditional styles.",
-      "Piercings and grillz have uniform selections across all standard parlors.",
-      "Ultimate edition owners gain access to an exclusive tattoo shop called Electric Fang."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Fans are intensely excited about the granular level of character customization and the unique regional art styles available for Jason and Lucia. Much of the community discussion also revolves around Rockstar's creative direction for the protagonists' relationship and the massive density of side activities.",
-      "viewpoints": [
-        {
-          "stance": "Customization Enthusiast",
-          "detail": "Players love the incredible variety of tattoo themes like the anime and watercolor styles, which add deep roleplaying immersion. Finding specialized shops across different districts makes exploring the open world much more rewarding."
-        },
-        {
-          "stance": "Skeptical Observer",
-          "detail": "Some community members point out that locking certain shops behind ultimate editions sets a restrictive precedent for cosmetic content. Others prefer to focus on core gameplay mechanics and money-making guides rather than purely cosmetic customization."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "Fall 2025",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 8,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-tattoo-parlor-locations-options",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-tattoos.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-16T22:33:43.000Z"
   }
 ]
