@@ -1,4 +1,10 @@
 {
+  "https://kotaku.com/app/uploads/2021/10/764b83b5e0632dd657f6e8ae469b1c6f-1280x720.jpg::goldeneye 007": {
+    "ok": true,
+    "score": 7,
+    "reason": "The image features an iconic in-game screenshot from GoldenEye 007, which is directly relevant to the article's subject matter. While the graphics are dated, it is sharp and clearl",
+    "checkedAt": "2026-12-27T06:02:24.331Z"
+  },
   "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/soul-phantom-blade.jpg::phantom blade zero": {
     "ok": true,
     "score": 9,
@@ -3496,41 +3502,5 @@
     "score": 9,
     "reason": "This is striking official promotional key art for Back 4 Blood featuring cleaners, hordes of zombies, and a dramatic red color palette that fits the co-op zombie shooter theme perf",
     "checkedAt": "2026-12-13T06:02:32.405Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/422f3eed36d3033c4b0f4fde485c29b980e49454/ss_422f3eed36d3033c4b0f4fde485c29b980e49454.1920x1080.jpg?t=1796909401::control resonant": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a stunning, high-action in-game screenshot featuring dynamic lighting and combat elements that fit the theme of an update announcement for Control Resonant.",
-    "checkedAt": "2026-12-13T04:02:48.821Z"
-  },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.1920x1080.jpg?t=1796909401::control resonant": {
-    "ok": false,
-    "score": 2,
-    "reason": "The image is a review scores roundup graphic full of text and publication names rather than an in-game screenshot, key art, or photo relevant to the update story.",
-    "checkedAt": "2026-12-13T04:02:44.314Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/09/Control-Resonant-1.jpg?w=1200::control resonant": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image is visually striking and well-composed promotional art, but it depicts a character holding a large hammer in a city skyline setting (resembling a game like Nioh, Dynasty ",
-    "checkedAt": "2026-12-13T04:02:39.699Z"
-  },
-  "https://assetsio.gnwcdn.com/control-resonant-action-combat-screen-1.jpg?width=1200&quality=85&format=jpg&dpr=3&auto=webp::control resonant": {
-    "ok": false,
-    "score": 3,
-    "reason": "Although the image is visually striking and well-rendered, it depicts a character fighting red supernatural entities in a city street resembling Alan Wake or a similar urban horror",
-    "checkedAt": "2026-12-13T04:02:35.012Z"
-  },
-  "https://assetsio.gnwcdn.com/control-resonant-action-combat-screen-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp::control resonant": {
-    "ok": false,
-    "score": 3,
-    "reason": "Although the image is visually striking and well-composed as an action screenshot, it does not depict Control Resonant; it features gameplay from Slitterhead, making it irrelevant ",
-    "checkedAt": "2026-12-13T04:02:30.400Z"
-  },
-  "https://assetsio.gnwcdn.com/control-resonant-action-combat-screen-1.jpg?width=1200&quality=85&format=jpg&auto=webp::control resonant": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image is visually striking and well-composed as an action screenshot, but it is not from Control Resonant; it depicts a scene from another game entirely (specifically, a game r",
-    "checkedAt": "2026-12-13T04:02:25.720Z"
   }
 }
