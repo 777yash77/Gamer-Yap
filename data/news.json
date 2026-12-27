@@ -102,6 +102,55 @@
     "publishedAt": "2026-12-27T14:34:02.000Z"
   },
   {
+    "id": "01237ad3d31edaa6",
+    "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
+    "summary": "According to a recent dataminer report from Insider Gaming, an upcoming update for Grand Theft Auto 6 may secretly address and fix the game's vignette effect. This unannounced tweak has caught the attention of fans tracking every technical detail of Rockstar's upcoming blockbuster.",
+    "content": [
+      "Grand Theft Auto 6 is once again making waves in the community, this time through the lens of data miners uncovering hidden changes in the game's code. According to a recent report by Insider Gaming, a forthcoming update to the highly anticipated title is set to secretly adjust or fix the much-discussed vignette effect.",
+      "While Rockstar Games has not yet officially commented on or detailed this specific visual adjustment, the finding comes from deep within the game files analyzed by data miners. The vignette effect has historically been a point of discussion among players who prefer a cleaner visual presentation without darkened screen borders during specific gameplay moments.",
+      "This technical discovery highlights the ongoing scrutiny and intense fan analysis surrounding every piece of data associated with Grand Theft Auto 6. Even minor adjustments hidden away in code updates spark widespread curiosity as the community continues to dissect the title's development progress.",
+      "As we edge closer to more official disclosures from Rockstar Games, players and data miners alike will undoubtedly keep digging into future updates for more hidden modifications and technical enhancements."
+    ],
+    "highlights": [
+      "Dataminer claims a GTA 6 update secretly fixes the vignette effect.",
+      "Rockstar Games has not yet made an official statement regarding the change.",
+      "The finding highlights the intense community scrutiny surrounding game files."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans are intensely following every datamined detail about Grand Theft Auto 6, expressing excitement over potential quality-of-life visual fixes. While some players appreciate the granular technical updates being uncovered, others remain focused on waiting for official announcements directly from Rockstar Games.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Datamining",
+          "detail": "Many players appreciate dataminers uncovering these hidden quality-of-life adjustments ahead of time. It gives the community a clearer picture of how Rockstar is refining the game's visual presentation."
+        },
+        {
+          "stance": "Cautious Skepticism",
+          "detail": "Some community members prefer to wait for official patch notes rather than relying on unconfirmed code dives. They argue that datamined features can change or may not reflect the final gameplay experience."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": true,
+    "releaseWindow": "Rumor / TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/gta-6-pcgamesn-games-of-the-year.jpg",
+    "publishedAt": "2026-12-27T13:39:28.000Z"
+  },
+  {
     "id": "c8bc75962dfbd41c",
     "title": "PlatinumGames Shelves Project G.G. Indefinitely, Echoing the Tragic Fate of Scalebound",
     "summary": "PlatinumGames has officially confirmed that Project G.G., the original superhero title spearheaded by Hideki Kamiya before his departure, has been put on hold indefinitely. CEO Atsushi Inaba cited deep structural challenges and fragile development foundations as the reasons for the suspension, leaving fans with another cancelled original IP reminiscent of Scalebound.",
@@ -154,53 +203,55 @@
     "publishedAt": "2026-12-27T15:19:33.000Z"
   },
   {
-    "id": "01237ad3d31edaa6",
-    "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
-    "summary": "According to a recent dataminer report from Insider Gaming, an upcoming update for Grand Theft Auto 6 may secretly address and fix the game's vignette effect. This unannounced tweak has caught the attention of fans tracking every technical detail of Rockstar's upcoming blockbuster.",
+    "id": "1715e718c11ee605",
+    "title": "Why Games Are Better When Developers Embrace Secrets and Missed Content",
+    "summary": "Exploring the joy of missed content in titles like Dark Souls, Esoteric Ebb, and Thief, highlighting how developers create immersive worlds by accepting that players won't see everything. Delving into the confidence required by studios to build hidden areas and optional stories that add texture and depth.",
     "content": [
-      "Grand Theft Auto 6 is once again making waves in the community, this time through the lens of data miners uncovering hidden changes in the game's code. According to a recent report by Insider Gaming, a forthcoming update to the highly anticipated title is set to secretly adjust or fix the much-discussed vignette effect.",
-      "While Rockstar Games has not yet officially commented on or detailed this specific visual adjustment, the finding comes from deep within the game files analyzed by data miners. The vignette effect has historically been a point of discussion among players who prefer a cleaner visual presentation without darkened screen borders during specific gameplay moments.",
-      "This technical discovery highlights the ongoing scrutiny and intense fan analysis surrounding every piece of data associated with Grand Theft Auto 6. Even minor adjustments hidden away in code updates spark widespread curiosity as the community continues to dissect the title's development progress.",
-      "As we edge closer to more official disclosures from Rockstar Games, players and data miners alike will undoubtedly keep digging into future updates for more hidden modifications and technical enhancements."
+      "One of the most rewarding feelings in gaming is stumbling upon something exclusive and unexpected, such as Ash Lake in Dark Souls or a hidden NPC contingency in Baldur's Gate 3. This thrill of discovery relies on the possibility that someone else might completely miss the cool thing. When speaking with Esoteric Ebb developer Christoffer Bodegård, he noted that he planned for the average player to witness only 60% of what he put into the game, a design philosophy shared by metroidvania hit Queen's Domain.",
+      "Classic titles and modern masterpieces alike excel at this. Thief: The Dark Project and its 2023 fan campaign remaster, The Black Parade, feature massive, labyrinthian maps filled with secrets like cryptic mummified bodies left in unexplained crawlspaces. Similarly, Cyberpunk 2077 encourages players to potentially miss or fail its profound side missions, yet remains a hall-of-famer regardless of whether you follow every quest to its conclusion.",
+      "For this design philosophy to work, developers must provide enough mandatory, high-quality game upfront so that missing optional content never ruins the experience. Esoteric Ebb easily earned top marks despite players missing a massive chunk of its world. As Bodegård pointed out, missing stuff is a key part of selling the illusion of a virtual world, helping to make it feel genuinely vast and lived-in rather than strictly curated for every single person.",
+      "Implementing this requires immense confidence from developers, along with the time, money, and resources needed to craft hidden depths. However, when it pays off, it yields the kind of legendary experiences players remember for a lifetime, from playground rumors about Ocarina of Time to frantic forum dives into Elden Ring or legendary encounters in Grand Theft Auto."
     ],
     "highlights": [
-      "Dataminer claims a GTA 6 update secretly fixes the vignette effect.",
-      "Rockstar Games has not yet made an official statement regarding the change.",
-      "The finding highlights the intense community scrutiny surrounding game files."
+      "The thrill of discovery relies heavily on exclusivity and the chance that players might miss hidden content.",
+      "Games like Esoteric Ebb and Queen's Domain intentionally design worlds where players will only see a portion of the total content.",
+      "Strong foundational gameplay ensures that missing optional secrets or failing side missions never detracts from the overall experience.",
+      "Embracing hidden content and secrets adds vital texture, immersion, and depth to virtual worlds."
     ],
     "socialPulse": {
-      "sentiment": "Hyped",
+      "sentiment": "Mixed",
       "viralPlatforms": [
+        "Reddit",
         "X / Twitter",
-        "Reddit"
+        "YouTube"
       ],
-      "summary": "Fans are intensely following every datamined detail about Grand Theft Auto 6, expressing excitement over potential quality-of-life visual fixes. While some players appreciate the granular technical updates being uncovered, others remain focused on waiting for official announcements directly from Rockstar Games.",
+      "summary": "Players across social media frequently debate whether developers should spend resources on content that a large majority of the player base will never see. While many enthusiasts praise the deep immersion and reward of stumbling across rare secrets, others feel that missing major chunks of a game can feel frustrating or economically inefficient for modern development cycles.",
       "viewpoints": [
         {
-          "stance": "Pro-Datamining",
-          "detail": "Many players appreciate dataminers uncovering these hidden quality-of-life adjustments ahead of time. It gives the community a clearer picture of how Rockstar is refining the game's visual presentation."
+          "stance": "Praise for Exploration",
+          "detail": "Many gamers argue that hidden areas and missable content make modern game worlds feel genuinely mysterious, organic, and worth replaying. Finding secrets entirely on your own creates unforgettable, personal gaming memories that linear design simply cannot match."
         },
         {
-          "stance": "Cautious Skepticism",
-          "detail": "Some community members prefer to wait for official patch notes rather than relying on unconfirmed code dives. They argue that datamined features can change or may not reflect the final gameplay experience."
+          "stance": "Resource Allocation Concerns",
+          "detail": "Some community members question the wisdom of developers spending precious time and budget on expansive content that the average player will completely skip. They argue that these resources might be better utilized refining the core, mandatory path of the game."
         }
       ]
     },
-    "category": "PC",
-    "gameTitle": "Grand Theft Auto 6",
+    "category": "Social Opinions",
+    "gameTitle": "",
     "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": true,
-    "releaseWindow": "Rumor / TBA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": true,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/gta-6-pcgamesn-games-of-the-year.jpg",
-    "publishedAt": "2026-12-27T13:39:28.000Z"
+    "importance": 5,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything",
+    "image": "https://cdn.mos.cms.futurecdn.net/TiFXLx436hauFoJUnuwmgG-1920-80.jpg",
+    "publishedAt": "2026-12-27T16:00:00.000Z"
   },
   {
     "id": "54ec8e30ae0d70ce",
@@ -507,57 +558,6 @@
     "publishedAt": "2026-12-27T01:01:17.000Z"
   },
   {
-    "id": "5f148955dff4d0dc",
-    "title": "Every Chapter & Story Mission in GTA 6: Complete Game Length Explained",
-    "summary": "Get a complete breakdown of Grand Theft Auto 6's campaign, including every chapter and main story mission. This insider guide details the structure and expected length of Rockstar's blockbuster sequel.",
-    "content": [
-      "Here is the full rundown of Grand Theft Auto 6's campaign, offering a comprehensive look at what players can expect from the narrative structure. The game follows a multi-chapter format featuring a series of main story missions that drive the plot forward.",
-      "Understanding the mission structure helps players gauge the overall scope and expected game length of Rockstar's latest open-world epic. The campaign takes players across various locations in the fictional state of Leonida.",
-      "While individual playstyles and side activities can drastically alter the total time spent in the game, the core campaign missions represent the primary narrative backbone. Each chapter introduces new challenges, character developments, and pivotal plot points.",
-      "As the community continues to dive into the massive world of Leonida, having a clear roadmap of the campaign chapters remains an essential resource for players tracking their progress through the story."
-    ],
-    "highlights": [
-      "Complete breakdown of every chapter and main story mission",
-      "Detailed explanation of campaign length and scope",
-      "Essential guide for tracking story progression in Leonida",
-      "Published by Insider Gaming"
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Players across social media are discussing their experiences with massive open-world titles like GTA 6, reflecting on personal gaming preferences and the realization that not every blockbuster appeals to every individual. While some users emphasize the importance of simply moving on from games that do not fit their personal tastes, others debate the pacing, accessibility, and overall design philosophy of modern AAA releases.",
-      "viewpoints": [
-        {
-          "stance": "Accepting Personal Preferences",
-          "detail": "Some community members believe that players should accept when a game is not meant for them rather than demanding developers change their vision. Moving on to other titles makes gaming much simpler and more enjoyable."
-        },
-        {
-          "stance": "Instant Accessibility",
-          "detail": "Other players heavily prioritize streamlined experiences where they can launch a title and immediately jump into the action within seconds. This philosophy sparks continuous debate against massive, slow-burning open-world campaigns."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 8,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/every-chapter-story-mission-in-gta-6-game-length-explained",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-roger-craig-smith.jpg",
-    "publishedAt": "2026-12-26T20:24:00.000Z"
-  },
-  {
     "id": "eaf5fc71c6637a00",
     "title": "Roblox Pays $75 Million To Settle 'Pixel Predator' Lawsuit As Child Safety Concerns Mount",
     "summary": "Roblox has agreed to pay $75 million to settle a major lawsuit regarding child safety concerns on its platform. The settlement comes amid intense scrutiny and ongoing backlash over how the company protects younger users.",
@@ -607,6 +607,57 @@
     "url": "https://kotaku.com/roblox-pays-75-million-to-settle-pixel-predator-lawsuit-as-the-backlash-over-child-safety-intensifies-2001013671",
     "image": "https://assetsio.gnwcdn.com/roblox-characters_LHW6U2o.png?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-26T16:01:32.000Z"
+  },
+  {
+    "id": "5f148955dff4d0dc",
+    "title": "Every Chapter & Story Mission in GTA 6: Complete Game Length Explained",
+    "summary": "Get a complete breakdown of Grand Theft Auto 6's campaign, including every chapter and main story mission. This insider guide details the structure and expected length of Rockstar's blockbuster sequel.",
+    "content": [
+      "Here is the full rundown of Grand Theft Auto 6's campaign, offering a comprehensive look at what players can expect from the narrative structure. The game follows a multi-chapter format featuring a series of main story missions that drive the plot forward.",
+      "Understanding the mission structure helps players gauge the overall scope and expected game length of Rockstar's latest open-world epic. The campaign takes players across various locations in the fictional state of Leonida.",
+      "While individual playstyles and side activities can drastically alter the total time spent in the game, the core campaign missions represent the primary narrative backbone. Each chapter introduces new challenges, character developments, and pivotal plot points.",
+      "As the community continues to dive into the massive world of Leonida, having a clear roadmap of the campaign chapters remains an essential resource for players tracking their progress through the story."
+    ],
+    "highlights": [
+      "Complete breakdown of every chapter and main story mission",
+      "Detailed explanation of campaign length and scope",
+      "Essential guide for tracking story progression in Leonida",
+      "Published by Insider Gaming"
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Players across social media are discussing their experiences with massive open-world titles like GTA 6, reflecting on personal gaming preferences and the realization that not every blockbuster appeals to every individual. While some users emphasize the importance of simply moving on from games that do not fit their personal tastes, others debate the pacing, accessibility, and overall design philosophy of modern AAA releases.",
+      "viewpoints": [
+        {
+          "stance": "Accepting Personal Preferences",
+          "detail": "Some community members believe that players should accept when a game is not meant for them rather than demanding developers change their vision. Moving on to other titles makes gaming much simpler and more enjoyable."
+        },
+        {
+          "stance": "Instant Accessibility",
+          "detail": "Other players heavily prioritize streamlined experiences where they can launch a title and immediately jump into the action within seconds. This philosophy sparks continuous debate against massive, slow-burning open-world campaigns."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 8,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/every-chapter-story-mission-in-gta-6-game-length-explained",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-roger-craig-smith.jpg",
+    "publishedAt": "2026-12-26T20:24:00.000Z"
   },
   {
     "id": "6c47e315caf90285",
@@ -854,7 +905,7 @@
     "releaseWindow": "",
     "isControversy": true,
     "controversyAngle": "Studio Layoffs",
-    "isTrending": true,
+    "isTrending": false,
     "importance": 7,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year",
@@ -1061,57 +1112,6 @@
     "url": "https://www.videogameschronicle.com/features/fable-2027",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/6f4dc2bfc34f503b0cdd5f768c28970e7443956e/ss_6f4dc2bfc34f503b0cdd5f768c28970e7443956e.1920x1080.jpg?t=1796847027",
     "publishedAt": "2026-12-26T14:00:32.000Z"
-  },
-  {
-    "id": "a25a15adbebe010a",
-    "title": "Razer Wolverine V4 Pro Controller Review: A $200 Masterpiece That Justifies Its Price",
-    "summary": "The Razer Wolverine V4 Pro emerges as one of the standout hardware releases of 2026, earning a glowing 93% review score for its exceptional build quality, ultra-fast 8K polling, and new capacitive thumbstick sensors. Despite its hefty $200 price tag, it manages to improve upon its predecessor with seamless magnetic customisation and robust modularity.",
-    "content": [
-      "With a $200 MSRP, the Razer Wolverine V4 Pro is undoubtedly an expensive gaming controller, but reviewers argue its gaming responses, build quality, customisation options, and switch feel make it unmatched. Building on the success of the previous V3 Pro model, Razer has refined an already elite design to create a peripheral that truly justifies its cost for enthusiast players.",
-      "The new controller introduces several meaningful upgrades, headlined by capacitive thumbstick sensors that offer even faster response times compared to older Hall effect versions. Combined with an 8K polling rate, players can immediately feel the sharper, nippier performance when jumping into fast-paced games like Control Resonant.",
-      "Modularity and durability are core strengths of the V4 Pro, which retains the tank-like chassis of its predecessor while adding clever magnetic customisation options. Users can easily mix and match rear paddles, block them off entirely with flush magnetic plates, or swap out thumbsticks with one hand without the controller feeling like a flimsy prototype.",
-      "Additional quality-of-life features include clicky face button switches fitted with matte-finish PBT caps for improved grip, silly-strong haptics for powerful rumble feedback, and a solid 26-hour battery life. While a bundled charging stand would have been a welcome addition for a $200 product, the device nonetheless reigns supreme as a top-tier gaming pad."
-    ],
-    "highlights": [
-      "Carries a $200 MSRP with an elite feature set and 93% review score.",
-      "Features fast 8K polling and new capacitive thumbstick sensors for superior responsiveness.",
-      "Includes seamless magnetic customisation for rear paddles and easily swappable thumbsticks.",
-      "Offers a 26-hour battery life alongside clicky PBT-capped face buttons and strong haptic feedback."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers and tech enthusiasts are divided over the extreme price point of the controller versus its high-end performance. While many praise the modularity, build quality, and response times as a major generational leap, others balk at spending $200 on a gamepad, especially given the lack of an included charging stand.",
-      "viewpoints": [
-        {
-          "stance": "Performance Perfection",
-          "detail": "Supporters argue that the combination of 8K polling, capacitive sensors, and sturdy magnetic parts fully justifies the high price for hardcore players. They view it as a worthwhile investment over standard controllers due to its premium durability and modular design."
-        },
-        {
-          "stance": "Price Tag Hesitation",
-          "detail": "Critics point out that a $200 peripheral is prohibitively expensive for the average gamer, particularly when a charging dock is omitted from the box. Some feel that discounted older models like the V3 Pro represent a much smarter financial choice."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 7,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot",
-    "image": "https://cdn.mos.cms.futurecdn.net/6Ao6hTH5MMdarDiU8WWj5o-1920-80.jpg",
-    "publishedAt": "2026-12-26T16:00:00.000Z"
   },
   {
     "id": "89957ed66a1e616c",
@@ -1365,6 +1365,57 @@
     "url": "https://insider-gaming.com/every-easter-egg-gta-6-locations",
     "image": "https://kotaku.com/app/uploads/2026/12/gta-6-lucia-1280x720.jpg",
     "publishedAt": "2026-12-26T20:28:39.000Z"
+  },
+  {
+    "id": "a25a15adbebe010a",
+    "title": "Razer Wolverine V4 Pro Controller Review: A $200 Masterpiece That Justifies Its Price",
+    "summary": "The Razer Wolverine V4 Pro emerges as an exceptional high-end gaming controller, earning a glowing 93% review score for its build quality, customisation options, and performance. Priced at $200, it builds upon the success of the V3 Pro by introducing ultra-responsive capacitive thumbstick sensors and magnetic modularity.",
+    "content": [
+      "Priced at a hefty $200 MSRP, the Razer Wolverine V4 Pro is undoubtedly an expensive investment for any gamer. However, when it comes to raw gaming responses, build quality, customisation, and switch feel, reviewers argue there is none better on the market today. Razer has managed to take one of the finest controller designs available and refine it even further.",
+      "A direct successor to the widely praised V3 Pro, the new model introduces cutting-edge capacitive thumbstick sensors that deliver exceptionally quick response times. Paired with 8K polling and matte-finish PBT caps on its signature clicky face buttons, the controller provides a sharper, nippier feel during fast-paced gameplay sessions like Control Resonant.",
+      "Hardware customisation is another major selling point for the V4 Pro, featuring a tank-like chassis design equipped with smart magnetic modifications. Players can easily mix and match rear paddles, block them off entirely using flush magnetic plates, or swap out thumbsticks with just one hand, offering a seamless modular experience.",
+      "Rounding out its feature set are powerful haptic motors capable of delivering intense wrist-shaking rumble alongside a robust 26-hour battery life. While some may lament the lack of an included charging stand at such a premium price point, the Wolverine V4 Pro firmly cements itself as a top-tier peripheral."
+    ],
+    "highlights": [
+      "Retails for a $200 MSRP with a tank-like, premium build quality.",
+      "Features ultra-responsive capacitive thumbstick sensors and 8K polling.",
+      "Includes magnetic rear buttons and easily swappable thumbsticks for modular customisation.",
+      "Delivers a 26-hour battery life and strong wrist-shaking haptics."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers on social media are heavily divided over the high price tag of the Razer Wolverine V4 Pro. While hardware enthusiasts and reviewers praise its exceptional responsiveness, tactile clicky buttons, and modular design, budget-conscious players question whether any controller is truly worth a $200 investment, especially without a bundled charging dock.",
+      "viewpoints": [
+        {
+          "stance": "Performance Praise",
+          "detail": "Enthusiasts argue that the combination of capacitive thumbstick sensors, 8K polling, and solid build quality completely justifies the premium asking price for competitive players. The improved modularity and satisfying clicky face buttons make it a massive upgrade over older iterations."
+        },
+        {
+          "stance": "Price Skepticism",
+          "detail": "More frugal gamers feel that $200 is an absurd amount of money to spend on a gamepad, pointing out that missing accessories like a charging stand should naturally be included at this price point. Many suggest sticking with heavily discounted previous-generation models instead."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 6,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "PC Gamer",
+    "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot",
+    "image": "https://cdn.mos.cms.futurecdn.net/6Ao6hTH5MMdarDiU8WWj5o-1920-80.jpg",
+    "publishedAt": "2026-12-26T16:00:00.000Z"
   },
   {
     "id": "c452b252f3eb3efa",
@@ -1776,56 +1827,6 @@
     "publishedAt": "2026-12-25T16:00:00.000Z"
   },
   {
-    "id": "beb3593c3c8547d2",
-    "title": "Grand Theft Auto 6 Chapters Ranked: Which Part of the Massive Blockbuster Reigns Supreme?",
-    "summary": "Insider Gaming has released a complete ranking of all five chapters featured in Grand Theft Auto 6, evaluating the game's expansive story progression. While every chapter offers hours of content, critics and fans continue to debate how the narrative pacing holds up across the entire experience.",
-    "content": [
-      "Grand Theft Auto 6 features five full, meaty chapters of incredible open-world content, delivering the ambitious storytelling and immersive world design that fans have eagerly anticipated from Rockstar Games.",
-      "Evaluating the campaign requires looking closely at how each segment handles pacing, mission variety, and character development, as the massive narrative takes players across distinct environments and criminal enterprises.",
-      "While every player will forge their own opinion on the sequencing, the debate over which chapter stands out as the ultimate highlight has sparked extensive discussions across gaming forums and social media platforms.",
-      "Ultimately, the ranking highlights the sheer scale and variety of the sequel's single-player journey, proving that Rockstar's latest blockbuster packs plenty of memorable set-pieces from start to finish."
-    ],
-    "highlights": [
-      "Grand Theft Auto 6 features five distinct story chapters.",
-      "Insider Gaming has published a complete ranking from worst to best.",
-      "The campaign offers hours of open-world content and narrative progression."
-    ],
-    "socialPulse": {
-      "sentiment": "Divided",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "Community members are actively discussing their personal experiences with massive open-world titles, with some players reflecting on how game design choices affect personal enjoyment. While many praise the depth and scale of blockbuster campaigns, others emphasize that sprawling narratives and specific gameplay styles simply are not for everyone. Discussions on Reddit also touched on broader gaming habits, including how players handle difficult or slow-paced titles.",
-      "viewpoints": [
-        {
-          "stance": "Appreciating Scale",
-          "detail": "Many players enjoy diving into massive campaigns and exploring every inch of the open world despite the slower pacing. They find the intricate story chapters to be a rewarding payoff for long-term exploration."
-        },
-        {
-          "stance": "Accepting Personal Preferences",
-          "detail": "Other community members point out that it is completely fine if a massive blockbuster does not align with your personal tastes. They argue that gamers are better off simply moving on to titles that suit their individual preferences rather than forcing themselves to enjoy every acclaimed release."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-chapters-ranked",
-    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Jason.jpg?w=1200",
-    "publishedAt": "2026-12-25T20:00:00.000Z"
-  },
-  {
     "id": "42fec92acdba3cf7",
     "title": "5 Wild 'Avengers: Doomsday' Theories Marvel Fans Desperately Want to Believe",
     "summary": "As Avengers: Doomsday sparks intense discussion among critics and fans alike, the internet is flooded with wild theories regarding how the MCU will handle Avengers: Secret Wars. From Rune King Thor power-ups to elaborate Quantum Realm survival codes, fans are debating every possible plot twist.",
@@ -1874,6 +1875,56 @@
     "url": "https://www.polygon.com/avengers-doomsday-secret-wars-fan-theories-hopium",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday-1.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-25T15:00:17.000Z"
+  },
+  {
+    "id": "beb3593c3c8547d2",
+    "title": "Grand Theft Auto 6 Chapters Ranked: Which Part of the Massive Blockbuster Reigns Supreme?",
+    "summary": "Insider Gaming has released a complete ranking of all five chapters featured in Grand Theft Auto 6, evaluating the game's expansive story progression. While every chapter offers hours of content, critics and fans continue to debate how the narrative pacing holds up across the entire experience.",
+    "content": [
+      "Grand Theft Auto 6 features five full, meaty chapters of incredible open-world content, delivering the ambitious storytelling and immersive world design that fans have eagerly anticipated from Rockstar Games.",
+      "Evaluating the campaign requires looking closely at how each segment handles pacing, mission variety, and character development, as the massive narrative takes players across distinct environments and criminal enterprises.",
+      "While every player will forge their own opinion on the sequencing, the debate over which chapter stands out as the ultimate highlight has sparked extensive discussions across gaming forums and social media platforms.",
+      "Ultimately, the ranking highlights the sheer scale and variety of the sequel's single-player journey, proving that Rockstar's latest blockbuster packs plenty of memorable set-pieces from start to finish."
+    ],
+    "highlights": [
+      "Grand Theft Auto 6 features five distinct story chapters.",
+      "Insider Gaming has published a complete ranking from worst to best.",
+      "The campaign offers hours of open-world content and narrative progression."
+    ],
+    "socialPulse": {
+      "sentiment": "Divided",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "Community members are actively discussing their personal experiences with massive open-world titles, with some players reflecting on how game design choices affect personal enjoyment. While many praise the depth and scale of blockbuster campaigns, others emphasize that sprawling narratives and specific gameplay styles simply are not for everyone. Discussions on Reddit also touched on broader gaming habits, including how players handle difficult or slow-paced titles.",
+      "viewpoints": [
+        {
+          "stance": "Appreciating Scale",
+          "detail": "Many players enjoy diving into massive campaigns and exploring every inch of the open world despite the slower pacing. They find the intricate story chapters to be a rewarding payoff for long-term exploration."
+        },
+        {
+          "stance": "Accepting Personal Preferences",
+          "detail": "Other community members point out that it is completely fine if a massive blockbuster does not align with your personal tastes. They argue that gamers are better off simply moving on to titles that suit their individual preferences rather than forcing themselves to enjoy every acclaimed release."
+        }
+      ]
+    },
+    "category": "Reviews",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/gta-6-chapters-ranked",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Jason.jpg?w=1200",
+    "publishedAt": "2026-12-25T20:00:00.000Z"
   },
   {
     "id": "8d76cc8fbd196cb3",
@@ -2382,58 +2433,6 @@
     "publishedAt": "2026-12-24T19:33:04.000Z"
   },
   {
-    "id": "be36f9d149299e63",
-    "title": "8 Must-Play Open-World RPGs for Gamers With Real-Life Schedules",
-    "summary": "Massive open-world role-playing games can be intimidating when you have limited free time, but several titles offer bite-sized adventures tailored for busy schedules. From Cat Quest 2 to Sea of Stars, these games let players explore expansive worlds without requiring hundreds of uninterrupted hours.",
-    "content": [
-      "Open-world RPGs often feature massive maps packed with hundreds of icons, which can easily overwhelm players juggling work, family, and daily responsibilities. However, you do not need to give up on sprawling virtual adventures entirely if you choose titles designed with natural stopping points or manageable scopes. Whether you prefer finishing a shorter adventure over a single weekend or chipping away at a grand epic one mission at a time, these eight games provide satisfying experiences without demanding a full-time commitment.",
-      "Cat Quest 2 delivers a delightful 2D open-world action RPG experience set in a realm of cats and dogs where two reluctant kings must unite during a war. Players can adventure solo by swapping between the canine and feline heroes or dive into local co-op, utilizing fast travel and dungeon-linked quests to keep play sessions efficient. Meanwhile, Dredge offers a sinister fishing adventure where days are spent catching fish and nights bring eerie maritime mysteries, giving players a built-in stopping point whenever the light fades.",
-      "For fans of monster-fusing and action, Cassette Beasts transports players to the island of New Wirral with a cassette player that grants the ability to transform into various monsters. With over 14,000 possible fusions and campfires serving as convenient return points, exploration can easily be tailored to whatever time you have available. Similarly, Immortals Fenyx Rising sets players loose on the Golden Isle with puzzle-filled Vaults of Tartaros that provide clean, rewarding goals for a single gaming session.",
-      "Other notable entries include Biomutant, a post-apocalyptic Kung-Fu RPG featuring gene-spliced heroes and faction choices, and Sea of Stars, a heartfelt homage to classics like Chrono Trigger featuring music by composer Yasunori Mitsuda. While Sea of Stars parcels out early exploration in set routes, players eventually gain a boat and faster travel methods to explore side activities like fishing, cooking, and the minigame Wheels. These games prove that sprawling virtual worlds can still accommodate busy real-life schedules.",
-      "Ultimately, the key to enjoying massive games on a tight schedule is pacing yourself and establishing strict stopping points before you start playing. Keeping quests manageable ensures that the rest of the map will still be waiting for you when you return. By focusing on titles with clever fast-travel systems, day-night cycles, or episodic dungeon designs, gamers can enjoy deep open-world experiences without sacrificing their daily routines."
-    ],
-    "highlights": [
-      "Explore massive open-world RPGs without dedicating hundreds of uninterrupted hours.",
-      "Cat Quest 2 and Dredge offer built-in stopping points and fast-travel systems for quick gaming sessions.",
-      "Cassette Beasts and Immortals Fenyx Rising provide flexible gameplay loops with clear session goals.",
-      "Sea of Stars and Biomutant combine deep narratives with manageable exploration structures."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Steam"
-      ],
-      "summary": "Players frequently discuss the overwhelming nature of modern open-world maps, expressing appreciation for games that respect their limited free time. While many praise titles with concise gameplay loops and built-in stopping points, others debate whether shorter RPGs sacrifice the deep immersion found in hundred-hour epics.",
-      "viewpoints": [
-        {
-          "stance": "Appreciative of Bite-Sized Design",
-          "detail": "Many players love open-world games that feature quick fast-travel options and clear stopping points because it allows them to feel a sense of progression despite busy work schedules. Games like Dredge and Cat Quest 2 are frequently highlighted as perfect examples of titles that fit neatly into an hour of evening free time."
-        },
-        {
-          "stance": "Preferring Epic Scale",
-          "detail": "Some community members argue that open-world RPGs lose a bit of their magic when they are streamlined or restricted to shorter play sessions. These players prefer massive, sprawling epics where they can completely lose themselves for entire weekends without worrying about pacing."
-        }
-      ]
-    },
-    "category": "Walkthrough",
-    "gameTitle": "",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 5,
-    "source": "Polygon",
-    "url": "https://www.polygon.com/low-commitment-open-world-rpgs",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22138241/Immortals_Fenyx_Rising_beginners_guide.png?w=1200&h=675&fit=crop&fm=webp&q=85",
-    "publishedAt": "2026-12-26T01:01:17.000Z"
-  },
-  {
     "id": "f0a6cee8e6371379",
     "title": "Path of Exile 2 Review: The Pinnacle of Modern Action RPGs Has Arrived",
     "summary": "Grinding Gear Games has delivered a masterpiece with Path of Exile 2, combining soulslike combat, gorgeous visuals, and deep customization into a free-to-play package. Critics and players alike are hailing it as the greatest action RPG ever made.",
@@ -2485,6 +2484,58 @@
     "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review",
     "image": "https://cdn.mos.cms.futurecdn.net/HqAr77E6M2ejBJHk72NEeg-1920-80.jpg",
     "publishedAt": "2026-12-24T18:03:33.000Z"
+  },
+  {
+    "id": "be36f9d149299e63",
+    "title": "8 Must-Play Open-World RPGs for Gamers With Real-Life Schedules",
+    "summary": "Massive open-world role-playing games can be intimidating when you have limited free time, but several titles offer bite-sized adventures tailored for busy schedules. From Cat Quest 2 to Sea of Stars, these games let players explore expansive worlds without requiring hundreds of uninterrupted hours.",
+    "content": [
+      "Open-world RPGs often feature massive maps packed with hundreds of icons, which can easily overwhelm players juggling work, family, and daily responsibilities. However, you do not need to give up on sprawling virtual adventures entirely if you choose titles designed with natural stopping points or manageable scopes. Whether you prefer finishing a shorter adventure over a single weekend or chipping away at a grand epic one mission at a time, these eight games provide satisfying experiences without demanding a full-time commitment.",
+      "Cat Quest 2 delivers a delightful 2D open-world action RPG experience set in a realm of cats and dogs where two reluctant kings must unite during a war. Players can adventure solo by swapping between the canine and feline heroes or dive into local co-op, utilizing fast travel and dungeon-linked quests to keep play sessions efficient. Meanwhile, Dredge offers a sinister fishing adventure where days are spent catching fish and nights bring eerie maritime mysteries, giving players a built-in stopping point whenever the light fades.",
+      "For fans of monster-fusing and action, Cassette Beasts transports players to the island of New Wirral with a cassette player that grants the ability to transform into various monsters. With over 14,000 possible fusions and campfires serving as convenient return points, exploration can easily be tailored to whatever time you have available. Similarly, Immortals Fenyx Rising sets players loose on the Golden Isle with puzzle-filled Vaults of Tartaros that provide clean, rewarding goals for a single gaming session.",
+      "Other notable entries include Biomutant, a post-apocalyptic Kung-Fu RPG featuring gene-spliced heroes and faction choices, and Sea of Stars, a heartfelt homage to classics like Chrono Trigger featuring music by composer Yasunori Mitsuda. While Sea of Stars parcels out early exploration in set routes, players eventually gain a boat and faster travel methods to explore side activities like fishing, cooking, and the minigame Wheels. These games prove that sprawling virtual worlds can still accommodate busy real-life schedules.",
+      "Ultimately, the key to enjoying massive games on a tight schedule is pacing yourself and establishing strict stopping points before you start playing. Keeping quests manageable ensures that the rest of the map will still be waiting for you when you return. By focusing on titles with clever fast-travel systems, day-night cycles, or episodic dungeon designs, gamers can enjoy deep open-world experiences without sacrificing their daily routines."
+    ],
+    "highlights": [
+      "Explore massive open-world RPGs without dedicating hundreds of uninterrupted hours.",
+      "Cat Quest 2 and Dredge offer built-in stopping points and fast-travel systems for quick gaming sessions.",
+      "Cassette Beasts and Immortals Fenyx Rising provide flexible gameplay loops with clear session goals.",
+      "Sea of Stars and Biomutant combine deep narratives with manageable exploration structures."
+    ],
+    "socialPulse": {
+      "sentiment": "Mixed",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "Steam"
+      ],
+      "summary": "Players frequently discuss the overwhelming nature of modern open-world maps, expressing appreciation for games that respect their limited free time. While many praise titles with concise gameplay loops and built-in stopping points, others debate whether shorter RPGs sacrifice the deep immersion found in hundred-hour epics.",
+      "viewpoints": [
+        {
+          "stance": "Appreciative of Bite-Sized Design",
+          "detail": "Many players love open-world games that feature quick fast-travel options and clear stopping points because it allows them to feel a sense of progression despite busy work schedules. Games like Dredge and Cat Quest 2 are frequently highlighted as perfect examples of titles that fit neatly into an hour of evening free time."
+        },
+        {
+          "stance": "Preferring Epic Scale",
+          "detail": "Some community members argue that open-world RPGs lose a bit of their magic when they are streamlined or restricted to shorter play sessions. These players prefer massive, sprawling epics where they can completely lose themselves for entire weekends without worrying about pacing."
+        }
+      ]
+    },
+    "category": "Walkthrough",
+    "gameTitle": "",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 5,
+    "source": "Polygon",
+    "url": "https://www.polygon.com/low-commitment-open-world-rpgs",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22138241/Immortals_Fenyx_Rising_beginners_guide.png?w=1200&h=675&fit=crop&fm=webp&q=85",
+    "publishedAt": "2026-12-26T01:01:17.000Z"
   },
   {
     "id": "61b963cceccd39a3",
@@ -2794,58 +2845,6 @@
     "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
     "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/gta-6-pcgamesn-games-of-the-year.jpg",
     "publishedAt": "2026-12-24T20:00:00.000Z"
-  },
-  {
-    "id": "c231a4360272e2f4",
-    "title": "How Valve's Deadlock Finally Converted a Lifelong MOBA Skeptic",
-    "summary": "After years of avoiding MOBAs due to their steep learning curves, one writer finally found their footing in Valve's unreleased hit, Deadlock. Despite its complexity and obscure systems, the game's unique blend of third-person shooting and MOBA mechanics proved irresistible.",
-    "content": [
-      "For someone who has dabbled in just about every type of game there is, MOBAs were the one genre that always managed to slip by. Having spent a console-heavy teenagehood away from games like League of Legends and DOTA, the genre felt like a foreboding, impenetrable club with an insanely difficult learning curve.",
-      "That changed when a friend eventually convinced the writer to install League of Legends, an experience described as an absolute shitshow that left them totally out of their depth. However, the realization that they just needed to find the right game led them to Valve's Deadlock, a title that is technically not even out yet despite daily player counts ranging between 100,000 and 200,000 via a gated early access invite system.",
-      "Deadlock merges traditional MOBA macro gameplay—such as lanes, wave clearing, and item buying—with the movement tech and mechanics of a third-person hero shooter. After sinking around 130 hours into the game, the writer fell in love with its supernatural noir take on New York, its dense and vertical map design, and its memorable cast of characters like Dynamo and Viscous.",
-      "While the game currently features a terrifying amount of depth with very little in the way of official tutorials—requiring plenty of YouTube videos and advice from MOBA-brained friends—it successfully bridges the gap for players who traditionally avoid the genre. Valve has managed to make learning a complex MOBA feel genuinely fun, even if it brings an influx of hero shooter fans into the fold."
-    ],
-    "highlights": [
-      "Deadlock is currently a gated early access title on Steam with massive daily player counts.",
-      "The game combines third-person shooter mechanics with traditional MOBA macro gameplay.",
-      "Players praise its vertical map design, supernatural noir New York setting, and character roster.",
-      "Lack of thorough in-game tutorialization requires players to rely on community guides and friends."
-    ],
-    "socialPulse": {
-      "sentiment": "Mixed",
-      "viralPlatforms": [
-        "Steam",
-        "Discord",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Community discussions around Deadlock highlight a fascinating cultural clash between traditional MOBA veterans and newcomers coming from hero shooters. While newcomers praise the shooter elements and vertical map design for easing them into the genre, veterans sometimes express frustration over players who haven't fully grasped complex macro strategies yet.",
-      "viewpoints": [
-        {
-          "stance": "Genre Newcomers Love the Shooter Blend",
-          "detail": "Players who typically avoid games like League of Legends find that Deadlock's third-person shooting mechanics provide a familiar entry point. This makes learning the intimidating MOBA elements much more approachable and rewarding."
-        },
-        {
-          "stance": "Macro Strategy Learning Curve Frustrations",
-          "detail": "Traditional MOBA enthusiasts note that the massive influx of shooter-focused players can lead to frustrating matches where teammates ignore overarching lane strategies. However, many acknowledge that Valve's unique design is successfully expanding the genre's audience."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "Deadlock",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick",
-    "image": "https://cdn.mos.cms.futurecdn.net/67sFgAeiuuDGrj6pofQk58-1920-80.jpg",
-    "publishedAt": "2026-12-24T17:00:00.000Z"
   },
   {
     "id": "bb59b7f343c8e0e6",
