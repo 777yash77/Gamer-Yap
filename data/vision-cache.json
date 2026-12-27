@@ -1,4 +1,28 @@
 {
+  "https://cdn.mos.cms.futurecdn.net/qprKfUiH7Z4kCRzH9MV8tT-1920-80.jpg::path of exile 2": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features promotional artwork directly related to Path of Exile 2 and its Karui faction, matching the article's headline. It is vibrant, sharp, and visually compelling.",
+    "checkedAt": "2026-12-27T12:05:23.437Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Nintendo-PUX_12-24-26.jpg::nintendo land": {
+    "ok": false,
+    "score": 1,
+    "reason": "The image shows corporate logos (Nintendo and PUX) on a plain white background rather than gameplay or relevant imagery for Nintendo Music or Nintendo Land.",
+    "checkedAt": "2026-12-27T12:03:42.895Z"
+  },
+  "https://www.gematsu.com/wp-content/uploads/2026/12/Zeverland-EA-Date_12-24-26.jpg::nintendo land": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image is promotional art for a different game called Zeverland, whereas the article is about Nintendo Music and Nintendo Land.",
+    "checkedAt": "2026-12-27T12:03:23.826Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/polygon-stock-art-gta-6-real-dimez-2.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features vibrant, high-quality promotional art or in-game rendering related to Grand Theft Auto 6, matching the article's topic and having great visual appeal with dynami",
+    "checkedAt": "2026-12-27T12:02:48.840Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-wars-1977-uk-poster-detail.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:star-wars-2026-11": {
     "ok": true,
     "score": 9,
@@ -1643,12 +1667,6 @@
     "reason": "The image is a high-quality, vibrant in-game screenshot featuring GTA 6's protagonist overlooking a detailed city skyline, making it perfectly relevant and visually striking for th",
     "checkedAt": "2026-12-17T16:02:41.099Z"
   },
-  "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=1200&quality=85&format=jpg&auto=webp::world of warcraft": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image clearly depicts World of Warcraft gameplay featuring a dwarf shaman casting lightning, directly matching the franchise of the article. It is sharp, well-composed, and vis",
-    "checkedAt": "2026-12-17T16:01:55.781Z"
-  },
   "https://assetsio.gnwcdn.com/Jason_and_Lucia_10.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
     "ok": true,
     "score": 9,
@@ -1678,6 +1696,24 @@
     "score": 10,
     "reason": "The image features an official, high-quality cutscene shot or key art from The Witcher 4 showing Ciri holding a sword, perfectly matching the article's subject matter and headline.",
     "checkedAt": "2026-12-14T18:03:32.886Z"
+  },
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25098985/battle_royale.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:26-years-ago-one": {
+    "ok": false,
+    "score": 4,
+    "reason": "The image depicts a scene from a live-action movie (Battle Royale), while the article is about video games and industry history, and the rules explicitly reject live-action actor p",
+    "checkedAt": "2026-12-27T12:04:26.084Z"
+  },
+  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/tinkerlands-update-seas-of-fortune-free-weekend-playtest.jpg::nintendo land": {
+    "ok": false,
+    "score": 2,
+    "reason": "The image features pixel art gameplay from an unrelated game (looks like Stardew Valley or a similar indie title), whereas the article is about Nintendo Land and the Wii U soundtra",
+    "checkedAt": "2026-12-27T12:03:19.548Z"
+  },
+  "https://www.gamespot.com/wp-content/uploads/original/1624/16240817/4545867-clair-obscur-landscape.jpg?w=1200::nintendo land": {
+    "ok": false,
+    "score": 3,
+    "reason": "The image depicts characters in a fantasy landscape, which is completely unrelated to Nintendo Music or Nintendo Land, resulting in poor topical relevance.",
+    "checkedAt": "2026-12-27T12:03:14.207Z"
   },
   "https://kotaku.com/app/uploads/2026/12/pokemonsmile.jpg::pokemon pokopia": {
     "ok": false,
@@ -2663,6 +2699,12 @@
     "reason": "The image is a high-quality in-game cutscene screenshot from Grand Theft Auto 6, perfectly matching the mission guide article topic and displaying sharp, vibrant visuals.",
     "checkedAt": "2026-12-17T16:02:03.122Z"
   },
+  "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=1200&quality=85&format=jpg&auto=webp::world of warcraft": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image clearly depicts World of Warcraft gameplay featuring a dwarf shaman casting lightning, directly matching the franchise of the article. It is sharp, well-composed, and vis",
+    "checkedAt": "2026-12-17T16:01:55.781Z"
+  },
   "https://kotaku.com/app/uploads/2026/06/Halo-Campaign-Evolved-official-artwork-Xbox.jpg::halo": {
     "ok": true,
     "score": 9,
@@ -3442,23 +3484,5 @@
     "score": 8,
     "reason": "The image directly illustrates Sega's classic franchise voting poll mentioned in the article, featuring recognizable classic games like Ecco the Dolphin, Gunstar Heroes, and Comix ",
     "checkedAt": "2026-12-13T14:02:09.203Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/Tifa-SF6.jpg?w=1200::street fighter 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features Tifa performing a dynamic kicking move surrounded by vibrant fiery effects, perfectly matching the headline about Ehrgeiz and Street Fighter 6.",
-    "checkedAt": "2026-12-13T12:02:34.200Z"
-  },
-  "https://assetsio.gnwcdn.com/gta6-dancing-on-car.jpeg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 10,
-    "reason": "The image is an official, highly vibrant, and visually stunning screenshot from Grand Theft Auto 6 showcasing characters dancing on a car at night, perfectly matching the headline ",
-    "checkedAt": "2026-12-13T12:01:57.854Z"
-  },
-  "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&quality=85&format=jpg&auto=webp::the witcher 4": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image features Lady Gaga from a music video or external media, not The Witcher 4, making it topically irrelevant despite being visually clear.",
-    "checkedAt": "2026-12-13T12:01:50.999Z"
   }
 }
