@@ -1673,12 +1673,6 @@
     "reason": "The image is a clear, high-quality in-game cutscene screenshot featuring the protagonist from Grand Theft Auto 6, perfectly matching the article's topic and maintaining high visual",
     "checkedAt": "2026-12-13T10:01:37.770Z"
   },
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790::star wars knights of the old republic remake": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features the iconic Ebon Hawk spaceship from Star Wars: Knights of the Old Republic in a stunning, high-quality render set against a planet and deep space. It is extremel",
-    "checkedAt": "2026-12-13T02:02:29.917Z"
-  },
   "https://kotaku.com/app/uploads/2026/12/pokemonsmile.jpg::pokemon pokopia": {
     "ok": false,
     "score": 3,
@@ -3538,17 +3532,5 @@
     "score": 3,
     "reason": "The image is visually striking and well-composed as an action screenshot, but it is not from Control Resonant; it depicts a scene from another game entirely (specifically, a game r",
     "checkedAt": "2026-12-13T04:02:25.720Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/06/RE-Veronica_2853b3.jpg?w=1200::resident evil: veronica": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a striking, high-quality promotional shot or cinematic still of Claire Redfield from Resident Evil: Code Veronica, with dramatic red lighting and clear framing t",
-    "checkedAt": "2026-12-13T04:02:00.068Z"
-  },
-  "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=1200&quality=85&format=jpg&auto=webp::the duskbloods": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image features a striking, high-detail in-game or cinematic screenshot from The Duskbloods, perfectly aligned with the article context as a feature piece or general weekend dis",
-    "checkedAt": "2026-12-13T02:02:43.893Z"
   }
 }
