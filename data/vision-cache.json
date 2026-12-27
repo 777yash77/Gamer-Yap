@@ -1,4 +1,10 @@
 {
+  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-wars-1977-uk-poster-detail.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:star-wars-2026-11": {
+    "ok": true,
+    "score": 9,
+    "reason": "The image features iconic Star Wars key art, which is highly relevant to an article discussing the overall state and highlights of the franchise. It is visually striking, well-comp",
+    "checkedAt": "2026-12-27T10:01:50.216Z"
+  },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-wars-1977-uk-poster-detail.jpg?w=1200&h=675&fit=crop&fm=webp&q=85::topic:11-ways-star-wars": {
     "ok": true,
     "score": 9,
@@ -1403,12 +1409,6 @@
     "reason": "The image depicts a massive, action-packed battle scene directly matching Warhammer 40,000: Dawn of War 4. It is vibrant, well-composed, high resolution, and captures the chaotic s",
     "checkedAt": "2026-12-19T12:02:58.735Z"
   },
-  "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=1200&quality=85&format=jpg&auto=webp::vampire survivors": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image features skeleton miner characters clearly associated with the Vampire Survivors aesthetic, making it topically relevant to the update announcement. It is visually clean,",
-    "checkedAt": "2026-12-19T10:02:27.723Z"
-  },
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/fbcc354766866314c13b429b3d14aabfda4ec3ef/ss_fbcc354766866314c13b429b3d14aabfda4ec3ef.1920x1080.jpg?t=1797579352::professor layton and the new world of steam": {
     "ok": true,
     "score": 8,
@@ -1678,12 +1678,6 @@
     "score": 10,
     "reason": "The image features an official, high-quality cutscene shot or key art from The Witcher 4 showing Ciri holding a sword, perfectly matching the article's subject matter and headline.",
     "checkedAt": "2026-12-14T18:03:32.886Z"
-  },
-  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-biggest-secret-rob-nelson-interview-rockstar-games-grand-theft-auto-vi-story.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image is a clear, high-quality in-game cutscene screenshot featuring the protagonist from Grand Theft Auto 6, perfectly matching the article's topic and maintaining high visual",
-    "checkedAt": "2026-12-13T10:01:37.770Z"
   },
   "https://kotaku.com/app/uploads/2026/12/pokemonsmile.jpg::pokemon pokopia": {
     "ok": false,
@@ -2440,6 +2434,12 @@
     "score": 8,
     "reason": "The image features official character key art and cinematic style imagery from Bungie's Marathon, making it fully relevant to the headline and visually striking.",
     "checkedAt": "2026-12-19T16:01:52.756Z"
+  },
+  "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=1200&quality=85&format=jpg&auto=webp::vampire survivors": {
+    "ok": true,
+    "score": 8,
+    "reason": "The image features skeleton miner characters clearly associated with the Vampire Survivors aesthetic, making it topically relevant to the update announcement. It is visually clean,",
+    "checkedAt": "2026-12-19T10:02:27.723Z"
   },
   "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688595/LuciaPham_210623_ecl1087_Marvel.png?w=1200&h=675&fit=crop&fm=webp&q=85::grand theft auto 6": {
     "ok": false,
@@ -3460,35 +3460,5 @@
     "score": 3,
     "reason": "The image features Lady Gaga from a music video or external media, not The Witcher 4, making it topically irrelevant despite being visually clear.",
     "checkedAt": "2026-12-13T12:01:50.999Z"
-  },
-  "https://www.gamespot.com/wp-content/uploads/2026/12/SwitchDuskBloods.png?w=1200::the duskbloods": {
-    "ok": true,
-    "score": 9,
-    "reason": "The headline specifically discusses the game getting a console release, and the image features a clean, high-quality promotional render of the special edition Switch 2 console, per",
-    "checkedAt": "2026-12-13T10:02:09.227Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/cWQtsePKMixyJeFwH4MJ5X-2560-80.jpg::grand theft auto 6": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows an awards ceremony setting fitting for The Game Awards 2026, featuring a person holding a trophy. While it does not show direct Grand Theft Auto 6 gameplay, it dire",
-    "checkedAt": "2026-12-13T10:01:55.331Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/cWQtsePKMixyJeFwH4MJ5X-1920-80.jpg::grand theft auto 6": {
-    "ok": false,
-    "score": 3,
-    "reason": "The image shows a person holding an award at what appears to be an awards ceremony, but it does not feature Grand Theft Auto 6 or clearly represent the game dominating The Game Awa",
-    "checkedAt": "2026-12-13T10:01:50.859Z"
-  },
-  "https://assetsio.gnwcdn.com/gta-6-vice-city-characters-gold-ak-1.jpg?width=1200&quality=85&format=jpg&auto=webp::grand theft auto 6": {
-    "ok": true,
-    "score": 9,
-    "reason": "The image is a high-quality, sharp in-game screenshot/cutscene from Grand Theft Auto 6, perfectly matching the primary game and article context. It is visually compelling with grea",
-    "checkedAt": "2026-12-13T10:01:42.496Z"
-  },
-  "https://cdn.mos.cms.futurecdn.net/i4bJsyGY7yuSfNnvpyTxQj-1920-80.jpg::the witcher 4": {
-    "ok": true,
-    "score": 8,
-    "reason": "The image shows the narrative director of The Witcher 4 and a colleague during an interview, featuring The Witcher IV logo in the background, making it both topically relevant and ",
-    "checkedAt": "2026-12-13T08:02:46.623Z"
   }
 }
