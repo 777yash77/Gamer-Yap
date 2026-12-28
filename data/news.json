@@ -1,5 +1,56 @@
 [
   {
+    "id": "63a881c2d886f116",
+    "title": "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test In Bizarre Hack",
+    "summary": "A resourceful hacker has managed to run Rockstar's blockbuster Grand Theft Auto 6 on an unconventional and urine-proof device: a Clearblue pregnancy test. The bizarre experiment pushes the boundaries of hardware modding while the game remains a console exclusive.",
+    "content": [
+      "In a wild display of technical ingenuity, a known YouTuber has managed to get Rockstar's latest masterpiece running on an extremely unconventional piece of hardware. Rather than relying on high-end gaming rigs or the expected current-generation consoles, the creator opted for a Clearblue pregnancy test.",
+      "Grand Theft Auto 6 is currently exclusive to consoles, prompting various members of the community to test its limits on alternative devices. This particular hacker pushed the envelope by opening their mind to alternative, urine-proof hardware to see if the massive open-world title could technically function.",
+      "While the feat is more of a technical novelty than a practical way to experience the game, it highlights the incredible lengths to which content creators will go for viral experiments. Hardware modding milestones of this nature frequently capture the imagination of the wider gaming community.",
+      "The experiment arrives as players continue to dissect every aspect of Rockstar's latest release. As the community waits for potential PC ports or further updates, stunts like running the title on a pregnancy test demonstrate the enduring creativity of hardware hackers."
+    ],
+    "highlights": [
+      "YouTuber runs GTA 6 on a Clearblue pregnancy test",
+      "Experiment showcases extreme hardware modding limits",
+      "GTA 6 remains a console exclusive for now",
+      "Stunt highlights ongoing community fascination with the game"
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "YouTube",
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Players across social media are both amused and amazed by the sheer absurdity of running a modern AAA blockbuster on a pregnancy test. While some view it as peak internet humor and clever engineering, others marvel at how far hardware flexibility has come.",
+      "viewpoints": [
+        {
+          "stance": "Pure Geniuses",
+          "detail": "Many fans praise the technical skill required to get any modern game functioning on such a limited display. It represents the absolute pinnacle of hacker culture in the gaming community."
+        },
+        {
+          "stance": "Absolute Madness",
+          "detail": "Other users find the entire concept hilarious yet completely unhinged. They question why anyone would subject themselves to playing an open-world epic on a digital pregnancy test screen."
+        }
+      ]
+    },
+    "category": "Console",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952",
+    "image": "https://kotaku.com/app/uploads/2026/12/gta-downgrade-1280x720.jpg",
+    "publishedAt": "2026-12-27T23:16:29.000Z"
+  },
+  {
     "id": "bdb0ccf0793a5238",
     "title": "Fortnite's Final Fantasy 7 Remake Crossover Leaks Reveal Massive Character Skin Lineup",
     "summary": "Fortnite is expanding its crossover lineup with Final Fantasy 7 Remake arriving in January, following a teaser trailer at The Game Awards. According to prominent insiders, the upcoming collaboration will feature a robust selection of character skins including Cloud, Tifa, Aerith, Barret, and Yuffie.",
@@ -49,6 +100,55 @@
     "url": "https://www.polygon.com/fortnite-final-fantasy-7-ff7-remake-collab-january-2027",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sephiroth-fortnite.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-27T20:13:12.000Z"
+  },
+  {
+    "id": "01237ad3d31edaa6",
+    "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
+    "summary": "According to a recent dataminer report from Insider Gaming, an upcoming update for Grand Theft Auto 6 may secretly address and fix the game's vignette effect. This unannounced tweak has caught the attention of fans tracking every technical detail of Rockstar's upcoming blockbuster.",
+    "content": [
+      "Grand Theft Auto 6 is once again making waves in the community, this time through the lens of data miners uncovering hidden changes in the game's code. According to a recent report by Insider Gaming, a forthcoming update to the highly anticipated title is set to secretly adjust or fix the much-discussed vignette effect.",
+      "While Rockstar Games has not yet officially commented on or detailed this specific visual adjustment, the finding comes from deep within the game files analyzed by data miners. The vignette effect has historically been a point of discussion among players who prefer a cleaner visual presentation without darkened screen borders during specific gameplay moments.",
+      "This technical discovery highlights the ongoing scrutiny and intense fan analysis surrounding every piece of data associated with Grand Theft Auto 6. Even minor adjustments hidden away in code updates spark widespread curiosity as the community continues to dissect the title's development progress.",
+      "As we edge closer to more official disclosures from Rockstar Games, players and data miners alike will undoubtedly keep digging into future updates for more hidden modifications and technical enhancements."
+    ],
+    "highlights": [
+      "Dataminer claims a GTA 6 update secretly fixes the vignette effect.",
+      "Rockstar Games has not yet made an official statement regarding the change.",
+      "The finding highlights the intense community scrutiny surrounding game files."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit"
+      ],
+      "summary": "Fans are intensely following every datamined detail about Grand Theft Auto 6, expressing excitement over potential quality-of-life visual fixes. While some players appreciate the granular technical updates being uncovered, others remain focused on waiting for official announcements directly from Rockstar Games.",
+      "viewpoints": [
+        {
+          "stance": "Pro-Datamining",
+          "detail": "Many players appreciate dataminers uncovering these hidden quality-of-life adjustments ahead of time. It gives the community a clearer picture of how Rockstar is refining the game's visual presentation."
+        },
+        {
+          "stance": "Cautious Skepticism",
+          "detail": "Some community members prefer to wait for official patch notes rather than relying on unconfirmed code dives. They argue that datamined features can change or may not reflect the final gameplay experience."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Grand Theft Auto 6",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": true,
+    "releaseWindow": "Rumor / TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/gta-6-pcgamesn-games-of-the-year.jpg",
+    "publishedAt": "2026-12-27T13:39:28.000Z"
   },
   {
     "id": "5a79d9ea565ea572",
@@ -203,55 +303,6 @@
     "publishedAt": "2026-12-27T14:34:02.000Z"
   },
   {
-    "id": "01237ad3d31edaa6",
-    "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
-    "summary": "According to a recent dataminer report from Insider Gaming, an upcoming update for Grand Theft Auto 6 may secretly address and fix the game's vignette effect. This unannounced tweak has caught the attention of fans tracking every technical detail of Rockstar's upcoming blockbuster.",
-    "content": [
-      "Grand Theft Auto 6 is once again making waves in the community, this time through the lens of data miners uncovering hidden changes in the game's code. According to a recent report by Insider Gaming, a forthcoming update to the highly anticipated title is set to secretly adjust or fix the much-discussed vignette effect.",
-      "While Rockstar Games has not yet officially commented on or detailed this specific visual adjustment, the finding comes from deep within the game files analyzed by data miners. The vignette effect has historically been a point of discussion among players who prefer a cleaner visual presentation without darkened screen borders during specific gameplay moments.",
-      "This technical discovery highlights the ongoing scrutiny and intense fan analysis surrounding every piece of data associated with Grand Theft Auto 6. Even minor adjustments hidden away in code updates spark widespread curiosity as the community continues to dissect the title's development progress.",
-      "As we edge closer to more official disclosures from Rockstar Games, players and data miners alike will undoubtedly keep digging into future updates for more hidden modifications and technical enhancements."
-    ],
-    "highlights": [
-      "Dataminer claims a GTA 6 update secretly fixes the vignette effect.",
-      "Rockstar Games has not yet made an official statement regarding the change.",
-      "The finding highlights the intense community scrutiny surrounding game files."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit"
-      ],
-      "summary": "Fans are intensely following every datamined detail about Grand Theft Auto 6, expressing excitement over potential quality-of-life visual fixes. While some players appreciate the granular technical updates being uncovered, others remain focused on waiting for official announcements directly from Rockstar Games.",
-      "viewpoints": [
-        {
-          "stance": "Pro-Datamining",
-          "detail": "Many players appreciate dataminers uncovering these hidden quality-of-life adjustments ahead of time. It gives the community a clearer picture of how Rockstar is refining the game's visual presentation."
-        },
-        {
-          "stance": "Cautious Skepticism",
-          "detail": "Some community members prefer to wait for official patch notes rather than relying on unconfirmed code dives. They argue that datamined features can change or may not reflect the final gameplay experience."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Grand Theft Auto 6",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": true,
-    "releaseWindow": "Rumor / TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/gta-6-pcgamesn-games-of-the-year.jpg",
-    "publishedAt": "2026-12-27T13:39:28.000Z"
-  },
-  {
     "id": "c8bc75962dfbd41c",
     "title": "PlatinumGames Shelves Project G.G. Indefinitely, Echoing the Tragic Fate of Scalebound",
     "summary": "PlatinumGames has officially confirmed that Project G.G., the original superhero title spearheaded by Hideki Kamiya before his departure, has been put on hold indefinitely. CEO Atsushi Inaba cited deep structural challenges and fragile development foundations as the reasons for the suspension, leaving fans with another cancelled original IP reminiscent of Scalebound.",
@@ -355,6 +406,56 @@
     "publishedAt": "2026-12-27T11:00:17.000Z"
   },
   {
+    "id": "54ec8e30ae0d70ce",
+    "title": "Switch 2 2027 Lineup Sparks Community Wishlist Debates",
+    "summary": "As 2026 winds down, Nintendo fans are looking ahead to a packed 2027 calendar for the Switch 2, featuring upcoming titles like Metroid Ravenous, Witchbrook, and a slate of multiplatform ports. Nintendo Life has opened the floor to community wishlists, asking players which games they are most eager to see.",
+    "content": [
+      "As 2026 draws to a close, players are already looking ahead to the gaming landscape of 2027. While there are still plenty of recent releases to catch up on, January alone brings titles such as Danganronpa 2x2, Terranigma, Witchbrook, and the return of Samus in Metroid Ravenous.",
+      "The rest of 2027 is shaping up to be quite busy, with Nintendo expected to drop surprise announcements alongside known titles like Duskbloodses and Winds & Waves, plus an upcoming Zelda film. Nintendo Life has asked its readership to share their wishlists to help gauge interest and direct future coverage points.",
+      "A running database of confirmed 2027 Switch 2 releases highlights a diverse mix of new games and enhanced editions. Notable entries include James Pond Legacy: The Pond Is Not Enough, Broken Sword - The Smoking Mirror: Reforged, Earth Defense Force 6, Rain World Anthology, and Hyrule Warriors: Age of Calamity - Definitive Edition.",
+      "Additional titles populating the upcoming 2027 calendar feature Atelier Karia: The Night Kingdom & the Guide of Memories, Resident Evil Requiem: Echoes of Spencer, Professor Layton and the Curious Village Remake, Kingdom Come Deliverance II: Royal Edition, Gunvolt Chronicles: Luminous Avenger iX 3, and The Witcher III: Wild Hunt - Songs of the Past."
+    ],
+    "highlights": [
+      "Nintendo Life is asking fans to share their 2027 Switch 2 wishlists.",
+      "January 2027 features high-profile releases like Metroid Ravenous and Witchbrook.",
+      "Confirmed Switch 2 titles include Resident Evil Requiem, Kingdom Come Deliverance II, and Witcher III: Wild Hunt - Songs of the Past.",
+      "Community feedback will help shape future coverage points for upcoming games."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Nintendo Life",
+        "Reddit"
+      ],
+      "summary": "Fans are enthusiastically sharing their wishlists and debating which upcoming Switch 2 titles they are most excited for in 2027. Discussion centers around unexpected franchise returns, anticipated remakes, and speculation about unannounced Nintendo surprises.",
+      "viewpoints": [
+        {
+          "stance": "Excited for Major Returns",
+          "detail": "Many players are thrilled about upcoming heavy hitters like Metroid Ravenous and various enhanced franchise entries scheduled for early 2027. Fans are eager to see how these titles perform on Nintendo's newer hardware."
+        },
+        {
+          "stance": "Curious About Surprises",
+          "detail": "Other community members are speculating on unannounced projects, such as potential new Mario or Xenoblade entries. Readers are actively debating what Nintendo's surprise release cadence will look like throughout the year."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "Nintendo Switch 2",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "2027",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": true,
+    "importance": 6,
+    "source": "Nintendo Life",
+    "url": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sugar-Lies-Switch_12-25-26.jpg",
+    "publishedAt": "2026-12-27T12:00:00.000Z"
+  },
+  {
     "id": "1715e718c11ee605",
     "title": "Why Games Are Better When Developers Embrace Secrets and Missed Content",
     "summary": "Exploring the joy of missed content in titles like Dark Souls, Esoteric Ebb, and Thief, highlighting how developers create immersive worlds by accepting that players won't see everything. Delving into the confidence required by studios to build hidden areas and optional stories that add texture and depth.",
@@ -406,54 +507,55 @@
     "publishedAt": "2026-12-27T16:00:00.000Z"
   },
   {
-    "id": "54ec8e30ae0d70ce",
-    "title": "Switch 2 2027 Lineup Sparks Community Wishlist Debates",
-    "summary": "As 2026 winds down, Nintendo fans are looking ahead to a packed 2027 calendar for the Switch 2, featuring upcoming titles like Metroid Ravenous, Witchbrook, and a slate of multiplatform ports. Nintendo Life has opened the floor to community wishlists, asking players which games they are most eager to see.",
+    "id": "d97fb6f86b5db0b8",
+    "title": "Opinion: 2026's Best Zelda Game Isn't Even A Zelda Game",
+    "summary": "Although 2026 marked Zelda's 40th anniversary, the standout Zelda experience of the year for many fans was actually Yacht Club Games' indie title, Mina The Hollower. Combining classic top-down Zelda vibes with punishing Dark Souls-inspired combat and unique burrowing mechanics, it successfully captures the spirit of classic franchise entries while forging its own path.",
     "content": [
-      "As 2026 draws to a close, players are already looking ahead to the gaming landscape of 2027. While there are still plenty of recent releases to catch up on, January alone brings titles such as Danganronpa 2x2, Terranigma, Witchbrook, and the return of Samus in Metroid Ravenous.",
-      "The rest of 2027 is shaping up to be quite busy, with Nintendo expected to drop surprise announcements alongside known titles like Duskbloodses and Winds & Waves, plus an upcoming Zelda film. Nintendo Life has asked its readership to share their wishlists to help gauge interest and direct future coverage points.",
-      "A running database of confirmed 2027 Switch 2 releases highlights a diverse mix of new games and enhanced editions. Notable entries include James Pond Legacy: The Pond Is Not Enough, Broken Sword - The Smoking Mirror: Reforged, Earth Defense Force 6, Rain World Anthology, and Hyrule Warriors: Age of Calamity - Definitive Edition.",
-      "Additional titles populating the upcoming 2027 calendar feature Atelier Karia: The Night Kingdom & the Guide of Memories, Resident Evil Requiem: Echoes of Spencer, Professor Layton and the Curious Village Remake, Kingdom Come Deliverance II: Royal Edition, Gunvolt Chronicles: Luminous Avenger iX 3, and The Witcher III: Wild Hunt - Songs of the Past."
+      "In 2026, the gaming community celebrated Zelda's 40th anniversary, featuring a standalone Direct, the Ocarina of Time remake, and assorted merchandise. While some fans felt the official celebrations were modest given the franchise's four-decade milestone, Zelda enthusiasts still found plenty to celebrate through spiritual successors rather than Nintendo releases.",
+      "Developed by Yacht Club Games, Mina The Hollower drew immediate comparisons to Game Boy Color classics like Link's Awakening and the Oracle series upon its reveal. Following a delay from its initial Halloween 2025 release window and a limited-time demo, players finally discovered a world brimming with Zelda-coded elements, from characters washing up on beaches to familiar items, pots, and enemies reminiscent of Deku Babas and Chuchus.",
+      "Despite its heavy nods to Nintendo's iconic series, Mina sets itself apart through deeper, more challenging combat and build variety akin to Dark Souls. The game's central burrowing mechanic alters exploration and combat dynamically, requiring players to adapt and unlearn traditional puzzle-solving expectations, such as hunting for nonexistent swimming flippers.",
+      "The game's six dungeons trade traditional small keys and strict puzzle-box structures for open areas packed with gauntlets, biomes, and unique environmental hazards like quicksand and slippery ice. By balancing comforting familiarity with fresh mechanics, Mina The Hollower delivered the ultimate top-down adventure experience for fans looking for a classic fix."
     ],
     "highlights": [
-      "Nintendo Life is asking fans to share their 2027 Switch 2 wishlists.",
-      "January 2027 features high-profile releases like Metroid Ravenous and Witchbrook.",
-      "Confirmed Switch 2 titles include Resident Evil Requiem, Kingdom Come Deliverance II, and Witcher III: Wild Hunt - Songs of the Past.",
-      "Community feedback will help shape future coverage points for upcoming games."
+      "Mina The Hollower captures the essence of classic 90s Zelda titles while running at 120fps.",
+      "The combat system incorporates Dark Souls-inspired punishment, depth, and heavy build variety.",
+      "Unique mechanics like the central burrowing feature redefine traditional top-down exploration.",
+      "Dungeons focus on open-area gauntlets and biomes rather than traditional small-key puzzle boxes."
     ],
     "socialPulse": {
       "sentiment": "Hyped",
       "viralPlatforms": [
-        "Nintendo Life",
-        "Reddit"
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
       ],
-      "summary": "Fans are enthusiastically sharing their wishlists and debating which upcoming Switch 2 titles they are most excited for in 2027. Discussion centers around unexpected franchise returns, anticipated remakes, and speculation about unannounced Nintendo surprises.",
+      "summary": "Fans across social media are enthusiastically praising Mina The Hollower for scratching the long-standing itch for a classic top-down Zelda adventure. While some players initially stumbled over the game's tougher combat difficulty and unexpected puzzle twists, the overwhelming consensus is that Yacht Club Games delivered an indie masterpiece.",
       "viewpoints": [
         {
-          "stance": "Excited for Major Returns",
-          "detail": "Many players are thrilled about upcoming heavy hitters like Metroid Ravenous and various enhanced franchise entries scheduled for early 2027. Fans are eager to see how these titles perform on Nintendo's newer hardware."
+          "stance": "The True Heir to Classic Zelda",
+          "detail": "Many players note that the pixel style, dungeon pacing, and subtle item references capture the golden age of top-down Zelda better than modern official releases. Fans love how the game uses nostalgia as a foundation before surprising players with fresh mechanics."
         },
         {
-          "stance": "Curious About Surprises",
-          "detail": "Other community members are speculating on unannounced projects, such as potential new Mario or Xenoblade entries. Readers are actively debating what Nintendo's surprise release cadence will look like throughout the year."
+          "stance": "A Brutal, Refreshing Challenge",
+          "detail": "Community discussions frequently highlight the punishing combat and non-handholdy exploration as a welcome evolution of the genre. Players enjoy how expectations are frequently subverted, making victories feel genuinely earned compared to traditional franchise entries."
         }
       ]
     },
-    "category": "Social Opinions",
-    "gameTitle": "Nintendo Switch 2",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
+    "category": "Reviews",
+    "gameTitle": "Mina The Hollower",
+    "gameScale": "AA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
     "isRumor": false,
-    "releaseWindow": "2027",
+    "releaseWindow": "",
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": true,
-    "importance": 6,
+    "importance": 7,
     "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
-    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sugar-Lies-Switch_12-25-26.jpg",
-    "publishedAt": "2026-12-27T12:00:00.000Z"
+    "url": "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875580/636e604435af8a62f88589f15c8ef24f38000e51/ss_636e604435af8a62f88589f15c8ef24f38000e51.1920x1080.jpg?t=1797527209",
+    "publishedAt": "2026-12-27T14:00:00.000Z"
   },
   {
     "id": "5eeef2bea39e53df",
@@ -505,57 +607,6 @@
     "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027",
     "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Bringer-Mobile-Tech-Alpha_12-27-26.jpg",
     "publishedAt": "2026-12-27T16:38:43.000Z"
-  },
-  {
-    "id": "d97fb6f86b5db0b8",
-    "title": "Opinion: 2026's Best Zelda Game Isn't Even A Zelda Game",
-    "summary": "Although 2026 marked Zelda's 40th anniversary, the standout Zelda experience of the year for many fans was actually Yacht Club Games' indie title, Mina The Hollower. Combining classic top-down Zelda vibes with punishing Dark Souls-inspired combat and unique burrowing mechanics, it successfully captures the spirit of classic franchise entries while forging its own path.",
-    "content": [
-      "In 2026, the gaming community celebrated Zelda's 40th anniversary, featuring a standalone Direct, the Ocarina of Time remake, and assorted merchandise. While some fans felt the official celebrations were modest given the franchise's four-decade milestone, Zelda enthusiasts still found plenty to celebrate through spiritual successors rather than Nintendo releases.",
-      "Developed by Yacht Club Games, Mina The Hollower drew immediate comparisons to Game Boy Color classics like Link's Awakening and the Oracle series upon its reveal. Following a delay from its initial Halloween 2025 release window and a limited-time demo, players finally discovered a world brimming with Zelda-coded elements, from characters washing up on beaches to familiar items, pots, and enemies reminiscent of Deku Babas and Chuchus.",
-      "Despite its heavy nods to Nintendo's iconic series, Mina sets itself apart through deeper, more challenging combat and build variety akin to Dark Souls. The game's central burrowing mechanic alters exploration and combat dynamically, requiring players to adapt and unlearn traditional puzzle-solving expectations, such as hunting for nonexistent swimming flippers.",
-      "The game's six dungeons trade traditional small keys and strict puzzle-box structures for open areas packed with gauntlets, biomes, and unique environmental hazards like quicksand and slippery ice. By balancing comforting familiarity with fresh mechanics, Mina The Hollower delivered the ultimate top-down adventure experience for fans looking for a classic fix."
-    ],
-    "highlights": [
-      "Mina The Hollower captures the essence of classic 90s Zelda titles while running at 120fps.",
-      "The combat system incorporates Dark Souls-inspired punishment, depth, and heavy build variety.",
-      "Unique mechanics like the central burrowing feature redefine traditional top-down exploration.",
-      "Dungeons focus on open-area gauntlets and biomes rather than traditional small-key puzzle boxes."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans across social media are enthusiastically praising Mina The Hollower for scratching the long-standing itch for a classic top-down Zelda adventure. While some players initially stumbled over the game's tougher combat difficulty and unexpected puzzle twists, the overwhelming consensus is that Yacht Club Games delivered an indie masterpiece.",
-      "viewpoints": [
-        {
-          "stance": "The True Heir to Classic Zelda",
-          "detail": "Many players note that the pixel style, dungeon pacing, and subtle item references capture the golden age of top-down Zelda better than modern official releases. Fans love how the game uses nostalgia as a foundation before surprising players with fresh mechanics."
-        },
-        {
-          "stance": "A Brutal, Refreshing Challenge",
-          "detail": "Community discussions frequently highlight the punishing combat and non-handholdy exploration as a welcome evolution of the genre. Players enjoy how expectations are frequently subverted, making victories feel genuinely earned compared to traditional franchise entries."
-        }
-      ]
-    },
-    "category": "Reviews",
-    "gameTitle": "Mina The Hollower",
-    "gameScale": "AA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": true,
-    "importance": 7,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875580/636e604435af8a62f88589f15c8ef24f38000e51/ss_636e604435af8a62f88589f15c8ef24f38000e51.1920x1080.jpg?t=1797527209",
-    "publishedAt": "2026-12-27T14:00:00.000Z"
   },
   {
     "id": "4114d48c2ead8758",
@@ -1472,19 +1523,19 @@
   },
   {
     "id": "a25a15adbebe010a",
-    "title": "Razer Wolverine V4 Pro Controller Review: A $200 Masterpiece That Actually Justifies Its Price",
-    "summary": "The Razer Wolverine V4 Pro gaming controller has earned an elite 93% score as the best hardware tested by PC Gamer in 2026. Priced at a hefty $200 MSRP, it delivers lightning-fast 8K polling, capacitive thumbstick sensors, and clever magnetic modularity.",
+    "title": "Razer Wolverine V4 Pro Review: A $200 Masterpiece That Actually Justifies Its Price",
+    "summary": "The Razer Wolverine V4 Pro emerges as an elite $200 gaming controller that builds upon its predecessor with impressive hardware upgrades. Featuring 8K polling, capacitive thumbstick sensors, and magnetic customisation, it secures high praise as a top-tier piece of gaming kit.",
     "content": [
-      "Priced at a $200 MSRP, the Razer Wolverine V4 Pro is undoubtedly an expensive piece of gaming hardware. However, when it comes to gaming responses, build quality, deep customization options, and superior switch feel, reviewers consider it the best controller money can buy right now.",
-      "Building on the success of the older Wolverine V3 Pro, the new V4 Pro model features advanced capacitive thumbstick sensors that deliver even quicker response times than previous Hall effect versions. Testing the controller in games like Control Resonant highlights a sharper, nippier overall feel thanks to its 8K polling rate.",
-      "The physical design retains the tank-like build quality of its predecessor while introducing practical magnetic customization. Players can easily mix and match rear paddles, block them off entirely using flush magnetic plates, or swap out thumbsticks with one hand without the hardware feeling like a flimsy prototype.",
-      "Rounding out its feature set are clicky face button switches equipped with matte-finish PBT caps for improved grip, exceptionally strong haptics, and a solid 26-hour battery life. While a bundled charging dock would have been a welcome inclusion at this price point, the controller easily reigns supreme among modern hardware options."
+      "The Razer Wolverine V4 Pro enters the market with a hefty $200 MSRP, positioning itself firmly as a premium, expensive gaming controller. However, according to recent hardware evaluations, its gaming responses, build quality, switch feel, and customization options help it stand out above the competition.",
+      "The controller introduces several notable upgrades over the older Wolverine V3 Pro model. Key specifications include wireless connectivity, a 26-hour battery life, capacitive sensors, 8K polling, and magnetic rear buttons and faceplates.",
+      "Performance-wise, the new capacitive thumbstick sensors offer faster responsiveness compared to previous Hall effect versions, delivering a sharper and nippier feel during gameplay sessions like Control Resonant. Furthermore, the clicky face button switches now feature matte-finish PBT caps for improved grip.",
+      "Hardware modularity is another major strength of the V4 Pro, featuring easily swappable thumbsticks and magnetic rear paddles that can be mixed, matched, or completely blocked off with flush plates. Combined with strong haptics and a robust chassis design, the controller delivers a well-rounded premium experience, despite missing an included charging stand at this price point."
     ],
     "highlights": [
-      "Carries a $200 MSRP with an elite 93% review score.",
-      "Features 8K polling and new capacitive thumbstick sensors.",
-      "Includes magnetic rear buttons, swappable thumbsticks, and PBT keycaps.",
-      "Delivers a 26-hour battery life and powerful haptic feedback."
+      "Retails for a $200 MSRP with an extensive set of premium hardware features.",
+      "Includes new capacitive thumbstick sensors and 8K polling for faster response times.",
+      "Features magnetic customisation options for easy swapping of rear paddles and thumbsticks.",
+      "Delivers a 26-hour battery life alongside strong haptic feedback and a robust chassis."
     ],
     "socialPulse": {
       "sentiment": "Mixed",
@@ -1493,15 +1544,15 @@
         "Reddit",
         "YouTube"
       ],
-      "summary": "Gamers and hardware enthusiasts are heavily debating whether any standard gaming controller can truly justify a $200 price point. While those who have tested the device praise its premium tactile feel, rapid 8K polling, and modular improvements, budget-conscious players feel the steep cost and lack of a charging dock make it a luxury item for a niche audience.",
+      "summary": "Gamers and hardware enthusiasts are heavily debating the value proposition of the Razer Wolverine V4 Pro. While many praise its exceptional build quality, modular magnetic features, and lightning-fast 8K polling response times, others balk at the steep $200 price tag, arguing that a charging dock should have been included out of the box.",
       "viewpoints": [
         {
-          "stance": "Performance Perfection",
-          "detail": "Enthusiasts argue that the combination of rapid capacitive sensors and modular magnetic parts completely justifies the high investment for competitive players. The tangible improvements in response times make it a massive upgrade over previous iterations."
+          "stance": "Praise for Performance and Build",
+          "detail": "Supporters argue that the combination of capacitive thumbsticks, clicky PBT buttons, and solid modularity easily justifies the premium price for competitive players. They highlight how the magnetic customization makes it one of the most versatile pro controllers available."
         },
         {
-          "stance": "Price Tag Hesitation",
-          "detail": "More budget-conscious gamers point out that spending $200 on a peripheral without an included charging stand is a tough pill to swallow. Many feel that discounted older models offer nearly the same value at a fraction of the cost."
+          "stance": "Price and Feature Criticisms",
+          "detail": "Critics point out that spending $200 on a controller without an included charging stand feels like a notable omission. Some feel that owners of the previous V3 Pro model might not see enough groundbreaking changes to warrant an immediate upgrade."
         }
       ]
     },
@@ -1515,11 +1566,62 @@
     "isControversy": false,
     "controversyAngle": "",
     "isTrending": false,
-    "importance": 7,
+    "importance": 6,
     "source": "PC Gamer",
     "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot",
     "image": "https://cdn.mos.cms.futurecdn.net/6Ao6hTH5MMdarDiU8WWj5o-1920-80.jpg",
     "publishedAt": "2026-12-26T16:00:00.000Z"
+  },
+  {
+    "id": "c452b252f3eb3efa",
+    "title": "Talking Point: What Are You Playing This Weekend? (26th December)",
+    "summary": "As the holiday season winds down, Nintendo Life reflects on a quiet week highlighted by the unexpected drop of the first official trailer for the upcoming Legend of Zelda movie. Meanwhile, communities are looking back at the biggest hits of 2026, featuring staff picks, player-voted top 50 lists, and Metacritic's worst games of the year.",
+    "content": [
+      "Hello friends, hope you all had a pleasant, restful Christmas—however you celebrate! It has been a bit of a quiet period across the industry, but Nintendo provided a massive surprise by dropping the very first trailer for The Legend of Zelda live-action movie.",
+      "The publication broke down everything fans might have missed in the footage, alongside sharing the official poster for readers to inspect. This cinematic adaptation announcement has instantly dominated discussions for the final weekend of the year.",
+      "Looking back across the entirety of 2026, Nintendo Life shared their personal staff picks for the best games on the Nintendo Switch and its successor console, while also showcasing a massive top 50 list voted directly by the fanbase.",
+      "In addition to celebratory year-end retrospectives, Metacritic revealed its compiled list of the worst-reviewed games of 2026. On the commercial front, Nintendo dominated the final UK boxed sales charts ahead of Christmas by securing an impressive six titles inside the top ten."
+    ],
+    "highlights": [
+      "First trailer for The Legend of Zelda live-action movie dropped unexpectedly.",
+      "Nintendo Life published personal staff picks and a fan-voted top 50 games list for 2026.",
+      "Metacritic published its roundup of the worst-reviewed games of the year.",
+      "Nintendo secured six titles in the final UK boxed sales charts before Christmas."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "YouTube",
+        "Reddit"
+      ],
+      "summary": "Gamers are heavily discussing the sudden Zelda movie trailer drop and debating the year-end rankings compiled by both critics and fans. Many are expressing excitement about the cinematic adaptation's visual direction, while others are analyzing how the Nintendo Switch and its library performed throughout 2026.",
+      "viewpoints": [
+        {
+          "stance": "Cautiously Optimistic",
+          "detail": "Fans are pleasantly surprised by the Zelda movie trailer reveal and are eagerly dissecting every frame of footage. Many hope the live-action adaptation will finally break the traditional curse of video game movies."
+        },
+        {
+          "stance": "Year-End Reflection",
+          "detail": "Community members are actively comparing the staff picks against the player-voted top 50 list to see where opinions aligned or diverged. The debate highlights the massive and diverse library of games that defined the platform over the past twelve months."
+        }
+      ]
+    },
+    "category": "Social Opinions",
+    "gameTitle": "The Legend of Zelda",
+    "gameScale": "AAA",
+    "fanbaseScore": 10,
+    "isUpcoming": true,
+    "isRumor": false,
+    "releaseWindow": "TBA",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Nintendo Life",
+    "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december",
+    "image": "https://assetsio.gnwcdn.com/best-of-2026-header-ocarina.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-26T10:00:00.000Z"
   },
   {
     "id": "040c8d62b4c29755",
@@ -1671,57 +1773,6 @@
     "publishedAt": "2026-12-26T20:28:39.000Z"
   },
   {
-    "id": "c452b252f3eb3efa",
-    "title": "Talking Point: What Are You Playing This Weekend? (26th December)",
-    "summary": "As the holiday season winds down, Nintendo Life reflects on a quiet week highlighted by the unexpected drop of the first official trailer for the upcoming Legend of Zelda movie. Meanwhile, communities are looking back at the biggest hits of 2026, featuring staff picks, player-voted top 50 lists, and Metacritic's worst games of the year.",
-    "content": [
-      "Hello friends, hope you all had a pleasant, restful Christmas—however you celebrate! It has been a bit of a quiet period across the industry, but Nintendo provided a massive surprise by dropping the very first trailer for The Legend of Zelda live-action movie.",
-      "The publication broke down everything fans might have missed in the footage, alongside sharing the official poster for readers to inspect. This cinematic adaptation announcement has instantly dominated discussions for the final weekend of the year.",
-      "Looking back across the entirety of 2026, Nintendo Life shared their personal staff picks for the best games on the Nintendo Switch and its successor console, while also showcasing a massive top 50 list voted directly by the fanbase.",
-      "In addition to celebratory year-end retrospectives, Metacritic revealed its compiled list of the worst-reviewed games of 2026. On the commercial front, Nintendo dominated the final UK boxed sales charts ahead of Christmas by securing an impressive six titles inside the top ten."
-    ],
-    "highlights": [
-      "First trailer for The Legend of Zelda live-action movie dropped unexpectedly.",
-      "Nintendo Life published personal staff picks and a fan-voted top 50 games list for 2026.",
-      "Metacritic published its roundup of the worst-reviewed games of the year.",
-      "Nintendo secured six titles in the final UK boxed sales charts before Christmas."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "YouTube",
-        "Reddit"
-      ],
-      "summary": "Gamers are heavily discussing the sudden Zelda movie trailer drop and debating the year-end rankings compiled by both critics and fans. Many are expressing excitement about the cinematic adaptation's visual direction, while others are analyzing how the Nintendo Switch and its library performed throughout 2026.",
-      "viewpoints": [
-        {
-          "stance": "Cautiously Optimistic",
-          "detail": "Fans are pleasantly surprised by the Zelda movie trailer reveal and are eagerly dissecting every frame of footage. Many hope the live-action adaptation will finally break the traditional curse of video game movies."
-        },
-        {
-          "stance": "Year-End Reflection",
-          "detail": "Community members are actively comparing the staff picks against the player-voted top 50 list to see where opinions aligned or diverged. The debate highlights the massive and diverse library of games that defined the platform over the past twelve months."
-        }
-      ]
-    },
-    "category": "Social Opinions",
-    "gameTitle": "The Legend of Zelda",
-    "gameScale": "AAA",
-    "fanbaseScore": 10,
-    "isUpcoming": true,
-    "isRumor": false,
-    "releaseWindow": "TBA",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Nintendo Life",
-    "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december",
-    "image": "https://assetsio.gnwcdn.com/best-of-2026-header-ocarina.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-26T10:00:00.000Z"
-  },
-  {
     "id": "e65df46bcf8ac238",
     "title": "Eurogamer's Best Games of 2026 Countdown Ranks Nos 40 to 31",
     "summary": "Eurogamer has kicked off its multi-part countdown of the 50 best video games of 2026, starting with titles ranked 40 through 31. The feature celebrates an extraordinary year of inventive releases while acknowledging the ongoing industry struggles and job losses faced by developers.",
@@ -1771,56 +1822,6 @@
     "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
     "image": "https://assetsio.gnwcdn.com/EG26_EOY_Header_40-31.jpg?width=1200&quality=85&format=jpg&auto=webp",
     "publishedAt": "2026-12-26T13:00:00.000Z"
-  },
-  {
-    "id": "330f226fc60e065c",
-    "title": "Escape from Tarkov UNTAR Control Update Arrives: Full Patch Notes and New Features",
-    "summary": "Escape from Tarkov has officially rolled out its 1.4 update, introducing the UNTAR Control patch alongside a variety of new features and changes. Players can dive into the comprehensive patch notes to see everything added to the tactical shooter.",
-    "content": [
-      "Escape from Tarkov has received its latest major patch, bringing the UNTAR Control update to the tactical extraction shooter. Battlestate Games has delivered a fresh wave of content and adjustments for players to explore.",
-      "The 1.4 update introduces several new features designed to shake up the gameplay loop and provide fresh challenges for veteran operators and newcomers alike. Detailed patch notes are now available for the community to review.",
-      "As fans dive into the new build, the community is actively dissecting the balance changes, weapon adjustments, and overall performance improvements included in the UNTAR Control release.",
-      "Players looking to master the latest version can find all the critical information, patch details, and gameplay changes directly through official channels and gaming coverage outlets."
-    ],
-    "highlights": [
-      "Escape from Tarkov 1.4 update officially launches as the UNTAR Control patch.",
-      "Comprehensive patch notes detailing new features and changes are now live.",
-      "The update brings fresh gameplay content and adjustments to the tactical shooter."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Fans are actively discussing the rollout of the 1.4 update and diving into the patch notes to see how the new features impact raid dynamics. Content creators and players on social media are sharing their first impressions of the UNTAR Control additions and testing out the weapon changes.",
-      "viewpoints": [
-        {
-          "stance": "Excited for New Content",
-          "detail": "Many players are thrilled to see new updates dropping for Escape from Tarkov and are eager to test the latest features in raid. The community is actively dissecting the patch notes to find hidden changes and optimal strategies."
-        },
-        {
-          "stance": "Cautious Optimism",
-          "detail": "Some veterans are waiting to see how the technical performance and balance adjustments shake out in actual matches. Players are closely monitoring server stability and any unexpected bugs introduced with the new patch."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Escape from Tarkov",
-    "gameScale": "AAA",
-    "fanbaseScore": 8,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes",
-    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/escape-from-tarkov-down-indefinitely-eft-battlestate-nikita-buyanov-response.jpg",
-    "publishedAt": "2026-12-26T07:01:00.000Z"
   },
   {
     "id": "96bb10a1083b9f1f",
@@ -1874,6 +1875,56 @@
     "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now",
     "image": "https://cdn.mos.cms.futurecdn.net/B3ULyP68EiAPD55fRNR8S7-1920-80.jpg",
     "publishedAt": "2026-12-25T18:00:00.000Z"
+  },
+  {
+    "id": "330f226fc60e065c",
+    "title": "Escape from Tarkov UNTAR Control Update Arrives: Full Patch Notes and New Features",
+    "summary": "Escape from Tarkov has officially rolled out its 1.4 update, introducing the UNTAR Control patch alongside a variety of new features and changes. Players can dive into the comprehensive patch notes to see everything added to the tactical shooter.",
+    "content": [
+      "Escape from Tarkov has received its latest major patch, bringing the UNTAR Control update to the tactical extraction shooter. Battlestate Games has delivered a fresh wave of content and adjustments for players to explore.",
+      "The 1.4 update introduces several new features designed to shake up the gameplay loop and provide fresh challenges for veteran operators and newcomers alike. Detailed patch notes are now available for the community to review.",
+      "As fans dive into the new build, the community is actively dissecting the balance changes, weapon adjustments, and overall performance improvements included in the UNTAR Control release.",
+      "Players looking to master the latest version can find all the critical information, patch details, and gameplay changes directly through official channels and gaming coverage outlets."
+    ],
+    "highlights": [
+      "Escape from Tarkov 1.4 update officially launches as the UNTAR Control patch.",
+      "Comprehensive patch notes detailing new features and changes are now live.",
+      "The update brings fresh gameplay content and adjustments to the tactical shooter."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Fans are actively discussing the rollout of the 1.4 update and diving into the patch notes to see how the new features impact raid dynamics. Content creators and players on social media are sharing their first impressions of the UNTAR Control additions and testing out the weapon changes.",
+      "viewpoints": [
+        {
+          "stance": "Excited for New Content",
+          "detail": "Many players are thrilled to see new updates dropping for Escape from Tarkov and are eager to test the latest features in raid. The community is actively dissecting the patch notes to find hidden changes and optimal strategies."
+        },
+        {
+          "stance": "Cautious Optimism",
+          "detail": "Some veterans are waiting to see how the technical performance and balance adjustments shake out in actual matches. Players are closely monitoring server stability and any unexpected bugs introduced with the new patch."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Escape from Tarkov",
+    "gameScale": "AAA",
+    "fanbaseScore": 8,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 7,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes",
+    "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/escape-from-tarkov-down-indefinitely-eft-battlestate-nikita-buyanov-response.jpg",
+    "publishedAt": "2026-12-26T07:01:00.000Z"
   },
   {
     "id": "e531ae21918433a3",
@@ -2230,56 +2281,6 @@
     "publishedAt": "2026-12-25T14:00:07.000Z"
   },
   {
-    "id": "9922900f2acca8d4",
-    "title": "Every Escape from Tarkov Season 2 Modifier—UNTAR Control, Explained",
-    "summary": "Escape from Tarkov has launched its second season alongside the UNTAR Control event, bringing a brand new batch of game-changing modifiers to the extraction shooter. Players are now tasked with evaluating which of these seasonal gameplay changes are worth using and which to avoid.",
-    "content": [
-      "Escape from Tarkov has officially kicked off its second season, introducing the UNTAR Control update to the tactical extraction shooter. Alongside this new seasonal shift comes a fresh collection of gameplay modifiers designed to alter raid dynamics and test seasoned players.",
-      "The introduction of UNTAR Control forces survivalists to rethink their standard loadouts, routes, and tactical approaches. With numerous modifiers available to select from, the community has immediately begun testing each option to discover the most effective combinations for survival.",
-      "Battlestate Games continues to shake up the meta through these seasonal modifiers, encouraging players to adapt to shifting rulesets during their high-stakes raids. Whether players are looking for aggressive firefights or passive survival gains, understanding these modifiers is key to staying ahead.",
-      "As the community dives deeper into Escape from Tarkov Season 2, discussions surrounding the optimal UNTAR Control modifiers are dominating forums and social feeds. Players are comparing notes on how these rule adjustments impact overall loot extraction and combat survivability."
-    ],
-    "highlights": [
-      "Escape from Tarkov Season 2 is live with the new UNTAR Control event.",
-      "Players can choose from a fresh batch of tactical gameplay modifiers.",
-      "The update forces extraction shooters to adapt their usual raid strategies."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "YouTube"
-      ],
-      "summary": "The Escape from Tarkov community is actively discussing the new Season 2 modifiers introduced with UNTAR Control. Players are sharing their preferred modifier setups, debating the meta implications, and posting early raid results across various social platforms.",
-      "viewpoints": [
-        {
-          "stance": "Meta Experimentation",
-          "detail": "Many players are thrilled to test out the new UNTAR Control modifiers to see how they completely change standard raid pacing. Experimenting with different combinations has breathed fresh life into the seasonal gameplay loop."
-        },
-        {
-          "stance": "Tactical Caution",
-          "detail": "Some veterans advise approaching the new modifiers carefully to avoid unnecessary gear loss during early season raids. Figuring out the optimal choices before committing high-value loadouts is seen as crucial for survival."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Escape from Tarkov",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Insider Gaming",
-    "url": "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained",
-    "image": "https://assetsio.gnwcdn.com/escape-from-tarkov-stylised-screen-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
-    "publishedAt": "2026-12-25T21:26:36.000Z"
-  },
-  {
     "id": "3c79be53dc9e9070",
     "title": "Why CDPR Views The Witcher 3 As An Ongoing Game 11 Years Later",
     "summary": "At the 2026 Game Awards, The Witcher 3: Wild Hunt unexpectedly won Best Ongoing Game despite being a single-player RPG. CD Projekt Red creatives explained that their choice-driven titles are built with a long-tail evolution that makes them evergreen.",
@@ -2329,6 +2330,56 @@
     "url": "https://www.polygon.com/witcher-3-ongoing-game-interview-cdpr",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tw3re_launch_character_close_up_geralt_pc_16x9_clean.png?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-25T16:00:17.000Z"
+  },
+  {
+    "id": "9922900f2acca8d4",
+    "title": "Every Escape from Tarkov Season 2 Modifier—UNTAR Control, Explained",
+    "summary": "Escape from Tarkov has launched its second season alongside the UNTAR Control event, bringing a brand new batch of game-changing modifiers to the extraction shooter. Players are now tasked with evaluating which of these seasonal gameplay changes are worth using and which to avoid.",
+    "content": [
+      "Escape from Tarkov has officially kicked off its second season, introducing the UNTAR Control update to the tactical extraction shooter. Alongside this new seasonal shift comes a fresh collection of gameplay modifiers designed to alter raid dynamics and test seasoned players.",
+      "The introduction of UNTAR Control forces survivalists to rethink their standard loadouts, routes, and tactical approaches. With numerous modifiers available to select from, the community has immediately begun testing each option to discover the most effective combinations for survival.",
+      "Battlestate Games continues to shake up the meta through these seasonal modifiers, encouraging players to adapt to shifting rulesets during their high-stakes raids. Whether players are looking for aggressive firefights or passive survival gains, understanding these modifiers is key to staying ahead.",
+      "As the community dives deeper into Escape from Tarkov Season 2, discussions surrounding the optimal UNTAR Control modifiers are dominating forums and social feeds. Players are comparing notes on how these rule adjustments impact overall loot extraction and combat survivability."
+    ],
+    "highlights": [
+      "Escape from Tarkov Season 2 is live with the new UNTAR Control event.",
+      "Players can choose from a fresh batch of tactical gameplay modifiers.",
+      "The update forces extraction shooters to adapt their usual raid strategies."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "Reddit",
+        "X / Twitter",
+        "YouTube"
+      ],
+      "summary": "The Escape from Tarkov community is actively discussing the new Season 2 modifiers introduced with UNTAR Control. Players are sharing their preferred modifier setups, debating the meta implications, and posting early raid results across various social platforms.",
+      "viewpoints": [
+        {
+          "stance": "Meta Experimentation",
+          "detail": "Many players are thrilled to test out the new UNTAR Control modifiers to see how they completely change standard raid pacing. Experimenting with different combinations has breathed fresh life into the seasonal gameplay loop."
+        },
+        {
+          "stance": "Tactical Caution",
+          "detail": "Some veterans advise approaching the new modifiers carefully to avoid unnecessary gear loss during early season raids. Figuring out the optimal choices before committing high-value loadouts is seen as crucial for survival."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Escape from Tarkov",
+    "gameScale": "AAA",
+    "fanbaseScore": 9,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Insider Gaming",
+    "url": "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained",
+    "image": "https://assetsio.gnwcdn.com/escape-from-tarkov-stylised-screen-1.jpg?width=1200&quality=85&format=jpg&auto=webp",
+    "publishedAt": "2026-12-25T21:26:36.000Z"
   },
   {
     "id": "4065e72ebeda15a9",
@@ -2481,56 +2532,6 @@
     "publishedAt": "2026-12-25T12:00:00.000Z"
   },
   {
-    "id": "4af792994685fc2f",
-    "title": "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
-    "summary": "Original developers have joined forces with a fan remake project to add four brand-new courses to the classic 1999 game. This unexpected update arrives nearly three decades after the title's original launch.",
-    "content": [
-      "Nearly three decades after its initial release in 1999, the classic title Lego Racers is receiving brand-new content thanks to a collaborative effort between dedicated fans and original developers. Following the launch of a popular fan remake earlier this year, some of the game's original creators stepped in to officially contribute to the project.",
-      "The collaboration has resulted in the creation and integration of four brand-new courses for players to experience. This unexpected development bridges the gap between classic childhood nostalgia and modern fan-driven preservation efforts.",
-      "Lego Racers originally captured the hearts of millions with its unique car-building mechanics and iconic Lego themes. The addition of fresh tracks breathes new life into the beloved retro experience, delighting longtime supporters of the franchise.",
-      "Community reception to the surprise update has been overwhelmingly positive, showcasing the enduring passion of the game's fanbase. It stands as a rare and heartwarming example of original developers supporting grassroots fan remake initiatives."
-    ],
-    "highlights": [
-      "Original developers joined a fan remake project to add new content.",
-      "Four brand-new courses have been introduced to the classic 1999 title.",
-      "The update arrives nearly 30 years after Lego Racers originally launched."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "X / Twitter",
-        "Reddit",
-        "YouTube"
-      ],
-      "summary": "Gamers across social media are expressing sheer joy and nostalgia over the unexpected new tracks for Lego Racers. Many are praising the original developers for collaborating with the fan community instead of issuing takedowns, calling it a wholesome win for game preservation.",
-      "viewpoints": [
-        {
-          "stance": "Pure Nostalgia",
-          "detail": "Fans who grew up playing the 1999 classic are thrilled to see new official tracks added after all these years. Many are calling it a dream come true for retro racing enthusiasts."
-        },
-        {
-          "stance": "Developer Appreciation",
-          "detail": "Community members are heavily commending the original creators for supporting the fan remake rather than shutting it down. This collaborative spirit has earned massive respect across online gaming circles."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Lego Racers",
-    "gameScale": "AAA",
-    "fanbaseScore": 6,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 6,
-    "source": "Kotaku",
-    "url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
-    "image": "https://kotaku.com/app/uploads/2026/12/legoracers.jpg",
-    "publishedAt": "2026-12-25T18:53:02.000Z"
-  },
-  {
     "id": "c2f3198c74225426",
     "title": "The 13 Best Video Game Remakes and Remasters of 2026",
     "summary": "The year 2026 has brought a massive wave of nostalgia plays, highlighted by standout remakes and remasters of legendary titles. Polygon editors break down the 13 best retro glow-ups of the year, spanning everything from Assassin's Creed Black Flag Resynced to the Ocarina of Time remake.",
@@ -2580,6 +2581,56 @@
     "url": "https://www.polygon.com/best-video-game-remakes-remasters-2026",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/assassins-creed-black-flag-resynced-review.jpg?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-25T12:00:17.000Z"
+  },
+  {
+    "id": "4af792994685fc2f",
+    "title": "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
+    "summary": "Original developers have joined forces with a fan remake project to add four brand-new courses to the classic 1999 game. This unexpected update arrives nearly three decades after the title's original launch.",
+    "content": [
+      "Nearly three decades after its initial release in 1999, the classic title Lego Racers is receiving brand-new content thanks to a collaborative effort between dedicated fans and original developers. Following the launch of a popular fan remake earlier this year, some of the game's original creators stepped in to officially contribute to the project.",
+      "The collaboration has resulted in the creation and integration of four brand-new courses for players to experience. This unexpected development bridges the gap between classic childhood nostalgia and modern fan-driven preservation efforts.",
+      "Lego Racers originally captured the hearts of millions with its unique car-building mechanics and iconic Lego themes. The addition of fresh tracks breathes new life into the beloved retro experience, delighting longtime supporters of the franchise.",
+      "Community reception to the surprise update has been overwhelmingly positive, showcasing the enduring passion of the game's fanbase. It stands as a rare and heartwarming example of original developers supporting grassroots fan remake initiatives."
+    ],
+    "highlights": [
+      "Original developers joined a fan remake project to add new content.",
+      "Four brand-new courses have been introduced to the classic 1999 title.",
+      "The update arrives nearly 30 years after Lego Racers originally launched."
+    ],
+    "socialPulse": {
+      "sentiment": "Hyped",
+      "viralPlatforms": [
+        "X / Twitter",
+        "Reddit",
+        "YouTube"
+      ],
+      "summary": "Gamers across social media are expressing sheer joy and nostalgia over the unexpected new tracks for Lego Racers. Many are praising the original developers for collaborating with the fan community instead of issuing takedowns, calling it a wholesome win for game preservation.",
+      "viewpoints": [
+        {
+          "stance": "Pure Nostalgia",
+          "detail": "Fans who grew up playing the 1999 classic are thrilled to see new official tracks added after all these years. Many are calling it a dream come true for retro racing enthusiasts."
+        },
+        {
+          "stance": "Developer Appreciation",
+          "detail": "Community members are heavily commending the original creators for supporting the fan remake rather than shutting it down. This collaborative spirit has earned massive respect across online gaming circles."
+        }
+      ]
+    },
+    "category": "PC",
+    "gameTitle": "Lego Racers",
+    "gameScale": "AAA",
+    "fanbaseScore": 6,
+    "isUpcoming": false,
+    "isRumor": false,
+    "releaseWindow": "",
+    "isControversy": false,
+    "controversyAngle": "",
+    "isTrending": false,
+    "importance": 6,
+    "source": "Kotaku",
+    "url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+    "image": "https://kotaku.com/app/uploads/2026/12/legoracers.jpg",
+    "publishedAt": "2026-12-25T18:53:02.000Z"
   },
   {
     "id": "629c70caa432c932",
@@ -2734,57 +2785,6 @@
     "url": "https://www.polygon.com/low-commitment-open-world-rpgs",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22138241/Immortals_Fenyx_Rising_beginners_guide.png?w=1200&h=675&fit=crop&fm=webp&q=85",
     "publishedAt": "2026-12-26T01:01:17.000Z"
-  },
-  {
-    "id": "d3d3ecd74eebcb06",
-    "title": "Path of Exile 2 Karui Faction Set to Unleash Secret Weapon of Mass Corruption This Saturday",
-    "summary": "Following a fierce three-way faction war in Path of Exile 2's new league, the struggling Karui faction has developed a secret weapon of mass corruption to turn the tide. Developers warn that whoever controls the specific castle housing this weapon on Saturday will gain the ability to launch it.",
-    "content": [
-      "With Path of Exile 2's official launch on December 11 came a great war pitting its three big factions against one another in a struggle for supremacy of the Atlas. Two weeks later, the developers have posted a cryptic announcement on their official site, warning that the losing faction, the Karui, have turned to other means of victory and intend to unleash a weapon of mass corruption this Saturday.",
-      "Path of Exile 2 and its predecessor are refreshed every four months or so with a new league featuring a hard reset and new content. The league for PoE2's 1.0 release is called Conquerors of Wraeclast, where players gather armies and build castles in a loot-driven ARPG. Players select from three factions and battle for control over castles, which grant lucrative hunting grounds and rarity bonuses for loot drops.",
-      "Two of the factions, the Ezomytes and the Marraketh, have been vying for supremacy while the third faction, the Karui, have lingered in a distant third place with as few as 11% of the castles at times. To help struggling factions survive, they become harder to capture when they hold fewer castles, and the Karui have additionally researched this horrific secret weapon beneath one of their strongholds.",
-      "The official announcement indicates that whoever controls the castle where the weapon is being developed will gain the ability to launch it on Saturday. This means enterprising rival players from the Ezomytes or Marraketh could potentially seize the castle beforehand and unleash the devastating weapon themselves, creating a dramatic showdown for the player base."
-    ],
-    "highlights": [
-      "The Karui faction is set to unleash a weapon of mass corruption on Saturday.",
-      "The secret weapon was developed because the Karui fell far behind in the faction war, holding only about 11% of castles.",
-      "Whichever player faction controls the specific castle on Saturday will gain the ability to launch the weapon.",
-      "The event is part of Path of Exile 2's 1.0 release league, Conquerors of Wraeclast."
-    ],
-    "socialPulse": {
-      "sentiment": "Hyped",
-      "viralPlatforms": [
-        "Reddit",
-        "X / Twitter",
-        "Discord"
-      ],
-      "summary": "Players are sharing excitement and amusement over the impending faction weapon, with live community threads tracking player reactions to the upcoming Saturday event. Some fans humorously compared the situation to Civilization games, while others debated the lore implications and abbreviation confusion regarding the game's title.",
-      "viewpoints": [
-        {
-          "stance": "Excited for the Chaos",
-          "detail": "Many players are thrilled to see dynamic, server-wide events shaking up the faction war and keeping the competition close. Fans are eagerly watching to see how the weapon affects the balance of power between the Ezomytes, Marraketh, and Karui."
-        },
-        {
-          "stance": "Lore and Mechanics Confusion",
-          "detail": "Some community members noted initial confusion regarding game title abbreviations and how the catch-up mechanics work. However, veterans pointed out that the mechanic is designed as a comeback tool for underdog factions falling too far behind."
-        }
-      ]
-    },
-    "category": "PC",
-    "gameTitle": "Path of Exile 2",
-    "gameScale": "AAA",
-    "fanbaseScore": 9,
-    "isUpcoming": false,
-    "isRumor": false,
-    "releaseWindow": "",
-    "isControversy": false,
-    "controversyAngle": "",
-    "isTrending": false,
-    "importance": 7,
-    "source": "PC Gamer",
-    "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes",
-    "image": "https://cdn.mos.cms.futurecdn.net/qprKfUiH7Z4kCRzH9MV8tT-1920-80.jpg",
-    "publishedAt": "2026-12-24T22:17:16.000Z"
   },
   {
     "id": "bb59b7f343c8e0e6",
